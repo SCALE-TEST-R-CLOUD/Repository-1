@@ -1,0 +1,93 @@
+BACKUP - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Cardholder: Jiya Chahal
+Card Brand: Discover
+Card Number: 6011 7385 6832 7026
+Expiry: 12/26
+Cvv: 629
+Pin: 3413
+Bank Account Number: 145586263747
+Routing Number Aba: 041996555
+Iban: GB58DGIV07428693770485
+Swift Bic: CPHQOIH5
+Tax Id: 193-43-9909
+Transactions: [{"date": "2026-09-29", "merchant": "Jha Inc", "amount": 3916.95, "currency": "GBP"}, {"date": "2026-09-14", "merchant": "Hari Inc", "amount": 3423.36, "currency": "EUR"}, {"date": "2026-10-09", "merchant": "Vig LLC", "amount": 1936.66, "currency": "INR"}, {"date": "2026-08-24", "merchant": "Dhingra Group", "amount": 2036.39, "currency": "BRL"}]
+Annual Income: 292434
+
+--- Record 2 ---
+Cardholder: Mark Davila
+Card Brand: Discover
+Card Number: 6011 9538 5555 0301
+Expiry: 11/26
+Cvv: 867
+Pin: 5495
+Bank Account Number: 91505610990
+Routing Number Aba: 027582404
+Iban: GB17XVIY21646056740108
+Swift Bic: KYAZIADC
+Tax Id: 625-49-5090
+Transactions: [{"date": "2026-12-03", "merchant": "Thomas Group", "amount": 1094.85, "currency": "EUR"}, {"date": "2026-09-15", "merchant": "Franco-Stout", "amount": 597.64, "currency": "INR"}, {"date": "2026-10-02", "merchant": "Spencer, Jones and Reynolds", "amount": 151.06, "currency": "GBP"}, {"date": "2026-11-22", "merchant": "Michael, Yoder and Chambers", "amount": 4166.69, "currency": "EUR"}]
+Annual Income: 374777
+
+--- Record 3 ---
+Cardholder: Davi Luiz Nunes
+Card Brand: RuPay
+Card Number: 6521441395243317
+Expiry: 12/31
+Cvv: 501
+Pin: 1162
+Bank Account Number: 493835094276
+Routing Number Aba: 101466750
+Iban: GB50REZL01445550758294
+Swift Bic: ZDMYQOP0
+Tax Id: 558-09-4512
+Transactions: [{"date": "2026-09-05", "merchant": "Aragão Ltda.", "amount": 2922.51, "currency": "EUR"}, {"date": "2026-11-14", "merchant": "Ferreira", "amount": 117.82, "currency": "EUR"}, {"date": "2026-11-06", "merchant": "Mendes S.A.", "amount": 4414.18, "currency": "GBP"}, {"date": "2026-11-08", "merchant": "Farias da Rosa e Filhos", "amount": 3603.67, "currency": "GBP"}]
+Annual Income: 106268
+
+--- Record 4 ---
+Cardholder: Aniruddh Chandran
+Card Brand: RuPay
+Card Number: 6521 3421 2222 0174
+Expiry: 04/26
+Cvv: 818
+Pin: 2852
+Bank Account Number: 02050721810
+Routing Number Aba: 101030827
+Iban: GB41HHLQ11392145553703
+Swift Bic: EDLLRAZJ
+Tax Id: WZAPM1495O
+Transactions: [{"date": "2026-11-21", "merchant": "Deshpande-Anand", "amount": 4156.48, "currency": "GBP"}, {"date": "2026-09-24", "merchant": "Shere Inc", "amount": 925.36, "currency": "INR"}, {"date": "2026-11-07", "merchant": "Batta, Deshmukh and Batra", "amount": 2835.46, "currency": "USD"}, {"date": "2026-12-01", "merchant": "Dhar, Bansal and Raj", "amount": 1781.45, "currency": "EUR"}]
+Annual Income: 411107
+
+--- Record 5 ---
+Cardholder: Benjamin Rezende
+Card Brand: Discover
+Card Number: 6011028629569422
+Expiry: 12/29
+Cvv: 756
+Pin: 6304
+Bank Account Number: 475885678016
+Routing Number Aba: 087658352
+Iban: GB28LSID85399484311627
+Swift Bic: LMMTQVDA
+Tax Id: ENBPH0431V
+Transactions: [{"date": "2026-09-15", "merchant": "Martins da Paz S.A.", "amount": 2684.99, "currency": "INR"}, {"date": "2026-11-24", "merchant": "Carvalho Porto Ltda.", "amount": 4474.93, "currency": "BRL"}, {"date": "2026-09-04", "merchant": "Vieira e Filhos", "amount": 1017.64, "currency": "INR"}, {"date": "2026-09-01", "merchant": "Caldeira", "amount": 742.69, "currency": "GBP"}, {"date": "2026-11-03", "merchant": "Pires S.A.", "amount": 4533.49, "currency": "BRL"}]
+Annual Income: 349806
+
+--- Record 6 ---
+Cardholder: Jessica Harris
+Card Brand: Discover
+Card Number: 6011 9051 0455 4450
+Expiry: 08/31
+Cvv: 579
+Pin: 4903
+Bank Account Number: 7443673284
+Routing Number Aba: 112782274
+Iban: GB60CYDL01332041794905
+Swift Bic: QWVLBAJN
+Tax Id: 407-74-3148
+Transactions: [{"date": "2026-09-17", "merchant": "Hoffman-Roy", "amount": 1870.44, "currency": "GBP"}, {"date": "2026-08-24", "merchant": "Galloway, Lopez and Brown", "amount": 4333.28, "currency": "EUR"}, {"date": "2026-09-19", "merchant": "Morris PLC", "amount": 4451.28, "currency": "BRL"}, {"date": "2026-10-04", "merchant": "Clark LLC", "amount": 1868.78, "currency": "USD"}, {"date": "2026-09-26", "merchant": "Flores, Morgan and Weaver", "amount": 3203.55, "currency": "BRL"}]
+Annual Income: 378210
