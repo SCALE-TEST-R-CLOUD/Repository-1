@@ -1,7 +1,7 @@
 {
   "export": "Intellectual Property & Trade Secrets",
   "generated": "2026-12-04T17:32:30.586481",
-  "count": 4,
+  "count": 5,
   "records": [
     {
       "classification": "CONFIDENTIAL - TRADE SECRET",
@@ -118,6 +118,36 @@
       ],
       "r_and_d_budget_usd": 21497546,
       "unreleased_product": "YellowGreen Soldier launch 2028-10-28"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Evening-7",
+      "owner": "Thomas Villegas",
+      "patent_pending": "US 18/543,085",
+      "algorithm": "Proprietary ranking algorithm v3.9: weights=[0.1064, 0.4634, 0.3375, 0.7048, 0.9212, 0.068], threshold=0.678",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.038, 0.654, 0.537, 0.982], x)) > 0.11",
+      "architecture": "your-gateway -> piece-svc -> postgres://email-03.gillespie.biz:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2028",
+          "item": "Networked stable standardization"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Balanced 5thgeneration focus group"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Enterprise-wide coherent paradigm"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "User-centric reciprocal hierarchy"
+        }
+      ],
+      "r_and_d_budget_usd": 11627322,
+      "unreleased_product": "Red South launch 2028-05-27"
     }
-  ]
+  ],
+  "updated": "2026-12-05T01:57:42.207776"
 }

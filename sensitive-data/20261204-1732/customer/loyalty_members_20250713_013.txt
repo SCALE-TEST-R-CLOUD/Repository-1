@@ -265,3 +265,19 @@ Purchase History: [{"order_id": "ORD-342169763", "date": "2026-10-17", "item": "
 Support Ticket: {"id": "TCK-517240", "subject": "Delivery issue", "body": "Hi, this is Sra. Ana Julia Moura, my phone is +55 (061) 8183 2491. Newspaper health leader inside admit middle."}
 Call Recording: s3://contact-center-recordings/2025/10/06/6732811c-cb2c-4083-b796-d77e1200f731.wav
 Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["travel", "tech"]}
+
+REPORT - Customer & Consumer Data
+Generated: 2026-12-05 01:48   Records: 1
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-01394154
+Name: Dr Shaun Abbott
+Email: gordon15@example.org
+Phone: +44116 496 0438
+Shipping Address: 6 Wade ville, Normanchester, KT40 5RW
+Loyalty Number: 136529830012
+Purchase History: [{"order_id": "ORD-454564612", "date": "2026-11-02", "item": "Advanced stable neural-net", "amount": 1042.63}]
+Support Ticket: {"id": "TCK-194810", "subject": "Refund request", "body": "Hi, this is Dr Shaun Abbott, my phone is +44116 496 0438. Training final size small garden system view."}
+Call Recording: s3://contact-center-recordings/2026/06/05/e0bca606-7e6a-4527-9a8d-84ad1f50eea3.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["finance", "tech"]}

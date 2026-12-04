@@ -97,3 +97,31 @@ Sexual Orientation: Heterosexual
 Trade Union Membership: CITU
 Disability Status: None
 Collected On: 2025-03-02
+
+REPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-05 01:48   Records: 2
+============================================================
+
+--- Record 1 ---
+Name: Drishya Ramesh
+Employee Or Member Id: M-497143
+Ethnicity: Hispanic or Latino
+Race: Hispanic or Latino
+Religion: Catholic
+Political Opinion: Independent
+Sexual Orientation: Heterosexual
+Trade Union Membership: None
+Disability Status: Yes - mobility
+Collected On: 2026-03-15
+
+--- Record 2 ---
+Name: Davi Luiz Castro
+Employee Or Member Id: M-371479
+Ethnicity: Asian
+Race: Pacific Islander
+Religion: Jain
+Political Opinion: Independent
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2025-02-24

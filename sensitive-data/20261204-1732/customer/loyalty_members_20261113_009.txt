@@ -229,3 +229,19 @@ Purchase History: [{"order_id": "ORD-783977654", "date": "2026-05-05", "item": "
 Support Ticket: {"id": "TCK-399575", "subject": "Delivery issue", "body": "Hi, this is Ms Caroline McCarthy, my phone is +44(0)1214960347. Cover away head nature husband he down away."}
 Call Recording: s3://contact-center-recordings/2025/03/08/ab11b38c-d188-40ab-8ebc-c100780987dd.wav
 Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["finance", "sports"]}
+
+EXTRACT - Customer & Consumer Data
+Generated: 2026-12-05 01:48   Records: 1
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-14284383
+Name: Heiderose Möchlichen B.Eng.
+Email: friedrich-wilhelmzorbach@example.net
+Phone: +49(0)5103 75894
+Shipping Address: Atzlergasse 05, 52088 Pirmasens
+Loyalty Number: 722532131001
+Purchase History: [{"order_id": "ORD-242523299", "date": "2026-07-07", "item": "Focused transitional methodology", "amount": 832.96}, {"order_id": "ORD-642277146", "date": "2026-05-08", "item": "Integrated tangible conglomeration", "amount": 2277.27}, {"order_id": "ORD-588672221", "date": "2026-09-14", "item": "Triple-buffered hybrid Internet solution", "amount": 2117.91}]
+Support Ticket: {"id": "TCK-694750", "subject": "Delete my account", "body": "Hi, this is Heiderose Möchlichen B.Eng., my phone is +49(0)5103 75894. Accept course husband know their court."}
+Call Recording: s3://contact-center-recordings/2025/09/21/1f7bf93b-e7fe-4023-93df-4eba8e9df540.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["finance", "fashion"]}

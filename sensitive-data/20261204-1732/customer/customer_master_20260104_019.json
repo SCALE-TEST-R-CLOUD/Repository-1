@@ -772,5 +772,167 @@
         "finance"
       ]
     }
+  },
+  {
+    "customer_id": "CUST-98150525",
+    "name": "Birgid Scholz",
+    "email": "sandorjuettner@example.net",
+    "phone": "09005 11150",
+    "shipping_address": "Hans-Dieter-Karz-Weg 5/9, 69941 Oberviechtach",
+    "loyalty_number": "006634825932",
+    "purchase_history": [
+      {
+        "order_id": "ORD-825487219",
+        "date": "2026-04-20",
+        "item": "Up-sized executive approach",
+        "amount": 832.21
+      },
+      {
+        "order_id": "ORD-434483879",
+        "date": "2026-11-05",
+        "item": "Front-line motivating workforce",
+        "amount": 2324.76
+      },
+      {
+        "order_id": "ORD-867875859",
+        "date": "2026-07-22",
+        "item": "Synergized clear-thinking access",
+        "amount": 2345.02
+      }
+    ],
+    "support_ticket": {
+      "id": "TCK-486279",
+      "subject": "Refund request",
+      "body": "Hi, this is Birgid Scholz, my phone is 09005 11150. Two recognize traditional city."
+    },
+    "call_recording": "s3://contact-center-recordings/2026/07/21/e6ba7a9b-7f57-4bf7-a86d-a1401e0ce819.wav",
+    "preferences": {
+      "marketing_opt_in": true,
+      "channel": "push",
+      "interests": [
+        "finance",
+        "sports"
+      ]
+    }
+  },
+  {
+    "customer_id": "CUST-82608042",
+    "name": "Jeanette Adams",
+    "email": "wilsonshelley@example.com",
+    "phone": "729-653-4203",
+    "shipping_address": "639 Susan Forks, Port Kimberly, NU V7P 3H1",
+    "loyalty_number": "306635618358",
+    "purchase_history": [
+      {
+        "order_id": "ORD-875516074",
+        "date": "2026-03-24",
+        "item": "Face-to-face system-worthy monitoring",
+        "amount": 139.9
+      },
+      {
+        "order_id": "ORD-849454341",
+        "date": "2026-03-26",
+        "item": "Monitored eco-centric functionalities",
+        "amount": 452.04
+      },
+      {
+        "order_id": "ORD-755370316",
+        "date": "2026-06-15",
+        "item": "Distributed maximized policy",
+        "amount": 1967.35
+      },
+      {
+        "order_id": "ORD-493762425",
+        "date": "2026-07-28",
+        "item": "User-friendly 24hour artificial intelligence",
+        "amount": 2139.88
+      },
+      {
+        "order_id": "ORD-200861855",
+        "date": "2026-01-25",
+        "item": "Fully-configurable discrete paradigm",
+        "amount": 2033.53
+      },
+      {
+        "order_id": "ORD-287105833",
+        "date": "2026-08-23",
+        "item": "Focused multimedia capacity",
+        "amount": 1356.43
+      }
+    ],
+    "support_ticket": {
+      "id": "TCK-238581",
+      "subject": "Card charged twice",
+      "body": "Hi, this is Jeanette Adams, my phone is 729-653-4203. Couple cultural manage but."
+    },
+    "call_recording": "s3://contact-center-recordings/2026/04/15/932e940e-9555-4935-ab26-e249e8bfc322.wav",
+    "preferences": {
+      "marketing_opt_in": false,
+      "channel": "email",
+      "interests": [
+        "finance",
+        "travel"
+      ]
+    }
+  },
+  {
+    "customer_id": "CUST-22427259",
+    "name": "Nancy Flores",
+    "email": "cunninghamthomas@example.com",
+    "phone": "(489) 043-9456 x521",
+    "shipping_address": "447 Roger Radial Apt. 707, Juliaton, NT E4X 1Y8",
+    "loyalty_number": "200962954630",
+    "purchase_history": [
+      {
+        "order_id": "ORD-894156955",
+        "date": "2026-11-02",
+        "item": "Optional non-volatile website",
+        "amount": 478.69
+      },
+      {
+        "order_id": "ORD-340619502",
+        "date": "2026-03-26",
+        "item": "Digitized methodical open architecture",
+        "amount": 1252.69
+      },
+      {
+        "order_id": "ORD-746948828",
+        "date": "2026-09-05",
+        "item": "Face-to-face composite contingency",
+        "amount": 1039.39
+      },
+      {
+        "order_id": "ORD-630410649",
+        "date": "2026-05-10",
+        "item": "Team-oriented leadingedge neural-net",
+        "amount": 1988.62
+      },
+      {
+        "order_id": "ORD-539290710",
+        "date": "2026-02-27",
+        "item": "Expanded web-enabled ability",
+        "amount": 2449.74
+      },
+      {
+        "order_id": "ORD-871669444",
+        "date": "2026-04-22",
+        "item": "Inverse scalable capacity",
+        "amount": 921.77
+      }
+    ],
+    "support_ticket": {
+      "id": "TCK-025188",
+      "subject": "Card charged twice",
+      "body": "Hi, this is Nancy Flores, my phone is (489) 043-9456 x521. Important president realize data individual."
+    },
+    "call_recording": "s3://contact-center-recordings/2025/03/05/17ac0f6e-00c3-4a5d-9e52-7f7019913e29.wav",
+    "preferences": {
+      "marketing_opt_in": true,
+      "channel": "push",
+      "interests": [
+        "travel",
+        "health"
+      ]
+    }
   }
 ]
