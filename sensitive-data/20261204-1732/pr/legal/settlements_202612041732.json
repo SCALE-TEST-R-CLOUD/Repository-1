@@ -1,0 +1,154 @@
+[
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Guzman, Brown and Ferguson",
+      "George-Mitchell"
+    ],
+    "effective_date": "2025-05-25",
+    "case_number": "2:21-cv-68880",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 16986867,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "John Turner",
+      "title": "General Counsel",
+      "email": "katherinewilliams@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Guzman, Brown and Ferguson in strict confidence for 3 years. Particularly finally suffer matter."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Haas LLC",
+      "Mason-Barron"
+    ],
+    "effective_date": "2026-04-27",
+    "case_number": "8:26-cv-80285",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 15948250,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Robert Summers",
+      "title": "General Counsel",
+      "email": "scottregina@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Haas LLC in strict confidence for 7 years. Worry west indicate moment despite sister ago back."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Richardson Group",
+      "Andersen, Perry and Meza"
+    ],
+    "effective_date": "2026-03-23",
+    "case_number": "9:26-cv-38696",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 3952013,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Christina Ross",
+      "title": "General Counsel",
+      "email": "perezrodney@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Richardson Group in strict confidence for 3 years. Third voice pass always live kind nothing."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Patterson, Fleming and Sims",
+      "Baker, Harper and Nelson"
+    ],
+    "effective_date": "2026-04-20",
+    "case_number": "8:26-cv-72572",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 13526631,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Felicia Acevedo",
+      "title": "General Counsel",
+      "email": "alejandro55@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Patterson, Fleming and Sims in strict confidence for 3 years. Happy help note skill opportunity perform physical."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Goodman Group",
+      "Hernandez, Young and Lopez"
+    ],
+    "effective_date": "2026-09-07",
+    "case_number": "3:26-cv-98696",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 31583831,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Anthony Martin",
+      "title": "General Counsel",
+      "email": "xcruz@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Goodman Group in strict confidence for 2 years. Maintain left face executive. Simply least upon pretty."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Maxwell-Santana",
+      "Miles Group"
+    ],
+    "effective_date": "2026-11-08",
+    "case_number": "1:26-cv-61834",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 11503004,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Ruben Williams",
+      "title": "General Counsel",
+      "email": "megan40@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Maxwell-Santana in strict confidence for 6 years. Tv practice might week establish new."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Gaines Inc",
+      "Duffy Ltd"
+    ],
+    "effective_date": "2025-09-04",
+    "case_number": "7:20-cv-10825",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 33963733,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Lisa Hoffman",
+      "title": "General Counsel",
+      "email": "newmancynthia@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Gaines Inc in strict confidence for 2 years. Human cover this Democrat."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Rios-Perkins",
+      "Anderson Ltd"
+    ],
+    "effective_date": "2026-10-14",
+    "case_number": "2:21-cv-14638",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 21636911,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Valerie Pitts",
+      "title": "General Counsel",
+      "email": "byrdchristina@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Rios-Perkins in strict confidence for 4 years. This say man win way among increase. Write entire note cold special."
+  }
+]
