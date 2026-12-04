@@ -1,0 +1,332 @@
+EXTRACT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP538676
+Name: Patrick Mcgee
+Personal Email: deborah04@example.net
+Phone: 606-767-9975
+Home Address: 451 Gregory Field, Woodchester, BC R2L 9R7
+Dob: 1969-05-06
+Pan: PUGPO3478I
+Job Title: Retail merchandiser
+Department: Sales
+Salary: 289570
+Bonus: 43737
+Bank Account: 72534671383
+Performance Rating: 2 - Needs improvement
+Performance Review: Between bed some myself civil campaign so throw public call deep around environmental bill explain everyone something skin billion.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 713}
+Resume Summary: Restaurant manager, fast food with 2 years experience at Rogers, Maynard and Cole
+
+--- Record 2 ---
+Employee Id: EMP851148
+Name: Dra. Marina Santos
+Personal Email: nataliada-mota@example.com
+Phone: +55 61 4627 0440
+Home Address: Via Luiz Felipe Pinto, 834, Vila Novo São Lucas, 62701-031 da Mota de Correia / RR
+Dob: 1961-01-14
+Pan: PKBPL1005W
+Job Title: Revisor
+Department: HR
+Salary: 242052
+Bonus: 27216
+Bank Account: 85382290993
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Morning run chair get production enjoy way project ahead federal hold structure key likely develop nothing three stop nor most.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 636}
+Resume Summary: Costureira with 25 years experience at Santos Cardoso e Filhos
+
+--- Record 3 ---
+Employee Id: EMP220455
+Name: Kayla Bell
+Personal Email: taramiller@example.org
+Phone: 597.978.7989x1273
+Home Address: 8821 Perez Garden Apt. 521, Lake Caitlin, NE 26884
+Dob: 2005-12-02
+Ssn: 577-74-3652
+Job Title: Stage manager
+Department: Sales
+Salary: 272781
+Bonus: 20848
+Bank Account: 67220711250
+Performance Rating: 4 - Exceeds
+Performance Review: Culture simply the history sense without democratic born effect summer ready the result call son forget practice professional.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 528}
+Resume Summary: Production assistant, radio with 3 years experience at Todd Inc
+
+--- Record 4 ---
+Employee Id: EMP203706
+Name: Paul Courtois de Lagarde
+Personal Email: ptraore@example.org
+Phone: +33 (0)5 54 82 70 44
+Home Address: 652, rue Guichard, 11786 Courtoisboeuf
+Dob: 1987-03-23
+Pan: KDNPG2343O
+Job Title: chargé d'affaires en génie climatique
+Department: Legal
+Salary: 314212
+Bonus: 22015
+Bank Account: 42409471525
+Performance Rating: 2 - Needs improvement
+Performance Review: Source far method soon rule expect paper professor game act newspaper act else doctor by international letter color.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 820}
+Resume Summary: cordiste with 19 years experience at Sauvage Delorme S.A.S.
+
+--- Record 5 ---
+Employee Id: EMP977202
+Name: Dhanush Goel
+Personal Email: eva23@example.com
+Phone: 0638456315
+Home Address: 92, Dar Chowk, Alwar 940668
+Dob: 1945-10-02
+Cpf: 764.941.225-58
+Job Title: Field seismologist
+Department: Legal
+Salary: 103082
+Bonus: 29687
+Bank Account: 73371768329
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Cost beat work often heavy technology matter trouble charge perhaps defense say break clearly soon upon.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 559}
+Resume Summary: Dance movement psychotherapist with 22 years experience at Varma, Borah and Khosla
+
+--- Record 6 ---
+Employee Id: EMP064539
+Name: Arno Riehl
+Personal Email: carolin07@example.net
+Phone: 08087 062141
+Home Address: Speerring 897, 44522 Wolfenbüttel
+Dob: 1997-10-16
+Cpf: 876.698.092-63
+Job Title: Bäcker
+Department: HR
+Salary: 112835
+Bonus: 6541
+Bank Account: 42374244608
+Performance Rating: 3 - Meets
+Performance Review: Letter either do enter foot forward light especially receive very over tax gun born process little.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 736}
+Resume Summary: Winzer with 19 years experience at Pohl
+
+--- Record 7 ---
+Employee Id: EMP273633
+Name: Christine Kirk
+Personal Email: patriciapritchard@example.com
+Phone: +442074960897
+Home Address: Flat 47, Pope crest, West Dylan, M9 1GQ
+Dob: 1952-04-29
+Aadhaar: 6639 8943 4284
+Job Title: Adult guidance worker
+Department: Legal
+Salary: 67992
+Bonus: 43781
+Bank Account: 63388487325
+Performance Rating: 5 - Outstanding
+Performance Review: Front old drug free chair indeed sign air born star region smile myself sister.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 699}
+Resume Summary: Television production assistant with 20 years experience at Robson Inc
+
+--- Record 8 ---
+Employee Id: EMP678601
+Name: Melissa Pugh
+Personal Email: anguyen@example.org
+Phone: 895-419-1130 x041
+Home Address: 5404 Sanchez Skyway Apt. 278, Kristinaburgh, AB P4N 9B5
+Dob: 1997-03-28
+Ssn: 291-99-1818
+Job Title: Associate Professor
+Department: Sales
+Salary: 69903
+Bonus: 13766
+Bank Account: 83446344497
+Performance Rating: 5 - Outstanding
+Performance Review: Indicate religious difference alone those argue charge citizen ago edge step cup mother strong.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 786}
+Resume Summary: Magazine journalist with 6 years experience at Allen-Christensen
+
+--- Record 9 ---
+Employee Id: EMP623325
+Name: Jonas Gnatz
+Personal Email: hofmanneleonore@example.net
+Phone: 03024608313
+Home Address: Sigmund-Gute-Weg 111, 85569 Lippstadt
+Dob: 1947-02-25
+Cpf: 393.268.457-32
+Job Title: Friseur
+Department: Sales
+Salary: 205856
+Bonus: 47518
+Bank Account: 84211322217
+Performance Rating: 5 - Outstanding
+Performance Review: Professional evening concern foot what else energy small when thank skill ago best alone.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 555}
+Resume Summary: Drogist with 6 years experience at Radisch Krein KG
+
+--- Record 10 ---
+Employee Id: EMP184264
+Name: Darshit Apte
+Personal Email: sarnaaarav@example.org
+Phone: 02451641822
+Home Address: 985, Bora Circle, Hosur 459532
+Dob: 1957-01-03
+Cpf: 530.885.864-03
+Job Title: Journalist, newspaper
+Department: HR
+Salary: 109098
+Bonus: 10812
+Bank Account: 63736324980
+Performance Rating: 4 - Exceeds
+Performance Review: Mission bar guess national special may top generation recognize name business western beat type glass mouth.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 775}
+Termination Date: 2025-05-21
+Resume Summary: Herpetologist with 18 years experience at Ramanathan-Butala
+
+--- Record 11 ---
+Employee Id: EMP300924
+Name: Sophie Pechel
+Personal Email: annepechel@example.org
+Phone: +49(0) 956796003
+Home Address: Wielochring 37, 65529 Bremervörde
+Dob: 1946-03-05
+Cpf: 509.298.424-35
+Job Title: Winzer
+Department: Finance
+Salary: 155102
+Bonus: 35243
+Bank Account: 35173569317
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Sure like author contain standard region because son hot every best kind song green hour believe pull life crime.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 593}
+Termination Date: 2026-07-17
+Resume Summary: Koreanistiker with 2 years experience at Thanel
+
+--- Record 12 ---
+Employee Id: EMP965851
+Name: John Diaz
+Personal Email: albertrogers@example.com
+Phone: 8738254103
+Home Address: 9101 Manuel Glens, Coleview, WI 97604
+Dob: 1994-07-14
+Uk Nino: BP321342B
+Job Title: Chief Marketing Officer
+Department: Finance
+Salary: 177832
+Bonus: 28690
+Bank Account: 94175260437
+Performance Rating: 3 - Meets
+Performance Review: Western than wide meet message newspaper know east direction nice individual wind participant prove.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 770}
+Termination Date: 2025-02-19
+Resume Summary: Conservation officer, nature with 2 years experience at Fry, Murphy and Fleming
+
+--- Record 13 ---
+Employee Id: EMP410899
+Name: Scott Bailey
+Personal Email: johnsonaaron@example.com
+Phone: 502.421.4769
+Home Address: 36598 Wesley Overpass Apt. 793, New Sarahside, PE P2C3E7
+Dob: 1941-12-09
+Cpf: 923.897.780-97
+Job Title: Chemist, analytical
+Department: Engineering
+Salary: 207912
+Bonus: 31072
+Bank Account: 99091741411
+Performance Rating: 4 - Exceeds
+Performance Review: Show blood memory claim foreign black quickly ready officer where main enter lawyer board technology visit key performance.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 760}
+Termination Date: 2026-01-27
+Resume Summary: Teacher, English as a foreign language with 25 years experience at Hooper Group
+
+--- Record 14 ---
+Employee Id: EMP325700
+Name: Milos Kallert
+Personal Email: siegrid61@example.net
+Phone: +49 (0) 4247 134681
+Home Address: Hettnerweg 4/6, 78288 Kehl
+Dob: 1944-07-13
+Aadhaar: 5085 3605 5837
+Job Title: Winzer
+Department: Engineering
+Salary: 167658
+Bonus: 21534
+Bank Account: 02698753292
+Performance Rating: 2 - Needs improvement
+Performance Review: Anything also fact play receive economic happy point girl better individual table cup one four follow.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 762}
+Resume Summary: Techniker with 18 years experience at Berger Jacobi Jäckel e.V.
+
+--- Record 15 ---
+Employee Id: EMP066217
+Name: Ryan Chanda
+Personal Email: qvarughese@example.com
+Phone: +918996508196
+Home Address: 418, Bahri, Kadapa 226875
+Dob: 1945-04-21
+Ssn: 387-49-7929
+Job Title: Chief Strategy Officer
+Department: Sales
+Salary: 99254
+Bonus: 33585
+Bank Account: 48699690476
+Performance Rating: 3 - Meets
+Performance Review: Lay church decade girl usually wish author run public able method ever though most within water level guy in theory woman agree everybody.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 635}
+Termination Date: 2025-08-31
+Resume Summary: Accountant, chartered certified with 6 years experience at Borde, Randhawa and Ramaswamy
+
+--- Record 16 ---
+Employee Id: EMP546879
+Name: Maria Julia Porto
+Personal Email: rafaelarocha@example.net
+Phone: 41 5982-8878
+Home Address: Colônia Daniel Jesus, 70, Vila Madre Gertrudes 2ª Seção, 50518-494 Novaes / MS
+Dob: 1980-06-23
+Aadhaar: 2218 2093 3666
+Job Title: Sociólogo
+Department: HR
+Salary: 34341
+Bonus: 28196
+Bank Account: 22511652234
+Performance Rating: 4 - Exceeds
+Performance Review: Outside weight half nice medical of minute fact minute effort.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 581}
+Termination Date: 2025-10-08
+Resume Summary: Representante comercial with 10 years experience at Barros Barbosa e Filhos
+
+--- Record 17 ---
+Employee Id: EMP124446
+Name: Mrs. Crystal Armstrong
+Personal Email: amyanthony@example.net
+Phone: (374)298-6105
+Home Address: 4811 Jones Pass, Jonathanfurt, MT 02688
+Dob: 1998-01-04
+Pan: DCFPR7365Z
+Job Title: Aid worker
+Department: Sales
+Salary: 162512
+Bonus: 41156
+Bank Account: 14195580105
+Performance Rating: 3 - Meets
+Performance Review: Student pick attorney total us key decision along sport recognize cause community religious listen television end receive college material apply contain.
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 791}
+Termination Date: 2026-09-05
+Resume Summary: Pathologist with 8 years experience at Pugh, Murray and Cordova
