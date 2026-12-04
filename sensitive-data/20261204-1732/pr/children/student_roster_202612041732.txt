@@ -1,0 +1,115 @@
+EXPORT - Children's Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Child Name: Célina Aubert
+Date Of Birth: 2015-05-27
+Age: 4
+School: Lemoine Primary
+Grade: 3
+Student Id: STU9158948
+Online Username: charlotte2019
+Device Id: 598a8558-6aa2-4f12-bd07-9020e7ef11be
+Guardian Name: Geneviève Aubert
+Guardian Email: techeralex@example.com
+Guardian Phone: +33 5 66 56 36 51
+Home Address: 37, rue Célina Monnier, 35420 Bertin-sur-Hamel
+Allergies: none
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Theobald Jäckel
+Date Of Birth: 2016-05-11
+Age: 9
+School: Lindau Primary
+Grade: 7
+Student Id: STU0113600
+Online Username: milena2018
+Device Id: 616ce057-5979-406a-8873-dae66f637ff4
+Guardian Name: Ralph Beckmann-Jacobi Jäckel
+Guardian Email: poelitzurban@example.com
+Guardian Phone: +49 (0) 1767 842152
+Home Address: Margrafring 483, 70577 Dinslaken
+Allergies: lactose
+Parental Consent: True
+
+--- Record 3 ---
+Child Name: Arthur Cavalcanti
+Date Of Birth: 2019-05-15
+Age: 5
+School: Barbosa Primary
+Grade: 1
+Student Id: STU3054413
+Online Username: gustavo henrique2015
+Device Id: 03d244d8-a907-4874-b46c-897b1fc5f985
+Guardian Name: Alexandre Cavalcanti
+Guardian Email: hjesus@example.com
+Guardian Phone: +55 (011) 9380-1430
+Home Address: Rua de Campos, 626, Serra Do Curral, 22519-768 Souza / ES
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 4 ---
+Child Name: Neysa Warrior
+Date Of Birth: 2014-09-01
+Age: 8
+School: Keer Public School
+Grade: 7
+Student Id: STU1462500
+Online Username: shayak2018
+Device Id: 8c1efef5-cd8c-4127-b86c-ab1f423f945d
+Guardian Name: Chirag Warrior
+Guardian Email: cshah@example.org
+Guardian Phone: +913318099867
+Home Address: 893, Boase Road, Gandhidham 981366
+Allergies: lactose
+Parental Consent: True
+
+--- Record 5 ---
+Child Name: Shamik Karpe
+Date Of Birth: 2015-01-06
+Age: 4
+School: Mani Academy
+Grade: 5
+Student Id: STU0039768
+Online Username: pihu2017
+Device Id: cf79bb5f-a477-4ab4-be5b-d3475ce171c4
+Guardian Name: Vihaan Karpe
+Guardian Email: trisha05@example.net
+Guardian Phone: 5727193811
+Home Address: 08/86, Mammen Circle, Kolkata-600911
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Rebecca Murillo
+Date Of Birth: 2022-10-16
+Age: 11
+School: Blair Primary
+Grade: 2
+Student Id: STU4749268
+Online Username: michelle2020
+Device Id: 1887d2e0-5555-471d-ab78-ea32fba1ecd2
+Guardian Name: Philip Murillo
+Guardian Email: nortonricky@example.org
+Guardian Phone: +1 (250) 302-4633
+Home Address: 451 Hill Points Suite 061, Rogermouth, NS G7C6H5
+Allergies: lactose
+Parental Consent: False
+
+--- Record 7 ---
+Child Name: Yasmin B.A.
+Date Of Birth: 2014-06-26
+Age: 5
+School: Hauffer Elementary
+Grade: 7
+Student Id: STU1187276
+Online Username: hanny2017
+Device Id: 30eb77f2-5e28-43f0-8dcc-9f8e9e2b3e8d
+Guardian Name: Dr. Nermin Zimmer B.A.
+Guardian Email: eckehardhartmann@example.com
+Guardian Phone: (01394) 035492
+Home Address: Alexandra-Henck-Allee 950, 18626 Schongau
+Allergies: lactose
+Parental Consent: True
