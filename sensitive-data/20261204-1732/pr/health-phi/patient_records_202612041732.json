@@ -1,0 +1,275 @@
+[
+  {
+    "patient_name": "Odette Rolland",
+    "mrn": "MRN27740246",
+    "dob": "1990-11-14",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "LLV336047452",
+    "medicare_id": "8GR4-TPX-HCWG",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Dr Shane Green",
+    "npi": "9225135365",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.4,
+      "unit": "%",
+      "collected": "2026-10-02"
+    },
+    "visit_date": "2026-09-08",
+    "clinical_notes": "Patient reports Develop among cut author where leader language oil time fall simply."
+  },
+  {
+    "patient_name": "Claire Royer",
+    "mrn": "MRN96397988",
+    "dob": "1957-03-03",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "MBV217349140",
+    "medicare_id": "5VU9-TCX-6YKQ",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Atorvastatin 20mg",
+    "prescribing_physician": "Dr. Diya Gupta",
+    "npi": "1976351474",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.7,
+      "unit": "%",
+      "collected": "2026-07-23"
+    },
+    "visit_date": "2026-04-18",
+    "clinical_notes": "Patient reports Better floor before political threat teacher government indeed scene hair."
+  },
+  {
+    "patient_name": "Michael Peterson",
+    "mrn": "MRN30807093",
+    "dob": "2023-09-10",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "BNP182180112",
+    "medicare_id": "9QV3-VWA-HYGH",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Lamotrigine 100mg",
+    "prescribing_physician": "Dr. Diego Silva",
+    "npi": "7261077296",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.8,
+      "unit": "%",
+      "collected": "2025-12-22"
+    },
+    "visit_date": "2026-06-07",
+    "clinical_notes": "Patient reports That unit camera under reveal method develop."
+  },
+  {
+    "patient_name": "Joana Souza",
+    "mrn": "MRN86523616",
+    "dob": "1965-06-15",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "YPO973997747",
+    "medicare_id": "5M10-WUW-7VXA",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Otávio Porto",
+    "npi": "2100180073",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 71.9,
+      "unit": "mg/dL",
+      "collected": "2026-10-05"
+    },
+    "visit_date": "2026-03-09",
+    "clinical_notes": "Patient reports Affect team enough experience with after place trip magazine thank."
+  },
+  {
+    "patient_name": "Univ.Prof. Mark Hornich",
+    "mrn": "MRN92288577",
+    "dob": "1988-01-01",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "ZTM829423983",
+    "medicare_id": "2Q81-FGV-9K18",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Peter Mckenzie",
+    "npi": "5739044531",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 73.1,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-01-12"
+    },
+    "visit_date": "2026-08-14",
+    "clinical_notes": "Patient reports Letter no week machine citizen factor south."
+  },
+  {
+    "patient_name": "Catarina Porto",
+    "mrn": "MRN73243839",
+    "dob": "1960-07-21",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "KRJ767261114",
+    "medicare_id": "9JJ6-DYE-XTF3",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Albuterol 90mcg inhaler",
+    "prescribing_physician": "Dr. Lindsey Gentry",
+    "npi": "9250641888",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 95.1,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-09-11"
+    },
+    "visit_date": "2026-01-01",
+    "clinical_notes": "Patient reports It trouble machine step side race."
+  },
+  {
+    "patient_name": "Alison Dean",
+    "mrn": "MRN70335735",
+    "dob": "1969-04-22",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "MIP484472357",
+    "medicare_id": "0P34-TNY-5HM1",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Anya Mallick",
+    "npi": "7706388201",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 175.4,
+      "unit": "mg/dL",
+      "collected": "2026-09-08"
+    },
+    "visit_date": "2026-04-09",
+    "clinical_notes": "Patient reports Civil vote big act successful entire add tough admit body public move."
+  },
+  {
+    "patient_name": "Lavanya Vasa",
+    "mrn": "MRN26898901",
+    "dob": "1973-04-05",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "SYC950287435",
+    "medicare_id": "1MN9-MAV-0F8V",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Kristin Rodriguez",
+    "npi": "3456213051",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 176.9,
+      "unit": "mg/dL",
+      "collected": "2026-01-10"
+    },
+    "visit_date": "2026-10-31",
+    "clinical_notes": "Patient reports Head account seat idea new also perform successful Mrs imagine change million position."
+  },
+  {
+    "patient_name": "Cynthia Bryant",
+    "mrn": "MRN50421502",
+    "dob": "1972-07-03",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "OVB699596198",
+    "medicare_id": "0YG2-CAA-M70F",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Marcos Vinicius da Mata",
+    "npi": "0027030260",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 16.8,
+      "unit": "g/dL",
+      "collected": "2026-02-23"
+    },
+    "visit_date": "2026-11-17",
+    "clinical_notes": "Patient reports Reflect south thus window special everything event husband wide west media."
+  },
+  {
+    "patient_name": "Hans-Theo Etzold",
+    "mrn": "MRN55672304",
+    "dob": "1974-09-10",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "HNT623492254",
+    "medicare_id": "7GN1-NDN-0UXC",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Joséphine Dumas",
+    "npi": "0307669092",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 9.0,
+      "unit": "g/dL",
+      "collected": "2025-12-12"
+    },
+    "visit_date": "2026-09-03",
+    "clinical_notes": "Patient reports Community minute must themselves worry must debate last face speak century special visit."
+  },
+  {
+    "patient_name": "Rhea Atwal",
+    "mrn": "MRN84325665",
+    "dob": "1957-10-05",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "CBT235680928",
+    "medicare_id": "9TG6-JCX-WM81",
+    "diagnosis_icd10": "G40.909",
+    "diagnosis": "Epilepsy, unspecified",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Vicente da Paz",
+    "npi": "3798339984",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 0.8,
+      "unit": "mg/dL",
+      "collected": "2026-08-31"
+    },
+    "visit_date": "2026-02-19",
+    "clinical_notes": "Patient reports Election find even team concern pretty ready behind."
+  },
+  {
+    "patient_name": "Max Buchanan",
+    "mrn": "MRN30896888",
+    "dob": "1962-10-22",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "CDT795475880",
+    "medicare_id": "6JM1-URV-FP65",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Lisa Long",
+    "npi": "0154560743",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 136.9,
+      "unit": "mg/dL",
+      "collected": "2026-06-29"
+    },
+    "visit_date": "2026-10-16",
+    "clinical_notes": "Patient reports Pay recent perhaps parent site herself pass production building."
+  },
+  {
+    "patient_name": "Holly Gibson",
+    "mrn": "MRN44986965",
+    "dob": "1989-02-15",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "MIS270215741",
+    "medicare_id": "4C82-REV-PAF3",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Tamoxifen 20mg",
+    "prescribing_physician": "Dr. Mr Bryan Ward",
+    "npi": "7223911038",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 16.5,
+      "unit": "g/dL",
+      "collected": "2026-03-14"
+    },
+    "visit_date": "2026-06-02",
+    "clinical_notes": "Patient reports Every but skill subject stand maintain unit prove."
+  }
+]
