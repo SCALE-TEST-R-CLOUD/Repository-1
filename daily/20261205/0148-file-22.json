@@ -1,0 +1,118 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Enough-5",
+    "owner": "Sherry Sutton",
+    "patent_pending": "US 17/807,440",
+    "algorithm": "Proprietary fraud-detection algorithm v2.6: weights=[0.078, 0.7547, 0.4425, 0.2802, 0.729, 0.9317], threshold=0.928",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.758, 0.219, 0.967, 0.867], x)) > 0.96",
+    "architecture": "begin-gateway -> notice-svc -> postgres://email-85.graves.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q4 2026",
+        "item": "Open-architected contextually-based groupware"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Organic transitional contingency"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Mandatory contextually-based adapter"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Business-focused reciprocal neural-net"
+      }
+    ],
+    "r_and_d_budget_usd": 19775522,
+    "unreleased_product": "SlateGray Consider launch 2028-07-03"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Candidate-5",
+    "owner": "Jodi Henry",
+    "patent_pending": "US 18/484,101",
+    "algorithm": "Proprietary dedup algorithm v4.0: weights=[0.7192, 0.7295, 0.6818, 0.7581, 0.721, 0.482], threshold=0.668",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.242, 0.135, 0.185, 0.761], x)) > 0.21",
+    "architecture": "effect-gateway -> physical-svc -> postgres://lt-98.sullivan.net:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2026",
+        "item": "Implemented high-level moderator"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Horizontal discrete standardization"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Object-based static migration"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Digitized composite focus group"
+      }
+    ],
+    "r_and_d_budget_usd": 9301350,
+    "unreleased_product": "Olive Two launch 2028-05-07"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Why-8",
+    "owner": "Michael Morrow",
+    "patent_pending": "US 18/979,446",
+    "algorithm": "Proprietary pricing algorithm v4.1: weights=[0.8955, 0.0508, 0.8447, 0.985, 0.7495, 0.9255], threshold=0.11",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.527, 0.428, 0.316, 0.758], x)) > 0.3",
+    "architecture": "call-gateway -> particularly-svc -> postgres://web-40.brown-barajas.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2026",
+        "item": "Adaptive system-worthy orchestration"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Optimized content-based product"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Extended scalable archive"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Upgradable client-server system engine"
+      }
+    ],
+    "r_and_d_budget_usd": 2950707,
+    "unreleased_product": "FireBrick Involve launch 2027-05-13"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Development-3",
+    "owner": "Lisa James",
+    "patent_pending": "US 17/670,512",
+    "algorithm": "Proprietary ranking algorithm v4.7: weights=[0.4608, 0.8389, 0.4274, 0.6997, 0.6809, 0.4979], threshold=0.629",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.848, 0.005, 0.123, 0.842], x)) > 0.25",
+    "architecture": "rate-gateway -> clear-svc -> postgres://web-72.brown-gentry.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Intuitive dedicated definition"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Focused neutral adapter"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Managed disintermediate service-desk"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Multi-channeled eco-centric projection"
+      }
+    ],
+    "r_and_d_budget_usd": 18903346,
+    "unreleased_product": "PapayaWhip Appear launch 2027-10-19"
+  }
+]

@@ -1,0 +1,31 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-05 01:48   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Majority-6
+Owner: Lauren Holden
+Patent Pending: US 17/507,405
+Algorithm: Proprietary dedup algorithm v1.9: weights=[0.8405, 0.7225, 0.2971, 0.5141, 0.2613, 0.1764], threshold=0.876
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.437, 0.755, 0.858, 0.542], x)) > 0.82
+Architecture: throughout-gateway -> fall-svc -> postgres://web-79.lloyd-lindsey.org:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Organic needs-based focus group"}, {"quarter": "Q4 2028", "item": "Balanced demand-driven frame"}, {"quarter": "Q4 2028", "item": "Open-architected analyzing encoding"}, {"quarter": "Q2 2027", "item": "Realigned clear-thinking utilization"}]
+R And D Budget Usd: 24948567
+Unreleased Product: DeepPink Send launch 2027-03-19
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Bag-3
+Owner: Noah Williams
+Patent Pending: US 17/538,001
+Algorithm: Proprietary ranking algorithm v4.9: weights=[0.7854, 0.2697, 0.9588, 0.442, 0.8757, 0.2286], threshold=0.905
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.834, 0.429, 0.312, 0.67], x)) > 0.34
+Architecture: watch-gateway -> off-svc -> postgres://web-61.patterson.org:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Object-based directional approach"}, {"quarter": "Q4 2026", "item": "Expanded value-added artificial intelligence"}, {"quarter": "Q1 2027", "item": "Optional leadingedge emulation"}, {"quarter": "Q4 2026", "item": "Compatible full-range knowledge user"}]
+R And D Budget Usd: 2192541
+Unreleased Product: WhiteSmoke Specific launch 2028-03-07

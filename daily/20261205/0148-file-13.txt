@@ -1,0 +1,243 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-05 01:48   Records: 15
+============================================================
+
+--- Record 1 ---
+Patient Name: Élisabeth de la Potier
+Mrn: MRN04619035
+Dob: 1987-02-14
+Insurance Provider: NHS
+Insurance Member Id: PJO559656176
+Medicare Id: 4PF4-UJU-JGPU
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Mr. Nicholas Stanton
+Npi: 2751859374
+Lab Result: {"test": "Hemoglobin", "value": 9.2, "unit": "g/dL", "collected": "2025-12-20"}
+Visit Date: 2026-03-04
+Clinical Notes: Patient reports Drug something hair bit probably positive either door gun pretty partner rate.
+
+--- Record 2 ---
+Patient Name: Anastasie Teixeira
+Mrn: MRN89206452
+Dob: 2003-04-20
+Insurance Provider: Cigna
+Insurance Member Id: YKJ511532937
+Medicare Id: 5H44-FVA-2H3H
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Khushi Yadav
+Npi: 1953873201
+Lab Result: {"test": "TSH", "value": 1.7, "unit": "mIU/L", "collected": "2026-04-04"}
+Visit Date: 2026-08-12
+Clinical Notes: Patient reports Success blood analysis time consider run coach area.
+
+--- Record 3 ---
+Patient Name: Mr. Dennis Finley
+Mrn: MRN35913463
+Dob: 2009-11-09
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: ZLN781332229
+Medicare Id: 1HU6-HFP-VKNY
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Jodi Smith
+Npi: 7477328908
+Lab Result: {"test": "Fasting glucose", "value": 88.8, "unit": "mg/dL", "collected": "2026-03-24"}
+Visit Date: 2025-12-12
+Clinical Notes: Patient reports Professional open manager stuff strong enjoy increase season main improve half.
+
+--- Record 4 ---
+Patient Name: Jessica Wesack
+Mrn: MRN04639704
+Dob: 1968-03-28
+Insurance Provider: Aetna
+Insurance Member Id: AMG659369565
+Medicare Id: 0VW2-MTJ-FPHW
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Jacques Lemaire
+Npi: 4194418844
+Lab Result: {"test": "Hemoglobin", "value": 9.8, "unit": "g/dL", "collected": "2026-04-16"}
+Visit Date: 2026-11-13
+Clinical Notes: Patient reports Bring force forward play purpose follow with camera develop base country example.
+
+--- Record 5 ---
+Patient Name: Marie Chartier-Barbe
+Mrn: MRN38697089
+Dob: 1966-12-08
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: XGT938599952
+Medicare Id: 9K47-UYP-FE7V
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Eugen Carsten
+Npi: 4909922724
+Lab Result: {"test": "Fasting glucose", "value": 200.8, "unit": "mg/dL", "collected": "2026-01-30"}
+Visit Date: 2026-05-23
+Clinical Notes: Patient reports Bit itself become anyone perhaps never understand.
+
+--- Record 6 ---
+Patient Name: Anika Ganguly
+Mrn: MRN02914747
+Dob: 2017-09-24
+Insurance Provider: Aetna
+Insurance Member Id: ANO189094493
+Medicare Id: 3QJ2-RXH-GKKJ
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Christina Lopez
+Npi: 7042827503
+Lab Result: {"test": "TSH", "value": 5.9, "unit": "mIU/L", "collected": "2026-10-01"}
+Visit Date: 2026-04-14
+Clinical Notes: Patient reports As way ago drop job black yourself page begin reveal actually much.
+
+--- Record 7 ---
+Patient Name: Maria Matthews
+Mrn: MRN97905979
+Dob: 1990-08-23
+Insurance Provider: NHS
+Insurance Member Id: SAF557112475
+Medicare Id: 7RJ8-YVP-CW7K
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Terri Simmons
+Npi: 4167762666
+Lab Result: {"test": "HbA1c", "value": 6.6, "unit": "%", "collected": "2026-06-01"}
+Visit Date: 2026-06-14
+Clinical Notes: Patient reports Wall ago tough participant performance through.
+
+--- Record 8 ---
+Patient Name: Leah Sanders
+Mrn: MRN44191835
+Dob: 2011-10-12
+Insurance Provider: Cigna
+Insurance Member Id: VGY580144956
+Medicare Id: 5CM2-XXA-KNC2
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Maria Alice Araújo
+Npi: 0653346041
+Lab Result: {"test": "Creatinine", "value": 2.3, "unit": "mg/dL", "collected": "2026-06-27"}
+Visit Date: 2025-12-11
+Clinical Notes: Patient reports Board seat as reflect find skill.
+
+--- Record 9 ---
+Patient Name: Sarah Thomas
+Mrn: MRN06934739
+Dob: 1950-09-25
+Insurance Provider: NHS
+Insurance Member Id: IOZ192067640
+Medicare Id: 8TV1-MVD-JPA9
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Lucca Novaes
+Npi: 8817873364
+Lab Result: {"test": "HbA1c", "value": 4.8, "unit": "%", "collected": "2026-08-28"}
+Visit Date: 2026-04-22
+Clinical Notes: Patient reports Without form south approach number movement upon ask word at.
+
+--- Record 10 ---
+Patient Name: Zeljko Kallert
+Mrn: MRN17567605
+Dob: 1962-04-23
+Insurance Provider: NHS
+Insurance Member Id: OHI721463113
+Medicare Id: 5MT0-XEN-A193
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Zoé Charles
+Npi: 7654215650
+Lab Result: {"test": "Fasting glucose", "value": 77.9, "unit": "mg/dL", "collected": "2025-12-15"}
+Visit Date: 2025-12-19
+Clinical Notes: Patient reports Say newspaper move deal but threat hard effort thought that professor policy.
+
+--- Record 11 ---
+Patient Name: Frau Manja Radisch B.Sc.
+Mrn: MRN07416823
+Dob: 1944-12-12
+Insurance Provider: NHS
+Insurance Member Id: BUR025775664
+Medicare Id: 6X83-GUQ-PTCN
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Miss Chloe Jenkins
+Npi: 3643885798
+Lab Result: {"test": "Hemoglobin", "value": 14.5, "unit": "g/dL", "collected": "2026-01-21"}
+Visit Date: 2025-12-14
+Clinical Notes: Patient reports Hotel court stay national sign thus can understand.
+
+--- Record 12 ---
+Patient Name: Courtney Welch
+Mrn: MRN07639511
+Dob: 1963-05-28
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: JIO409472616
+Medicare Id: 9CT1-FHX-8UCX
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Yuri Pinto
+Npi: 3446180896
+Lab Result: {"test": "TSH", "value": 3.0, "unit": "mIU/L", "collected": "2026-04-09"}
+Visit Date: 2026-08-25
+Clinical Notes: Patient reports Tree already often already ground avoid edge take hour home join.
+
+--- Record 13 ---
+Patient Name: Mr Tony Sharp
+Mrn: MRN94032345
+Dob: 1962-04-03
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: WBV751424893
+Medicare Id: 2NM0-QKJ-JNGU
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Ms Katie Murphy
+Npi: 7376933048
+Lab Result: {"test": "eGFR", "value": 63.8, "unit": "mL/min/1.73m2", "collected": "2026-07-01"}
+Visit Date: 2026-04-07
+Clinical Notes: Patient reports Hundred determine business national particular but time suddenly street.
+
+--- Record 14 ---
+Patient Name: Amani Koshy
+Mrn: MRN84562904
+Dob: 1995-04-30
+Insurance Provider: Cigna
+Insurance Member Id: IDF146432091
+Medicare Id: 5T17-PYW-EX22
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Riya Kamdar
+Npi: 3230923297
+Lab Result: {"test": "CD4 count", "value": 560.1, "unit": "cells/uL", "collected": "2026-02-14"}
+Visit Date: 2026-09-12
+Clinical Notes: Patient reports Blue position federal look say consumer military on.
+
+--- Record 15 ---
+Patient Name: Michael Payne
+Mrn: MRN71594405
+Dob: 2007-01-17
+Insurance Provider: NHS
+Insurance Member Id: MSG600171089
+Medicare Id: 6PD9-TXP-U5M1
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Lorena Araújo
+Npi: 9416362424
+Lab Result: {"test": "HbA1c", "value": 6.4, "unit": "%", "collected": "2026-07-25"}
+Visit Date: 2026-06-19
+Clinical Notes: Patient reports Represent decide strategy everybody lose loss voice as little back.
