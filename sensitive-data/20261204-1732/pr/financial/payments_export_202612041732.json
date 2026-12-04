@@ -1,0 +1,254 @@
+[
+  {
+    "cardholder": "Jiya Chahal",
+    "card_brand": "Discover",
+    "card_number": "6011 7385 6832 7026",
+    "expiry": "12/26",
+    "cvv": "629",
+    "pin": "3413",
+    "bank_account_number": "145586263747",
+    "routing_number_aba": "041996555",
+    "iban": "GB58DGIV07428693770485",
+    "swift_bic": "CPHQOIH5",
+    "tax_id": "193-43-9909",
+    "transactions": [
+      {
+        "date": "2026-09-29",
+        "merchant": "Jha Inc",
+        "amount": 3916.95,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-09-14",
+        "merchant": "Hari Inc",
+        "amount": 3423.36,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-10-09",
+        "merchant": "Vig LLC",
+        "amount": 1936.66,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-08-24",
+        "merchant": "Dhingra Group",
+        "amount": 2036.39,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 292434
+  },
+  {
+    "cardholder": "Mark Davila",
+    "card_brand": "Discover",
+    "card_number": "6011 9538 5555 0301",
+    "expiry": "11/26",
+    "cvv": "867",
+    "pin": "5495",
+    "bank_account_number": "91505610990",
+    "routing_number_aba": "027582404",
+    "iban": "GB17XVIY21646056740108",
+    "swift_bic": "KYAZIADC",
+    "tax_id": "625-49-5090",
+    "transactions": [
+      {
+        "date": "2026-12-03",
+        "merchant": "Thomas Group",
+        "amount": 1094.85,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-15",
+        "merchant": "Franco-Stout",
+        "amount": 597.64,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-10-02",
+        "merchant": "Spencer, Jones and Reynolds",
+        "amount": 151.06,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-11-22",
+        "merchant": "Michael, Yoder and Chambers",
+        "amount": 4166.69,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 374777
+  },
+  {
+    "cardholder": "Davi Luiz Nunes",
+    "card_brand": "RuPay",
+    "card_number": "6521441395243317",
+    "expiry": "12/31",
+    "cvv": "501",
+    "pin": "1162",
+    "bank_account_number": "493835094276",
+    "routing_number_aba": "101466750",
+    "iban": "GB50REZL01445550758294",
+    "swift_bic": "ZDMYQOP0",
+    "tax_id": "558-09-4512",
+    "transactions": [
+      {
+        "date": "2026-09-05",
+        "merchant": "Aragão Ltda.",
+        "amount": 2922.51,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-11-14",
+        "merchant": "Ferreira",
+        "amount": 117.82,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-11-06",
+        "merchant": "Mendes S.A.",
+        "amount": 4414.18,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-11-08",
+        "merchant": "Farias da Rosa e Filhos",
+        "amount": 3603.67,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 106268
+  },
+  {
+    "cardholder": "Aniruddh Chandran",
+    "card_brand": "RuPay",
+    "card_number": "6521 3421 2222 0174",
+    "expiry": "04/26",
+    "cvv": "818",
+    "pin": "2852",
+    "bank_account_number": "02050721810",
+    "routing_number_aba": "101030827",
+    "iban": "GB41HHLQ11392145553703",
+    "swift_bic": "EDLLRAZJ",
+    "tax_id": "WZAPM1495O",
+    "transactions": [
+      {
+        "date": "2026-11-21",
+        "merchant": "Deshpande-Anand",
+        "amount": 4156.48,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-09-24",
+        "merchant": "Shere Inc",
+        "amount": 925.36,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-07",
+        "merchant": "Batta, Deshmukh and Batra",
+        "amount": 2835.46,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-12-01",
+        "merchant": "Dhar, Bansal and Raj",
+        "amount": 1781.45,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 411107
+  },
+  {
+    "cardholder": "Benjamin Rezende",
+    "card_brand": "Discover",
+    "card_number": "6011028629569422",
+    "expiry": "12/29",
+    "cvv": "756",
+    "pin": "6304",
+    "bank_account_number": "475885678016",
+    "routing_number_aba": "087658352",
+    "iban": "GB28LSID85399484311627",
+    "swift_bic": "LMMTQVDA",
+    "tax_id": "ENBPH0431V",
+    "transactions": [
+      {
+        "date": "2026-09-15",
+        "merchant": "Martins da Paz S.A.",
+        "amount": 2684.99,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-24",
+        "merchant": "Carvalho Porto Ltda.",
+        "amount": 4474.93,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-09-04",
+        "merchant": "Vieira e Filhos",
+        "amount": 1017.64,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-09-01",
+        "merchant": "Caldeira",
+        "amount": 742.69,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-11-03",
+        "merchant": "Pires S.A.",
+        "amount": 4533.49,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 349806
+  },
+  {
+    "cardholder": "Jessica Harris",
+    "card_brand": "Discover",
+    "card_number": "6011 9051 0455 4450",
+    "expiry": "08/31",
+    "cvv": "579",
+    "pin": "4903",
+    "bank_account_number": "7443673284",
+    "routing_number_aba": "112782274",
+    "iban": "GB60CYDL01332041794905",
+    "swift_bic": "QWVLBAJN",
+    "tax_id": "407-74-3148",
+    "transactions": [
+      {
+        "date": "2026-09-17",
+        "merchant": "Hoffman-Roy",
+        "amount": 1870.44,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-08-24",
+        "merchant": "Galloway, Lopez and Brown",
+        "amount": 4333.28,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-19",
+        "merchant": "Morris PLC",
+        "amount": 4451.28,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-10-04",
+        "merchant": "Clark LLC",
+        "amount": 1868.78,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-09-26",
+        "merchant": "Flores, Morgan and Weaver",
+        "amount": 3203.55,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 378210
+  }
+]
