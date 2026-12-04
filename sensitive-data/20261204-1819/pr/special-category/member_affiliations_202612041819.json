@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Matthew Villarreal",
+    "employee_or_member_id": "M-244294",
+    "ethnicity": "South Asian",
+    "race": "Pacific Islander",
+    "religion": "Buddhist",
+    "political_opinion": "Labour Party member",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "UNISON",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-11-14"
+  },
+  {
+    "name": "Samarth Wagle",
+    "employee_or_member_id": "M-890930",
+    "ethnicity": "Middle Eastern",
+    "race": "Black or African American",
+    "religion": "Atheist",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Queer",
+    "trade_union_membership": "None",
+    "disability_status": "None",
+    "collected_on": "2025-09-13"
+  },
+  {
+    "name": "Dr Samuel White",
+    "employee_or_member_id": "M-057999",
+    "ethnicity": "Black or African American",
+    "race": "Asian",
+    "religion": "Muslim",
+    "political_opinion": "Democrat",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "SEIU",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-11-18"
+  },
+  {
+    "name": "Gabriel Ribeiro",
+    "employee_or_member_id": "M-999143",
+    "ethnicity": "South Asian",
+    "race": "South Asian",
+    "religion": "Jewish",
+    "political_opinion": "Republican",
+    "sexual_orientation": "Asexual",
+    "trade_union_membership": "Unite the Union",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2026-11-10"
+  },
+  {
+    "name": "Stella da Costa",
+    "employee_or_member_id": "M-891212",
+    "ethnicity": "Pacific Islander",
+    "race": "Pacific Islander",
+    "religion": "Jewish",
+    "political_opinion": "Democrat",
+    "sexual_orientation": "Asexual",
+    "trade_union_membership": "AFL-CIO",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-02-17"
+  },
+  {
+    "name": "Dr. Davi Luiz Costela",
+    "employee_or_member_id": "M-225937",
+    "ethnicity": "Middle Eastern",
+    "race": "Native American",
+    "religion": "Buddhist",
+    "political_opinion": "Libertarian",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "Unite the Union",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-05-27"
+  },
+  {
+    "name": "Leon Richardson",
+    "employee_or_member_id": "M-641767",
+    "ethnicity": "Native American",
+    "race": "White",
+    "religion": "Jain",
+    "political_opinion": "Democrat",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-10-11"
+  }
+]
