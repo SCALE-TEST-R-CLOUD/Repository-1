@@ -1,0 +1,207 @@
+EXTRACT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Name: Augusto Souza
+Employee Or Member Id: M-314138
+Ethnicity: Black or African American
+Race: Hispanic or Latino
+Religion: Catholic
+Political Opinion: Independent
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-04-24
+
+--- Record 2 ---
+Name: Henrique Costela
+Employee Or Member Id: M-218375
+Ethnicity: Middle Eastern
+Race: Hispanic or Latino
+Religion: Sikh
+Political Opinion: Republican
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: Yes - mobility
+Collected On: 2026-04-04
+
+--- Record 3 ---
+Name: Lucas-Éric Gomez
+Employee Or Member Id: M-455856
+Ethnicity: White
+Race: Pacific Islander
+Religion: Catholic
+Political Opinion: Democrat
+Sexual Orientation: Lesbian
+Trade Union Membership: Teamsters Local 705
+Disability Status: None
+Collected On: 2025-10-01
+
+--- Record 4 ---
+Name: Joyce Johnson
+Employee Or Member Id: M-415480
+Ethnicity: Mixed race
+Race: Native American
+Religion: Christian
+Political Opinion: Labour Party member
+Sexual Orientation: Asexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2026-02-26
+
+--- Record 5 ---
+Name: Gary Martin
+Employee Or Member Id: M-997150
+Ethnicity: Black or African American
+Race: Pacific Islander
+Religion: Jain
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-05-11
+
+--- Record 6 ---
+Name: Univ.Prof. Walfried Hertrampf MBA.
+Employee Or Member Id: M-488485
+Ethnicity: Middle Eastern
+Race: Black or African American
+Religion: Buddhist
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2026-09-13
+
+--- Record 7 ---
+Name: Gülsen Adler
+Employee Or Member Id: M-373153
+Ethnicity: South Asian
+Race: Hispanic or Latino
+Religion: Sikh
+Political Opinion: Democrat
+Sexual Orientation: Gay
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2025-05-10
+
+--- Record 8 ---
+Name: Gabriel da Mata
+Employee Or Member Id: M-077846
+Ethnicity: Mixed race
+Race: Hispanic or Latino
+Religion: Buddhist
+Political Opinion: Libertarian
+Sexual Orientation: Heterosexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2025-08-20
+
+--- Record 9 ---
+Name: Bhamini Sandhu
+Employee Or Member Id: M-627928
+Ethnicity: Black or African American
+Race: Mixed race
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-10-03
+
+--- Record 10 ---
+Name: Raghav Soman
+Employee Or Member Id: M-271243
+Ethnicity: Pacific Islander
+Race: Middle Eastern
+Religion: Christian
+Political Opinion: Labour Party member
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: None
+Collected On: 2026-06-07
+
+--- Record 11 ---
+Name: Allen Robertson
+Employee Or Member Id: M-577053
+Ethnicity: White
+Race: Middle Eastern
+Religion: Hindu
+Political Opinion: Republican
+Sexual Orientation: Gay
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-07-27
+
+--- Record 12 ---
+Name: Noah Novaes
+Employee Or Member Id: M-499871
+Ethnicity: Mixed race
+Race: Middle Eastern
+Religion: Buddhist
+Political Opinion: Republican
+Sexual Orientation: Asexual
+Trade Union Membership: UNISON
+Disability Status: None
+Collected On: 2026-01-23
+
+--- Record 13 ---
+Name: Brenda das Neves
+Employee Or Member Id: M-102098
+Ethnicity: Mixed race
+Race: South Asian
+Religion: Buddhist
+Political Opinion: Labour Party member
+Sexual Orientation: Lesbian
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2026-05-02
+
+--- Record 14 ---
+Name: Carolyn Jones
+Employee Or Member Id: M-312802
+Ethnicity: Mixed race
+Race: South Asian
+Religion: Atheist
+Political Opinion: Libertarian
+Sexual Orientation: Gay
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-07-08
+
+--- Record 15 ---
+Name: Bernardo Correia
+Employee Or Member Id: M-739414
+Ethnicity: Asian
+Race: White
+Religion: Sikh
+Political Opinion: Democrat
+Sexual Orientation: Lesbian
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-03-15
+
+--- Record 16 ---
+Name: Jessica Vazquez
+Employee Or Member Id: M-119631
+Ethnicity: Pacific Islander
+Race: Hispanic or Latino
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Queer
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-11-04
+
+--- Record 17 ---
+Name: Laura Pugh
+Employee Or Member Id: M-438339
+Ethnicity: Asian
+Race: White
+Religion: Atheist
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2026-03-24
