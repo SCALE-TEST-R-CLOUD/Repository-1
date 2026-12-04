@@ -1,0 +1,151 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 12,
+  "records": [
+    {
+      "name": "Ryan Wolfe",
+      "employee_or_member_id": "M-065470",
+      "ethnicity": "Asian",
+      "race": "Pacific Islander",
+      "religion": "Christian",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-09-10"
+    },
+    {
+      "name": "Kristen Parker",
+      "employee_or_member_id": "M-948913",
+      "ethnicity": "Pacific Islander",
+      "race": "Black or African American",
+      "religion": "Hindu",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "UNISON",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-10-12"
+    },
+    {
+      "name": "Aleksandr Renner",
+      "employee_or_member_id": "M-083357",
+      "ethnicity": "Middle Eastern",
+      "race": "Middle Eastern",
+      "religion": "Jain",
+      "political_opinion": "Libertarian",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-06-16"
+    },
+    {
+      "name": "Dorothy Clark",
+      "employee_or_member_id": "M-829526",
+      "ethnicity": "Native American",
+      "race": "White",
+      "religion": "Sikh",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "None",
+      "collected_on": "2026-07-22"
+    },
+    {
+      "name": "Cheryl Mendez",
+      "employee_or_member_id": "M-057880",
+      "ethnicity": "Mixed race",
+      "race": "Asian",
+      "religion": "Atheist",
+      "political_opinion": "Democrat",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "CITU",
+      "disability_status": "None",
+      "collected_on": "2026-05-23"
+    },
+    {
+      "name": "Kimaya Baral",
+      "employee_or_member_id": "M-421625",
+      "ethnicity": "Native American",
+      "race": "Hispanic or Latino",
+      "religion": "Catholic",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-03-10"
+    },
+    {
+      "name": "Dipl.-Ing. Emma Geißler",
+      "employee_or_member_id": "M-927396",
+      "ethnicity": "Native American",
+      "race": "Pacific Islander",
+      "religion": "Muslim",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-10-24"
+    },
+    {
+      "name": "Savannah Murray",
+      "employee_or_member_id": "M-925531",
+      "ethnicity": "Middle Eastern",
+      "race": "White",
+      "religion": "Christian",
+      "political_opinion": "INC supporter",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-07-22"
+    },
+    {
+      "name": "John Gonzales",
+      "employee_or_member_id": "M-115845",
+      "ethnicity": "Pacific Islander",
+      "race": "Middle Eastern",
+      "religion": "Buddhist",
+      "political_opinion": "Democrat",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2025-04-23"
+    },
+    {
+      "name": "Marthe Ferreira",
+      "employee_or_member_id": "M-058669",
+      "ethnicity": "Middle Eastern",
+      "race": "Black or African American",
+      "religion": "Jewish",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "None",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-11-16"
+    },
+    {
+      "name": "Thibaut Marin",
+      "employee_or_member_id": "M-986772",
+      "ethnicity": "White",
+      "race": "Hispanic or Latino",
+      "religion": "Catholic",
+      "political_opinion": "Democrat",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "SEIU",
+      "disability_status": "None",
+      "collected_on": "2026-11-21"
+    },
+    {
+      "name": "Gina Wilson",
+      "employee_or_member_id": "M-507782",
+      "ethnicity": "Hispanic or Latino",
+      "race": "Middle Eastern",
+      "religion": "Catholic",
+      "political_opinion": "INC supporter",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "None",
+      "disability_status": "None",
+      "collected_on": "2025-10-30"
+    }
+  ]
+}

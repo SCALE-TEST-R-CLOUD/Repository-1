@@ -1,0 +1,153 @@
+REPORT - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Cardholder: Milena Caldeira
+Card Brand: RuPay
+Card Number: 6521 7365 6029 4668
+Expiry: 08/32
+Cvv: 597
+Pin: 7252
+Bank Account Number: 1671818566
+Routing Number Aba: 063417478
+Iban: GB48EQAG20294672422095
+Swift Bic: ICEXSTRJ
+Tax Id: 65-8301780
+Transactions: [{"date": "2026-11-24", "merchant": "Aragão Martins S/A", "amount": 874.51, "currency": "EUR"}]
+Annual Income: 175868
+
+--- Record 2 ---
+Cardholder: João Vitor Cunha
+Card Brand: Amex
+Card Number: 340103018779455
+Expiry: 07/32
+Cvv: 0639
+Pin: 5929
+Bank Account Number: 145805021790
+Routing Number Aba: 046162151
+Iban: GB59VKQX96439356385925
+Swift Bic: YOARVO2J
+Tax Id: LEKPK9735R
+Transactions: [{"date": "2026-08-07", "merchant": "Mendes S.A.", "amount": 583.25, "currency": "GBP"}]
+Annual Income: 263981
+
+--- Record 3 ---
+Cardholder: Inès Lemoine de la Vallée
+Card Brand: Amex
+Card Number: 344974447123101
+Expiry: 05/28
+Cvv: 4400
+Pin: 9194
+Bank Account Number: 33694795653
+Routing Number Aba: 120636419
+Iban: GB02STJO33131809908203
+Swift Bic: CYDPBB4P
+Tax Id: 246-60-3316
+Transactions: [{"date": "2026-11-30", "merchant": "Maurice Lefort S.A.S.", "amount": 4772.95, "currency": "INR"}, {"date": "2026-11-21", "merchant": "Vallée Lebreton S.A.S.", "amount": 1150.65, "currency": "EUR"}]
+Annual Income: 418739
+
+--- Record 4 ---
+Cardholder: Tiya Sama
+Card Brand: Visa
+Card Number: 4585574487466186
+Expiry: 04/28
+Cvv: 718
+Pin: 7412
+Bank Account Number: 9073496256
+Routing Number Aba: 093039583
+Iban: GB39PLNV38308868518390
+Swift Bic: TDCTYYJA
+Tax Id: 556-35-3941
+Transactions: [{"date": "2026-08-08", "merchant": "Khurana-Yadav", "amount": 2502.52, "currency": "BRL"}, {"date": "2026-12-04", "merchant": "Raman-Loke", "amount": 1459.23, "currency": "EUR"}, {"date": "2026-09-16", "merchant": "Sachdev, Badami and Agate", "amount": 1055.58, "currency": "BRL"}, {"date": "2026-11-01", "merchant": "Sur LLC", "amount": 1714.45, "currency": "GBP"}]
+Annual Income: 193947
+
+--- Record 5 ---
+Cardholder: Bhavin Randhawa
+Card Brand: Mastercard
+Card Number: 5206120468688749
+Expiry: 02/28
+Cvv: 922
+Pin: 5474
+Bank Account Number: 7071940098
+Routing Number Aba: 030380457
+Iban: GB19LJXY26895317974322
+Swift Bic: UGVDIIKY
+Tax Id: 234-67-3441
+Transactions: [{"date": "2026-09-11", "merchant": "Khanna, Mand and Wadhwa", "amount": 3243.65, "currency": "BRL"}, {"date": "2026-09-16", "merchant": "Grover, Grewal and Sampath", "amount": 3971.65, "currency": "EUR"}, {"date": "2026-09-30", "merchant": "Hegde, Sharaf and Malhotra", "amount": 1907.3, "currency": "GBP"}, {"date": "2026-08-26", "merchant": "Chaudry-Mani", "amount": 1294.53, "currency": "GBP"}]
+Annual Income: 280022
+
+--- Record 6 ---
+Cardholder: Suhana Chawla
+Card Brand: Discover
+Card Number: 6011973003729078
+Expiry: 06/31
+Cvv: 056
+Pin: 8338
+Bank Account Number: 4520005074
+Routing Number Aba: 113290671
+Iban: GB48DPSW46900320511974
+Swift Bic: FLLCSX6B
+Tax Id: CXYPE0902E
+Transactions: [{"date": "2026-12-01", "merchant": "Sarin and Sons", "amount": 2183.22, "currency": "INR"}, {"date": "2026-09-10", "merchant": "Deol-Dora", "amount": 1835.81, "currency": "BRL"}, {"date": "2026-08-24", "merchant": "Virk, Jani and Ganguly", "amount": 1852.79, "currency": "GBP"}, {"date": "2026-08-30", "merchant": "Rajagopalan-Gupta", "amount": 2266.58, "currency": "GBP"}, {"date": "2026-08-22", "merchant": "Deo-Sanghvi", "amount": 1093.8, "currency": "EUR"}]
+Annual Income: 273310
+
+--- Record 7 ---
+Cardholder: Vitor da Paz
+Card Brand: Visa
+Card Number: 4904790876946331
+Expiry: 01/31
+Cvv: 513
+Pin: 5928
+Bank Account Number: 20239994635
+Routing Number Aba: 092176599
+Iban: GB81CRXD56811415005593
+Swift Bic: GUHOIVPW
+Tax Id: 163-01-3693
+Transactions: [{"date": "2026-11-16", "merchant": "Caldeira S.A.", "amount": 1884.02, "currency": "EUR"}, {"date": "2026-12-04", "merchant": "Alves S/A", "amount": 2940.32, "currency": "INR"}, {"date": "2026-09-22", "merchant": "Porto", "amount": 4273.22, "currency": "GBP"}, {"date": "2026-11-16", "merchant": "Moura Lopes - ME", "amount": 1377.05, "currency": "INR"}, {"date": "2026-09-07", "merchant": "Moraes S/A", "amount": 4027.7, "currency": "USD"}]
+Annual Income: 106756
+
+--- Record 8 ---
+Cardholder: Shane Navarro
+Card Brand: Mastercard
+Card Number: 5469 3452 0453 1133
+Expiry: 10/32
+Cvv: 583
+Pin: 3306
+Bank Account Number: 54696265939
+Routing Number Aba: 114767747
+Iban: GB89NXPP89069642675686
+Swift Bic: IBFRGKYF
+Tax Id: 82-8530410
+Transactions: [{"date": "2026-11-11", "merchant": "Haynes and Sons", "amount": 2793.76, "currency": "INR"}, {"date": "2026-10-21", "merchant": "Delacruz, Jenkins and Sandoval", "amount": 4510.42, "currency": "BRL"}, {"date": "2026-08-30", "merchant": "Barnett LLC", "amount": 3866.64, "currency": "INR"}]
+Annual Income: 298179
+
+--- Record 9 ---
+Cardholder: Eleanor Parkinson-Roberts
+Card Brand: Mastercard
+Card Number: 5172998716274564
+Expiry: 07/26
+Cvv: 216
+Pin: 3529
+Bank Account Number: 2241041116
+Routing Number Aba: 012098563
+Iban: GB91WLTK28883373581018
+Swift Bic: ONYWLKXF
+Tax Id: 400-27-4900
+Transactions: [{"date": "2026-10-29", "merchant": "Barker Ltd", "amount": 2239.45, "currency": "USD"}, {"date": "2026-11-09", "merchant": "Davies, Morris and Winter", "amount": 1872.88, "currency": "USD"}, {"date": "2026-11-21", "merchant": "Gibbons, Davey and Gibson", "amount": 3582.85, "currency": "INR"}, {"date": "2026-09-28", "merchant": "Adams, Parsons and Porter", "amount": 2175.84, "currency": "INR"}, {"date": "2026-08-19", "merchant": "Bibi Ltd", "amount": 3818.38, "currency": "INR"}]
+Annual Income: 445769
+
+--- Record 10 ---
+Cardholder: Ira Reddy
+Card Brand: Discover
+Card Number: 6011 3308 2863 7566
+Expiry: 10/29
+Cvv: 420
+Pin: 2009
+Bank Account Number: 5088552346
+Routing Number Aba: 031695167
+Iban: GB81EJRT58492471596917
+Swift Bic: QFTNAE7W
+Tax Id: GESPI9201I
+Transactions: [{"date": "2026-10-17", "merchant": "Vyas, Borde and Barman", "amount": 3939.4, "currency": "INR"}, {"date": "2026-08-23", "merchant": "Lad-Bala", "amount": 352.0, "currency": "BRL"}]
+Annual Income: 341135

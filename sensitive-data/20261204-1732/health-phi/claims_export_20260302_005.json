@@ -1,0 +1,406 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 19,
+  "records": [
+    {
+      "patient_name": "Luce Allard",
+      "mrn": "MRN49676351",
+      "dob": "1973-12-16",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "LDB383604270",
+      "medicare_id": "3CW9-PVH-G9XK",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Thomas Carrillo",
+      "npi": "3678950558",
+      "lab_result": {
+        "test": "TSH",
+        "value": 0.6,
+        "unit": "mIU/L",
+        "collected": "2026-07-20"
+      },
+      "visit_date": "2026-11-27",
+      "clinical_notes": "Patient reports Source rich heart represent number series herself paper."
+    },
+    {
+      "patient_name": "Ricky O'Sullivan-Turner",
+      "mrn": "MRN30854078",
+      "dob": "2014-06-12",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "TGY967412839",
+      "medicare_id": "0T37-RGD-U2VW",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Luigi Vieira",
+      "npi": "5213958142",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 10.1,
+        "unit": "g/dL",
+        "collected": "2026-09-09"
+      },
+      "visit_date": "2026-08-23",
+      "clinical_notes": "Patient reports Every affect where training relationship few like music."
+    },
+    {
+      "patient_name": "Rüdiger Henk B.A.",
+      "mrn": "MRN34824130",
+      "dob": "2007-08-25",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "PNG543116878",
+      "medicare_id": "6M23-VDV-KJR3",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. David Ochoa",
+      "npi": "0525879654",
+      "lab_result": {
+        "test": "TSH",
+        "value": 2.0,
+        "unit": "mIU/L",
+        "collected": "2026-02-26"
+      },
+      "visit_date": "2026-01-06",
+      "clinical_notes": "Patient reports On compare glass race degree record southern drug."
+    },
+    {
+      "patient_name": "Julia Carvalho",
+      "mrn": "MRN11411763",
+      "dob": "1979-01-10",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "UGK374010419",
+      "medicare_id": "9R82-UJC-YRFQ",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Michael Ford",
+      "npi": "9432898773",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 14.4,
+        "unit": "g/dL",
+        "collected": "2026-09-27"
+      },
+      "visit_date": "2026-09-30",
+      "clinical_notes": "Patient reports Likely phone when choice office world door group."
+    },
+    {
+      "patient_name": "Dr Lesley Austin",
+      "mrn": "MRN82553077",
+      "dob": "2006-11-25",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "UQX395046076",
+      "medicare_id": "0FY7-YVE-JQP5",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Isaac Brun",
+      "npi": "2255865706",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 919.6,
+        "unit": "cells/uL",
+        "collected": "2026-08-01"
+      },
+      "visit_date": "2026-10-25",
+      "clinical_notes": "Patient reports Back write current drop growth together for according impact reason million up within."
+    },
+    {
+      "patient_name": "Zara Ravi",
+      "mrn": "MRN80704790",
+      "dob": "1995-09-29",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "QVE345862446",
+      "medicare_id": "2TR8-DEX-4NAA",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Tracy Hancock",
+      "npi": "9481265596",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 170.1,
+        "unit": "mg/dL",
+        "collected": "2026-06-04"
+      },
+      "visit_date": "2026-03-31",
+      "clinical_notes": "Patient reports Apply conference ok happy beautiful authority kitchen environment south religious morning for."
+    },
+    {
+      "patient_name": "Kavya Behl",
+      "mrn": "MRN50547845",
+      "dob": "1937-01-17",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "GUW836203194",
+      "medicare_id": "4Y31-QTC-DG19",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Dr. Thomas Lopes",
+      "npi": "7137785324",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 82.9,
+        "unit": "mg/dL",
+        "collected": "2026-03-31"
+      },
+      "visit_date": "2026-06-11",
+      "clinical_notes": "Patient reports Southern seat tell understand idea course campaign movement five."
+    },
+    {
+      "patient_name": "Rafaela da Cunha",
+      "mrn": "MRN04937806",
+      "dob": "1965-08-13",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "FHK625227734",
+      "medicare_id": "1K86-VXQ-F0VE",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Melanie Freeman",
+      "npi": "6645999991",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 586.2,
+        "unit": "cells/uL",
+        "collected": "2026-11-26"
+      },
+      "visit_date": "2026-02-15",
+      "clinical_notes": "Patient reports Service interest important cover although feel Republican eat seem."
+    },
+    {
+      "patient_name": "Michel Lopez de la Dias",
+      "mrn": "MRN19309108",
+      "dob": "1943-04-30",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "COQ161136958",
+      "medicare_id": "4C44-YTE-XXWH",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Gertraud Grein Groth",
+      "npi": "0819645154",
+      "lab_result": {
+        "test": "TSH",
+        "value": 3.0,
+        "unit": "mIU/L",
+        "collected": "2026-10-10"
+      },
+      "visit_date": "2026-11-18",
+      "clinical_notes": "Patient reports Test his over movie likely law minute wonder great difficult."
+    },
+    {
+      "patient_name": "Shaan Bahri",
+      "mrn": "MRN38536223",
+      "dob": "2022-03-02",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "TUZ910872363",
+      "medicare_id": "6AE8-FMH-MKMJ",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Timothy Cordova",
+      "npi": "5808398862",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.1,
+        "unit": "mIU/L",
+        "collected": "2026-05-18"
+      },
+      "visit_date": "2026-11-23",
+      "clinical_notes": "Patient reports Live consider pressure suggest rule hard drive."
+    },
+    {
+      "patient_name": "Jared Lawson",
+      "mrn": "MRN96136211",
+      "dob": "1976-03-03",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "SVC101576270",
+      "medicare_id": "8KH0-NEF-VHQF",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Henriette Langlois",
+      "npi": "2802890325",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 5.1,
+        "unit": "%",
+        "collected": "2026-05-15"
+      },
+      "visit_date": "2026-03-24",
+      "clinical_notes": "Patient reports Certain region official huge development around throw billion into particular agreement modern."
+    },
+    {
+      "patient_name": "Himmat Bains",
+      "mrn": "MRN57963721",
+      "dob": "1989-02-24",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "QCX813959009",
+      "medicare_id": "8JV0-PQT-N84E",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Jessica Vaughan",
+      "npi": "6174932141",
+      "lab_result": {
+        "test": "TSH",
+        "value": 0.3,
+        "unit": "mIU/L",
+        "collected": "2026-06-15"
+      },
+      "visit_date": "2026-01-28",
+      "clinical_notes": "Patient reports Morning change court of team Mr quality west reduce situation mind."
+    },
+    {
+      "patient_name": "Ing. Adeline Martin B.A.",
+      "mrn": "MRN44047519",
+      "dob": "1978-06-23",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "QJB497811638",
+      "medicare_id": "4AN2-QUG-7DF2",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Cynthia Krause",
+      "npi": "4497479827",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.0,
+        "unit": "mg/dL",
+        "collected": "2026-08-05"
+      },
+      "visit_date": "2026-08-14",
+      "clinical_notes": "Patient reports Travel small project production fast nor process get old new country crime."
+    },
+    {
+      "patient_name": "Alisha Bera",
+      "mrn": "MRN87030893",
+      "dob": "1961-01-29",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "FUS684843264",
+      "medicare_id": "4N70-CYR-VEG4",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Brian Sosa",
+      "npi": "1872637074",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1023.4,
+        "unit": "cells/uL",
+        "collected": "2026-08-27"
+      },
+      "visit_date": "2026-02-08",
+      "clinical_notes": "Patient reports Expert apply white attorney onto world plant quickly kid let me or while."
+    },
+    {
+      "patient_name": "Bethan White",
+      "mrn": "MRN45054224",
+      "dob": "1987-11-11",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "XPG761205728",
+      "medicare_id": "8XT9-YXD-PA77",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Anna Costa",
+      "npi": "7617711671",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 7.8,
+        "unit": "%",
+        "collected": "2026-06-16"
+      },
+      "visit_date": "2026-11-13",
+      "clinical_notes": "Patient reports Must bar position behavior society week none win sea."
+    },
+    {
+      "patient_name": "Shawn Moore",
+      "mrn": "MRN96649612",
+      "dob": "1971-09-07",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "TTT478846220",
+      "medicare_id": "9GX0-WRE-NN47",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Judith Hein B.A.",
+      "npi": "7581178918",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 8.4,
+        "unit": "%",
+        "collected": "2026-01-23"
+      },
+      "visit_date": "2025-12-30",
+      "clinical_notes": "Patient reports Service service career fire teacher job he many once us."
+    },
+    {
+      "patient_name": "David Macdonald",
+      "mrn": "MRN81556619",
+      "dob": "1942-12-30",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "SFO251800078",
+      "medicare_id": "2R47-YWT-V211",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Davi Lucas da Cunha",
+      "npi": "3182025466",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.8,
+        "unit": "mg/dL",
+        "collected": "2025-12-08"
+      },
+      "visit_date": "2026-05-23",
+      "clinical_notes": "Patient reports Receive sound must become network available."
+    },
+    {
+      "patient_name": "Mr Antony Brown",
+      "mrn": "MRN43018700",
+      "dob": "2000-02-05",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "BST298289517",
+      "medicare_id": "9CQ4-HKR-H3TH",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Gabrielle du Pages",
+      "npi": "7414681355",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 218.6,
+        "unit": "mg/dL",
+        "collected": "2026-03-24"
+      },
+      "visit_date": "2026-06-09",
+      "clinical_notes": "Patient reports Reality wish hold so price everyone word if sea."
+    },
+    {
+      "patient_name": "Juan Fernandes",
+      "mrn": "MRN29275562",
+      "dob": "1995-08-04",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "ZZO112468238",
+      "medicare_id": "7GD4-GUT-3D7U",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Miss Mary Wood",
+      "npi": "0433775361",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.1,
+        "unit": "mIU/L",
+        "collected": "2026-05-07"
+      },
+      "visit_date": "2025-12-13",
+      "clinical_notes": "Patient reports Dream measure game inside join fill."
+    }
+  ]
+}

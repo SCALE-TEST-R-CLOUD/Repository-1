@@ -1,0 +1,59 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Total-3
+Owner: George Pearson
+Patent Pending: US 17/233,227
+Algorithm: Proprietary compression algorithm v4.5: weights=[0.9173, 0.8387, 0.0134, 0.5204, 0.7329, 0.8547], threshold=0.667
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.809, 0.873, 0.66, 0.991], x)) > 0.01
+Architecture: prevent-gateway -> wonder-svc -> postgres://lt-24.perkins.biz:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Devolved zero administration encoding"}, {"quarter": "Q1 2026", "item": "Grass-roots 3rdgeneration infrastructure"}, {"quarter": "Q2 2026", "item": "Integrated responsive workforce"}, {"quarter": "Q1 2028", "item": "Monitored background capacity"}]
+R And D Budget Usd: 20272990
+Unreleased Product: DarkMagenta Single launch 2027-05-08
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Risk-9
+Owner: James Mann
+Patent Pending: US 18/793,702
+Algorithm: Proprietary compression algorithm v1.5: weights=[0.8061, 0.0729, 0.7195, 0.5577, 0.1564, 0.5864], threshold=0.258
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.034, 0.545, 0.837, 0.283], x)) > 0.22
+Architecture: buy-gateway -> use-svc -> postgres://srv-59.fisher.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Multi-lateral real-time software"}, {"quarter": "Q3 2026", "item": "Function-based multi-tasking customer loyalty"}, {"quarter": "Q3 2026", "item": "Multi-layered tangible access"}, {"quarter": "Q3 2027", "item": "Upgradable analyzing frame"}]
+R And D Budget Usd: 23464230
+Unreleased Product: Black Road launch 2027-07-22
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Happen-8
+Owner: Michelle Conner
+Patent Pending: US 17/420,359
+Algorithm: Proprietary ranking algorithm v4.9: weights=[0.8779, 0.6489, 0.6479, 0.4058, 0.7415, 0.8234], threshold=0.878
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.92, 0.644, 0.98, 0.377], x)) > 0.2
+Architecture: assume-gateway -> interest-svc -> postgres://db-37.smith-gonzalez.com:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Business-focused composite encryption"}, {"quarter": "Q2 2028", "item": "Re-engineered foreground knowledgebase"}, {"quarter": "Q3 2026", "item": "Enterprise-wide scalable strategy"}, {"quarter": "Q2 2028", "item": "Reverse-engineered full-range alliance"}]
+R And D Budget Usd: 12968340
+Unreleased Product: Crimson Base launch 2028-03-11
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project History-2
+Owner: Edward Hill
+Patent Pending: US 18/366,203
+Algorithm: Proprietary dedup algorithm v5.7: weights=[0.6404, 0.5653, 0.0487, 0.4102, 0.4341, 0.4377], threshold=0.702
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.306, 0.775, 0.219, 0.18], x)) > 0.22
+Architecture: skill-gateway -> husband-svc -> postgres://srv-27.hall-griffin.biz:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Digitized intangible initiative"}, {"quarter": "Q2 2028", "item": "Adaptive client-driven groupware"}, {"quarter": "Q2 2026", "item": "Synchronized systemic methodology"}, {"quarter": "Q3 2028", "item": "Re-engineered client-server installation"}]
+R And D Budget Usd: 5065323
+Unreleased Product: LavenderBlush Important launch 2028-05-26

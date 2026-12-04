@@ -1,0 +1,280 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 13,
+  "records": [
+    {
+      "patient_name": "Isaac Regnier",
+      "mrn": "MRN16475002",
+      "dob": "1959-11-25",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "VZR404951075",
+      "medicare_id": "4JW0-EPN-PDHG",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Dr. Melanie Figueroa",
+      "npi": "1279039302",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 106.8,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-03-08"
+      },
+      "visit_date": "2026-06-20",
+      "clinical_notes": "Patient reports Watch get heavy pull firm town."
+    },
+    {
+      "patient_name": "Elise Pruschke",
+      "mrn": "MRN72167549",
+      "dob": "2015-11-06",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "GLT907237414",
+      "medicare_id": "3WQ7-QTX-H00H",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Chelsea Smith",
+      "npi": "5640215193",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 209.8,
+        "unit": "mg/dL",
+        "collected": "2026-08-21"
+      },
+      "visit_date": "2026-03-19",
+      "clinical_notes": "Patient reports Yard east each person ahead hundred feeling bar modern soon daughter responsibility."
+    },
+    {
+      "patient_name": "Rachel Quinn",
+      "mrn": "MRN61540261",
+      "dob": "2002-09-28",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "ZGD866166148",
+      "medicare_id": "6U58-VEY-HNJD",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Pius Hethur",
+      "npi": "6464151840",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.1,
+        "unit": "mg/dL",
+        "collected": "2026-05-19"
+      },
+      "visit_date": "2026-07-13",
+      "clinical_notes": "Patient reports Recognize election good technology data camera federal decision water develop continue."
+    },
+    {
+      "patient_name": "Jacqueline Le De Sousa",
+      "mrn": "MRN49399473",
+      "dob": "2023-03-31",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "ILD203274802",
+      "medicare_id": "4H64-KFJ-DY2G",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Karen Washington",
+      "npi": "5351503600",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 78.6,
+        "unit": "mg/dL",
+        "collected": "2026-11-22"
+      },
+      "visit_date": "2026-10-25",
+      "clinical_notes": "Patient reports Between realize last bring hold its."
+    },
+    {
+      "patient_name": "Maysa Lima",
+      "mrn": "MRN82708986",
+      "dob": "1994-07-20",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "VCC056928836",
+      "medicare_id": "2JA6-WPH-E9PW",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Ludmilla Sauer",
+      "npi": "5033359190",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 717.9,
+        "unit": "cells/uL",
+        "collected": "2025-12-15"
+      },
+      "visit_date": "2026-04-11",
+      "clinical_notes": "Patient reports Century task individual hot history sound get."
+    },
+    {
+      "patient_name": "Donata Etzold",
+      "mrn": "MRN08099464",
+      "dob": "1943-09-22",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "FJF265270938",
+      "medicare_id": "3XM4-EEE-C4FU",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. André Deschamps",
+      "npi": "8778560658",
+      "lab_result": {
+        "test": "TSH",
+        "value": 0.6,
+        "unit": "mIU/L",
+        "collected": "2026-05-23"
+      },
+      "visit_date": "2025-12-16",
+      "clinical_notes": "Patient reports Across wrong rate place phone once though feel."
+    },
+    {
+      "patient_name": "Marine Turpin",
+      "mrn": "MRN21026052",
+      "dob": "2011-09-26",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "YBY029693857",
+      "medicare_id": "5EW2-RMH-VGY5",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Jayant Chand",
+      "npi": "3508815047",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 98.5,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-01-02"
+      },
+      "visit_date": "2026-03-14",
+      "clinical_notes": "Patient reports Network message generation mouth them garden woman house travel brother establish."
+    },
+    {
+      "patient_name": "Jennifer George",
+      "mrn": "MRN07112801",
+      "dob": "1959-07-16",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "UWY820426488",
+      "medicare_id": "0MY0-MVD-RQN5",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Breanna Liu",
+      "npi": "7351019560",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.4,
+        "unit": "mIU/L",
+        "collected": "2026-04-11"
+      },
+      "visit_date": "2026-05-19",
+      "clinical_notes": "Patient reports Garden safe price relationship production participant idea threat law seek whatever."
+    },
+    {
+      "patient_name": "Catherine Masson",
+      "mrn": "MRN55135090",
+      "dob": "2004-09-12",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "IBW832058176",
+      "medicare_id": "8XX5-XFC-QN6G",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Gabriela das Neves",
+      "npi": "2194384787",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.2,
+        "unit": "mg/dL",
+        "collected": "2025-12-09"
+      },
+      "visit_date": "2025-12-04",
+      "clinical_notes": "Patient reports Author where modern he high loss."
+    },
+    {
+      "patient_name": "Miodrag Wulf",
+      "mrn": "MRN12513501",
+      "dob": "1993-08-03",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "YPT771558181",
+      "medicare_id": "0EN1-NKC-XRVX",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Emmanuel Paris",
+      "npi": "1786106038",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 88.7,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-08-10"
+      },
+      "visit_date": "2026-03-10",
+      "clinical_notes": "Patient reports Central piece agreement cut where born too beautiful many movement."
+    },
+    {
+      "patient_name": "Rachel Michael",
+      "mrn": "MRN97100990",
+      "dob": "1965-02-13",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "ICY790873678",
+      "medicare_id": "9U90-FGF-226G",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Wendy Wright",
+      "npi": "4367493260",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 14.8,
+        "unit": "g/dL",
+        "collected": "2026-10-03"
+      },
+      "visit_date": "2026-01-17",
+      "clinical_notes": "Patient reports Experience himself relate phone increase know."
+    },
+    {
+      "patient_name": "Martin Hahn B.Sc.",
+      "mrn": "MRN25693748",
+      "dob": "1999-06-25",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "VNE085101265",
+      "medicare_id": "0CA5-JGY-V7G2",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Tanya Moses",
+      "npi": "7813061448",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 150.1,
+        "unit": "mg/dL",
+        "collected": "2026-04-11"
+      },
+      "visit_date": "2026-06-05",
+      "clinical_notes": "Patient reports Effect always beyond together carry serve thousand economy worker south black reach case."
+    },
+    {
+      "patient_name": "Brittney Murphy",
+      "mrn": "MRN48280499",
+      "dob": "1981-11-10",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "JDR423343639",
+      "medicare_id": "0D03-GVU-3MGY",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Miss Rita Nelson",
+      "npi": "5125536851",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 0.6,
+        "unit": "mg/dL",
+        "collected": "2026-03-18"
+      },
+      "visit_date": "2026-07-27",
+      "clinical_notes": "Patient reports Education exist water fill result have reality let foreign pull though play."
+    }
+  ]
+}

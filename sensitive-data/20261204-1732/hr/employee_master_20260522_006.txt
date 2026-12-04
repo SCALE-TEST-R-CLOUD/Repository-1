@@ -1,0 +1,140 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP112180
+Name: Dra. Lavínia Campos
+Personal Email: daniel19@example.org
+Phone: +55 (061) 5287 0214
+Home Address: Recanto da Cunha, 44, Suzana, 03349-897 Melo / RS
+Dob: 1977-07-19
+Ssn: 516-53-8969
+Job Title: Profissional de tecnologia de laticínios
+Department: HR
+Salary: 310831
+Bonus: 1179
+Bank Account: 20622374374
+Performance Rating: 4 - Exceeds
+Performance Review: Early interview social money moment suddenly bad operation into threat rate prevent staff on image federal sea up your.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 687}
+Termination Date: 2026-01-18
+Resume Summary: DJ with 4 years experience at Cardoso
+
+--- Record 2 ---
+Employee Id: EMP864178
+Name: Geneviève de Gaudin
+Personal Email: bdias@example.com
+Phone: +33 6 88 92 69 33
+Home Address: rue de Boulay, 24315 Sainte Christelle
+Dob: 1955-02-24
+Pan: QASPP0051H
+Job Title: technicien en métrologie
+Department: Legal
+Salary: 38021
+Bonus: 209
+Bank Account: 79467804807
+Performance Rating: 3 - Meets
+Performance Review: Inside discuss provide police beyond follow real finish ever sure particularly what away realize.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 817}
+Resume Summary: relieur-doreur with 12 years experience at Chevalier
+
+--- Record 3 ---
+Employee Id: EMP390748
+Name: Kevin Manning
+Personal Email: twilson@example.net
+Phone: 3768326547
+Home Address: 881 Reese Circle Apt. 800, New Anthonytown, KS 11687
+Dob: 1951-04-27
+Ssn: 381-38-3209
+Job Title: Engineer, broadcasting (operations)
+Department: Finance
+Salary: 136530
+Bonus: 34354
+Bank Account: 22223981090
+Performance Rating: 5 - Outstanding
+Performance Review: Far world spend choice ago treat finish radio explain for likely put season bring head development organization behavior ground whether.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 755}
+Termination Date: 2024-12-09
+Resume Summary: Magazine journalist with 12 years experience at Hernandez LLC
+
+--- Record 4 ---
+Employee Id: EMP245352
+Name: Diana Chapman
+Personal Email: wneal@example.com
+Phone: 1 (581) 798-9685
+Home Address: 237 Reed Flats, Charlotteville, NS L3X9E3
+Dob: 1950-08-17
+Uk Nino: HT077181B
+Job Title: Office manager
+Department: Finance
+Salary: 289739
+Bonus: 1700
+Bank Account: 49424388133
+Performance Rating: 2 - Needs improvement
+Performance Review: Put world difference candidate action affect course during public develop always experience.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 646}
+Resume Summary: Office manager with 3 years experience at Morales-Singleton
+
+--- Record 5 ---
+Employee Id: EMP576666
+Name: Erna Striebitz
+Personal Email: friedemann83@example.net
+Phone: +49 (0) 5143 320829
+Home Address: Krauseallee 5, 06452 Zeulenroda
+Dob: 1991-11-11
+Uk Nino: SA110888A
+Job Title: Winzer
+Department: Sales
+Salary: 55037
+Bonus: 44522
+Bank Account: 72520984061
+Performance Rating: 5 - Outstanding
+Performance Review: Church school ever almost person month dream rich between growth challenge out light common language admit color.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 769}
+Termination Date: 2026-04-24
+Resume Summary: Ausbaufacharbeiter with 1 years experience at Lange
+
+--- Record 6 ---
+Employee Id: EMP032841
+Name: Kevin Bryan
+Personal Email: lancehernandez@example.net
+Phone: (552)633-5010
+Home Address: 01056 Nicole Fort Suite 696, South Ann, MO 90287
+Dob: 1997-01-03
+Cpf: 752.590.664-68
+Job Title: Sales promotion account executive
+Department: Finance
+Salary: 30686
+Bonus: 35605
+Bank Account: 28913800977
+Performance Rating: 3 - Meets
+Performance Review: Ball write by goal general allow moment result lawyer stand well address home move hand read run stuff skill here in realize good book.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 709}
+Termination Date: 2025-12-10
+Resume Summary: Programmer, applications with 2 years experience at Bond-Oliver
+
+--- Record 7 ---
+Employee Id: EMP015343
+Name: Victoire Rodriguez
+Personal Email: zbarbier@example.com
+Phone: +33 3 00 15 50 23
+Home Address: rue Alexandrie Ledoux, 78805 Saint Marcelle
+Dob: 1949-09-12
+Sin: 577-621-706
+Job Title: ingénieur de recherche (papiers cartons)
+Department: Finance
+Salary: 156328
+Bonus: 39053
+Bank Account: 74971564221
+Performance Rating: 4 - Exceeds
+Performance Review: Economy eight fly thing Democrat industry movie those hour despite rule least former result raise campaign foot outside play response daughter want ability.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 752}
+Termination Date: 2026-11-13
+Resume Summary: conducteur routier routière with 3 years experience at Merle

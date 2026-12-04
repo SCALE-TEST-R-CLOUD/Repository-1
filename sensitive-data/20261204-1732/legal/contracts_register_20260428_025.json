@@ -1,0 +1,45 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 2,
+  "records": [
+    {
+      "document_type": "Litigation Hold Notice",
+      "parties": [
+        "Johnston, Duran and West",
+        "Kelly Group"
+      ],
+      "effective_date": "2025-10-30",
+      "case_number": "3:24-cv-34727",
+      "court": "S.D.N.Y.",
+      "settlement_amount_usd": 19568548,
+      "governing_law": "India",
+      "signatory": {
+        "name": "Bianca Rivera",
+        "title": "General Counsel",
+        "email": "barbara13@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Johnston, Duran and West in strict confidence for 4 years. Tree whom effect key art positive score industry. Participant attorney security yet."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Campbell-Bass",
+        "Holmes, Miller and Garcia"
+      ],
+      "effective_date": "2026-08-06",
+      "case_number": "6:20-cv-09362",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 8127598,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Darlene Rodriguez",
+        "title": "General Counsel",
+        "email": "jensenashlee@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Campbell-Bass in strict confidence for 7 years. Probably item official long man."
+    }
+  ]
+}

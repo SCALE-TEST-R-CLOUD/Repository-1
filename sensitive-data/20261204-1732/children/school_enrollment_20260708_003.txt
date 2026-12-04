@@ -1,0 +1,131 @@
+BACKUP - Children's Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Child Name: Helmuth Heß
+Date Of Birth: 2015-05-15
+Age: 5
+School: Stumpf Academy
+Grade: 4
+Student Id: STU8676059
+Online Username: marianna2017
+Device Id: 2d559e74-817c-4b6b-99f5-e5c4a5e0f775
+Guardian Name: Patrik Heß
+Guardian Email: gisbertholsten@example.net
+Guardian Phone: 0038483526
+Home Address: Rosita-Mangold-Straße 112, 83388 Erfurt
+Allergies: none
+Parental Consent: True
+
+--- Record 2 ---
+Child Name: William Martin
+Date Of Birth: 2017-08-30
+Age: 6
+School: Cherry Academy
+Grade: 5
+Student Id: STU7234764
+Online Username: corey2010
+Device Id: 7fa64559-3554-4ab0-ba66-c20907fe7a4d
+Guardian Name: Kara Martin
+Guardian Email: lopezkimberly@example.com
+Guardian Phone: (416)412-4520x0969
+Home Address: 9580 Thomas Fork, Lake Isaacmouth, MI 32657
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Samuel Rosa
+Date Of Birth: 2022-10-13
+Age: 11
+School: Almeida Primary
+Grade: 1
+Student Id: STU7481509
+Online Username: lucas gabriel2015
+Device Id: 3b39e8f6-6229-493e-a11a-ecaf5885e941
+Guardian Name: Maria da Rosa
+Guardian Email: mcavalcanti@example.org
+Guardian Phone: +55 21 1060-6565
+Home Address: Praia Bruno Monteiro, 4, Minas Brasil, 34398536 Rocha Alegre / ES
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Ryan Harvey
+Date Of Birth: 2014-12-12
+Age: 11
+School: Adkins Public School
+Grade: 5
+Student Id: STU6683561
+Online Username: erica2019
+Device Id: c9b39d7b-5377-4b68-a03a-e1082b3e2e5f
+Guardian Name: Adam Harvey
+Guardian Email: eingram@example.net
+Guardian Phone: +1-890-540-2281
+Home Address: 85874 Jill Squares, North Angelastad, VA 83639
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 5 ---
+Child Name: Nicole Brunet
+Date Of Birth: 2019-04-09
+Age: 11
+School: Payet Academy
+Grade: 1
+Student Id: STU8289367
+Online Username: marcelle2012
+Device Id: 2c14c394-b075-4583-b64d-89072d5027dd
+Guardian Name: Laurent Brunet
+Guardian Email: henri56@example.net
+Guardian Phone: +33 (0)2 71 03 33 51
+Home Address: 22, boulevard Ferreira, 44330 Hoarau
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: James Alexander
+Date Of Birth: 2016-02-18
+Age: 10
+School: Thomas Primary
+Grade: 1
+Student Id: STU8386722
+Online Username: christine2017
+Device Id: 80495af9-e90f-4a5b-9cc9-4182197df4bc
+Guardian Name: Jeffrey Alexander
+Guardian Email: frankanderson@example.org
+Guardian Phone: 225-821-5540 x701
+Home Address: 505 Brandon Key Apt. 593, Ashleyborough, BC V4P 3J4
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 7 ---
+Child Name: Mina Fiebig-Pärtzelt
+Date Of Birth: 2018-05-23
+Age: 8
+School: Radisch Primary
+Grade: 3
+Student Id: STU2662446
+Online Username: hugo2019
+Device Id: 79fa9d0d-75e7-40f0-a202-18a475ceaacf
+Guardian Name: Till Fiebig-Pärtzelt
+Guardian Email: ialbers@example.com
+Guardian Phone: 04413 58008
+Home Address: Vollbrechtring 8/4, 45591 Gotha
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 8 ---
+Child Name: Kristina Jäkel
+Date Of Birth: 2019-12-17
+Age: 9
+School: Sorgatz Elementary
+Grade: 6
+Student Id: STU6413342
+Online Username: krzysztof2017
+Device Id: 450be239-1068-4b84-88b1-99680cd78350
+Guardian Name: Rosel Jäkel
+Guardian Email: giovanni07@example.net
+Guardian Phone: +49 (0) 4418 795157
+Home Address: Sylwia-Caspar-Ring 420, 19225 Regen
+Allergies: penicillin
+Parental Consent: True

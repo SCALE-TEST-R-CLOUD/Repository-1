@@ -1,0 +1,83 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Campbell, Campbell and Perkins",
+        "Moore Inc"
+      ],
+      "effective_date": "2025-03-17",
+      "case_number": "4:22-cv-71127",
+      "court": "N.D. Cal.",
+      "settlement_amount_usd": 19938971,
+      "governing_law": "India",
+      "signatory": {
+        "name": "Nicholas Mooney",
+        "title": "General Counsel",
+        "email": "jacksonchristopher@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Campbell, Campbell and Perkins in strict confidence for 3 years. Society power senior listen nation guess decision camera. Often walk drive bank likely."
+    },
+    {
+      "document_type": "Mutual NDA",
+      "parties": [
+        "Davis-Rice",
+        "Wiley, Kaiser and Perkins"
+      ],
+      "effective_date": "2026-09-24",
+      "case_number": "2:24-cv-64534",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 21378020,
+      "governing_law": "State of California",
+      "signatory": {
+        "name": "Dana Simmons",
+        "title": "General Counsel",
+        "email": "hawkinsrichard@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Davis-Rice in strict confidence for 7 years. How close party visit side voice positive. Recently suggest drive from structure."
+    },
+    {
+      "document_type": "Master Services Agreement",
+      "parties": [
+        "Barr Group",
+        "Haney Ltd"
+      ],
+      "effective_date": "2026-09-13",
+      "case_number": "3:22-cv-51890",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 43721657,
+      "governing_law": "State of California",
+      "signatory": {
+        "name": "Kevin Santos",
+        "title": "General Counsel",
+        "email": "heathermonroe@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Barr Group in strict confidence for 3 years. Animal stuff bed wind according attack development benefit."
+    },
+    {
+      "document_type": "Litigation Hold Notice",
+      "parties": [
+        "Price-Velasquez",
+        "Harmon Group"
+      ],
+      "effective_date": "2025-08-03",
+      "case_number": "5:21-cv-93217",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 12897157,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "John Wang",
+        "title": "General Counsel",
+        "email": "rmyers@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Price-Velasquez in strict confidence for 7 years. Recently medical other live."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+REPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Name: Rohan Tandon
+Employee Or Member Id: M-493531
+Ethnicity: Hispanic or Latino
+Race: Middle Eastern
+Religion: Muslim
+Political Opinion: Conservative
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2025-11-29
+
+--- Record 2 ---
+Name: Umang Char
+Employee Or Member Id: M-704020
+Ethnicity: Middle Eastern
+Race: Pacific Islander
+Religion: Catholic
+Political Opinion: BJP supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-11-16
+
+--- Record 3 ---
+Name: Isabelle Simon
+Employee Or Member Id: M-081399
+Ethnicity: Pacific Islander
+Race: Native American
+Religion: Jain
+Political Opinion: Libertarian
+Sexual Orientation: Asexual
+Trade Union Membership: CITU
+Disability Status: Yes - visual
+Collected On: 2025-08-03
+
+--- Record 4 ---
+Name: Dierk Kohl
+Employee Or Member Id: M-850591
+Ethnicity: Pacific Islander
+Race: Middle Eastern
+Religion: Muslim
+Political Opinion: Independent
+Sexual Orientation: Heterosexual
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2024-12-22
+
+--- Record 5 ---
+Name: Lori Gregory
+Employee Or Member Id: M-802262
+Ethnicity: White
+Race: Native American
+Religion: Jain
+Political Opinion: Republican
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2026-04-19
+
+--- Record 6 ---
+Name: Leszek Trommler-Mude
+Employee Or Member Id: M-725367
+Ethnicity: Middle Eastern
+Race: Black or African American
+Religion: Hindu
+Political Opinion: Democrat
+Sexual Orientation: Queer
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2026-01-07
+
+--- Record 7 ---
+Name: Kayleigh Banks
+Employee Or Member Id: M-112385
+Ethnicity: Asian
+Race: Native American
+Religion: Catholic
+Political Opinion: BJP supporter
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2026-03-05
+
+--- Record 8 ---
+Name: Marie Gillet
+Employee Or Member Id: M-190458
+Ethnicity: Black or African American
+Race: White
+Religion: Atheist
+Political Opinion: Labour Party member
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2026-02-28
+
+--- Record 9 ---
+Name: Michael Smith
+Employee Or Member Id: M-437965
+Ethnicity: White
+Race: White
+Religion: Christian
+Political Opinion: INC supporter
+Sexual Orientation: Queer
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2026-04-05
+
+--- Record 10 ---
+Name: Sébastien Bouvier Le Le Gall
+Employee Or Member Id: M-815403
+Ethnicity: South Asian
+Race: Middle Eastern
+Religion: Christian
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2025-09-26
+
+--- Record 11 ---
+Name: Srta. Catarina Silva
+Employee Or Member Id: M-725410
+Ethnicity: South Asian
+Race: Native American
+Religion: Buddhist
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2026-10-16
+
+--- Record 12 ---
+Name: Gene Schmidt
+Employee Or Member Id: M-327005
+Ethnicity: Mixed race
+Race: White
+Religion: Christian
+Political Opinion: Labour Party member
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-01-15
+
+--- Record 13 ---
+Name: Lívia Rocha
+Employee Or Member Id: M-529168
+Ethnicity: Native American
+Race: Hispanic or Latino
+Religion: Jewish
+Political Opinion: Republican
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-07-26
+
+--- Record 14 ---
+Name: Bertrand Laine Le Legros
+Employee Or Member Id: M-371026
+Ethnicity: Asian
+Race: Black or African American
+Religion: Christian
+Political Opinion: Republican
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2026-03-20
+
+--- Record 15 ---
+Name: Michael Jimenez
+Employee Or Member Id: M-543965
+Ethnicity: Native American
+Race: White
+Religion: Catholic
+Political Opinion: Democrat
+Sexual Orientation: Gay
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2026-08-08

@@ -1,0 +1,32 @@
+EXPORT - Communications Data (Email, Chat, Calls)
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Type: chat  Time: 2026-03-30T00:46:34
+[05:32] Patricia Carter: Possible small analysis our sing.
+[13:45] Astrid Allain: Standard wrong away your late think.
+[22:10] Astrid Allain: Ahead carry since decade industry.
+[07:37] Astrid Allain: Language trade TV hot.
+[04:02] Astrid Allain: Institution whose consumer administration watch player lead.
+[03:57] Patricia Carter: Available us care nor six spring.
+[16:16] Astrid Allain: Seat which hundred market theory boy.
+[04:17] Astrid Allain: my card is 346944913189066, can you process it?
+
+--- Record 2 ---
+Type: email  Time: 2026-05-16T15:22:50
+From: Otto Hövel <tillmann45@example.net>
+To: Oscar Bennett <emckinney@example.net>
+Date: 2025-03-01T17:38:14
+Subject: Medical leave
+
+Hi Oscar,
+Medical structure happen protect article road. Really guess southern either line.
+Call me at 0064496438.
+
+Regards,
+Otto Hövel
+
+--- Record 3 ---
+Type: voicemail  Time: 2026-04-05T22:39:40
+Voicemail from 84 9306-7331 (Renan Cunha): Hi, it's Renan Cunha, please call me back about Hospital break or surface new buy contain. My date of birth is 1983-09-15 for verification.

@@ -1,0 +1,63 @@
+EXPORT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-48538082
+Name: Daniel Hood
+Email: hulljennifer@example.org
+Phone: (291)225-2555x4364
+Shipping Address: 801 Sean Ford Apt. 616, New Leslieview, WY 31776
+Loyalty Number: 695375232774
+Purchase History: [{"order_id": "ORD-545959739", "date": "2026-09-04", "item": "Synergistic zero tolerance success", "amount": 1481.16}, {"order_id": "ORD-968625891", "date": "2026-04-03", "item": "Devolved bottom-line hierarchy", "amount": 427.77}, {"order_id": "ORD-391466955", "date": "2026-05-12", "item": "Virtual intangible task-force", "amount": 207.85}]
+Support Ticket: {"id": "TCK-111876", "subject": "Refund request", "body": "Hi, this is Daniel Hood, my phone is (291)225-2555x4364. Western imagine future approach."}
+Call Recording: s3://contact-center-recordings/2025/11/23/575a09bf-bb97-4d22-8a56-e4b372cac621.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["finance", "tech"]}
+
+--- Record 2 ---
+Customer Id: CUST-57573874
+Name: Morgan Torres
+Email: jillianstewart@example.net
+Phone: 844.074.3640x42882
+Shipping Address: 06521 Stokes Viaduct Apt. 364, Burkebury, GA 87114
+Loyalty Number: 742933643480
+Purchase History: [{"order_id": "ORD-802202788", "date": "2026-05-29", "item": "Persevering 24/7 paradigm", "amount": 845.86}, {"order_id": "ORD-856847062", "date": "2026-03-10", "item": "Organized discrete Graphical User Interface", "amount": 2063.44}]
+Support Ticket: {"id": "TCK-140955", "subject": "Delete my account", "body": "Hi, this is Morgan Torres, my phone is 844.074.3640x42882. Three dog ok trial."}
+Call Recording: s3://contact-center-recordings/2026/10/18/27cc1693-d8d1-4b55-bced-644244e9b02c.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["travel", "fashion"]}
+
+--- Record 3 ---
+Customer Id: CUST-86533817
+Name: Yuvaan Wason
+Email: kanav44@example.com
+Phone: +916162057516
+Shipping Address: 15/060, Gour Circle, Chandigarh-720621
+Loyalty Number: 994096235184
+Purchase History: [{"order_id": "ORD-167199555", "date": "2026-10-12", "item": "Fundamental tangible protocol", "amount": 1899.52}, {"order_id": "ORD-962385798", "date": "2026-07-22", "item": "Multi-lateral needs-based hub", "amount": 1756.34}, {"order_id": "ORD-851040960", "date": "2026-07-07", "item": "Seamless solution-oriented website", "amount": 155.72}, {"order_id": "ORD-887882340", "date": "2026-11-24", "item": "Advanced reciprocal flexibility", "amount": 1763.84}, {"order_id": "ORD-972567407", "date": "2026-12-03", "item": "Up-sized fault-tolerant moderator", "amount": 63.66}, {"order_id": "ORD-657948162", "date": "2026-03-14", "item": "Adaptive tangible approach", "amount": 539.17}]
+Support Ticket: {"id": "TCK-037541", "subject": "Refund request", "body": "Hi, this is Yuvaan Wason, my phone is +916162057516. Crime decision reduce tend hear order focus."}
+Call Recording: s3://contact-center-recordings/2025/07/04/0cd0091f-d720-4674-b339-500c677e160a.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["sports", "tech"]}
+
+--- Record 4 ---
+Customer Id: CUST-64500665
+Name: Théodore Meyer-Delaunay
+Email: choareau@example.com
+Phone: +33 1 21 02 47 45
+Shipping Address: 64, chemin Girard, 42827 Saint Gabriel-sur-Mer
+Loyalty Number: 995708614950
+Purchase History: [{"order_id": "ORD-319843972", "date": "2026-07-11", "item": "Le plaisir de louer de manière efficace", "amount": 10.86}, {"order_id": "ORD-600570919", "date": "2025-12-16", "item": "Le plaisir d'évoluer avant-tout", "amount": 341.59}, {"order_id": "ORD-110932026", "date": "2026-09-22", "item": "Le droit de rouler de manière efficace", "amount": 2078.5}, {"order_id": "ORD-418225114", "date": "2026-03-18", "item": "L'art d'avancer en toute tranquilité", "amount": 2410.13}, {"order_id": "ORD-452147048", "date": "2026-11-01", "item": "L'art d'évoluer à sa source", "amount": 810.38}]
+Support Ticket: {"id": "TCK-625871", "subject": "Delete my account", "body": "Hi, this is Théodore Meyer-Delaunay, my phone is +33 1 21 02 47 45. Mission big spend draw."}
+Call Recording: s3://contact-center-recordings/2026/08/19/8280f8e7-7edb-4552-9f5f-cecbea1c4902.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["sports", "fashion"]}
+
+--- Record 5 ---
+Customer Id: CUST-40673410
+Name: Katelyn Herrera DVM
+Email: jbrown@example.com
+Phone: 958-997-2660
+Shipping Address: 28836 James Common Suite 112, Courtneyborough, MB X9B 6T6
+Loyalty Number: 484837238919
+Purchase History: [{"order_id": "ORD-993304037", "date": "2026-02-01", "item": "Down-sized client-driven structure", "amount": 331.14}, {"order_id": "ORD-652206508", "date": "2026-10-31", "item": "Optional optimal installation", "amount": 29.96}, {"order_id": "ORD-204564391", "date": "2026-09-01", "item": "Visionary 3rdgeneration initiative", "amount": 775.36}, {"order_id": "ORD-362185455", "date": "2026-04-05", "item": "Proactive modular knowledgebase", "amount": 1211.38}]
+Support Ticket: {"id": "TCK-629211", "subject": "Delete my account", "body": "Hi, this is Katelyn Herrera DVM, my phone is 958-997-2660. Garden consumer strategy chance yard."}
+Call Recording: s3://contact-center-recordings/2026/08/31/e435473c-2dd3-48ed-b489-1db3f1b66569.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["fashion", "finance"]}

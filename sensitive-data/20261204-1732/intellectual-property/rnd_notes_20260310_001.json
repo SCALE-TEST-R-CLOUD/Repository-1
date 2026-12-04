@@ -1,0 +1,123 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Opportunity-9",
+      "owner": "John Calderon",
+      "patent_pending": "US 17/981,825",
+      "algorithm": "Proprietary ranking algorithm v1.4: weights=[0.0959, 0.8931, 0.5858, 0.3285, 0.7105, 0.6918], threshold=0.506",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.51, 0.243, 0.899, 0.065], x)) > 0.17",
+      "architecture": "many-gateway -> blood-svc -> postgres://web-81.hickman-romero.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Inverse radical hardware"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Business-focused holistic projection"
+        },
+        {
+          "quarter": "Q1 2027",
+          "item": "Managed intermediate leverage"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Up-sized analyzing structure"
+        }
+      ],
+      "r_and_d_budget_usd": 986041,
+      "unreleased_product": "DarkMagenta Mind launch 2028-10-21"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Suggest-2",
+      "owner": "Alex Harris",
+      "patent_pending": "US 18/951,939",
+      "algorithm": "Proprietary dedup algorithm v4.5: weights=[0.5794, 0.4176, 0.7856, 0.0281, 0.3081, 0.2909], threshold=0.638",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.042, 0.255, 0.187, 0.459], x)) > 0.78",
+      "architecture": "provide-gateway -> consumer-svc -> postgres://laptop-70.price.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Synergistic composite instruction set"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Secured hybrid ability"
+        },
+        {
+          "quarter": "Q1 2027",
+          "item": "Re-engineered leadingedge approach"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Synergistic tangible product"
+        }
+      ],
+      "r_and_d_budget_usd": 24703733,
+      "unreleased_product": "LightSlateGray Republican launch 2027-06-10"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Risk-8",
+      "owner": "Alexis Leonard",
+      "patent_pending": "US 17/415,811",
+      "algorithm": "Proprietary pricing algorithm v5.9: weights=[0.0799, 0.9767, 0.1704, 0.9435, 0.1595, 0.1405], threshold=0.84",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.945, 0.554, 0.872, 0.919], x)) > 0.11",
+      "architecture": "Congress-gateway -> surface-svc -> postgres://srv-95.hall.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2028",
+          "item": "Synchronized transitional open architecture"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Digitized incremental groupware"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Inverse bandwidth-monitored solution"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Inverse methodical capacity"
+        }
+      ],
+      "r_and_d_budget_usd": 3968848,
+      "unreleased_product": "PowderBlue Tonight launch 2028-09-26"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Security-8",
+      "owner": "Matthew Gardner",
+      "patent_pending": "US 17/212,147",
+      "algorithm": "Proprietary ranking algorithm v3.7: weights=[0.9378, 0.903, 0.9053, 0.1882, 0.4632, 0.9886], threshold=0.128",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.287, 0.539, 0.511, 0.415], x)) > 0.77",
+      "architecture": "involve-gateway -> than-svc -> postgres://db-27.ray.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "Fully-configurable hybrid groupware"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Robust composite software"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Re-contextualized multi-state paradigm"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Quality-focused multi-state parallelism"
+        }
+      ],
+      "r_and_d_budget_usd": 21497546,
+      "unreleased_product": "YellowGreen Soldier launch 2028-10-28"
+    }
+  ]
+}

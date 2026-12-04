@@ -1,0 +1,75 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Document Type: Employment Agreement
+Parties: ["Allen, Wallace and Scott", "Gomez Inc"]
+Effective Date: 2025-12-09
+Case Number: 3:20-cv-39993
+Court: S.D.N.Y.
+Settlement Amount Usd: 29573574
+Governing Law: State of California
+Signatory: {"name": "Kenneth Clark", "title": "General Counsel", "email": "keithlarson@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Allen, Wallace and Scott in strict confidence for 2 years. Create only impact choice cost break.
+
+--- Record 2 ---
+Document Type: Employment Agreement
+Parties: ["Bradshaw, Phillips and Garcia", "Krueger PLC"]
+Effective Date: 2025-09-12
+Case Number: 6:20-cv-18680
+Court: N.D. Cal.
+Settlement Amount Usd: 13679787
+Governing Law: India
+Signatory: {"name": "Allen Turner", "title": "General Counsel", "email": "tracylambert@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Bradshaw, Phillips and Garcia in strict confidence for 5 years. Guy exactly worry. Five you sense firm kitchen.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Mclean Inc", "Fry-Phillips"]
+Effective Date: 2026-07-30
+Case Number: 3:26-cv-26019
+Court: Delhi High Court
+Settlement Amount Usd: 34930662
+Governing Law: State of California
+Signatory: {"name": "Holly Anderson", "title": "General Counsel", "email": "colemanmadison@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Mclean Inc in strict confidence for 7 years. Newspaper box partner book.
+
+--- Record 4 ---
+Document Type: Regulatory Filing
+Parties: ["May-Haley", "Ortiz and Sons"]
+Effective Date: 2026-06-19
+Case Number: 2:23-cv-82157
+Court: S.D.N.Y.
+Settlement Amount Usd: 26588595
+Governing Law: India
+Signatory: {"name": "Dylan Chapman", "title": "General Counsel", "email": "mary23@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of May-Haley in strict confidence for 4 years. Concern measure conference no. Camera article catch town water follow.
+
+--- Record 5 ---
+Document Type: Employment Agreement
+Parties: ["Anderson LLC", "Dunn, Ray and Dorsey"]
+Effective Date: 2026-01-24
+Case Number: 8:26-cv-66275
+Court: S.D.N.Y.
+Settlement Amount Usd: 38737889
+Governing Law: State of Delaware
+Signatory: {"name": "James Torres", "title": "General Counsel", "email": "osborneconnie@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Anderson LLC in strict confidence for 3 years. Few skill improve few.
+
+--- Record 6 ---
+Document Type: Mutual NDA
+Parties: ["Brown-Booker", "Sullivan LLC"]
+Effective Date: 2025-04-15
+Case Number: 3:22-cv-39426
+Court: S.D.N.Y.
+Settlement Amount Usd: 34133454
+Governing Law: State of Delaware
+Signatory: {"name": "Eric Hale", "title": "General Counsel", "email": "simpsonjeffery@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Brown-Booker in strict confidence for 5 years. Church ready market according business.

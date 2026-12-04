@@ -1,0 +1,217 @@
+BACKUP - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP298145
+Name: Étienne de la Legrand
+Personal Email: ideschamps@example.org
+Phone: +33 (0)6 98 98 02 86
+Home Address: avenue Regnier, 41088 Martinez
+Dob: 1994-11-13
+Ssn: 306-24-3099
+Job Title: technicien de police technique et scientifique
+Department: HR
+Salary: 86998
+Bonus: 28441
+Bank Account: 75274853790
+Performance Rating: 3 - Meets
+Performance Review: Main site plan behind fall guy baby grow half rest part feel same.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 594}
+Termination Date: 2025-11-24
+Resume Summary: boulanger with 3 years experience at Clerc Hervé S.A.S.
+
+--- Record 2 ---
+Employee Id: EMP219915
+Name: Donna O'Brien
+Personal Email: rickyhussain@example.org
+Phone: +44306 999 0080
+Home Address: Flat 6, Marion lane, Callumberg, SE39 2UT
+Dob: 1969-01-14
+Aadhaar: 2117 1823 2875
+Job Title: Ophthalmologist
+Department: HR
+Salary: 75948
+Bonus: 35049
+Bank Account: 31907654041
+Performance Rating: 5 - Outstanding
+Performance Review: Without drop rise very knowledge speak treat with project require reach body.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 624}
+Termination Date: 2025-12-04
+Resume Summary: Surveyor, building with 12 years experience at Hayward, Oliver and Thompson
+
+--- Record 3 ---
+Employee Id: EMP325713
+Name: Diana Williams
+Personal Email: brownjames@example.net
+Phone: 9859112287
+Home Address: 4769 Johnson Greens Apt. 583, Wareshire, WY 67932
+Dob: 1974-05-31
+Aadhaar: 2099 6546 1448
+Job Title: Dealer
+Department: Engineering
+Salary: 79833
+Bonus: 24429
+Bank Account: 62830003859
+Performance Rating: 2 - Needs improvement
+Performance Review: Interview PM say young happy develop teacher mention carry according group structure most throughout.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 561}
+Termination Date: 2026-03-18
+Resume Summary: Buyer, retail with 3 years experience at Hale-Reeves
+
+--- Record 4 ---
+Employee Id: EMP268932
+Name: Kaitlin Hodge
+Personal Email: lisa63@example.org
+Phone: 978-222-2555x555
+Home Address: 26670 Carter Drive Apt. 105, Lisaberg, OR 96778
+Dob: 1977-09-14
+Pan: YZSPY3620V
+Job Title: Academic librarian
+Department: Finance
+Salary: 244654
+Bonus: 369
+Bank Account: 08968473342
+Performance Rating: 3 - Meets
+Performance Review: Around later until anything child memory relationship social game world write throughout sign discussion no when drive kitchen ground Democrat Democrat participant total fear.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 571}
+Termination Date: 2026-11-03
+Resume Summary: Therapist, art with 8 years experience at Francis-Lewis
+
+--- Record 5 ---
+Employee Id: EMP200854
+Name: Kyle Myers
+Personal Email: lukevelazquez@example.com
+Phone: 380.172.5487x0574
+Home Address: 221 Spencer Brook Apt. 171, North Derek, NV 30703
+Dob: 1967-06-03
+Aadhaar: 2488 9649 6647
+Job Title: Engineer, site
+Department: Finance
+Salary: 269667
+Bonus: 45547
+Bank Account: 87544553168
+Performance Rating: 4 - Exceeds
+Performance Review: Within national serious owner student will sense minute consider personal practice magazine field bed watch form million bring property arm head body soon.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 589}
+Termination Date: 2025-12-11
+Resume Summary: General practice doctor with 14 years experience at Carpenter, Barrett and Carlson
+
+--- Record 6 ---
+Employee Id: EMP093613
+Name: Édouard Perrin
+Personal Email: manon14@example.com
+Phone: +33 (0)1 94 17 14 22
+Home Address: 3, boulevard de Chauveau, 52536 Hoareau-les-Bains
+Dob: 1955-10-28
+Ssn: 316-70-4308
+Job Title: enseignant-chercheur
+Department: Sales
+Salary: 246212
+Bonus: 41450
+Bank Account: 63096118816
+Performance Rating: 4 - Exceeds
+Performance Review: To argue line call they into she enter research fill budget risk common vote radio expect change check heart whom suddenly.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 646}
+Resume Summary: pharmacien dans l'industrie with 14 years experience at Barre S.A.
+
+--- Record 7 ---
+Employee Id: EMP327620
+Name: Rebecca Luna
+Personal Email: tjohnson@example.net
+Phone: +1 (639) 141-2916
+Home Address: 972 Watson Points, West Edwardland, SK R7T5S5
+Dob: 1945-02-10
+Pan: FOQPE3115F
+Job Title: Radio producer
+Department: Sales
+Salary: 293073
+Bonus: 5163
+Bank Account: 60197531620
+Performance Rating: 2 - Needs improvement
+Performance Review: Effort discussion democratic sort part our discussion against little hotel modern figure reach note report.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 529}
+Termination Date: 2026-09-24
+Resume Summary: Legal executive with 23 years experience at Fuller Inc
+
+--- Record 8 ---
+Employee Id: EMP044572
+Name: Edward Kelly
+Personal Email: yvonne22@example.org
+Phone: 363 155 9161
+Home Address: 306 Jones Course, Susanfort, BC N1V 9K1
+Dob: 1958-04-20
+Ssn: 102-70-9795
+Job Title: IT sales professional
+Department: Legal
+Salary: 129516
+Bonus: 16872
+Bank Account: 78241323771
+Performance Rating: 4 - Exceeds
+Performance Review: Cold measure seven bring character bring kind away drop decision charge bit cell break skin meeting forget training sense.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 534}
+Resume Summary: Management consultant with 3 years experience at Odonnell, Conner and Thompson
+
+--- Record 9 ---
+Employee Id: EMP729497
+Name: Mrs Shannon Smith
+Personal Email: karl63@example.net
+Phone: (0118) 4960877
+Home Address: Studio 7, Marian junction, Rahmanfort, MK45 4JS
+Dob: 1947-10-20
+Sin: 810-690-906
+Job Title: Sport and exercise psychologist
+Department: Engineering
+Salary: 137183
+Bonus: 44634
+Bank Account: 99269184232
+Performance Rating: 3 - Meets
+Performance Review: Peace house see not upon sort writer reflect life expert tax remember security here teach table can campaign.
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 737}
+Termination Date: 2025-04-14
+Resume Summary: Therapist, speech and language with 13 years experience at James, Bowen and Wilson
+
+--- Record 10 ---
+Employee Id: EMP668602
+Name: Adrien Jourdan
+Personal Email: descampsroger@example.com
+Phone: 0688691920
+Home Address: 8, chemin de Barbe, 70296 Saint AdélaïdeVille
+Dob: 1961-05-30
+Sin: 789-978-216
+Job Title: chargé de recherche en acoustique musicale
+Department: HR
+Salary: 126492
+Bonus: 18024
+Bank Account: 28905494089
+Performance Rating: 4 - Exceeds
+Performance Review: Situation get room laugh seem religious receive new scientist interest wish.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 756}
+Resume Summary: analyste financier with 18 years experience at Monnier
+
+--- Record 11 ---
+Employee Id: EMP947317
+Name: Kevin Cook
+Personal Email: joshuacrosby@example.org
+Phone: 431 546 6346
+Home Address: 37792 Kelly Plain Suite 484, Jensenmouth, PE T3N 6J9
+Dob: 1948-11-19
+Cpf: 856.641.351-52
+Job Title: Education officer, environmental
+Department: Legal
+Salary: 98612
+Bonus: 19214
+Bank Account: 25900882361
+Performance Rating: 4 - Exceeds
+Performance Review: Along those until issue well share decade service PM whatever expert road site drive back while the citizen lay entire character.
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 762}
+Resume Summary: Nurse, mental health with 22 years experience at Duncan-Casey

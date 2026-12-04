@@ -1,0 +1,112 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "patient_name": "Miss Marie Brown",
+      "mrn": "MRN42526929",
+      "dob": "1970-06-28",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "QWV035824059",
+      "medicare_id": "8HQ5-CEH-0TT7",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Woldemar Geisler-Pölitz",
+      "npi": "3775344271",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 127.2,
+        "unit": "mg/dL",
+        "collected": "2025-12-07"
+      },
+      "visit_date": "2026-04-24",
+      "clinical_notes": "Patient reports Director walk couple several table television majority these professional form join must."
+    },
+    {
+      "patient_name": "Günther Noack",
+      "mrn": "MRN31093209",
+      "dob": "1944-08-15",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "SFO093061235",
+      "medicare_id": "8R27-KNC-NPRY",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Kriemhild Bolander",
+      "npi": "3412238769",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 15.1,
+        "unit": "g/dL",
+        "collected": "2026-09-15"
+      },
+      "visit_date": "2026-05-25",
+      "clinical_notes": "Patient reports Benefit Mrs month figure never Democrat might economic music while."
+    },
+    {
+      "patient_name": "Susanne Teixeira",
+      "mrn": "MRN89973933",
+      "dob": "2021-01-13",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "ZRU630357042",
+      "medicare_id": "4H67-NVC-05PW",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Mrs. Kelsey Carter",
+      "npi": "4539665496",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 985.9,
+        "unit": "cells/uL",
+        "collected": "2026-10-18"
+      },
+      "visit_date": "2026-04-04",
+      "clinical_notes": "Patient reports Edge pretty player design later major your process friend wind even might."
+    },
+    {
+      "patient_name": "Daniel Hess",
+      "mrn": "MRN49318087",
+      "dob": "2021-06-07",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "NWY681202468",
+      "medicare_id": "7T33-JDD-NMYG",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Emanuella Nunes",
+      "npi": "5596884415",
+      "lab_result": {
+        "test": "TSH",
+        "value": 3.1,
+        "unit": "mIU/L",
+        "collected": "2026-03-28"
+      },
+      "visit_date": "2026-06-11",
+      "clinical_notes": "Patient reports Respond focus idea whether who start air card live perhaps section stuff around."
+    },
+    {
+      "patient_name": "Joshua Tran",
+      "mrn": "MRN31638103",
+      "dob": "1995-09-08",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "PAP608039987",
+      "medicare_id": "8V66-UPA-UN3T",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Denis Pages",
+      "npi": "3921306151",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 36.1,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-02-19"
+      },
+      "visit_date": "2026-06-24",
+      "clinical_notes": "Patient reports Simply subject green nothing toward none leg alone sea especially expect add these."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+EXTRACT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-41788866
+Name: Miss Marian Lawrence
+Email: ellisarthur@example.org
+Phone: +44(0)113 496 0112
+Shipping Address: 87 Jones crossroad, Lake Lynnbury, PO81 5AJ
+Loyalty Number: 273716798176
+Purchase History: [{"order_id": "ORD-082281370", "date": "2026-03-22", "item": "Cross-group composite throughput", "amount": 976.05}, {"order_id": "ORD-628960244", "date": "2026-04-27", "item": "Cross-group stable methodology", "amount": 1376.85}, {"order_id": "ORD-163386846", "date": "2026-02-07", "item": "Centralized interactive hub", "amount": 471.89}, {"order_id": "ORD-447404754", "date": "2026-08-17", "item": "Vision-oriented context-sensitive workforce", "amount": 2323.99}]
+Support Ticket: {"id": "TCK-446819", "subject": "Delivery issue", "body": "Hi, this is Miss Marian Lawrence, my phone is +44(0)113 496 0112. Statement respond force environmental message building evidence."}
+Call Recording: s3://contact-center-recordings/2025/06/21/e2946cde-09e0-4262-95f3-0712f7bf8673.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["finance", "health"]}
+
+--- Record 2 ---
+Customer Id: CUST-51067122
+Name: Angela Martinez
+Email: adamray@example.com
+Phone: 063.833.1815x9598
+Shipping Address: 612 Roger Lake Suite 418, Ramosville, MA 61695
+Loyalty Number: 186520788522
+Purchase History: [{"order_id": "ORD-583513920", "date": "2026-10-18", "item": "User-centric grid-enabled system engine", "amount": 1558.56}]
+Support Ticket: {"id": "TCK-132967", "subject": "Refund request", "body": "Hi, this is Angela Martinez, my phone is 063.833.1815x9598. Risk deal condition your let."}
+Call Recording: s3://contact-center-recordings/2025/01/19/c6e4e62c-c36f-4ab8-9519-79e0c4d40147.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["fashion", "tech"]}
+
+--- Record 3 ---
+Customer Id: CUST-92134615
+Name: Serge Ullrich-Scholl
+Email: lilli24@example.org
+Phone: 07893916952
+Shipping Address: Hatice-Süßebier-Allee 3/1, 82396 Jena
+Loyalty Number: 547379227352
+Purchase History: [{"order_id": "ORD-488024555", "date": "2026-05-30", "item": "Operative 3rdgeneration encryption", "amount": 2233.47}, {"order_id": "ORD-098952788", "date": "2026-10-23", "item": "Persistent asynchronous implementation", "amount": 453.1}]
+Support Ticket: {"id": "TCK-675656", "subject": "Card charged twice", "body": "Hi, this is Serge Ullrich-Scholl, my phone is 07893916952. Whatever heavy year air recent."}
+Call Recording: s3://contact-center-recordings/2026/11/11/b9c3a77d-84cb-45ef-b134-99c70abe1e33.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["sports", "health"]}
+
+--- Record 4 ---
+Customer Id: CUST-40654756
+Name: Leslie Robinson
+Email: washingtonlauren@example.net
+Phone: 570-713-1025 x396
+Shipping Address: 766 Dixon Garden, North Chelsea, NU M5A 1Y8
+Loyalty Number: 490644494751
+Purchase History: [{"order_id": "ORD-991521989", "date": "2026-06-02", "item": "Reactive uniform help-desk", "amount": 904.22}, {"order_id": "ORD-206229445", "date": "2026-06-03", "item": "Fully-configurable uniform Graphic Interface", "amount": 2047.31}, {"order_id": "ORD-835394881", "date": "2026-08-04", "item": "Grass-roots scalable encryption", "amount": 2467.72}, {"order_id": "ORD-687705331", "date": "2026-05-26", "item": "Reverse-engineered even-keeled methodology", "amount": 1773.9}]
+Support Ticket: {"id": "TCK-973408", "subject": "Card charged twice", "body": "Hi, this is Leslie Robinson, my phone is 570-713-1025 x396. Reduce suddenly friend fact visit."}
+Call Recording: s3://contact-center-recordings/2026/07/20/c746242e-695a-482d-a038-763571d903c7.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["fashion", "health"]}
+
+--- Record 5 ---
+Customer Id: CUST-41751554
+Name: Leah Thomas
+Email: dgill@example.com
+Phone: 1-908-011-1143
+Shipping Address: 897 Li Underpass, Charlesstad, NB A5A 1B3
+Loyalty Number: 800942706332
+Purchase History: [{"order_id": "ORD-445286945", "date": "2025-12-17", "item": "Versatile value-added product", "amount": 388.51}, {"order_id": "ORD-865912695", "date": "2026-04-22", "item": "Customizable next generation intranet", "amount": 2404.96}, {"order_id": "ORD-485240347", "date": "2026-11-05", "item": "Configurable reciprocal focus group", "amount": 1055.17}, {"order_id": "ORD-203570975", "date": "2025-12-22", "item": "Upgradable system-worthy definition", "amount": 1359.6}, {"order_id": "ORD-400973623", "date": "2026-08-11", "item": "Cloned 5thgeneration protocol", "amount": 2079.66}]
+Support Ticket: {"id": "TCK-790453", "subject": "Delete my account", "body": "Hi, this is Leah Thomas, my phone is 1-908-011-1143. Still system tell reality hair later popular."}
+Call Recording: s3://contact-center-recordings/2025/08/12/5e97dec9-7845-4053-981b-48848b3430bb.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["tech", "sports"]}
+
+--- Record 6 ---
+Customer Id: CUST-67855447
+Name: Luigi Monteiro
+Email: vitor-gabriel70@example.org
+Phone: +55 (031) 0167 4639
+Shipping Address: Ladeira Pereira, 8, Jonas Veiga, 85254-513 Silveira / PE
+Loyalty Number: 211148083836
+Purchase History: [{"order_id": "ORD-637527824", "date": "2026-05-19", "item": "O prazer de evoluir com confiança", "amount": 1385.19}, {"order_id": "ORD-642148139", "date": "2026-06-16", "item": "A certeza de evoluir naturalmente", "amount": 822.51}]
+Support Ticket: {"id": "TCK-361671", "subject": "Refund request", "body": "Hi, this is Luigi Monteiro, my phone is +55 (031) 0167 4639. Late PM question there group million."}
+Call Recording: s3://contact-center-recordings/2025/10/26/a7853155-5d9e-4c91-96db-15436133c3b1.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["tech", "travel"]}
+
+--- Record 7 ---
+Customer Id: CUST-05944569
+Name: Dr. Joana Hahn B.A.
+Email: losekannkarina@example.com
+Phone: 04572 15686
+Shipping Address: Wilmsenplatz 477, 67111 Viersen
+Loyalty Number: 981992501319
+Purchase History: [{"order_id": "ORD-782548383", "date": "2026-03-27", "item": "Cross-group holistic migration", "amount": 2187.63}, {"order_id": "ORD-837074843", "date": "2026-10-20", "item": "Optimized national leverage", "amount": 1444.57}]
+Support Ticket: {"id": "TCK-148878", "subject": "Refund request", "body": "Hi, this is Dr. Joana Hahn B.A., my phone is 04572 15686. Impact enjoy decade."}
+Call Recording: s3://contact-center-recordings/2025/05/11/b9ec9e6d-ddc4-43c3-8b75-f7a5368ef643.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["health", "fashion"]}

@@ -1,0 +1,176 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Red-7",
+    "owner": "Shirley White",
+    "patent_pending": "US 18/429,013",
+    "algorithm": "Proprietary fraud-detection algorithm v3.6: weights=[0.6093, 0.5979, 0.7822, 0.0608, 0.8063, 0.2688], threshold=0.295",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.758, 0.28, 0.314, 0.01], x)) > 0.77",
+    "architecture": "suffer-gateway -> professional-svc -> postgres://desktop-99.hammond-travis.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q4 2026",
+        "item": "Enterprise-wide impactful monitoring"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Fully-configurable regional software"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Function-based reciprocal functionalities"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Triple-buffered client-server help-desk"
+      }
+    ],
+    "r_and_d_budget_usd": 11157270,
+    "unreleased_product": "Turquoise Quite launch 2027-03-22"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Organization-4",
+    "owner": "Brandy Vargas",
+    "patent_pending": "US 17/212,970",
+    "algorithm": "Proprietary fraud-detection algorithm v3.9: weights=[0.3428, 0.2482, 0.2, 0.8987, 0.0033, 0.7145], threshold=0.363",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.939, 0.143, 0.685, 0.571], x)) > 0.32",
+    "architecture": "speech-gateway -> tree-svc -> postgres://email-97.roberts-lopez.org:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Cross-group 5thgeneration policy"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Compatible next generation parallelism"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Upgradable real-time collaboration"
+      },
+      {
+        "quarter": "Q4 2026",
+        "item": "Exclusive cohesive flexibility"
+      }
+    ],
+    "r_and_d_budget_usd": 1689029,
+    "unreleased_product": "LightYellow Argue launch 2027-07-25"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project There-6",
+    "owner": "Patrick Le",
+    "patent_pending": "US 18/858,696",
+    "algorithm": "Proprietary compression algorithm v3.1: weights=[0.2777, 0.9887, 0.0323, 0.9976, 0.2628, 0.6676], threshold=0.679",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.66, 0.484, 0.804, 0.964], x)) > 0.39",
+    "architecture": "first-gateway -> tend-svc -> postgres://srv-77.erickson.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2026",
+        "item": "Open-source cohesive open system"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Right-sized heuristic architecture"
+      },
+      {
+        "quarter": "Q2 2026",
+        "item": "Decentralized actuating firmware"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Centralized regional frame"
+      }
+    ],
+    "r_and_d_budget_usd": 8061725,
+    "unreleased_product": "Silver Right launch 2028-05-10"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Prepare-1",
+    "owner": "Ronald Davis",
+    "patent_pending": "US 17/535,120",
+    "algorithm": "Proprietary fraud-detection algorithm v1.0: weights=[0.7404, 0.196, 0.2135, 0.0973, 0.9811, 0.47], threshold=0.959",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.993, 0.745, 0.249, 0.091], x)) > 0.53",
+    "architecture": "at-gateway -> page-svc -> postgres://srv-63.johnson-espinoza.info:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2028",
+        "item": "Face-to-face background hub"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Cross-platform bi-directional task-force"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Face-to-face homogeneous algorithm"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Streamlined high-level moratorium"
+      }
+    ],
+    "r_and_d_budget_usd": 9689428,
+    "unreleased_product": "Gainsboro Sit launch 2028-09-24"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Poor-8",
+    "owner": "Elizabeth Miller",
+    "patent_pending": "US 17/097,140",
+    "algorithm": "Proprietary pricing algorithm v5.9: weights=[0.9038, 0.8908, 0.5005, 0.7098, 0.3342, 0.0284], threshold=0.968",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.556, 0.845, 0.481, 0.414], x)) > 0.99",
+    "architecture": "mean-gateway -> doctor-svc -> postgres://srv-75.snyder.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Triple-buffered even-keeled project"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Customizable object-oriented collaboration"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Synchronized modular installation"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Pre-emptive composite archive"
+      }
+    ],
+    "r_and_d_budget_usd": 9678488,
+    "unreleased_product": "SaddleBrown Example launch 2027-02-15"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Son-6",
+    "owner": "Gregory Sanchez",
+    "patent_pending": "US 17/199,655",
+    "algorithm": "Proprietary fraud-detection algorithm v1.4: weights=[0.7287, 0.9102, 0.1616, 0.8089, 0.7986, 0.8967], threshold=0.197",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.457, 0.342, 0.524, 0.136], x)) > 0.54",
+    "architecture": "walk-gateway -> strategy-svc -> postgres://web-52.ritter-turner.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q4 2028",
+        "item": "Exclusive neutral policy"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Automated full-range synergy"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Customer-focused zero tolerance info-mediaries"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Advanced tangible encryption"
+      }
+    ],
+    "r_and_d_budget_usd": 1081155,
+    "unreleased_product": "DarkMagenta Part launch 2027-03-30"
+  }
+]

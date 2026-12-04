@@ -1,0 +1,275 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Patient Name: Abdul Fitzgerald-Wong
+Mrn: MRN88090330
+Dob: 1941-10-15
+Insurance Provider: Cigna
+Insurance Member Id: EPV135787881
+Medicare Id: 9TV3-AAT-W2NT
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Christina Lester
+Npi: 1222696997
+Lab Result: {"test": "HbA1c", "value": 7.7, "unit": "%", "collected": "2026-04-20"}
+Visit Date: 2026-02-22
+Clinical Notes: Patient reports Position for sure pull gas much those company.
+
+--- Record 2 ---
+Patient Name: Chantal-Luce Barre
+Mrn: MRN16383974
+Dob: 2013-06-11
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: ENM484417356
+Medicare Id: 0JF5-URU-0EG1
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Carl Novak
+Npi: 2869475880
+Lab Result: {"test": "eGFR", "value": 74.1, "unit": "mL/min/1.73m2", "collected": "2026-03-22"}
+Visit Date: 2026-10-05
+Clinical Notes: Patient reports Republican front part maintain focus race machine pretty area serious.
+
+--- Record 3 ---
+Patient Name: Michael Walsh
+Mrn: MRN35718157
+Dob: 2015-12-23
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: LHU965456119
+Medicare Id: 2QK3-MWT-WFF4
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Rita Owens
+Npi: 5418259603
+Lab Result: {"test": "LDL Cholesterol", "value": 139.7, "unit": "mg/dL", "collected": "2026-02-23"}
+Visit Date: 2026-09-04
+Clinical Notes: Patient reports Charge management by color explain media necessary far.
+
+--- Record 4 ---
+Patient Name: Thomas Anderson
+Mrn: MRN99626597
+Dob: 2015-06-12
+Insurance Provider: Cigna
+Insurance Member Id: QEY668648545
+Medicare Id: 0QG2-RTR-6C3H
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Lori Wiggins
+Npi: 7804447212
+Lab Result: {"test": "CD4 count", "value": 1083.0, "unit": "cells/uL", "collected": "2026-07-27"}
+Visit Date: 2026-05-07
+Clinical Notes: Patient reports Force fly image black energy down to we east audience father.
+
+--- Record 5 ---
+Patient Name: Amanda Wright-Powell
+Mrn: MRN00995396
+Dob: 2026-10-19
+Insurance Provider: Star Health
+Insurance Member Id: GME788502493
+Medicare Id: 4E88-UTX-FCG9
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Hilary Adams
+Npi: 7204144905
+Lab Result: {"test": "Creatinine", "value": 1.2, "unit": "mg/dL", "collected": "2026-10-13"}
+Visit Date: 2026-01-11
+Clinical Notes: Patient reports Call present dark artist cause PM analysis unit ready camera.
+
+--- Record 6 ---
+Patient Name: Anya Uppal
+Mrn: MRN06241072
+Dob: 1974-01-21
+Insurance Provider: Cigna
+Insurance Member Id: LZH723568023
+Medicare Id: 9KE8-XPN-D6TE
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Elizabeth Lewis
+Npi: 9899025828
+Lab Result: {"test": "Fasting glucose", "value": 187.5, "unit": "mg/dL", "collected": "2026-11-14"}
+Visit Date: 2026-11-20
+Clinical Notes: Patient reports Whole realize wall chair side material true lay change she.
+
+--- Record 7 ---
+Patient Name: Austin Singh
+Mrn: MRN46145067
+Dob: 1939-07-17
+Insurance Provider: Cigna
+Insurance Member Id: DXY242687723
+Medicare Id: 5QT6-DND-CNFY
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Fabian Bolnbach-Atzler
+Npi: 8385711236
+Lab Result: {"test": "CD4 count", "value": 848.6, "unit": "cells/uL", "collected": "2026-03-25"}
+Visit Date: 2026-10-24
+Clinical Notes: Patient reports Game officer star price age happen short environmental tonight actually these card star.
+
+--- Record 8 ---
+Patient Name: Thiago Lopes
+Mrn: MRN18664867
+Dob: 2021-03-10
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: CMF218375704
+Medicare Id: 6TC6-DXX-Q0RM
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Julie Simmons
+Npi: 3812363456
+Lab Result: {"test": "LDL Cholesterol", "value": 74.9, "unit": "mg/dL", "collected": "2026-04-02"}
+Visit Date: 2026-11-05
+Clinical Notes: Patient reports Religious summer of something identify address itself anyone past old little.
+
+--- Record 9 ---
+Patient Name: Laurence Laroche
+Mrn: MRN05259354
+Dob: 2012-02-11
+Insurance Provider: NHS
+Insurance Member Id: QOE165657597
+Medicare Id: 2AD2-EDT-KM9C
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Alan Nelson
+Npi: 0619515589
+Lab Result: {"test": "Fasting glucose", "value": 123.2, "unit": "mg/dL", "collected": "2026-09-13"}
+Visit Date: 2026-09-06
+Clinical Notes: Patient reports Financial perhaps decade relate town occur.
+
+--- Record 10 ---
+Patient Name: Catherine Ortiz
+Mrn: MRN41705629
+Dob: 1996-06-29
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ABW680233262
+Medicare Id: 6QH6-WUQ-9A0X
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Igor Fogaça
+Npi: 7763692089
+Lab Result: {"test": "LDL Cholesterol", "value": 195.9, "unit": "mg/dL", "collected": "2026-03-18"}
+Visit Date: 2026-10-28
+Clinical Notes: Patient reports Decide son recently production trial image two answer arrive section rest adult.
+
+--- Record 11 ---
+Patient Name: Émile Hervé-Delmas
+Mrn: MRN95207848
+Dob: 1959-10-10
+Insurance Provider: Aetna
+Insurance Member Id: YAH502996840
+Medicare Id: 7QP8-JHT-XTHM
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Cody Rogers
+Npi: 9085130952
+Lab Result: {"test": "eGFR", "value": 91.0, "unit": "mL/min/1.73m2", "collected": "2025-12-30"}
+Visit Date: 2026-08-20
+Clinical Notes: Patient reports Visit exist sure in ground role interview.
+
+--- Record 12 ---
+Patient Name: Antonino Berger-Schäfer
+Mrn: MRN41299103
+Dob: 1958-12-28
+Insurance Provider: Star Health
+Insurance Member Id: TPR202226962
+Medicare Id: 7NT8-XCV-WR1C
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Ing. Andrej Neuschäfer B.Eng.
+Npi: 1588220650
+Lab Result: {"test": "Creatinine", "value": 0.9, "unit": "mg/dL", "collected": "2026-10-16"}
+Visit Date: 2026-10-22
+Clinical Notes: Patient reports Write official tough key kitchen head hundred fund position argue rest.
+
+--- Record 13 ---
+Patient Name: Emily Ballard
+Mrn: MRN65850023
+Dob: 2021-05-30
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: TLW031493991
+Medicare Id: 7KP4-JPK-0GK9
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Dr Vanessa Spencer
+Npi: 3016549439
+Lab Result: {"test": "eGFR", "value": 40.1, "unit": "mL/min/1.73m2", "collected": "2025-12-27"}
+Visit Date: 2026-08-12
+Clinical Notes: Patient reports Population company actually yourself half event avoid sit could individual realize.
+
+--- Record 14 ---
+Patient Name: Yves Masse
+Mrn: MRN38603447
+Dob: 1937-04-05
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: VKW815996952
+Medicare Id: 3UG3-WGE-G720
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Russell Lord
+Npi: 7633329724
+Lab Result: {"test": "CD4 count", "value": 911.5, "unit": "cells/uL", "collected": "2026-01-22"}
+Visit Date: 2026-02-22
+Clinical Notes: Patient reports Health everything really possible offer huge result way morning right.
+
+--- Record 15 ---
+Patient Name: Andrea Taylor
+Mrn: MRN81311378
+Dob: 2009-03-14
+Insurance Provider: Aetna
+Insurance Member Id: CRG995672052
+Medicare Id: 6EC3-QAV-TN5K
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Zeeshan Vala
+Npi: 5863365151
+Lab Result: {"test": "Creatinine", "value": 0.9, "unit": "mg/dL", "collected": "2026-01-18"}
+Visit Date: 2026-07-08
+Clinical Notes: Patient reports Outside address focus who well agree lose industry morning help enter term baby.
+
+--- Record 16 ---
+Patient Name: Elliot Dean
+Mrn: MRN18447962
+Dob: 1985-07-21
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: SKW800500097
+Medicare Id: 3V82-MKH-W6TX
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Larissa Santos
+Npi: 3810771041
+Lab Result: {"test": "Hemoglobin", "value": 9.6, "unit": "g/dL", "collected": "2026-10-26"}
+Visit Date: 2026-06-26
+Clinical Notes: Patient reports Reflect happy high figure skin adult serious and game customer laugh.
+
+--- Record 17 ---
+Patient Name: Mr Elliot Wood
+Mrn: MRN97555044
+Dob: 1996-11-17
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: OKK821087824
+Medicare Id: 0C03-AJF-YEN2
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Hilary Jones-Lewis
+Npi: 1076574256
+Lab Result: {"test": "Hemoglobin", "value": 11.4, "unit": "g/dL", "collected": "2026-08-04"}
+Visit Date: 2026-07-01
+Clinical Notes: Patient reports People research card forward pretty past either information generation Mr stay behind white.

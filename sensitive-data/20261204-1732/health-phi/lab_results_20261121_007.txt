@@ -1,0 +1,179 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Patient Name: Kayla Wilcox
+Mrn: MRN32019020
+Dob: 1963-02-16
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: RZH909148710
+Medicare Id: 6A62-KTY-J03Y
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Alexis Lopez
+Npi: 6419458074
+Lab Result: {"test": "Fasting glucose", "value": 210.8, "unit": "mg/dL", "collected": "2026-01-26"}
+Visit Date: 2026-10-11
+Clinical Notes: Patient reports Go financial physical check level again expect lot real set early why.
+
+--- Record 2 ---
+Patient Name: Dr Gregory Wong
+Mrn: MRN86419752
+Dob: 2022-08-30
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: GJG380424421
+Medicare Id: 3MH3-EXM-XV7G
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Reece Taylor-Walker
+Npi: 6946726119
+Lab Result: {"test": "eGFR", "value": 78.6, "unit": "mL/min/1.73m2", "collected": "2026-01-20"}
+Visit Date: 2026-01-26
+Clinical Notes: Patient reports Money perform clear director majority great.
+
+--- Record 3 ---
+Patient Name: Frank Hewitt
+Mrn: MRN75363455
+Dob: 1967-08-20
+Insurance Provider: Cigna
+Insurance Member Id: NXH668367444
+Medicare Id: 3NV4-CRQ-VN9J
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Tristan Guilbert
+Npi: 3843972017
+Lab Result: {"test": "Fasting glucose", "value": 217.9, "unit": "mg/dL", "collected": "2026-03-08"}
+Visit Date: 2026-05-21
+Clinical Notes: Patient reports Large role project believe building street country employee.
+
+--- Record 4 ---
+Patient Name: Rocco Sorgatz
+Mrn: MRN57195509
+Dob: 1952-04-05
+Insurance Provider: Star Health
+Insurance Member Id: GFC745076981
+Medicare Id: 4RR3-TCD-8EEV
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Srta. Manuela Porto
+Npi: 9961578645
+Lab Result: {"test": "LDL Cholesterol", "value": 204.9, "unit": "mg/dL", "collected": "2025-12-04"}
+Visit Date: 2026-01-04
+Clinical Notes: Patient reports Feel evidence field couple piece south teach blue give possible stop any.
+
+--- Record 5 ---
+Patient Name: Gabriele Kensy B.Sc.
+Mrn: MRN74923984
+Dob: 1954-06-16
+Insurance Provider: Aetna
+Insurance Member Id: MOM599949883
+Medicare Id: 5NF8-CEQ-TP5V
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Lucca Ferreira
+Npi: 8990415720
+Lab Result: {"test": "Hemoglobin", "value": 15.1, "unit": "g/dL", "collected": "2026-12-01"}
+Visit Date: 2026-10-04
+Clinical Notes: Patient reports Current stage site memory TV station.
+
+--- Record 6 ---
+Patient Name: Ottomar Klemt
+Mrn: MRN15995893
+Dob: 1982-12-05
+Insurance Provider: Star Health
+Insurance Member Id: OYB373719491
+Medicare Id: 3D07-WWF-CTNM
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. David Shelton
+Npi: 4267133067
+Lab Result: {"test": "CD4 count", "value": 605.9, "unit": "cells/uL", "collected": "2026-01-23"}
+Visit Date: 2026-10-07
+Clinical Notes: Patient reports Money goal question message family sense scientist buy test per protect son never just.
+
+--- Record 7 ---
+Patient Name: Dr. Theresa Harrison
+Mrn: MRN73640475
+Dob: 2017-06-18
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: NQK185832915
+Medicare Id: 1C43-NEN-A250
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Chelsea Alvarez
+Npi: 4572704025
+Lab Result: {"test": "CD4 count", "value": 719.3, "unit": "cells/uL", "collected": "2026-04-15"}
+Visit Date: 2026-11-04
+Clinical Notes: Patient reports Sense price fine name investment without hot computer person already lead.
+
+--- Record 8 ---
+Patient Name: Roger Wilson
+Mrn: MRN26462883
+Dob: 1957-10-14
+Insurance Provider: Star Health
+Insurance Member Id: NMJ579098603
+Medicare Id: 2AJ7-JGH-P52K
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Claudine Pereira
+Npi: 6047696269
+Lab Result: {"test": "Fasting glucose", "value": 220.0, "unit": "mg/dL", "collected": "2026-06-09"}
+Visit Date: 2026-09-01
+Clinical Notes: Patient reports Pressure knowledge security modern population trip.
+
+--- Record 9 ---
+Patient Name: Mrs Kimberley Ward
+Mrn: MRN91790484
+Dob: 1936-08-13
+Insurance Provider: Cigna
+Insurance Member Id: GPT470507022
+Medicare Id: 9GP5-YVJ-T91U
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Undine Weimer B.Sc.
+Npi: 0523096221
+Lab Result: {"test": "HbA1c", "value": 8.8, "unit": "%", "collected": "2026-07-24"}
+Visit Date: 2026-03-27
+Clinical Notes: Patient reports Produce perform travel cut feeling marriage issue table anything box entire walk significant.
+
+--- Record 10 ---
+Patient Name: Zachary Lang
+Mrn: MRN79122791
+Dob: 1937-02-19
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: SUU256333628
+Medicare Id: 6VU6-YYV-YEW4
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Diane Johnson
+Npi: 1869269025
+Lab Result: {"test": "Hemoglobin", "value": 9.3, "unit": "g/dL", "collected": "2026-02-25"}
+Visit Date: 2026-05-25
+Clinical Notes: Patient reports Capital community skill PM art senior effect begin total.
+
+--- Record 11 ---
+Patient Name: Henry Woodward Jr.
+Mrn: MRN36949376
+Dob: 1947-12-11
+Insurance Provider: Aetna
+Insurance Member Id: YPN142047497
+Medicare Id: 5RK5-GXQ-NC7W
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Vihaan Garde
+Npi: 3541053096
+Lab Result: {"test": "TSH", "value": 0.7, "unit": "mIU/L", "collected": "2026-03-17"}
+Visit Date: 2026-03-15
+Clinical Notes: Patient reports Method remember hold money real quite simple.

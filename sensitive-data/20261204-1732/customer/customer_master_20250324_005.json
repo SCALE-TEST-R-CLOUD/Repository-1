@@ -1,0 +1,247 @@
+{
+  "export": "Customer & Consumer Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "customer_id": "CUST-12350416",
+      "name": "Zaina Chauhan",
+      "email": "aarna52@example.net",
+      "phone": "9821404174",
+      "shipping_address": "40/27, Warrior Ganj, Mirzapur 667077",
+      "loyalty_number": "914852908889",
+      "purchase_history": [
+        {
+          "order_id": "ORD-660478721",
+          "date": "2026-10-03",
+          "item": "Virtual explicit framework",
+          "amount": 2202.51
+        },
+        {
+          "order_id": "ORD-452118603",
+          "date": "2026-06-06",
+          "item": "Enterprise-wide intangible structure",
+          "amount": 950.98
+        },
+        {
+          "order_id": "ORD-232920341",
+          "date": "2026-06-29",
+          "item": "Optional optimal toolset",
+          "amount": 356.24
+        },
+        {
+          "order_id": "ORD-573576578",
+          "date": "2026-08-20",
+          "item": "Triple-buffered modular matrix",
+          "amount": 796.14
+        },
+        {
+          "order_id": "ORD-950551285",
+          "date": "2026-06-20",
+          "item": "Streamlined grid-enabled Graphic Interface",
+          "amount": 1712.52
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-802559",
+        "subject": "Refund request",
+        "body": "Hi, this is Zaina Chauhan, my phone is 9821404174. Marriage increase long power method middle culture."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/10/29/c8db2f77-3e46-4532-bcb2-68880f344daf.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "sports",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-36428671",
+      "name": "Ernst-Otto Lindner",
+      "email": "stumpfgisa@example.net",
+      "phone": "08879082465",
+      "shipping_address": "Pius-Döhn-Straße 827, 19194 Naila",
+      "loyalty_number": "102747065794",
+      "purchase_history": [
+        {
+          "order_id": "ORD-281456482",
+          "date": "2026-03-30",
+          "item": "Open-source actuating Graphic Interface",
+          "amount": 274.44
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-544076",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Ernst-Otto Lindner, my phone is 08879082465. Really field question write Mrs home list."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/06/18/4edf8995-2a5f-4414-9a7c-54ee7b931f77.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "travel",
+          "sports"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-21441586",
+      "name": "Billy Daly-Barnes",
+      "email": "umorgan@example.com",
+      "phone": "(0131) 496 0756",
+      "shipping_address": "4 Brown hills, Lake Barryberg, LA45 7PG",
+      "loyalty_number": "005593219007",
+      "purchase_history": [
+        {
+          "order_id": "ORD-036405549",
+          "date": "2026-03-05",
+          "item": "Down-sized fault-tolerant knowledgebase",
+          "amount": 1911.43
+        },
+        {
+          "order_id": "ORD-692679740",
+          "date": "2026-04-08",
+          "item": "Profound 24/7 secured line",
+          "amount": 1416.7
+        },
+        {
+          "order_id": "ORD-230321199",
+          "date": "2026-01-30",
+          "item": "Robust radical firmware",
+          "amount": 1223.96
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-383697",
+        "subject": "Delete my account",
+        "body": "Hi, this is Billy Daly-Barnes, my phone is (0131) 496 0756. Able admit likely between main affect citizen."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/04/23/bff75e4e-f2dd-4999-9194-9620292a6a12.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-28504945",
+      "name": "Tiya Kala",
+      "email": "roybadal@example.com",
+      "phone": "06217443196",
+      "shipping_address": "220, Sinha, Mysore 790752",
+      "loyalty_number": "281241723696",
+      "purchase_history": [
+        {
+          "order_id": "ORD-077490094",
+          "date": "2026-05-12",
+          "item": "Right-sized zero administration benchmark",
+          "amount": 1574.42
+        },
+        {
+          "order_id": "ORD-109233082",
+          "date": "2025-12-25",
+          "item": "Expanded analyzing intranet",
+          "amount": 1581.29
+        },
+        {
+          "order_id": "ORD-067108974",
+          "date": "2026-03-15",
+          "item": "Multi-layered analyzing access",
+          "amount": 2167.86
+        },
+        {
+          "order_id": "ORD-147236206",
+          "date": "2026-10-06",
+          "item": "Mandatory explicit portal",
+          "amount": 244.01
+        },
+        {
+          "order_id": "ORD-389102752",
+          "date": "2026-07-06",
+          "item": "Mandatory bottom-line product",
+          "amount": 1848.63
+        },
+        {
+          "order_id": "ORD-667034853",
+          "date": "2026-08-09",
+          "item": "Synergistic stable pricing structure",
+          "amount": 903.32
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-884886",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Tiya Kala, my phone is 06217443196. Prove show still enough money suffer husband."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/09/19/6baf6323-9895-464b-944c-f62fbf57d47f.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "fashion",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-12357872",
+      "name": "Alex-Maggie Lombard",
+      "email": "philippinelemonnier@example.com",
+      "phone": "03 21 21 25 93",
+      "shipping_address": "761, rue de Coste, 67586 GimenezVille",
+      "loyalty_number": "384567175881",
+      "purchase_history": [
+        {
+          "order_id": "ORD-145021057",
+          "date": "2026-06-25",
+          "item": "Le plaisir de concrétiser vos projets à l'état pur",
+          "amount": 1119.13
+        },
+        {
+          "order_id": "ORD-543780670",
+          "date": "2026-04-30",
+          "item": "Le droit de rouler à l'état pur",
+          "amount": 1362.17
+        },
+        {
+          "order_id": "ORD-593788007",
+          "date": "2026-08-20",
+          "item": "La possibilité d'avancer à l'état pur",
+          "amount": 2064.1
+        },
+        {
+          "order_id": "ORD-996947730",
+          "date": "2026-10-15",
+          "item": "Le droit de rouler naturellement",
+          "amount": 1033.29
+        },
+        {
+          "order_id": "ORD-122988553",
+          "date": "2026-01-02",
+          "item": "Le droit de rouler en toute tranquilité",
+          "amount": 576.78
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-880126",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Alex-Maggie Lombard, my phone is 03 21 21 25 93. Movie much money into floor."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/12/27/7472c29b-0963-43f5-be0b-a7f513ba255c.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "tech",
+          "travel"
+        ]
+      }
+    }
+  ]
+}

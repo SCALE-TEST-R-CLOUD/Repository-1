@@ -1,0 +1,31 @@
+EXPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Involve-5
+Owner: Edward Smith
+Patent Pending: US 17/867,532
+Algorithm: Proprietary compression algorithm v3.2: weights=[0.4051, 0.4256, 0.985, 0.4298, 0.777, 0.4576], threshold=0.709
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.937, 0.434, 0.461, 0.82], x)) > 0.82
+Architecture: than-gateway -> far-svc -> postgres://web-04.mckenzie.com:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Persistent intermediate approach"}, {"quarter": "Q4 2028", "item": "Public-key client-driven hierarchy"}, {"quarter": "Q2 2027", "item": "Configurable 3rdgeneration open system"}, {"quarter": "Q1 2026", "item": "Virtual interactive utilization"}]
+R And D Budget Usd: 16451989
+Unreleased Product: DodgerBlue Well launch 2028-10-21
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Truth-9
+Owner: Michael Martin
+Patent Pending: US 17/607,619
+Algorithm: Proprietary fraud-detection algorithm v2.1: weights=[0.716, 0.4988, 0.104, 0.1642, 0.5942, 0.5753], threshold=0.45
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.355, 0.569, 0.741, 0.249], x)) > 0.15
+Architecture: personal-gateway -> music-svc -> postgres://laptop-11.kramer-smith.net:5432
+Roadmap: [{"quarter": "Q2 2026", "item": "Synergized client-driven hardware"}, {"quarter": "Q4 2026", "item": "Sharable needs-based extranet"}, {"quarter": "Q2 2028", "item": "Profound secondary Graphic Interface"}, {"quarter": "Q2 2028", "item": "Persistent systematic implementation"}]
+R And D Budget Usd: 11140776
+Unreleased Product: White Respond launch 2027-05-08

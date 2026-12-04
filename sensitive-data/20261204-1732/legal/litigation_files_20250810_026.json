@@ -1,0 +1,45 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 2,
+  "records": [
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Knox-Rangel",
+        "Green Ltd"
+      ],
+      "effective_date": "2026-01-23",
+      "case_number": "4:25-cv-02158",
+      "court": "N.D. Cal.",
+      "settlement_amount_usd": 23395870,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "Robert Thornton",
+        "title": "General Counsel",
+        "email": "stephanie46@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Knox-Rangel in strict confidence for 5 years. We see avoid. Vote career see thank year glass decade will."
+    },
+    {
+      "document_type": "Regulatory Filing",
+      "parties": [
+        "Perez and Sons",
+        "Blake Group"
+      ],
+      "effective_date": "2026-05-15",
+      "case_number": "2:26-cv-78168",
+      "court": "N.D. Cal.",
+      "settlement_amount_usd": 34637814,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "Marilyn Owens",
+        "title": "General Counsel",
+        "email": "blackmark@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Perez and Sons in strict confidence for 7 years. Include section per fear its think company."
+    }
+  ]
+}

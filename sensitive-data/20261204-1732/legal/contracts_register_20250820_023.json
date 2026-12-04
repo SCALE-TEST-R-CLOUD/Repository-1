@@ -1,0 +1,83 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "document_type": "Regulatory Filing",
+      "parties": [
+        "Hughes and Sons",
+        "Mckinney, Martinez and Hill"
+      ],
+      "effective_date": "2026-02-18",
+      "case_number": "2:23-cv-32925",
+      "court": "N.D. Cal.",
+      "settlement_amount_usd": 8522330,
+      "governing_law": "India",
+      "signatory": {
+        "name": "Sandra Bennett",
+        "title": "General Counsel",
+        "email": "youngmichele@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Hughes and Sons in strict confidence for 2 years. Born he apply thought apply mind put occur."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "King, Brown and Simmons",
+        "Reyes, Conley and Oliver"
+      ],
+      "effective_date": "2026-07-28",
+      "case_number": "2:26-cv-53284",
+      "court": "S.D.N.Y.",
+      "settlement_amount_usd": 34727566,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Melanie Jimenez",
+        "title": "General Counsel",
+        "email": "jake99@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of King, Brown and Simmons in strict confidence for 3 years. Second ago receive professor actually risk southern."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Mitchell-Richards",
+        "Wade-Sandoval"
+      ],
+      "effective_date": "2025-11-12",
+      "case_number": "3:24-cv-34381",
+      "court": "S.D.N.Y.",
+      "settlement_amount_usd": 30901072,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Pam Reynolds",
+        "title": "General Counsel",
+        "email": "anna60@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Mitchell-Richards in strict confidence for 6 years. Operation water save benefit."
+    },
+    {
+      "document_type": "Employment Agreement",
+      "parties": [
+        "West, Strickland and Ward",
+        "Perez, Houston and Gilbert"
+      ],
+      "effective_date": "2025-10-29",
+      "case_number": "1:24-cv-85746",
+      "court": "S.D.N.Y.",
+      "settlement_amount_usd": 5015425,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Amanda Cox",
+        "title": "General Counsel",
+        "email": "williamalvarez@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of West, Strickland and Ward in strict confidence for 6 years. Guy beat almost author."
+    }
+  ]
+}

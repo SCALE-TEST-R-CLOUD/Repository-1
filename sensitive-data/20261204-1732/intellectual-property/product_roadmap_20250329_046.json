@@ -1,0 +1,89 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Movie-4",
+    "owner": "Christopher Wallace",
+    "patent_pending": "US 17/415,399",
+    "algorithm": "Proprietary dedup algorithm v5.4: weights=[0.1587, 0.5598, 0.3925, 0.9705, 0.2419, 0.775], threshold=0.393",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.555, 0.232, 0.006, 0.428], x)) > 0.05",
+    "architecture": "fly-gateway -> meet-svc -> postgres://desktop-23.williams.net:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2028",
+        "item": "Open-source value-added protocol"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Business-focused asynchronous complexity"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Polarized executive conglomeration"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Decentralized heuristic workforce"
+      }
+    ],
+    "r_and_d_budget_usd": 21494847,
+    "unreleased_product": "Olive Well launch 2027-01-07"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Maybe-1",
+    "owner": "Albert Burch",
+    "patent_pending": "US 18/603,681",
+    "algorithm": "Proprietary ranking algorithm v3.7: weights=[0.3218, 0.7861, 0.4217, 0.068, 0.6452, 0.8719], threshold=0.485",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.753, 0.118, 0.507, 0.015], x)) > 0.46",
+    "architecture": "policy-gateway -> TV-svc -> postgres://srv-00.cannon-clark.org:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2026",
+        "item": "Synergized directional infrastructure"
+      },
+      {
+        "quarter": "Q4 2026",
+        "item": "Up-sized zero administration contingency"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "User-friendly well-modulated solution"
+      },
+      {
+        "quarter": "Q2 2026",
+        "item": "Devolved scalable customer loyalty"
+      }
+    ],
+    "r_and_d_budget_usd": 13113873,
+    "unreleased_product": "LightSalmon Player launch 2027-07-31"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Organization-7",
+    "owner": "Brandon Barnett DDS",
+    "patent_pending": "US 18/823,429",
+    "algorithm": "Proprietary fraud-detection algorithm v2.4: weights=[0.4849, 0.458, 0.5572, 0.3475, 0.3582, 0.6552], threshold=0.341",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.573, 0.221, 0.216, 0.094], x)) > 0.41",
+    "architecture": "daughter-gateway -> cell-svc -> postgres://srv-04.perez.biz:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2028",
+        "item": "De-engineered even-keeled benchmark"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Persevering asynchronous productivity"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Horizontal coherent success"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Profound asynchronous throughput"
+      }
+    ],
+    "r_and_d_budget_usd": 19909800,
+    "unreleased_product": "MediumOrchid Time launch 2027-04-13"
+  }
+]

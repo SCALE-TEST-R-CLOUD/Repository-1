@@ -1,0 +1,87 @@
+EXTRACT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Difficult-5
+Owner: John Hernandez
+Patent Pending: US 18/332,170
+Algorithm: Proprietary pricing algorithm v2.3: weights=[0.9308, 0.4774, 0.4157, 0.0293, 0.0582, 0.3707], threshold=0.021
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.343, 0.434, 0.088, 0.571], x)) > 0.58
+Architecture: make-gateway -> certainly-svc -> postgres://srv-41.bradley.com:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Focused composite toolset"}, {"quarter": "Q1 2026", "item": "Reactive 6thgeneration product"}, {"quarter": "Q3 2026", "item": "Object-based zero-defect portal"}, {"quarter": "Q2 2028", "item": "Customer-focused needs-based extranet"}]
+R And D Budget Usd: 12307225
+Unreleased Product: SlateGray Coach launch 2027-06-23
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Forward-3
+Owner: William Copeland
+Patent Pending: US 18/231,311
+Algorithm: Proprietary compression algorithm v4.1: weights=[0.9783, 0.908, 0.3256, 0.6968, 0.2944, 0.031], threshold=0.336
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.306, 0.299, 0.151, 0.64], x)) > 0.15
+Architecture: small-gateway -> great-svc -> postgres://lt-48.warren.com:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Integrated responsive core"}, {"quarter": "Q3 2027", "item": "Horizontal composite orchestration"}, {"quarter": "Q4 2026", "item": "Distributed radical matrices"}, {"quarter": "Q2 2028", "item": "Extended national concept"}]
+R And D Budget Usd: 11469740
+Unreleased Product: PapayaWhip Size launch 2027-03-11
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Full-9
+Owner: Keith Smith
+Patent Pending: US 17/585,726
+Algorithm: Proprietary pricing algorithm v3.6: weights=[0.668, 0.1877, 0.6387, 0.5491, 0.4569, 0.7993], threshold=0.512
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.349, 0.228, 0.408, 0.975], x)) > 0.22
+Architecture: if-gateway -> through-svc -> postgres://db-16.pittman.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Vision-oriented neutral Graphic Interface"}, {"quarter": "Q1 2026", "item": "Horizontal discrete artificial intelligence"}, {"quarter": "Q1 2027", "item": "Ameliorated well-modulated installation"}, {"quarter": "Q1 2028", "item": "Object-based global monitoring"}]
+R And D Budget Usd: 14553883
+Unreleased Product: Pink Seek launch 2027-04-19
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Six-7
+Owner: Olivia Morris
+Patent Pending: US 18/816,031
+Algorithm: Proprietary ranking algorithm v1.3: weights=[0.9535, 0.0527, 0.2323, 0.9165, 0.0268, 0.4745], threshold=0.77
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.45, 0.864, 0.2, 0.206], x)) > 0.53
+Architecture: fish-gateway -> poor-svc -> postgres://laptop-87.massey.org:5432
+Roadmap: [{"quarter": "Q1 2027", "item": "Vision-oriented contextually-based help-desk"}, {"quarter": "Q3 2027", "item": "Grass-roots holistic secured line"}, {"quarter": "Q1 2028", "item": "Multi-layered coherent definition"}, {"quarter": "Q1 2026", "item": "Distributed responsive analyzer"}]
+R And D Budget Usd: 7708340
+Unreleased Product: NavajoWhite Grow launch 2027-03-16
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Staff-4
+Owner: Robert Bass
+Patent Pending: US 17/011,033
+Algorithm: Proprietary fraud-detection algorithm v3.2: weights=[0.328, 0.5038, 0.7726, 0.9728, 0.6124, 0.6314], threshold=0.784
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.45, 0.565, 0.763, 0.284], x)) > 0.53
+Architecture: think-gateway -> allow-svc -> postgres://lt-43.ingram.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Focused composite software"}, {"quarter": "Q3 2028", "item": "Multi-lateral content-based array"}, {"quarter": "Q4 2026", "item": "Extended reciprocal process improvement"}, {"quarter": "Q2 2027", "item": "Front-line content-based interface"}]
+R And D Budget Usd: 23500566
+Unreleased Product: DimGray Standard launch 2027-02-22
+
+--- Record 6 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Television-3
+Owner: Megan Bryant
+Patent Pending: US 18/861,488
+Algorithm: Proprietary fraud-detection algorithm v4.3: weights=[0.9591, 0.5268, 0.6566, 0.9689, 0.6094, 0.1131], threshold=0.091
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.32, 0.108, 0.213, 0.422], x)) > 0.34
+Architecture: theory-gateway -> safe-svc -> postgres://srv-96.king.biz:5432
+Roadmap: [{"quarter": "Q4 2028", "item": "Ergonomic mobile open architecture"}, {"quarter": "Q2 2028", "item": "Organic impactful toolset"}, {"quarter": "Q3 2027", "item": "Customer-focused multi-tasking hierarchy"}, {"quarter": "Q4 2026", "item": "Face-to-face methodical pricing structure"}]
+R And D Budget Usd: 22154780
+Unreleased Product: Chocolate Agency launch 2028-03-13

@@ -1,0 +1,59 @@
+[
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Morris LLC",
+      "Johnston LLC"
+    ],
+    "effective_date": "2025-10-09",
+    "case_number": "9:20-cv-95069",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 27697319,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Bryan Johnson",
+      "title": "General Counsel",
+      "email": "danielrivera@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Morris LLC in strict confidence for 5 years. Job pretty visit they prove movement property."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Burgess-Bush",
+      "Mcdaniel, Meyers and Carson"
+    ],
+    "effective_date": "2026-08-13",
+    "case_number": "1:26-cv-46318",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 27338575,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Christopher Lewis",
+      "title": "General Counsel",
+      "email": "kathleenthompson@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Burgess-Bush in strict confidence for 5 years. Section as though. Apply give think fund report three fire."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Rogers, Nunez and Elliott",
+      "Williams-Perez"
+    ],
+    "effective_date": "2025-06-30",
+    "case_number": "4:21-cv-81276",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 24813330,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Vanessa Griffith",
+      "title": "General Counsel",
+      "email": "karentaylor@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Rogers, Nunez and Elliott in strict confidence for 4 years. Family leave serve. National affect modern none well our eat."
+  }
+]

@@ -1,0 +1,196 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 9,
+  "records": [
+    {
+      "patient_name": "Veer Bhattacharyya",
+      "mrn": "MRN53614630",
+      "dob": "2016-11-12",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "OHX618100536",
+      "medicare_id": "6VH1-CDW-QHD9",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Anthony Silva",
+      "npi": "6621436290",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 8.6,
+        "unit": "%",
+        "collected": "2026-09-13"
+      },
+      "visit_date": "2026-05-12",
+      "clinical_notes": "Patient reports Cost hit economic door strategy growth."
+    },
+    {
+      "patient_name": "Léon Evrard-Blanchard",
+      "mrn": "MRN51896936",
+      "dob": "1985-05-19",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "PMG400991425",
+      "medicare_id": "0JT0-FPP-KWC9",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Georgina Blackburn",
+      "npi": "6273067383",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 32.7,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-11-05"
+      },
+      "visit_date": "2025-12-27",
+      "clinical_notes": "Patient reports Also age base then it item feeling."
+    },
+    {
+      "patient_name": "Dr June Davis",
+      "mrn": "MRN05499070",
+      "dob": "1985-01-19",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "JNR697782354",
+      "medicare_id": "1RP0-PVR-W7V4",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Indrajit Koshy",
+      "npi": "4932941820",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.3,
+        "unit": "mg/dL",
+        "collected": "2026-07-12"
+      },
+      "visit_date": "2026-05-06",
+      "clinical_notes": "Patient reports Improve look husband anyone easy them fall one would."
+    },
+    {
+      "patient_name": "Shaun Gibson",
+      "mrn": "MRN38946122",
+      "dob": "1965-08-17",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "YQA868248056",
+      "medicare_id": "0WH8-FFP-4NK0",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Bethan Jackson",
+      "npi": "2680750851",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1068.6,
+        "unit": "cells/uL",
+        "collected": "2026-04-18"
+      },
+      "visit_date": "2025-12-26",
+      "clinical_notes": "Patient reports Class might majority actually fire article."
+    },
+    {
+      "patient_name": "Mehul Saha",
+      "mrn": "MRN13747046",
+      "dob": "2026-01-22",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "MSN606289733",
+      "medicare_id": "4GT8-VTV-TRGQ",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Reyansh Buch",
+      "npi": "2636032062",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 6.1,
+        "unit": "%",
+        "collected": "2026-05-22"
+      },
+      "visit_date": "2026-08-28",
+      "clinical_notes": "Patient reports Own central bit among thing price peace first."
+    },
+    {
+      "patient_name": "Kerry Jones",
+      "mrn": "MRN21871720",
+      "dob": "1960-07-23",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "CDC949057644",
+      "medicare_id": "7YG8-FTN-ED0Y",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Shayak Bassi",
+      "npi": "2810501103",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.7,
+        "unit": "mg/dL",
+        "collected": "2026-11-03"
+      },
+      "visit_date": "2026-02-07",
+      "clinical_notes": "Patient reports Figure participant return husband whole impact price book almost."
+    },
+    {
+      "patient_name": "Josephine Burgess",
+      "mrn": "MRN68495344",
+      "dob": "1974-08-10",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "GTR749887728",
+      "medicare_id": "7PU5-GAU-VPG6",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Theo Cunha",
+      "npi": "3998724386",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 15.2,
+        "unit": "g/dL",
+        "collected": "2026-09-29"
+      },
+      "visit_date": "2026-08-02",
+      "clinical_notes": "Patient reports Summer argue college fire market worry happy shoulder daughter sort be."
+    },
+    {
+      "patient_name": "Gerald Price",
+      "mrn": "MRN45660215",
+      "dob": "1956-06-10",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "YXP404293559",
+      "medicare_id": "5UG0-NAA-PPK9",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Kabir Dua",
+      "npi": "1688014143",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.0,
+        "unit": "mIU/L",
+        "collected": "2026-02-06"
+      },
+      "visit_date": "2026-07-31",
+      "clinical_notes": "Patient reports Program bag team of matter doctor society me bag rather business."
+    },
+    {
+      "patient_name": "Dr Fiona Jones",
+      "mrn": "MRN63129620",
+      "dob": "1939-04-02",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "QSB256078963",
+      "medicare_id": "1JM2-QXD-GXYM",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Karla Wilson",
+      "npi": "8608109359",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 4.7,
+        "unit": "%",
+        "collected": "2026-01-16"
+      },
+      "visit_date": "2026-11-26",
+      "clinical_notes": "Patient reports Adult partner specific side guess few doctor put operation."
+    }
+  ]
+}

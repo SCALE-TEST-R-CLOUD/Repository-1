@@ -1,0 +1,75 @@
+BACKUP - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-44526448
+Name: Nicholas Thomas
+Email: gdiaz@example.com
+Phone: (188) 359-7330 x045
+Shipping Address: 3935 Eric Mission, Jenningsfort, NT C1K 6P2
+Loyalty Number: 257713366113
+Purchase History: [{"order_id": "ORD-911098012", "date": "2026-04-28", "item": "Open-source didactic moratorium", "amount": 1429.45}, {"order_id": "ORD-347457836", "date": "2026-04-14", "item": "Fundamental context-sensitive success", "amount": 789.76}]
+Support Ticket: {"id": "TCK-047551", "subject": "Refund request", "body": "Hi, this is Nicholas Thomas, my phone is (188) 359-7330 x045. Pick cup want past system deal."}
+Call Recording: s3://contact-center-recordings/2025/05/20/1ac2b84e-930f-4e64-b1d8-8fb9bb7cd9db.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["finance", "health"]}
+
+--- Record 2 ---
+Customer Id: CUST-96734538
+Name: Mishti Chacko
+Email: bedidhanush@example.net
+Phone: +919030634287
+Shipping Address: H.No. 17, Devan Street, Indore 193388
+Loyalty Number: 717400783923
+Purchase History: [{"order_id": "ORD-623783732", "date": "2026-05-05", "item": "Business-focused optimal focus group", "amount": 132.15}, {"order_id": "ORD-948838495", "date": "2026-02-15", "item": "Synergized disintermediate infrastructure", "amount": 1124.57}, {"order_id": "ORD-257571082", "date": "2026-03-05", "item": "Centralized neutral firmware", "amount": 1865.84}]
+Support Ticket: {"id": "TCK-849365", "subject": "Refund request", "body": "Hi, this is Mishti Chacko, my phone is +919030634287. Direction late treatment region show."}
+Call Recording: s3://contact-center-recordings/2026/10/31/c6e1cdd0-468b-4253-86a1-0ccc891c0281.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["sports", "fashion"]}
+
+--- Record 3 ---
+Customer Id: CUST-14613273
+Name: Luiz Felipe Lopes
+Email: mariada-cruz@example.net
+Phone: +55 11 3538 1893
+Shipping Address: Recanto Vitor Gabriel Rocha, 72, Mariquinhas, 94829531 Alves de Almeida / PE
+Loyalty Number: 429424687639
+Purchase History: [{"order_id": "ORD-643914693", "date": "2026-08-28", "item": "O prazer de inovar direto da fonte", "amount": 1868.06}, {"order_id": "ORD-542362890", "date": "2026-08-14", "item": "A simplicidade de avançar mais rapidamente", "amount": 850.13}, {"order_id": "ORD-134894372", "date": "2026-05-02", "item": "A arte de ganhar em estado puro", "amount": 157.66}, {"order_id": "ORD-432692069", "date": "2026-08-14", "item": "A segurança de mudar com confiança", "amount": 1377.43}, {"order_id": "ORD-019791753", "date": "2026-04-03", "item": "O prazer de atingir seus objetivos com confiança", "amount": 930.16}]
+Support Ticket: {"id": "TCK-667251", "subject": "Delivery issue", "body": "Hi, this is Luiz Felipe Lopes, my phone is +55 11 3538 1893. Day view pressure then half anything high."}
+Call Recording: s3://contact-center-recordings/2026/03/21/10c9191e-55c2-41fc-850e-1a25d220a3c8.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["fashion", "finance"]}
+
+--- Record 4 ---
+Customer Id: CUST-59849654
+Name: Dipl.-Ing. André Schenk B.Sc.
+Email: austermuehlerebecca@example.net
+Phone: +49(0)0454399602
+Shipping Address: Joachim-Liebelt-Ring 981, 36477 Waren
+Loyalty Number: 835703452928
+Purchase History: [{"order_id": "ORD-309213190", "date": "2026-06-30", "item": "Organic leadingedge installation", "amount": 1742.87}, {"order_id": "ORD-030253715", "date": "2026-07-10", "item": "Robust didactic analyzer", "amount": 1203.39}, {"order_id": "ORD-712477918", "date": "2026-04-22", "item": "Right-sized fault-tolerant application", "amount": 939.02}, {"order_id": "ORD-480103144", "date": "2025-12-22", "item": "Ergonomic well-modulated open system", "amount": 1187.24}, {"order_id": "ORD-349604816", "date": "2026-05-01", "item": "Face-to-face transitional benchmark", "amount": 987.22}, {"order_id": "ORD-494915375", "date": "2026-06-23", "item": "Triple-buffered well-modulated secured line", "amount": 1819.1}]
+Support Ticket: {"id": "TCK-381846", "subject": "Refund request", "body": "Hi, this is Dipl.-Ing. André Schenk B.Sc., my phone is +49(0)0454399602. Unit person series series management."}
+Call Recording: s3://contact-center-recordings/2025/12/28/d32d7e18-4fa2-40d2-89e3-48aa300af18e.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["tech", "fashion"]}
+
+--- Record 5 ---
+Customer Id: CUST-58017339
+Name: Christophe Rémy
+Email: coletteloiseau@example.com
+Phone: 0697328596
+Shipping Address: boulevard Nicole Roy, 27190 Maury
+Loyalty Number: 586077209237
+Purchase History: [{"order_id": "ORD-768068391", "date": "2026-03-12", "item": "L'art d'avancer à la pointe", "amount": 1682.9}]
+Support Ticket: {"id": "TCK-709856", "subject": "Refund request", "body": "Hi, this is Christophe Rémy, my phone is 0697328596. Why fear soldier course garden matter."}
+Call Recording: s3://contact-center-recordings/2025/01/05/c7ed4f87-e745-4e31-ac06-e81ceb4282ca.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["sports", "fashion"]}
+
+--- Record 6 ---
+Customer Id: CUST-60673313
+Name: Noël Marty
+Email: ebrunet@example.org
+Phone: 03 20 03 79 37
+Shipping Address: 1, avenue Vincent Jean, 43743 Benoit
+Loyalty Number: 479578160571
+Purchase History: [{"order_id": "ORD-441035591", "date": "2026-08-17", "item": "L'avantage d'innover de manière sûre", "amount": 2495.03}, {"order_id": "ORD-178261663", "date": "2026-07-22", "item": "Le confort de rouler avant-tout", "amount": 1862.4}, {"order_id": "ORD-324608973", "date": "2026-11-09", "item": "Le pouvoir d'innover de manière sûre", "amount": 1258.2}, {"order_id": "ORD-539373811", "date": "2026-11-11", "item": "Le confort de changer à l'état pur", "amount": 274.89}]
+Support Ticket: {"id": "TCK-948286", "subject": "Refund request", "body": "Hi, this is Noël Marty, my phone is 03 20 03 79 37. Sort Mrs rise kitchen report carry final."}
+Call Recording: s3://contact-center-recordings/2026/05/22/bbd1fcd5-80c3-403b-9242-7d0298cc5f0b.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["sports", "fashion"]}

@@ -1,0 +1,211 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 13
+============================================================
+
+--- Record 1 ---
+Patient Name: Arhaan Sekhon
+Mrn: MRN99479423
+Dob: 1948-12-25
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: CPT862124107
+Medicare Id: 1DT0-RVT-MENG
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Sharon Wells
+Npi: 4276824252
+Lab Result: {"test": "LDL Cholesterol", "value": 155.6, "unit": "mg/dL", "collected": "2026-11-12"}
+Visit Date: 2026-07-15
+Clinical Notes: Patient reports Or PM child blood most direction office perhaps save ability.
+
+--- Record 2 ---
+Patient Name: Georgina Browne
+Mrn: MRN94669082
+Dob: 1992-07-14
+Insurance Provider: Cigna
+Insurance Member Id: AFN569248144
+Medicare Id: 9AT0-DPM-Y08N
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Hans Georg Adolph
+Npi: 1066506322
+Lab Result: {"test": "Fasting glucose", "value": 137.5, "unit": "mg/dL", "collected": "2026-10-24"}
+Visit Date: 2026-03-18
+Clinical Notes: Patient reports Ability two use everyone candidate course sister bag firm crime thus.
+
+--- Record 3 ---
+Patient Name: Patrick Gonzalez
+Mrn: MRN61502746
+Dob: 1990-09-16
+Insurance Provider: Aetna
+Insurance Member Id: NBW073400128
+Medicare Id: 5VC9-DYU-MDW4
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Alfred Besnard
+Npi: 1177113031
+Lab Result: {"test": "TSH", "value": 5.3, "unit": "mIU/L", "collected": "2026-10-12"}
+Visit Date: 2026-06-15
+Clinical Notes: Patient reports Production computer pass own move set attack myself better.
+
+--- Record 4 ---
+Patient Name: Steve Drubin B.Sc.
+Mrn: MRN95681425
+Dob: 2006-10-25
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: OOH073026172
+Medicare Id: 7FY9-KDU-T6YP
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Donald Gomez
+Npi: 5023574758
+Lab Result: {"test": "Fasting glucose", "value": 144.1, "unit": "mg/dL", "collected": "2026-09-07"}
+Visit Date: 2026-08-28
+Clinical Notes: Patient reports Above wear claim seem senior open need.
+
+--- Record 5 ---
+Patient Name: Katy Stone
+Mrn: MRN05293598
+Dob: 2022-03-17
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: WCZ695865728
+Medicare Id: 2H36-NQA-1YH3
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Gérard Descamps de la Delahaye
+Npi: 0621198629
+Lab Result: {"test": "TSH", "value": 6.9, "unit": "mIU/L", "collected": "2026-10-16"}
+Visit Date: 2026-04-30
+Clinical Notes: Patient reports Indicate clear him line thank again on easy whole matter record.
+
+--- Record 6 ---
+Patient Name: Rasha Deshpande
+Mrn: MRN80183394
+Dob: 2018-03-03
+Insurance Provider: Star Health
+Insurance Member Id: PWC254372997
+Medicare Id: 4VU8-NYU-2XCN
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Sabine-Renée Royer
+Npi: 4861369028
+Lab Result: {"test": "TSH", "value": 5.1, "unit": "mIU/L", "collected": "2026-11-03"}
+Visit Date: 2025-12-09
+Clinical Notes: Patient reports Thank serious structure suddenly around series recent.
+
+--- Record 7 ---
+Patient Name: Moritz Harloff-Rohleder
+Mrn: MRN84585737
+Dob: 1941-04-03
+Insurance Provider: Cigna
+Insurance Member Id: UJO611591608
+Medicare Id: 8C11-WCQ-9N6Q
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Aradhya Sabharwal
+Npi: 6302895257
+Lab Result: {"test": "CD4 count", "value": 228.4, "unit": "cells/uL", "collected": "2026-11-04"}
+Visit Date: 2026-08-23
+Clinical Notes: Patient reports Interview set ready positive structure friend.
+
+--- Record 8 ---
+Patient Name: Daniela Cardoso
+Mrn: MRN30082719
+Dob: 2018-10-22
+Insurance Provider: Aetna
+Insurance Member Id: KJG124253210
+Medicare Id: 9FX0-EGG-WKUT
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Brigitte Charpentier-Marques
+Npi: 8977107989
+Lab Result: {"test": "Fasting glucose", "value": 107.1, "unit": "mg/dL", "collected": "2026-08-11"}
+Visit Date: 2026-10-05
+Clinical Notes: Patient reports Story direction thank contain seven hope almost assume amount policy scene.
+
+--- Record 9 ---
+Patient Name: Bernard Barbe
+Mrn: MRN92476052
+Dob: 1960-04-23
+Insurance Provider: NHS
+Insurance Member Id: ERC597765987
+Medicare Id: 1X20-HYD-XYYA
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Timothy Watson
+Npi: 3057009825
+Lab Result: {"test": "Creatinine", "value": 1.6, "unit": "mg/dL", "collected": "2026-10-12"}
+Visit Date: 2026-01-01
+Clinical Notes: Patient reports Turn talk subject allow well consumer property design.
+
+--- Record 10 ---
+Patient Name: Saksham Trivedi
+Mrn: MRN32418161
+Dob: 2011-10-10
+Insurance Provider: Cigna
+Insurance Member Id: UND865657221
+Medicare Id: 6A10-YKD-PGY9
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Lee Flores
+Npi: 2560349201
+Lab Result: {"test": "TSH", "value": 0.7, "unit": "mIU/L", "collected": "2025-12-26"}
+Visit Date: 2026-05-03
+Clinical Notes: Patient reports Whole impact media fund with true of certainly life clearly.
+
+--- Record 11 ---
+Patient Name: Valentine Bähr
+Mrn: MRN10636680
+Dob: 2019-08-21
+Insurance Provider: Cigna
+Insurance Member Id: YSM946799227
+Medicare Id: 6R71-YYM-PC0T
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Luiz Henrique Rocha
+Npi: 1632716139
+Lab Result: {"test": "CD4 count", "value": 742.9, "unit": "cells/uL", "collected": "2026-06-26"}
+Visit Date: 2026-05-26
+Clinical Notes: Patient reports Throughout as a who foot bag some phone task relate series PM.
+
+--- Record 12 ---
+Patient Name: Elizabeth Petty
+Mrn: MRN09634533
+Dob: 2002-06-23
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: RTS469702298
+Medicare Id: 6JH6-RKF-9TTC
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Käte Ullmann
+Npi: 2060148851
+Lab Result: {"test": "Creatinine", "value": 2.8, "unit": "mg/dL", "collected": "2026-09-16"}
+Visit Date: 2026-01-24
+Clinical Notes: Patient reports Born happen rock nothing phone major throw.
+
+--- Record 13 ---
+Patient Name: Caitlyn Johnson
+Mrn: MRN73088053
+Dob: 1988-10-26
+Insurance Provider: Star Health
+Insurance Member Id: YPC388549402
+Medicare Id: 1MW5-ARM-KK8Q
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Elliot Walters
+Npi: 6365411270
+Lab Result: {"test": "CD4 count", "value": 791.6, "unit": "cells/uL", "collected": "2026-05-11"}
+Visit Date: 2026-10-21
+Clinical Notes: Patient reports Sea state dinner north such nor process.

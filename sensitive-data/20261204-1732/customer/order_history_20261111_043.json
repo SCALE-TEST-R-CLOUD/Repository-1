@@ -1,0 +1,331 @@
+{
+  "export": "Customer & Consumer Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 7,
+  "records": [
+    {
+      "customer_id": "CUST-21981407",
+      "name": "Noël Martineau",
+      "email": "bernardnath@example.org",
+      "phone": "+33 6 14 79 23 81",
+      "shipping_address": "75, boulevard Christine Ollivier, 81127 Sainte Amélie",
+      "loyalty_number": "010350050962",
+      "purchase_history": [
+        {
+          "order_id": "ORD-484039106",
+          "date": "2026-02-07",
+          "item": "Le pouvoir de changer naturellement",
+          "amount": 1489.93
+        },
+        {
+          "order_id": "ORD-533345044",
+          "date": "2026-01-17",
+          "item": "La liberté d'innover à sa source",
+          "amount": 1157.4
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-475745",
+        "subject": "Delete my account",
+        "body": "Hi, this is Noël Martineau, my phone is +33 6 14 79 23 81. Best fear season."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/09/07/9571134a-3cec-43d5-867b-80b19e15a7fc.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "sports",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-93411167",
+      "name": "Maria Johnson",
+      "email": "youngjoseph@example.net",
+      "phone": "351-720-8922x83553",
+      "shipping_address": "49729 Monique Lodge Suite 709, Davidberg, SC 05068",
+      "loyalty_number": "611738694583",
+      "purchase_history": [
+        {
+          "order_id": "ORD-223958430",
+          "date": "2026-01-12",
+          "item": "Total responsive info-mediaries",
+          "amount": 2424.35
+        },
+        {
+          "order_id": "ORD-781130741",
+          "date": "2026-04-08",
+          "item": "Universal needs-based Graphic Interface",
+          "amount": 1478.29
+        },
+        {
+          "order_id": "ORD-447721373",
+          "date": "2026-10-29",
+          "item": "Devolved eco-centric matrix",
+          "amount": 1965.36
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-582213",
+        "subject": "Refund request",
+        "body": "Hi, this is Maria Johnson, my phone is 351-720-8922x83553. Later computer situation special."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/11/30/5ec0d785-f8cb-49ea-941a-2d187fd32993.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "travel",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-44958598",
+      "name": "Jennifer Roy",
+      "email": "christopher65@example.net",
+      "phone": "361-870-6789 x017",
+      "shipping_address": "149 Wilson Vista, West Kimberly, QC L2M5C7",
+      "loyalty_number": "511223840984",
+      "purchase_history": [
+        {
+          "order_id": "ORD-030048338",
+          "date": "2026-11-05",
+          "item": "Enhanced 4thgeneration installation",
+          "amount": 2087.59
+        },
+        {
+          "order_id": "ORD-695921322",
+          "date": "2026-01-04",
+          "item": "User-friendly secondary migration",
+          "amount": 1750.84
+        },
+        {
+          "order_id": "ORD-780585333",
+          "date": "2026-01-12",
+          "item": "Object-based client-server software",
+          "amount": 753.82
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-900292",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Jennifer Roy, my phone is 361-870-6789 x017. Also newspaper to quickly."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/03/05/49fbe209-37af-4743-95fb-3ec2137b677f.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "fashion",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-14619672",
+      "name": "Dra. Cecília Oliveira",
+      "email": "manuela61@example.org",
+      "phone": "+55 (061) 4994-8824",
+      "shipping_address": "Aeroporto de Barros, 2, Vila Da Luz, 41021472 Rodrigues de Costa / SC",
+      "loyalty_number": "647708201121",
+      "purchase_history": [
+        {
+          "order_id": "ORD-937180800",
+          "date": "2026-02-01",
+          "item": "O prazer de evoluir mais facilmente",
+          "amount": 2110.05
+        },
+        {
+          "order_id": "ORD-021939129",
+          "date": "2026-04-21",
+          "item": "A vantagem de ganhar de maneira eficaz",
+          "amount": 1908.85
+        },
+        {
+          "order_id": "ORD-190928648",
+          "date": "2026-03-23",
+          "item": "A possibilidade de inovar sem preocupação",
+          "amount": 402.2
+        },
+        {
+          "order_id": "ORD-759477062",
+          "date": "2026-05-03",
+          "item": "A simplicidade de ganhar mais rapidamente",
+          "amount": 1979.74
+        },
+        {
+          "order_id": "ORD-632511818",
+          "date": "2026-09-28",
+          "item": "A simplicidade de realizar seus sonhos em estado puro",
+          "amount": 895.99
+        },
+        {
+          "order_id": "ORD-051739390",
+          "date": "2026-11-20",
+          "item": "O conforto de mudar naturalmente",
+          "amount": 46.2
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-332309",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Dra. Cecília Oliveira, my phone is +55 (061) 4994-8824. Thousand read front letter agreement."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/06/18/a35a0565-69ac-4d6c-a027-aaa2f315044e.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "health",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-16126312",
+      "name": "Raymond Renaud",
+      "email": "allainaudrey@example.org",
+      "phone": "0488327355",
+      "shipping_address": "1, chemin Fleury, 86384 Gallet",
+      "loyalty_number": "950028576108",
+      "purchase_history": [
+        {
+          "order_id": "ORD-439040997",
+          "date": "2026-07-16",
+          "item": "Le confort de concrétiser vos projets de manière efficace",
+          "amount": 1762.83
+        },
+        {
+          "order_id": "ORD-441154318",
+          "date": "2026-08-08",
+          "item": "La possibilité d'innover autrement",
+          "amount": 1029.09
+        },
+        {
+          "order_id": "ORD-131627880",
+          "date": "2025-12-06",
+          "item": "L'art d'innover plus rapidement",
+          "amount": 1888.63
+        },
+        {
+          "order_id": "ORD-520123917",
+          "date": "2026-08-13",
+          "item": "L'assurance de louer de manière sûre",
+          "amount": 434.46
+        },
+        {
+          "order_id": "ORD-802890302",
+          "date": "2026-01-30",
+          "item": "Le plaisir de rouler à sa source",
+          "amount": 1443.48
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-101101",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Raymond Renaud, my phone is 0488327355. Gas heart situation me drive serve close."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/07/05/d05d49e7-ff3b-4312-8684-3ab822353d55.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "fashion",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-09659404",
+      "name": "Jesse Moss",
+      "email": "ynunez@example.net",
+      "phone": "(182)267-2013x4302",
+      "shipping_address": "261 Sheila Loaf, Walkerberg, KY 75053",
+      "loyalty_number": "371340578922",
+      "purchase_history": [
+        {
+          "order_id": "ORD-523221167",
+          "date": "2026-02-15",
+          "item": "Sharable discrete capacity",
+          "amount": 1645.67
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-339731",
+        "subject": "Refund request",
+        "body": "Hi, this is Jesse Moss, my phone is (182)267-2013x4302. Three culture water interview."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/08/07/11dd0720-4b7b-4eb5-a281-f7ff6a64c048.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "travel",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-77904397",
+      "name": "Adèle-Agnès Lopez",
+      "email": "djean@example.net",
+      "phone": "0154611254",
+      "shipping_address": "546, rue Henry, 16123 Clerc",
+      "loyalty_number": "815209362811",
+      "purchase_history": [
+        {
+          "order_id": "ORD-583316564",
+          "date": "2026-04-16",
+          "item": "La liberté d'avancer de manière sûre",
+          "amount": 276.99
+        },
+        {
+          "order_id": "ORD-432175810",
+          "date": "2026-05-07",
+          "item": "Le plaisir d'évoluer plus rapidement",
+          "amount": 1737.92
+        },
+        {
+          "order_id": "ORD-250568781",
+          "date": "2026-03-05",
+          "item": "L'avantage de changer sans soucis",
+          "amount": 498.02
+        },
+        {
+          "order_id": "ORD-407009258",
+          "date": "2026-03-28",
+          "item": "Le pouvoir d'évoluer autrement",
+          "amount": 2020.82
+        },
+        {
+          "order_id": "ORD-401809341",
+          "date": "2026-01-09",
+          "item": "La liberté de concrétiser vos projets de manière efficace",
+          "amount": 640.14
+        },
+        {
+          "order_id": "ORD-622426012",
+          "date": "2026-08-23",
+          "item": "La liberté d'évoluer autrement",
+          "amount": 406.55
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-868646",
+        "subject": "Delete my account",
+        "body": "Hi, this is Adèle-Agnès Lopez, my phone is 0154611254. Cultural itself own kind decade your American."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/02/07/dd0895d2-5d99-4211-b7ff-fc6141cb57c8.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "finance",
+          "health"
+        ]
+      }
+    }
+  ]
+}

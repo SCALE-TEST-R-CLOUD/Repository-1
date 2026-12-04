@@ -1,0 +1,111 @@
+EXPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Name: Guy Leleu
+Employee Or Member Id: M-261944
+Ethnicity: Pacific Islander
+Race: Pacific Islander
+Religion: Buddhist
+Political Opinion: Independent
+Sexual Orientation: Asexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2025-03-18
+
+--- Record 2 ---
+Name: Léon Regnier
+Employee Or Member Id: M-994495
+Ethnicity: Middle Eastern
+Race: South Asian
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2026-08-22
+
+--- Record 3 ---
+Name: Rhonda Allen
+Employee Or Member Id: M-769238
+Ethnicity: South Asian
+Race: Asian
+Religion: Sikh
+Political Opinion: INC supporter
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2026-05-14
+
+--- Record 4 ---
+Name: Barbara Richardson
+Employee Or Member Id: M-968937
+Ethnicity: Mixed race
+Race: Asian
+Religion: Catholic
+Political Opinion: Labour Party member
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2025-04-24
+
+--- Record 5 ---
+Name: Garry Johnson
+Employee Or Member Id: M-708201
+Ethnicity: Asian
+Race: Hispanic or Latino
+Religion: Catholic
+Political Opinion: INC supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2025-09-28
+
+--- Record 6 ---
+Name: Linda Smith
+Employee Or Member Id: M-837111
+Ethnicity: Mixed race
+Race: Hispanic or Latino
+Religion: Jewish
+Political Opinion: Labour Party member
+Sexual Orientation: Heterosexual
+Trade Union Membership: ver.di
+Disability Status: Yes - mobility
+Collected On: 2025-01-02
+
+--- Record 7 ---
+Name: Andrea Williamson
+Employee Or Member Id: M-738989
+Ethnicity: Black or African American
+Race: Mixed race
+Religion: Muslim
+Political Opinion: Democrat
+Sexual Orientation: Heterosexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2025-08-16
+
+--- Record 8 ---
+Name: Isabel Vieira
+Employee Or Member Id: M-914911
+Ethnicity: White
+Race: Pacific Islander
+Religion: Hindu
+Political Opinion: Republican
+Sexual Orientation: Queer
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2026-04-26
+
+--- Record 9 ---
+Name: Emily Kennedy
+Employee Or Member Id: M-864787
+Ethnicity: Asian
+Race: Hispanic or Latino
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2026-07-04

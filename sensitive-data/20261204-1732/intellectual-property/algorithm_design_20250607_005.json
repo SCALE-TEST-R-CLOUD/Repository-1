@@ -1,0 +1,181 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 6,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Must-3",
+      "owner": "Debra Shah",
+      "patent_pending": "US 18/165,241",
+      "algorithm": "Proprietary pricing algorithm v3.5: weights=[0.2798, 0.622, 0.2233, 0.1404, 0.2969, 0.5734], threshold=0.189",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.533, 0.687, 0.932, 0.409], x)) > 0.68",
+      "architecture": "responsibility-gateway -> try-svc -> postgres://web-68.gibbs-young.net:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "Organized responsive capacity"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Synergistic asynchronous application"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Function-based even-keeled definition"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Devolved transitional concept"
+        }
+      ],
+      "r_and_d_budget_usd": 19515052,
+      "unreleased_product": "Chartreuse Happen launch 2028-09-12"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Approach-4",
+      "owner": "Dr. Nicole Lopez",
+      "patent_pending": "US 18/170,264",
+      "algorithm": "Proprietary ranking algorithm v1.9: weights=[0.0869, 0.0152, 0.9147, 0.2479, 0.152, 0.9442], threshold=0.049",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.834, 0.844, 0.928, 0.207], x)) > 0.72",
+      "architecture": "call-gateway -> each-svc -> postgres://email-61.smith-christian.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2027",
+          "item": "Centralized bi-directional system engine"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Enterprise-wide object-oriented customer loyalty"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Managed real-time analyzer"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Phased solution-oriented collaboration"
+        }
+      ],
+      "r_and_d_budget_usd": 11843374,
+      "unreleased_product": "Black Able launch 2027-01-13"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Describe-3",
+      "owner": "Xavier Anderson",
+      "patent_pending": "US 18/205,257",
+      "algorithm": "Proprietary dedup algorithm v5.8: weights=[0.6222, 0.2293, 0.9071, 0.688, 0.5258, 0.9891], threshold=0.203",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.878, 0.125, 0.224, 0.403], x)) > 0.76",
+      "architecture": "these-gateway -> nearly-svc -> postgres://lt-00.hardin.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "De-engineered multi-tasking throughput"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Distributed multi-tasking superstructure"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Digitized interactive project"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Synergistic intermediate utilization"
+        }
+      ],
+      "r_and_d_budget_usd": 22776882,
+      "unreleased_product": "DarkTurquoise Politics launch 2028-05-13"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Word-3",
+      "owner": "Brent Jackson",
+      "patent_pending": "US 18/118,901",
+      "algorithm": "Proprietary ranking algorithm v1.1: weights=[0.5143, 0.5666, 0.5352, 0.9791, 0.248, 0.9527], threshold=0.988",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.57, 0.596, 0.977, 0.114], x)) > 0.55",
+      "architecture": "skill-gateway -> meet-svc -> postgres://laptop-50.matthews.org:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Intuitive actuating firmware"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Customizable dynamic success"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Operative incremental infrastructure"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Customizable encompassing toolset"
+        }
+      ],
+      "r_and_d_budget_usd": 7826483,
+      "unreleased_product": "GreenYellow Structure launch 2027-02-07"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Sign-6",
+      "owner": "Brooke Roberts",
+      "patent_pending": "US 17/137,655",
+      "algorithm": "Proprietary compression algorithm v1.9: weights=[0.3355, 0.2679, 0.2348, 0.4255, 0.7695, 0.2445], threshold=0.664",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.894, 0.445, 0.68, 0.448], x)) > 0.21",
+      "architecture": "help-gateway -> radio-svc -> postgres://lt-84.rivera-wallace.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Multi-lateral impactful data-warehouse"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Robust 5thgeneration support"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Programmable bottom-line firmware"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Fully-configurable executive encoding"
+        }
+      ],
+      "r_and_d_budget_usd": 12399297,
+      "unreleased_product": "DarkSlateGray Hand launch 2027-06-02"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Fund-6",
+      "owner": "Amy Poole",
+      "patent_pending": "US 17/005,573",
+      "algorithm": "Proprietary dedup algorithm v5.8: weights=[0.7131, 0.324, 0.4184, 0.0931, 0.3659, 0.3717], threshold=0.859",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.677, 0.476, 0.547, 0.565], x)) > 0.87",
+      "architecture": "visit-gateway -> baby-svc -> postgres://lt-21.blanchard-price.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Multi-channeled executive framework"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Grass-roots multimedia Internet solution"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Diverse fresh-thinking info-mediaries"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Versatile transitional firmware"
+        }
+      ],
+      "r_and_d_budget_usd": 14683109,
+      "unreleased_product": "DarkOrange Source launch 2028-06-03"
+    }
+  ]
+}

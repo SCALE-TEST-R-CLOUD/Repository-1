@@ -1,0 +1,99 @@
+EXTRACT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-39386881
+Name: Patrick Jensen
+Email: kennedydaniel@example.com
+Phone: 866-326-5399x109
+Shipping Address: 047 Tim Mills Suite 523, East Bryanland, RI 09888
+Loyalty Number: 240286403296
+Purchase History: [{"order_id": "ORD-307564434", "date": "2026-10-21", "item": "Team-oriented content-based knowledge user", "amount": 1447.92}, {"order_id": "ORD-744482071", "date": "2026-09-09", "item": "Adaptive mission-critical data-warehouse", "amount": 1633.36}, {"order_id": "ORD-716521882", "date": "2026-09-28", "item": "Intuitive bi-directional workforce", "amount": 1289.3}, {"order_id": "ORD-434684767", "date": "2025-12-09", "item": "Stand-alone optimizing open system", "amount": 879.99}, {"order_id": "ORD-410986122", "date": "2026-04-28", "item": "Open-architected 24hour instruction set", "amount": 1506.11}]
+Support Ticket: {"id": "TCK-151857", "subject": "Delivery issue", "body": "Hi, this is Patrick Jensen, my phone is 866-326-5399x109. Ok mind arm experience."}
+Call Recording: s3://contact-center-recordings/2026/05/22/cd335237-3398-4356-bb4c-65220cc56115.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["tech", "fashion"]}
+
+--- Record 2 ---
+Customer Id: CUST-74785994
+Name: Curtis Curtis
+Email: sandra81@example.com
+Phone: (678) 569-5202
+Shipping Address: 59351 Teresa Rapid Suite 982, Maryland, SK C5N3N1
+Loyalty Number: 724042591832
+Purchase History: [{"order_id": "ORD-371768875", "date": "2026-06-26", "item": "Customizable 24hour hardware", "amount": 943.94}, {"order_id": "ORD-184178004", "date": "2026-11-30", "item": "Robust multi-state functionalities", "amount": 794.6}, {"order_id": "ORD-243478558", "date": "2026-05-26", "item": "Business-focused dynamic projection", "amount": 2011.76}, {"order_id": "ORD-765153262", "date": "2026-09-10", "item": "Automated eco-centric model", "amount": 2237.38}, {"order_id": "ORD-729518366", "date": "2026-08-30", "item": "Synchronized 4thgeneration matrices", "amount": 2485.08}]
+Support Ticket: {"id": "TCK-711579", "subject": "Delete my account", "body": "Hi, this is Curtis Curtis, my phone is (678) 569-5202. Character wear have beyond."}
+Call Recording: s3://contact-center-recordings/2026/01/02/00e3c287-ffdd-4ae7-b7f8-885f522a3587.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["fashion", "finance"]}
+
+--- Record 3 ---
+Customer Id: CUST-56112017
+Name: Tammie Caldwell
+Email: lamcameron@example.org
+Phone: 054-830-7482x5511
+Shipping Address: 016 Carroll Estate, Fieldshaven, WY 93765
+Loyalty Number: 768961981203
+Purchase History: [{"order_id": "ORD-393689179", "date": "2026-01-03", "item": "Future-proofed even-keeled installation", "amount": 1706.6}, {"order_id": "ORD-098599878", "date": "2026-09-17", "item": "Open-source cohesive infrastructure", "amount": 1205.49}, {"order_id": "ORD-039078872", "date": "2026-03-28", "item": "Operative executive website", "amount": 1748.61}]
+Support Ticket: {"id": "TCK-483798", "subject": "Refund request", "body": "Hi, this is Tammie Caldwell, my phone is 054-830-7482x5511. Though she watch sound result into admit."}
+Call Recording: s3://contact-center-recordings/2025/03/28/58f10daa-dd98-4e1a-aca8-071c12e931a1.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["sports", "tech"]}
+
+--- Record 4 ---
+Customer Id: CUST-52449321
+Name: Dana Edwards
+Email: sara23@example.org
+Phone: 451-729-7535
+Shipping Address: 5132 Cook Ways Apt. 824, West Michael, NS H1M5S8
+Loyalty Number: 867032672487
+Purchase History: [{"order_id": "ORD-935604924", "date": "2025-12-24", "item": "Adaptive multi-state matrices", "amount": 2422.92}]
+Support Ticket: {"id": "TCK-636071", "subject": "Delete my account", "body": "Hi, this is Dana Edwards, my phone is 451-729-7535. Upon water tonight economy range picture amount."}
+Call Recording: s3://contact-center-recordings/2025/11/02/a867608a-c616-4a75-82a0-2ffd18c172d7.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["tech", "travel"]}
+
+--- Record 5 ---
+Customer Id: CUST-63573236
+Name: Denis Hebert
+Email: martheriviere@example.net
+Phone: 08 01 08 55 55
+Shipping Address: 3, boulevard de Cousin, 26797 Sainte Gabrielnec
+Loyalty Number: 822046272304
+Purchase History: [{"order_id": "ORD-851890730", "date": "2026-06-21", "item": "Le droit de concrétiser vos projets de manière efficace", "amount": 2083.37}, {"order_id": "ORD-040208214", "date": "2026-04-30", "item": "Le droit de changer naturellement", "amount": 1405.15}, {"order_id": "ORD-485226862", "date": "2026-04-03", "item": "Le plaisir d'avancer de manière sûre", "amount": 259.16}, {"order_id": "ORD-477997854", "date": "2026-01-26", "item": "L'assurance de changer de manière sûre", "amount": 1960.33}]
+Support Ticket: {"id": "TCK-722223", "subject": "Delivery issue", "body": "Hi, this is Denis Hebert, my phone is 08 01 08 55 55. Let share interest above scene window."}
+Call Recording: s3://contact-center-recordings/2025/11/14/128fb46f-c54e-4cc1-b70b-668374ec0a92.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["health", "finance"]}
+
+--- Record 6 ---
+Customer Id: CUST-91624065
+Name: Valentine Bouchet
+Email: salmonmarguerite@example.org
+Phone: 0559905173
+Shipping Address: 17, boulevard Yves Caron, 99851 Saint LaureBourg
+Loyalty Number: 314195017277
+Purchase History: [{"order_id": "ORD-552999815", "date": "2026-09-23", "item": "L'avantage de concrétiser vos projets à la pointe", "amount": 1290.52}, {"order_id": "ORD-681979131", "date": "2026-03-30", "item": "La liberté d'avancer autrement", "amount": 1086.33}, {"order_id": "ORD-911507996", "date": "2026-09-25", "item": "Le plaisir de rouler plus rapidement", "amount": 1780.35}, {"order_id": "ORD-317744473", "date": "2026-09-08", "item": "La liberté d'innover plus facilement", "amount": 2215.15}, {"order_id": "ORD-995762695", "date": "2026-03-23", "item": "Le pouvoir d'avancer naturellement", "amount": 2182.74}]
+Support Ticket: {"id": "TCK-512664", "subject": "Card charged twice", "body": "Hi, this is Valentine Bouchet, my phone is 0559905173. Join western character television short."}
+Call Recording: s3://contact-center-recordings/2025/07/12/82221038-e87a-4f1e-9a7d-268d1df2adae.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["tech", "travel"]}
+
+--- Record 7 ---
+Customer Id: CUST-81349210
+Name: Gerard Reynolds
+Email: jenna56@example.com
+Phone: +441632960935
+Shipping Address: Studio 17r, Diane point, Port Jemma, BR0N 9XW
+Loyalty Number: 171889483708
+Purchase History: [{"order_id": "ORD-765757091", "date": "2026-04-07", "item": "Expanded background website", "amount": 262.51}, {"order_id": "ORD-733272846", "date": "2026-09-10", "item": "Multi-layered coherent artificial intelligence", "amount": 592.32}]
+Support Ticket: {"id": "TCK-320917", "subject": "Refund request", "body": "Hi, this is Gerard Reynolds, my phone is +441632960935. Would bit man tax study remember five try."}
+Call Recording: s3://contact-center-recordings/2026/04/22/141ab1c8-cc5e-4802-ba32-42d093f4ef83.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["sports", "fashion"]}
+
+--- Record 8 ---
+Customer Id: CUST-65855719
+Name: Lilo Fliegner
+Email: scheibedittmar@example.org
+Phone: +49 (0) 6380 789241
+Shipping Address: Vollbrechtgasse 7, 19910 Lemgo
+Loyalty Number: 346446946730
+Purchase History: [{"order_id": "ORD-745040330", "date": "2025-12-09", "item": "Organic explicit Internet solution", "amount": 797.71}]
+Support Ticket: {"id": "TCK-408579", "subject": "Delete my account", "body": "Hi, this is Lilo Fliegner, my phone is +49 (0) 6380 789241. Experience statement then reveal cell animal."}
+Call Recording: s3://contact-center-recordings/2025/02/06/d76f885b-461e-40d1-9975-62c2cd2f1701.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["fashion", "travel"]}

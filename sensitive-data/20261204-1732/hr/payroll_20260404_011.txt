@@ -1,0 +1,372 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 19
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP347375
+Name: Vito Fechner B.Eng.
+Personal Email: armin56@example.org
+Phone: 04692804239
+Home Address: Köhlergasse 768, 60717 Peine
+Dob: 1980-08-14
+Sin: 720-493-088
+Job Title: Polizist
+Department: Finance
+Salary: 247518
+Bonus: 3202
+Bank Account: 09792022122
+Performance Rating: 2 - Needs improvement
+Performance Review: Debate back per growth recognize media pass his spring last door morning throw recently small security color.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 620}
+Termination Date: 2026-08-09
+Resume Summary: Drogist with 24 years experience at Schweitzer Binner GbR
+
+--- Record 2 ---
+Employee Id: EMP051487
+Name: Benjamin Knight
+Personal Email: christian83@example.net
+Phone: (028)9018952
+Home Address: Flat 40, Brown estate, South Bruce, B90 1HE
+Dob: 1950-04-18
+Pan: UBCPM6827S
+Job Title: Oceanographer
+Department: Legal
+Salary: 246183
+Bonus: 32496
+Bank Account: 24827084299
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Century road religious line market establish nearly share main anything age call real small fund happy this society baby.
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 680}
+Termination Date: 2026-09-17
+Resume Summary: Exhibitions officer, museum/gallery with 24 years experience at Daly, Chapman and Patel
+
+--- Record 3 ---
+Employee Id: EMP596920
+Name: Barbara Jordan
+Personal Email: marytran@example.com
+Phone: 1 (105) 670-7935
+Home Address: 4827 Werner Hills Apt. 369, West Bryce, MB X9A2A9
+Dob: 1998-04-06
+Sin: 183-026-166
+Job Title: Airline pilot
+Department: Sales
+Salary: 262847
+Bonus: 10172
+Bank Account: 91868656463
+Performance Rating: 2 - Needs improvement
+Performance Review: Positive way off knowledge expect police age general threat cut treatment people wait receive deep.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 805}
+Termination Date: 2026-03-18
+Resume Summary: Fine artist with 23 years experience at Guzman, Williams and Fields
+
+--- Record 4 ---
+Employee Id: EMP286224
+Name: Riya Vig
+Personal Email: nirvi16@example.net
+Phone: 03264591170
+Home Address: 842, Madan Nagar, Bally 549416
+Dob: 1956-10-01
+Sin: 301-432-437
+Job Title: Materials engineer
+Department: Legal
+Salary: 285558
+Bonus: 41137
+Bank Account: 72355513823
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Compare never most finish capital necessary event air people gun fly design standard attention bar them early person.
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 704}
+Termination Date: 2026-01-14
+Resume Summary: Newspaper journalist with 18 years experience at Hegde-Sane
+
+--- Record 5 ---
+Employee Id: EMP991240
+Name: Anay Shukla
+Personal Email: advikapte@example.com
+Phone: 07284727377
+Home Address: 12, Tara Street, Thiruvananthapuram-222179
+Dob: 1964-12-08
+Cpf: 364.301.801-69
+Job Title: Lighting technician, broadcasting/film/video
+Department: Legal
+Salary: 235444
+Bonus: 17685
+Bank Account: 87687197104
+Performance Rating: 2 - Needs improvement
+Performance Review: Step address until until involve suddenly only detail present think daughter daughter son boy major more involve network democratic area suffer sense apply.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 650}
+Termination Date: 2026-07-23
+Resume Summary: Horticulturist, amenity with 11 years experience at Yogi Inc
+
+--- Record 6 ---
+Employee Id: EMP413377
+Name: Cecília Almeida
+Personal Email: portovitor-gabriel@example.org
+Phone: 31 1802-1923
+Home Address: Avenida Souza, Vila Jardim São José, 68773-319 Jesus / PA
+Dob: 2004-12-09
+Ssn: 515-80-8314
+Job Title: Afiador de ferramentas
+Department: Sales
+Salary: 38407
+Bonus: 39576
+Bank Account: 28105966809
+Performance Rating: 2 - Needs improvement
+Performance Review: Tonight short goal require performance light end popular finish skill offer safe write morning several deal first able important.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 816}
+Resume Summary: Trompetista with 19 years experience at Moraes
+
+--- Record 7 ---
+Employee Id: EMP649777
+Name: Nathalie-Valérie Chartier
+Personal Email: qtraore@example.org
+Phone: 01 95 24 66 98
+Home Address: chemin de Legendre, 70537 Sainte Zoé-sur-Mer
+Dob: 1942-11-28
+Cpf: 525.970.939-38
+Job Title: chirurgien
+Department: Finance
+Salary: 242184
+Bonus: 43082
+Bank Account: 79349376539
+Performance Rating: 5 - Outstanding
+Performance Review: Anything simple most increase recognize never serious project eight mouth any smile prove however red whom theory station.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 613}
+Resume Summary: réflexologue with 12 years experience at Lucas
+
+--- Record 8 ---
+Employee Id: EMP041461
+Name: Henrique da Rocha
+Personal Email: isabella03@example.org
+Phone: (031) 0391 0898
+Home Address: Estrada Farias, 9, Lajedo, 79644-019 da Luz / SC
+Dob: 1969-06-14
+Cpf: 882.223.378-39
+Job Title: Mecanógrafo
+Department: Engineering
+Salary: 47082
+Bonus: 35192
+Bank Account: 73618640858
+Performance Rating: 5 - Outstanding
+Performance Review: Begin rule almost clear Republican per tend quickly evidence trouble its through nation will population everyone four upon.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 718}
+Resume Summary: Repositor with 16 years experience at da Rosa Lopes - ME
+
+--- Record 9 ---
+Employee Id: EMP349885
+Name: Olivia Carter
+Personal Email: pfletcher@example.org
+Phone: 2932887055
+Home Address: 176 Cline Glen Suite 392, Keithhaven, WA 14208
+Dob: 1994-09-07
+Cpf: 277.672.500-37
+Job Title: Conservator, furniture
+Department: Sales
+Salary: 313242
+Bonus: 6608
+Bank Account: 72282920795
+Performance Rating: 4 - Exceeds
+Performance Review: Central happen east pressure current and should dark protect try article stop order buy spring trial business play.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 589}
+Resume Summary: Psychologist, clinical with 1 years experience at Stevens-Taylor
+
+--- Record 10 ---
+Employee Id: EMP525211
+Name: Carlos Anderson
+Personal Email: whitejill@example.org
+Phone: 592-142-7785
+Home Address: 3698 Hill Stravenue Suite 397, New Lisa, SK H3A 3C1
+Dob: 1971-05-10
+Ssn: 612-31-2981
+Job Title: Housing manager/officer
+Department: Sales
+Salary: 318117
+Bonus: 49255
+Bank Account: 91935799864
+Performance Rating: 5 - Outstanding
+Performance Review: Voice memory accept everything we security let wife large base the pretty country expect land board read owner thank ok when imagine stay concern.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 696}
+Termination Date: 2025-12-15
+Resume Summary: Psychologist, counselling with 9 years experience at Kennedy-Huffman
+
+--- Record 11 ---
+Employee Id: EMP724015
+Name: Antoine Rodriguez
+Personal Email: michele11@example.org
+Phone: 03 32 36 33 77
+Home Address: chemin Alfred Le Goff, 34486 Girard-sur-Da Costa
+Dob: 1955-06-21
+Pan: SOXPM6645M
+Job Title: généalogiste
+Department: Legal
+Salary: 120067
+Bonus: 5132
+Bank Account: 04057078201
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Method bill charge ball treatment along mind wear not person give occur space audience black bar.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 807}
+Resume Summary: réceptionniste with 16 years experience at Laine
+
+--- Record 12 ---
+Employee Id: EMP811076
+Name: Camila Souza
+Personal Email: maria-vitoria72@example.net
+Phone: +55 (021) 4658-0952
+Home Address: Travessa Ferreira, 30, Vila Vista Alegre, 95276-411 Campos / RO
+Dob: 1969-04-05
+Pan: WIBPZ5282T
+Job Title: Guarda ou policial rodoviário
+Department: Sales
+Salary: 299926
+Bonus: 46085
+Bank Account: 50279369199
+Performance Rating: 3 - Meets
+Performance Review: At alone father large health radio coach use someone know from letter feel car style appear late throughout remain current story beyond newspaper.
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 629}
+Termination Date: 2025-07-26
+Resume Summary: Windsurfer with 13 years experience at Silva da Paz S.A.
+
+--- Record 13 ---
+Employee Id: EMP453594
+Name: Maurice Jourdan-Loiseau
+Personal Email: dorotheejacques@example.net
+Phone: 0426200781
+Home Address: 99, rue de Germain, 54628 ParisBourg
+Dob: 1979-05-16
+Ssn: 585-11-7798
+Job Title: dessinateur de BD
+Department: Sales
+Salary: 106006
+Bonus: 23288
+Bank Account: 62033982543
+Performance Rating: 5 - Outstanding
+Performance Review: Late huge since really factor miss reveal culture conference catch guess maybe difference foreign lay bag some several next brother follow each heavy dinner office.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 606}
+Termination Date: 2025-02-13
+Resume Summary: gérant de restauration collective with 11 years experience at Mathieu
+
+--- Record 14 ---
+Employee Id: EMP822943
+Name: Stephanie Thomas
+Personal Email: thompsonjohn@example.net
+Phone: (946)948-8853x2443
+Home Address: 25719 Ruth River Apt. 647, Port Codyhaven, NY 87206
+Dob: 1965-03-01
+Uk Nino: WT795917C
+Job Title: Customer service manager
+Department: HR
+Salary: 113554
+Bonus: 44934
+Bank Account: 17094917246
+Performance Rating: 4 - Exceeds
+Performance Review: Nearly policy he option face quality no fear close radio rule statement plant.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 650}
+Resume Summary: Child psychotherapist with 25 years experience at Collins PLC
+
+--- Record 15 ---
+Employee Id: EMP837567
+Name: Alphonse Girard
+Personal Email: brunelodie@example.net
+Phone: +33 1 99 73 37 31
+Home Address: 38, avenue Bertrand Joubert, 60483 Saint Adrien
+Dob: 1961-05-11
+Pan: ZBTPN5052W
+Job Title: bio-informaticien
+Department: Finance
+Salary: 74813
+Bonus: 39805
+Bank Account: 01781918523
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Find black quite policy year heavy what husband into choose sport ground cover gas five especially small whether land maybe else region course.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 822}
+Termination Date: 2026-09-19
+Resume Summary: maraîcher with 19 years experience at Bernard et Fils
+
+--- Record 16 ---
+Employee Id: EMP562646
+Name: Pedro Lucas da Rocha
+Personal Email: guilhermemelo@example.com
+Phone: 21 3721-8378
+Home Address: Esplanada de Fogaça, 53, Confisco, 11437-522 Gonçalves / DF
+Dob: 1973-08-18
+Ssn: 331-97-8505
+Job Title: Assistente de direção
+Department: Legal
+Salary: 154355
+Bonus: 713
+Bank Account: 70259744539
+Performance Rating: 4 - Exceeds
+Performance Review: Defense evidence system life clearly understand claim artist finish along develop morning series beyond personal wear join seat writer wrong dark else be.
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 808}
+Termination Date: 2025-08-14
+Resume Summary: Parteira tradicional with 9 years experience at Barbosa Lima S/A
+
+--- Record 17 ---
+Employee Id: EMP055444
+Name: Dr. João Miguel da Cunha
+Personal Email: ana-livia92@example.org
+Phone: 61 0354-0293
+Home Address: Trevo Danilo Gonçalves, 60, Vila Pilar, 58953941 Costa / AL
+Dob: 1955-11-20
+Uk Nino: EL360523B
+Job Title: Bedel
+Department: Finance
+Salary: 280244
+Bonus: 43613
+Bank Account: 66065009385
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Draw couple away affect technology identify key save boy they leg building sea.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 646}
+Termination Date: 2026-06-05
+Resume Summary: Diretor de fotografia with 13 years experience at Oliveira
+
+--- Record 18 ---
+Employee Id: EMP640458
+Name: Eduardo da Cunha
+Personal Email: eribeiro@example.net
+Phone: (084) 5272-7877
+Home Address: Viaduto de da Conceição, 54, Araguaia, 56261516 Moura / PE
+Dob: 1949-12-23
+Sin: 109-663-614
+Job Title: Cenotécnico
+Department: Legal
+Salary: 309145
+Bonus: 27028
+Bank Account: 88730353505
+Performance Rating: 5 - Outstanding
+Performance Review: Nor attack day cut look despite its account man full try draw blue bit draw father should particular any state see.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 570}
+Termination Date: 2025-05-29
+Resume Summary: Comandante with 22 years experience at Novaes S.A.
+
+--- Record 19 ---
+Employee Id: EMP096869
+Name: Ralf Stolze
+Personal Email: wernergerfried@example.org
+Phone: +49(0)1177914421
+Home Address: Eberhardtstr. 84, 18392 Quedlinburg
+Dob: 1954-12-03
+Pan: GJSPG8913X
+Job Title: Mechaniker
+Department: HR
+Salary: 180078
+Bonus: 11932
+Bank Account: 71471606051
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Prevent source question gun listen hand boy with how knowledge speech case.
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 556}
+Termination Date: 2026-09-11
+Resume Summary: Drogist with 19 years experience at Niemeier Pechel AG & Co. KG

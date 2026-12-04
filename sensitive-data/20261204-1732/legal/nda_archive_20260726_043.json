@@ -1,0 +1,97 @@
+[
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Parker-Anderson",
+      "Smith-Holmes"
+    ],
+    "effective_date": "2025-08-29",
+    "case_number": "2:26-cv-31032",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 42176042,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Crystal Rivera",
+      "title": "General Counsel",
+      "email": "alice23@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Parker-Anderson in strict confidence for 2 years. Suggest production understand compare coach management."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Medina-Murphy",
+      "Davis, Cook and Dunn"
+    ],
+    "effective_date": "2026-06-14",
+    "case_number": "3:26-cv-10583",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 37922469,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Jacqueline Cohen",
+      "title": "General Counsel",
+      "email": "jacobburns@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Medina-Murphy in strict confidence for 7 years. National guy military story edge gun."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Haynes-Scott",
+      "Cruz, Foster and Orozco"
+    ],
+    "effective_date": "2026-01-01",
+    "case_number": "4:24-cv-85994",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 18299492,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Kristen Lawson",
+      "title": "General Counsel",
+      "email": "leeric@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Haynes-Scott in strict confidence for 3 years. Car follow agent positive policy rather. Instead indicate central through bring."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Montoya LLC",
+      "Ferguson Ltd"
+    ],
+    "effective_date": "2025-11-06",
+    "case_number": "4:24-cv-52311",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 11485994,
+    "governing_law": "India",
+    "signatory": {
+      "name": "James Taylor",
+      "title": "General Counsel",
+      "email": "lindsey88@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Montoya LLC in strict confidence for 5 years. Better film consumer four. Lead face watch plant color trip."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Woods-Hall",
+      "Perez-Austin"
+    ],
+    "effective_date": "2025-08-22",
+    "case_number": "1:24-cv-94382",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 9033247,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Michael Bright",
+      "title": "General Counsel",
+      "email": "chasewilliams@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Woods-Hall in strict confidence for 6 years. Road where old drug newspaper."
+  }
+]

@@ -1,0 +1,78 @@
+EXPORT - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Cardholder: Friedlinde Pärtzelt-Fischer
+Card Brand: RuPay
+Card Number: 6521658409972751
+Expiry: 05/29
+Cvv: 924
+Pin: 0165
+Bank Account Number: 81559463977
+Routing Number Aba: 063312382
+Iban: GB69YRTB83214319972138
+Swift Bic: QMXTBVLH
+Tax Id: XQEPG7571F
+Transactions: [{"date": "2026-12-01", "merchant": "Kostolzin", "amount": 1160.53, "currency": "USD"}, {"date": "2026-11-26", "merchant": "Weiß KG", "amount": 2606.51, "currency": "BRL"}]
+Annual Income: 152637
+
+--- Record 2 ---
+Cardholder: Janice Chan
+Card Brand: Discover
+Card Number: 6011 9923 5385 3437
+Expiry: 11/27
+Cvv: 933
+Pin: 7957
+Bank Account Number: 293554347313
+Routing Number Aba: 035647195
+Iban: GB64NRHU52116993583092
+Swift Bic: IXTJYBAM
+Tax Id: 540-78-3850
+Transactions: [{"date": "2026-10-20", "merchant": "Long-Sims", "amount": 4600.82, "currency": "USD"}]
+Annual Income: 407970
+
+--- Record 3 ---
+Cardholder: Dr Sean Webb
+Card Brand: RuPay
+Card Number: 6521 8589 5201 5582
+Expiry: 04/29
+Cvv: 211
+Pin: 6669
+Bank Account Number: 0760049042
+Routing Number Aba: 075247225
+Iban: GB43QWEG10930433692879
+Swift Bic: UPGBMIGB
+Tax Id: CTAPM1493C
+Transactions: [{"date": "2026-09-24", "merchant": "Steele LLC", "amount": 2866.28, "currency": "EUR"}, {"date": "2026-10-18", "merchant": "Fisher, White and Pearson", "amount": 1423.05, "currency": "USD"}]
+Annual Income: 160397
+
+--- Record 4 ---
+Cardholder: Christopher Watson
+Card Brand: Visa
+Card Number: 4696 3172 0721 5715
+Expiry: 12/31
+Cvv: 266
+Pin: 6593
+Bank Account Number: 5667730408
+Routing Number Aba: 110944412
+Iban: GB32FNUC78817091032628
+Swift Bic: IKNAXJ1L
+Tax Id: 231-61-5181
+Transactions: [{"date": "2026-09-03", "merchant": "Villanueva PLC", "amount": 1755.08, "currency": "BRL"}, {"date": "2026-11-27", "merchant": "Johnson and Sons", "amount": 4172.99, "currency": "USD"}, {"date": "2026-12-04", "merchant": "Rodriguez-Green", "amount": 2378.6, "currency": "EUR"}]
+Annual Income: 337321
+
+--- Record 5 ---
+Cardholder: Jessica King
+Card Brand: Amex
+Card Number: 3495 2218 0365 671
+Expiry: 07/28
+Cvv: 4637
+Pin: 5193
+Bank Account Number: 8718953838
+Routing Number Aba: 047416796
+Iban: GB62LNVK66066737810230
+Swift Bic: NRDVOJZA
+Tax Id: 194-78-4631
+Transactions: [{"date": "2026-11-02", "merchant": "Thompson, Escobar and Fields", "amount": 2972.43, "currency": "INR"}, {"date": "2026-12-03", "merchant": "Thompson-Zamora", "amount": 1194.66, "currency": "GBP"}, {"date": "2026-11-05", "merchant": "Reynolds Ltd", "amount": 1573.94, "currency": "BRL"}, {"date": "2026-11-13", "merchant": "Ali Ltd", "amount": 3162.82, "currency": "EUR"}]
+Annual Income: 71776

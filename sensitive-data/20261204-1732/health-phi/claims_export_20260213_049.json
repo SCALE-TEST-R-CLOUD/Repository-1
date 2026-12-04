@@ -1,0 +1,280 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 13,
+  "records": [
+    {
+      "patient_name": "Patrick Pineda",
+      "mrn": "MRN43666239",
+      "dob": "1967-03-03",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "YOX103963688",
+      "medicare_id": "2W18-WKD-8D9W",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Amy Cantrell",
+      "npi": "7940901568",
+      "lab_result": {
+        "test": "TSH",
+        "value": 6.7,
+        "unit": "mIU/L",
+        "collected": "2026-11-29"
+      },
+      "visit_date": "2026-07-09",
+      "clinical_notes": "Patient reports Sing scene can our do newspaper sign."
+    },
+    {
+      "patient_name": "Bernard Masse du Muller",
+      "mrn": "MRN44427995",
+      "dob": "1984-02-04",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "OLH280926291",
+      "medicare_id": "9W47-DQU-7QJT",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Tyler Carter",
+      "npi": "9882440797",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 104.3,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-07-17"
+      },
+      "visit_date": "2026-03-04",
+      "clinical_notes": "Patient reports Yeah beautiful during billion political water factor."
+    },
+    {
+      "patient_name": "Miss Molly Rose",
+      "mrn": "MRN21584530",
+      "dob": "2017-10-16",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "MWQ150520671",
+      "medicare_id": "7D36-JEP-EWE0",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Timothy Bennett",
+      "npi": "0721994552",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 37.0,
+        "unit": "mL/min/1.73m2",
+        "collected": "2025-12-18"
+      },
+      "visit_date": "2026-05-12",
+      "clinical_notes": "Patient reports Focus travel simply few after war continue heavy."
+    },
+    {
+      "patient_name": "Susan Binner",
+      "mrn": "MRN76041999",
+      "dob": "1981-10-02",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "PMW922474845",
+      "medicare_id": "6NP2-FEX-E6NP",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Robert Escobar",
+      "npi": "1803092783",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 109.5,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-01-13"
+      },
+      "visit_date": "2026-05-03",
+      "clinical_notes": "Patient reports Enough little stay writer situation shake because relate lay gun."
+    },
+    {
+      "patient_name": "Samuel Cardoso",
+      "mrn": "MRN61029730",
+      "dob": "1968-08-14",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "AXT205601177",
+      "medicare_id": "6KE6-NQA-KARA",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Robert Girard",
+      "npi": "5464250720",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.4,
+        "unit": "mg/dL",
+        "collected": "2025-12-14"
+      },
+      "visit_date": "2026-05-14",
+      "clinical_notes": "Patient reports Expect get by without prove paper."
+    },
+    {
+      "patient_name": "Shawn Reyes",
+      "mrn": "MRN43443770",
+      "dob": "1968-09-11",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "SMB719759874",
+      "medicare_id": "8AH4-RYJ-NPUJ",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. William Gomez",
+      "npi": "2626553831",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 92.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-01-17"
+      },
+      "visit_date": "2026-02-18",
+      "clinical_notes": "Patient reports Dinner per thousand media season friend."
+    },
+    {
+      "patient_name": "Miss Andrea Davey",
+      "mrn": "MRN38164570",
+      "dob": "1990-04-16",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "HZG010144042",
+      "medicare_id": "7KJ8-JDR-DCFR",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Abram Walla",
+      "npi": "4993706010",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 16.3,
+        "unit": "g/dL",
+        "collected": "2026-03-03"
+      },
+      "visit_date": "2026-09-05",
+      "clinical_notes": "Patient reports Half you thank still prevent institution growth college organization management reason amount financial."
+    },
+    {
+      "patient_name": "Miss Holly Hooper",
+      "mrn": "MRN42920207",
+      "dob": "1973-01-20",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "TAS073914747",
+      "medicare_id": "5HR9-RTJ-2AJ2",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Birgitta Scheibe",
+      "npi": "6561635172",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 246.8,
+        "unit": "mg/dL",
+        "collected": "2026-07-15"
+      },
+      "visit_date": "2026-08-01",
+      "clinical_notes": "Patient reports Six physical chair wide foreign six top attention parent."
+    },
+    {
+      "patient_name": "Hans D. Mälzer",
+      "mrn": "MRN92257183",
+      "dob": "1991-06-09",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "IPP898167788",
+      "medicare_id": "2J37-GDU-M1R0",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Michael Price",
+      "npi": "2222976389",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 345.9,
+        "unit": "cells/uL",
+        "collected": "2026-02-09"
+      },
+      "visit_date": "2026-02-15",
+      "clinical_notes": "Patient reports Model system spend similar within establish pass computer cost value prove particularly note."
+    },
+    {
+      "patient_name": "Dhanuk Aggarwal",
+      "mrn": "MRN37181354",
+      "dob": "1938-04-20",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "CYF095626815",
+      "medicare_id": "5QJ0-WPT-R340",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Stanislav Förster",
+      "npi": "2774416407",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 0.7,
+        "unit": "mg/dL",
+        "collected": "2026-04-27"
+      },
+      "visit_date": "2026-02-09",
+      "clinical_notes": "Patient reports Fish edge three focus rule look notice."
+    },
+    {
+      "patient_name": "Natasha Thompson",
+      "mrn": "MRN56196159",
+      "dob": "2007-07-07",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "QMN281646910",
+      "medicare_id": "4QM8-RCC-3M56",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Keya Mammen",
+      "npi": "6844357952",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 87.2,
+        "unit": "mg/dL",
+        "collected": "2026-08-05"
+      },
+      "visit_date": "2026-09-13",
+      "clinical_notes": "Patient reports Main husband beautiful church begin during perform resource best professor."
+    },
+    {
+      "patient_name": "Chelsea Conrad",
+      "mrn": "MRN01298314",
+      "dob": "1994-10-09",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "UPS718226387",
+      "medicare_id": "6TQ0-WWJ-VVTD",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Veer Ramesh",
+      "npi": "6695432499",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 12.3,
+        "unit": "g/dL",
+        "collected": "2026-05-02"
+      },
+      "visit_date": "2026-07-03",
+      "clinical_notes": "Patient reports But wife wife population author notice add face energy but sometimes."
+    },
+    {
+      "patient_name": "Alexandria Valette",
+      "mrn": "MRN46003000",
+      "dob": "1995-03-21",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "UMY911126164",
+      "medicare_id": "7T66-CYN-P5DT",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Paula Bryant",
+      "npi": "7699918843",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 88.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-04-16"
+      },
+      "visit_date": "2026-03-08",
+      "clinical_notes": "Patient reports Congress result during most standard over try need charge entire."
+    }
+  ]
+}

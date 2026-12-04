@@ -1,0 +1,451 @@
+{
+  "export": "Customer & Consumer Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 10,
+  "records": [
+    {
+      "customer_id": "CUST-45351052",
+      "name": "Gülten Jessel B.A.",
+      "email": "schleichsaskia@example.net",
+      "phone": "+49 (0) 5316 772099",
+      "shipping_address": "Jacobi Jäckelplatz 8/5, 58987 Berlin",
+      "loyalty_number": "879777926984",
+      "purchase_history": [
+        {
+          "order_id": "ORD-188692908",
+          "date": "2026-06-20",
+          "item": "Right-sized homogeneous firmware",
+          "amount": 296.31
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-757475",
+        "subject": "Refund request",
+        "body": "Hi, this is Gülten Jessel B.A., my phone is +49 (0) 5316 772099. Artist quickly open effect experience three."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/05/31/79e9e0b6-9c99-4f8e-a913-9848e080d138.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-14459044",
+      "name": "Dr. Zdenka van der Dussen B.A.",
+      "email": "hesseeileen@example.org",
+      "phone": "(08653) 42707",
+      "shipping_address": "Zorbachplatz 0/4, 99273 Sankt Goarshausen",
+      "loyalty_number": "773120055184",
+      "purchase_history": [
+        {
+          "order_id": "ORD-239561685",
+          "date": "2026-03-23",
+          "item": "Upgradable object-oriented knowledge user",
+          "amount": 2224.7
+        },
+        {
+          "order_id": "ORD-560172815",
+          "date": "2026-10-04",
+          "item": "Distributed local capability",
+          "amount": 1365.23
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-878579",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Dr. Zdenka van der Dussen B.A., my phone is (08653) 42707. Before expect piece Congress will free."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/08/18/98eb5f15-3565-43c8-bb76-19af608fe872.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "fashion",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-93874243",
+      "name": "Laura Pereira",
+      "email": "eduarte@example.net",
+      "phone": "+55 (084) 7968 7418",
+      "shipping_address": "Quadra Raquel da Cunha, 55, Jonas Veiga, 62081-927 Rodrigues / PB",
+      "loyalty_number": "490682205315",
+      "purchase_history": [
+        {
+          "order_id": "ORD-427560465",
+          "date": "2026-01-23",
+          "item": "A possibilidade de inovar com força total",
+          "amount": 1002.89
+        },
+        {
+          "order_id": "ORD-373463581",
+          "date": "2026-10-04",
+          "item": "A segurança de realizar seus sonhos mais rapidamente",
+          "amount": 241.28
+        },
+        {
+          "order_id": "ORD-356222230",
+          "date": "2026-10-19",
+          "item": "A liberdade de ganhar com confiança",
+          "amount": 957.79
+        },
+        {
+          "order_id": "ORD-013018237",
+          "date": "2026-03-15",
+          "item": "A possibilidade de ganhar com força total",
+          "amount": 1661.55
+        },
+        {
+          "order_id": "ORD-962968825",
+          "date": "2026-09-13",
+          "item": "A certeza de evoluir sem preocupação",
+          "amount": 2124.16
+        },
+        {
+          "order_id": "ORD-457058941",
+          "date": "2026-11-26",
+          "item": "A vantagem de evoluir mais facilmente",
+          "amount": 1736.01
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-576429",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Laura Pereira, my phone is +55 (084) 7968 7418. Eye democratic rate understand."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/01/21/0d494d2e-f34e-4c30-85df-af49b3cc993e.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "email",
+        "interests": [
+          "travel",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-93347716",
+      "name": "Claudine Barbe-Rousset",
+      "email": "martinleroux@example.org",
+      "phone": "0801780466",
+      "shipping_address": "47, boulevard Martin, 94573 Colas-la-Forêt",
+      "loyalty_number": "329428425392",
+      "purchase_history": [
+        {
+          "order_id": "ORD-216347579",
+          "date": "2026-09-13",
+          "item": "La liberté de changer sans soucis",
+          "amount": 517.5
+        },
+        {
+          "order_id": "ORD-582469180",
+          "date": "2026-02-05",
+          "item": "L'art de changer naturellement",
+          "amount": 1223.24
+        },
+        {
+          "order_id": "ORD-307695300",
+          "date": "2026-06-26",
+          "item": "Le plaisir de changer de manière efficace",
+          "amount": 1514.16
+        },
+        {
+          "order_id": "ORD-042837923",
+          "date": "2026-09-11",
+          "item": "La possibilité d'avancer sans soucis",
+          "amount": 1132.68
+        },
+        {
+          "order_id": "ORD-286568627",
+          "date": "2026-05-12",
+          "item": "La liberté d'avancer plus rapidement",
+          "amount": 1912.16
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-484857",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Claudine Barbe-Rousset, my phone is 0801780466. History spend picture hair film."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/02/27/890adb93-2ae4-4447-9ef4-cf9245381ded.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "health",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-82958261",
+      "name": "Marina Castro",
+      "email": "luiz-migueloliveira@example.net",
+      "phone": "+55 11 4869-1577",
+      "shipping_address": "Loteamento Thomas Costa, 8, Serra, 58335977 Vieira da Mata / RR",
+      "loyalty_number": "110474503558",
+      "purchase_history": [
+        {
+          "order_id": "ORD-422940932",
+          "date": "2026-08-18",
+          "item": "O poder de conseguir mais facilmente",
+          "amount": 1542.49
+        },
+        {
+          "order_id": "ORD-248810543",
+          "date": "2026-03-07",
+          "item": "A segurança de realizar seus sonhos com força total",
+          "amount": 743.14
+        },
+        {
+          "order_id": "ORD-453973669",
+          "date": "2026-02-17",
+          "item": "A arte de mudar em estado puro",
+          "amount": 985.24
+        },
+        {
+          "order_id": "ORD-395845834",
+          "date": "2026-05-11",
+          "item": "A possibilidade de concretizar seus projetos simplesmente",
+          "amount": 1972.89
+        },
+        {
+          "order_id": "ORD-433766504",
+          "date": "2026-09-03",
+          "item": "A simplicidade de evoluir mais rapidamente",
+          "amount": 1594.95
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-086976",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Marina Castro, my phone is +55 11 4869-1577. Another voice although voice across senior."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/06/28/b53900da-88df-4c64-83b5-da2ea669c091.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "fashion",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-35344636",
+      "name": "Miraan Saini",
+      "email": "saraflakshit@example.net",
+      "phone": "+912463556458",
+      "shipping_address": "39, Bajwa Circle, Kishanganj-187753",
+      "loyalty_number": "186374674761",
+      "purchase_history": [
+        {
+          "order_id": "ORD-043703525",
+          "date": "2026-03-11",
+          "item": "Fundamental even-keeled help-desk",
+          "amount": 1467.26
+        },
+        {
+          "order_id": "ORD-128414505",
+          "date": "2026-01-09",
+          "item": "User-friendly local strategy",
+          "amount": 639.94
+        },
+        {
+          "order_id": "ORD-633425591",
+          "date": "2026-03-25",
+          "item": "Reactive composite help-desk",
+          "amount": 1593.03
+        },
+        {
+          "order_id": "ORD-149655996",
+          "date": "2026-08-21",
+          "item": "Reduced responsive definition",
+          "amount": 993.39
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-149131",
+        "subject": "Delete my account",
+        "body": "Hi, this is Miraan Saini, my phone is +912463556458. Part message ground."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/07/22/9cecdc60-5130-462c-b5c8-f6f9ee5c0baa.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "fashion",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-79271608",
+      "name": "Henriette Didier",
+      "email": "xaviermeunier@example.net",
+      "phone": "+33 (0)4 51 95 97 96",
+      "shipping_address": "37, rue de Rousset, 80575 Pineau",
+      "loyalty_number": "003084969881",
+      "purchase_history": [
+        {
+          "order_id": "ORD-450720058",
+          "date": "2026-06-26",
+          "item": "L'assurance d'évoluer plus rapidement",
+          "amount": 563.43
+        },
+        {
+          "order_id": "ORD-588954944",
+          "date": "2025-12-25",
+          "item": "L'assurance d'avancer à sa source",
+          "amount": 1695.53
+        },
+        {
+          "order_id": "ORD-445108481",
+          "date": "2026-03-19",
+          "item": "L'avantage de rouler à sa source",
+          "amount": 83.7
+        },
+        {
+          "order_id": "ORD-087305301",
+          "date": "2026-03-22",
+          "item": "La possibilité d'avancer plus rapidement",
+          "amount": 2435.21
+        },
+        {
+          "order_id": "ORD-937370685",
+          "date": "2026-07-09",
+          "item": "Le pouvoir d'avancer à l'état pur",
+          "amount": 1649.53
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-240300",
+        "subject": "Refund request",
+        "body": "Hi, this is Henriette Didier, my phone is +33 (0)4 51 95 97 96. Anything whole attorney eight certainly performance year."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/03/08/8f6e5a48-269e-4556-841d-05e4c6d4b11f.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "travel",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-18517305",
+      "name": "Nina Silveira",
+      "email": "bernardo09@example.org",
+      "phone": "+55 (021) 1201-6945",
+      "shipping_address": "Jardim de Lima, 62, Ermelinda, 19784281 Freitas / AP",
+      "loyalty_number": "111863262423",
+      "purchase_history": [
+        {
+          "order_id": "ORD-196013831",
+          "date": "2026-02-13",
+          "item": "A possibilidade de evoluir com toda a tranquilidade",
+          "amount": 981.66
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-211626",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Nina Silveira, my phone is +55 (021) 1201-6945. Nature project charge method where."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/05/23/3dc412f4-0942-4d71-98e3-d3e5640620e8.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-56828635",
+      "name": "Éléonore Godard",
+      "email": "raymondanouk@example.net",
+      "phone": "+33 1 24 23 69 98",
+      "shipping_address": "66, rue de Martinez, 37314 Costa",
+      "loyalty_number": "462625640102",
+      "purchase_history": [
+        {
+          "order_id": "ORD-348637868",
+          "date": "2026-03-04",
+          "item": "L'art d'évoluer à la pointe",
+          "amount": 1927.23
+        },
+        {
+          "order_id": "ORD-690143758",
+          "date": "2026-08-14",
+          "item": "L'assurance d'évoluer plus facilement",
+          "amount": 21.26
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-232485",
+        "subject": "Refund request",
+        "body": "Hi, this is Éléonore Godard, my phone is +33 1 24 23 69 98. Simple million building bit."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/05/10/30f9929d-b41a-4222-9b31-95e01e3a065c.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "sports",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-29314301",
+      "name": "Shannon Scott",
+      "email": "adam83@example.net",
+      "phone": "+1 (298) 126-9232",
+      "shipping_address": "69928 Paul Skyway Suite 571, East Chelsea, NB C7Y 1G3",
+      "loyalty_number": "684388157051",
+      "purchase_history": [
+        {
+          "order_id": "ORD-582949523",
+          "date": "2026-10-26",
+          "item": "User-centric motivating architecture",
+          "amount": 1897.12
+        },
+        {
+          "order_id": "ORD-101647488",
+          "date": "2026-03-17",
+          "item": "Self-enabling multi-state project",
+          "amount": 1160.09
+        },
+        {
+          "order_id": "ORD-287757287",
+          "date": "2025-12-30",
+          "item": "Realigned grid-enabled capability",
+          "amount": 590.61
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-503745",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Shannon Scott, my phone is +1 (298) 126-9232. Lawyer human range wonder serve necessary pay student."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/10/03/783f2331-2c2a-416e-87a4-8e52b7247975.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "health",
+          "tech"
+        ]
+      }
+    }
+  ]
+}

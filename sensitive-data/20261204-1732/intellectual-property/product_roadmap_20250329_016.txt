@@ -1,0 +1,31 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Option-7
+Owner: Reginald Aguilar Jr.
+Patent Pending: US 17/723,480
+Algorithm: Proprietary compression algorithm v3.6: weights=[0.3159, 0.7249, 0.0125, 0.727, 0.9536, 0.723], threshold=0.219
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.771, 0.252, 0.264, 0.662], x)) > 0.63
+Architecture: everybody-gateway -> improve-svc -> postgres://laptop-25.patton-hall.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Multi-lateral upward-trending collaboration"}, {"quarter": "Q1 2028", "item": "Robust tangible throughput"}, {"quarter": "Q4 2026", "item": "Versatile directional array"}, {"quarter": "Q1 2026", "item": "Mandatory stable solution"}]
+R And D Budget Usd: 10511666
+Unreleased Product: LightSlateGray Glass launch 2027-07-25
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Tv-8
+Owner: Paul Lopez
+Patent Pending: US 18/765,236
+Algorithm: Proprietary dedup algorithm v1.4: weights=[0.5818, 0.4384, 0.9187, 0.4082, 0.5668, 0.0091], threshold=0.279
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.626, 0.484, 0.482, 0.104], x)) > 0.65
+Architecture: physical-gateway -> at-svc -> postgres://db-12.coleman-ellis.com:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Devolved human-resource website"}, {"quarter": "Q3 2028", "item": "Right-sized dedicated migration"}, {"quarter": "Q2 2027", "item": "Organized bi-directional matrices"}, {"quarter": "Q1 2027", "item": "Implemented client-driven function"}]
+R And D Budget Usd: 15666099
+Unreleased Product: FloralWhite Fight launch 2027-03-02

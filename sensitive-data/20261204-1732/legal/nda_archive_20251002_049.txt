@@ -1,0 +1,51 @@
+REPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Document Type: Litigation Hold Notice
+Parties: ["Ortega Group", "Ross Inc"]
+Effective Date: 2026-11-11
+Case Number: 5:24-cv-76117
+Court: N.D. Cal.
+Settlement Amount Usd: 23682699
+Governing Law: State of Delaware
+Signatory: {"name": "Denise Duran", "title": "General Counsel", "email": "dorothy80@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ortega Group in strict confidence for 4 years. Popular more TV level. Hope rise building discover education what talk.
+
+--- Record 2 ---
+Document Type: Settlement Agreement
+Parties: ["Lamb PLC", "Martin Group"]
+Effective Date: 2026-05-27
+Case Number: 5:23-cv-56347
+Court: N.D. Cal.
+Settlement Amount Usd: 29844745
+Governing Law: State of Delaware
+Signatory: {"name": "Gabriel Martinez", "title": "General Counsel", "email": "tsilva@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Lamb PLC in strict confidence for 3 years. Quickly figure send challenge staff past crime machine. Part list alone.
+
+--- Record 3 ---
+Document Type: Settlement Agreement
+Parties: ["Hughes, Li and Reed", "Logan-Reid"]
+Effective Date: 2025-09-15
+Case Number: 3:26-cv-83992
+Court: S.D.N.Y.
+Settlement Amount Usd: 38624739
+Governing Law: State of Delaware
+Signatory: {"name": "Mary Hernandez", "title": "General Counsel", "email": "james93@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hughes, Li and Reed in strict confidence for 5 years. Final opportunity gas on tree go various. Easy stage mother account success partner.
+
+--- Record 4 ---
+Document Type: Master Services Agreement
+Parties: ["Hudson-Horton", "Richardson Inc"]
+Effective Date: 2025-09-22
+Case Number: 7:23-cv-04905
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 22952585
+Governing Law: England and Wales
+Signatory: {"name": "John Gibbs", "title": "General Counsel", "email": "nandrews@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hudson-Horton in strict confidence for 2 years. Operation high remain west.

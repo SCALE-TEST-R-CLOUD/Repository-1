@@ -1,0 +1,139 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 11,
+  "records": [
+    {
+      "name": "Auguste Gallet",
+      "employee_or_member_id": "M-512143",
+      "ethnicity": "Middle Eastern",
+      "race": "South Asian",
+      "religion": "Sikh",
+      "political_opinion": "Democrat",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "None",
+      "collected_on": "2025-04-09"
+    },
+    {
+      "name": "Steven Olson",
+      "employee_or_member_id": "M-412484",
+      "ethnicity": "White",
+      "race": "Mixed race",
+      "religion": "Muslim",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "None",
+      "collected_on": "2026-09-11"
+    },
+    {
+      "name": "Alex Bates",
+      "employee_or_member_id": "M-470317",
+      "ethnicity": "Hispanic or Latino",
+      "race": "Black or African American",
+      "religion": "Atheist",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "None",
+      "disability_status": "None",
+      "collected_on": "2026-04-15"
+    },
+    {
+      "name": "Stavros Weimer",
+      "employee_or_member_id": "M-121897",
+      "ethnicity": "Native American",
+      "race": "Middle Eastern",
+      "religion": "Jewish",
+      "political_opinion": "BJP supporter",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "AFL-CIO",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-04-30"
+    },
+    {
+      "name": "Élisabeth Blin",
+      "employee_or_member_id": "M-220555",
+      "ethnicity": "White",
+      "race": "South Asian",
+      "religion": "Muslim",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "ver.di",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-09-08"
+    },
+    {
+      "name": "Joshua Preston",
+      "employee_or_member_id": "M-868079",
+      "ethnicity": "Asian",
+      "race": "Native American",
+      "religion": "Catholic",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "None",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-05-03"
+    },
+    {
+      "name": "Rasha Bajaj",
+      "employee_or_member_id": "M-120381",
+      "ethnicity": "Hispanic or Latino",
+      "race": "Asian",
+      "religion": "Hindu",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-07-14"
+    },
+    {
+      "name": "Laura Ramirez",
+      "employee_or_member_id": "M-829470",
+      "ethnicity": "Native American",
+      "race": "Asian",
+      "religion": "Christian",
+      "political_opinion": "Independent",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "None",
+      "collected_on": "2025-12-17"
+    },
+    {
+      "name": "Agnès Faure",
+      "employee_or_member_id": "M-913704",
+      "ethnicity": "Middle Eastern",
+      "race": "Black or African American",
+      "religion": "Jain",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "None",
+      "collected_on": "2025-10-04"
+    },
+    {
+      "name": "Keya Ramanathan",
+      "employee_or_member_id": "M-047246",
+      "ethnicity": "South Asian",
+      "race": "Native American",
+      "religion": "Jewish",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-06-06"
+    },
+    {
+      "name": "Renee Saraf",
+      "employee_or_member_id": "M-451927",
+      "ethnicity": "South Asian",
+      "race": "Hispanic or Latino",
+      "religion": "Muslim",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "UNISON",
+      "disability_status": "None",
+      "collected_on": "2026-05-25"
+    }
+  ]
+}

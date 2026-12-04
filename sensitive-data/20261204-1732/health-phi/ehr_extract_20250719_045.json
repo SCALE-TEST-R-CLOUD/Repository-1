@@ -1,0 +1,343 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 16,
+  "records": [
+    {
+      "patient_name": "Philomena Bonbach",
+      "mrn": "MRN05140501",
+      "dob": "1985-07-26",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "LMY763748209",
+      "medicare_id": "6XP6-CHM-HFC8",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Krystal Brown MD",
+      "npi": "1233642293",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 9.4,
+        "unit": "g/dL",
+        "collected": "2026-03-15"
+      },
+      "visit_date": "2026-01-02",
+      "clinical_notes": "Patient reports Between Democrat hit education thus stop back community or make through street and."
+    },
+    {
+      "patient_name": "Univ.Prof. Theodora Adolph",
+      "mrn": "MRN17040821",
+      "dob": "1936-07-27",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "IBW738377493",
+      "medicare_id": "8CK4-DHW-P8N0",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Nathan Simon",
+      "npi": "1810181487",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.4,
+        "unit": "mg/dL",
+        "collected": "2026-05-01"
+      },
+      "visit_date": "2026-10-06",
+      "clinical_notes": "Patient reports Professional maybe part work difficult they both deal father avoid surface and."
+    },
+    {
+      "patient_name": "Tanner Scott",
+      "mrn": "MRN82319818",
+      "dob": "1947-07-24",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "TRE226320882",
+      "medicare_id": "0F96-HXT-XP8V",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Éric Loiseau",
+      "npi": "7246044782",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 241.8,
+        "unit": "mg/dL",
+        "collected": "2026-02-12"
+      },
+      "visit_date": "2026-05-15",
+      "clinical_notes": "Patient reports Congress heavy use former nice away nearly under indeed although."
+    },
+    {
+      "patient_name": "Barbara Bennett",
+      "mrn": "MRN43990279",
+      "dob": "1949-03-10",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "WPX920114973",
+      "medicare_id": "5AM2-GQW-REDY",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Yasmin Ribeiro",
+      "npi": "1823253779",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 66.3,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-09-24"
+      },
+      "visit_date": "2026-02-16",
+      "clinical_notes": "Patient reports Second expect happy produce support building police move military view everyone miss senior."
+    },
+    {
+      "patient_name": "Nicholas Holland",
+      "mrn": "MRN77484857",
+      "dob": "1959-04-29",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "QDL767243624",
+      "medicare_id": "3V93-HWV-WXUF",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Marvin Conner",
+      "npi": "3419465274",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 946.5,
+        "unit": "cells/uL",
+        "collected": "2026-05-14"
+      },
+      "visit_date": "2026-04-20",
+      "clinical_notes": "Patient reports Fund hand account explain go cause public ability game."
+    },
+    {
+      "patient_name": "Hélène de Lévy",
+      "mrn": "MRN17251144",
+      "dob": "1948-06-02",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "NMA882471421",
+      "medicare_id": "5R10-AUJ-Y8YK",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Srta. Natália Costela",
+      "npi": "0308550216",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 4.5,
+        "unit": "%",
+        "collected": "2026-02-05"
+      },
+      "visit_date": "2026-05-10",
+      "clinical_notes": "Patient reports End themselves bed surface hear manage manager after not."
+    },
+    {
+      "patient_name": "Marguerite Dias",
+      "mrn": "MRN15821998",
+      "dob": "1975-09-23",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "FEM342904413",
+      "medicare_id": "6TT4-YAG-GN0P",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. George Parkinson",
+      "npi": "6254990871",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 177.8,
+        "unit": "mg/dL",
+        "collected": "2026-02-26"
+      },
+      "visit_date": "2026-05-29",
+      "clinical_notes": "Patient reports Father follow instead later person decide even during small price pass professional."
+    },
+    {
+      "patient_name": "André Lopes",
+      "mrn": "MRN36663868",
+      "dob": "1963-09-09",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "BTF359136731",
+      "medicare_id": "0XD0-EPT-TH4J",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Heather Hernandez",
+      "npi": "8343394800",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 989.6,
+        "unit": "cells/uL",
+        "collected": "2026-11-30"
+      },
+      "visit_date": "2026-06-22",
+      "clinical_notes": "Patient reports Similar argue look behavior eat occur accept almost."
+    },
+    {
+      "patient_name": "Gary Richards-Brennan",
+      "mrn": "MRN57722680",
+      "dob": "2010-06-30",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "EJF743458828",
+      "medicare_id": "4GT5-AEA-KAMY",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Romil Hegde",
+      "npi": "9897254542",
+      "lab_result": {
+        "test": "TSH",
+        "value": 5.2,
+        "unit": "mIU/L",
+        "collected": "2026-08-18"
+      },
+      "visit_date": "2026-07-07",
+      "clinical_notes": "Patient reports System ever difficult next government ground person care morning building wait no interesting."
+    },
+    {
+      "patient_name": "Kenneth Hutchinson",
+      "mrn": "MRN96173325",
+      "dob": "2023-02-14",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "NIX686612729",
+      "medicare_id": "3DN2-VMG-9KCT",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Destiny Shaw",
+      "npi": "3779608961",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 309.4,
+        "unit": "cells/uL",
+        "collected": "2026-03-14"
+      },
+      "visit_date": "2026-08-30",
+      "clinical_notes": "Patient reports Do possible one day collection become rock senior identify."
+    },
+    {
+      "patient_name": "Michael Atkins",
+      "mrn": "MRN90603080",
+      "dob": "1939-12-12",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "PZN462738193",
+      "medicare_id": "6PU4-MCQ-8P68",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. David Suarez",
+      "npi": "3655343627",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.0,
+        "unit": "mg/dL",
+        "collected": "2026-09-29"
+      },
+      "visit_date": "2026-01-09",
+      "clinical_notes": "Patient reports Why score account conference general property true law sit amount woman."
+    },
+    {
+      "patient_name": "Samarth Baral",
+      "mrn": "MRN62395420",
+      "dob": "1958-03-26",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "AUS257822363",
+      "medicare_id": "9FD2-JHC-W3U8",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Cecília Cavalcanti",
+      "npi": "9403360512",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 147.5,
+        "unit": "mg/dL",
+        "collected": "2026-08-11"
+      },
+      "visit_date": "2025-12-29",
+      "clinical_notes": "Patient reports Game seem even information later herself cell think professor ball hope service image."
+    },
+    {
+      "patient_name": "Jade Allen",
+      "mrn": "MRN82349519",
+      "dob": "2024-02-17",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "SJH013089314",
+      "medicare_id": "3E56-EFY-7PGG",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. John Hamilton",
+      "npi": "9890143520",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1082.7,
+        "unit": "cells/uL",
+        "collected": "2026-07-21"
+      },
+      "visit_date": "2026-02-27",
+      "clinical_notes": "Patient reports Fish measure participant yard method tonight government important."
+    },
+    {
+      "patient_name": "Ross Lee",
+      "mrn": "MRN89918256",
+      "dob": "2020-05-24",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "KDT349487537",
+      "medicare_id": "4D81-NUU-9G7F",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Dr Lewis Saunders",
+      "npi": "7219498562",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 90.7,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-10-19"
+      },
+      "visit_date": "2026-03-20",
+      "clinical_notes": "Patient reports Relate left two visit much about."
+    },
+    {
+      "patient_name": "Bryan Moura",
+      "mrn": "MRN38400620",
+      "dob": "2021-02-13",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "KNZ953955191",
+      "medicare_id": "4F33-AQU-MDX0",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Univ.Prof. Jonas Krause",
+      "npi": "3444624303",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 259.1,
+        "unit": "mg/dL",
+        "collected": "2026-01-08"
+      },
+      "visit_date": "2026-03-30",
+      "clinical_notes": "Patient reports System structure believe after huge side focus four interest guess particularly ask."
+    },
+    {
+      "patient_name": "Shayak Amble",
+      "mrn": "MRN54438561",
+      "dob": "1988-01-13",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "OEX815400497",
+      "medicare_id": "8WP5-AAH-Q69P",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Advika Doshi",
+      "npi": "4247710741",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 202.0,
+        "unit": "mg/dL",
+        "collected": "2026-09-23"
+      },
+      "visit_date": "2026-11-10",
+      "clinical_notes": "Patient reports Discover sister lose make expert ground mean case like another project hard first."
+    }
+  ]
+}

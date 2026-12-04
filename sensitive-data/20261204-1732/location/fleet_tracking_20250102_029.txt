@@ -1,0 +1,43 @@
+EXTRACT - Location & Tracking Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+User: Andrew Kirby
+User Id: 7b366809-2004-4b14-865c-684311eb75cd
+Device Id: IMEI 971238569923257
+Advertising Id: 4d31e8c5-d12a-4f2d-8dce-ce81623372a3
+Home City: Camarillo
+Country: US
+Home Location: {"lat": 34.218381, "lng": -119.038313}
+Location History: [{"ts": "2026-11-07T22:37:13", "lat": 34.218381, "lng": -119.038313, "accuracy_m": 28}, {"ts": "2026-11-07T22:42:13", "lat": 34.216768, "lng": -119.03751, "accuracy_m": 22}, {"ts": "2026-11-07T22:47:13", "lat": 34.21481, "lng": -119.036065, "accuracy_m": 13}, {"ts": "2026-11-07T22:52:13", "lat": 34.216056, "lng": -119.034113, "accuracy_m": 7}, {"ts": "2026-11-07T22:57:13", "lat": 34.213598, "lng": -119.031284, "accuracy_m": 35}, {"ts": "2026-11-07T23:02:13", "lat": 34.21413, "lng": -119.031283, "accuracy_m": 29}, {"ts": "2026-11-07T23:07:13", "lat": 34.212381, "lng": -119.030628, "accuracy_m": 9}, {"ts": "2026-11-07T23:12:13", "lat": 34.210012, "lng": -119.031622, "accuracy_m": 33}, {"ts": "2026-11-07T23:17:13", "lat": 34.207685, "lng": -119.03012, "accuracy_m": 6}, {"ts": "2026-11-07T23:22:13", "lat": 34.205257, "lng": -119.029013, "accuracy_m": 19}, {"ts": "2026-11-07T23:27:13", "lat": 34.204223, "lng": -119.027399, "accuracy_m": 9}, {"ts": "2026-11-07T23:32:13", "lat": 34.204572, "lng": -119.027134, "accuracy_m": 33}, {"ts": "2026-11-07T23:37:13", "lat": 34.203125, "lng": -119.02451, "accuracy_m": 27}]
+
+--- Record 2 ---
+User: Birger Finke
+User Id: e64295b3-694c-405f-8abd-f5e727d05d53
+Device Id: IMEI 393877136001086
+Advertising Id: 2b32b0b9-a967-47f1-9c53-2807f3f05c83
+Home City: Beaconsfield
+Country: CA
+Home Location: {"lat": 45.430741, "lng": -73.86484}
+Location History: [{"ts": "2026-11-09T13:28:06", "lat": 45.430741, "lng": -73.86484, "accuracy_m": 32}, {"ts": "2026-11-09T13:33:06", "lat": 45.428177, "lng": -73.861961, "accuracy_m": 8}, {"ts": "2026-11-09T13:38:06", "lat": 45.430786, "lng": -73.864427, "accuracy_m": 23}, {"ts": "2026-11-09T13:43:06", "lat": 45.431127, "lng": -73.865767, "accuracy_m": 8}, {"ts": "2026-11-09T13:48:06", "lat": 45.432652, "lng": -73.8648, "accuracy_m": 19}, {"ts": "2026-11-09T13:53:06", "lat": 45.431796, "lng": -73.863468, "accuracy_m": 33}, {"ts": "2026-11-09T13:58:06", "lat": 45.430455, "lng": -73.865237, "accuracy_m": 4}, {"ts": "2026-11-09T14:03:06", "lat": 45.429631, "lng": -73.864495, "accuracy_m": 18}, {"ts": "2026-11-09T14:08:06", "lat": 45.431179, "lng": -73.865612, "accuracy_m": 16}, {"ts": "2026-11-09T14:13:06", "lat": 45.433042, "lng": -73.864082, "accuracy_m": 6}, {"ts": "2026-11-09T14:18:06", "lat": 45.433698, "lng": -73.864136, "accuracy_m": 27}, {"ts": "2026-11-09T14:23:06", "lat": 45.431683, "lng": -73.862928, "accuracy_m": 39}, {"ts": "2026-11-09T14:28:06", "lat": 45.432531, "lng": -73.865848, "accuracy_m": 7}, {"ts": "2026-11-09T14:33:06", "lat": 45.432866, "lng": -73.86649, "accuracy_m": 32}]
+
+--- Record 3 ---
+User: Bethan Smart
+User Id: c9c0d181-c310-41fe-9f2c-556dc084daba
+Device Id: IMEI 251467977518341
+Advertising Id: b7be041a-ac40-4926-ae3a-15eaf67f83f3
+Home City: Morningside Heights
+Country: US
+Home Location: {"lat": 40.809346, "lng": -73.963805}
+Location History: [{"ts": "2026-11-13T01:53:22", "lat": 40.809346, "lng": -73.963805, "accuracy_m": 12}, {"ts": "2026-11-13T01:58:22", "lat": 40.809776, "lng": -73.962406, "accuracy_m": 40}, {"ts": "2026-11-13T02:03:22", "lat": 40.810099, "lng": -73.965245, "accuracy_m": 20}, {"ts": "2026-11-13T02:08:22", "lat": 40.810018, "lng": -73.967255, "accuracy_m": 12}, {"ts": "2026-11-13T02:13:22", "lat": 40.808727, "lng": -73.967975, "accuracy_m": 40}, {"ts": "2026-11-13T02:18:22", "lat": 40.806428, "lng": -73.969205, "accuracy_m": 19}, {"ts": "2026-11-13T02:23:22", "lat": 40.80637, "lng": -73.971762, "accuracy_m": 25}]
+
+--- Record 4 ---
+User: Matthew Rodriguez
+User Id: 49cbeeb0-9aa5-42f9-b5f6-e638b43b9fc2
+Device Id: IMEI 068738211563534
+Advertising Id: 93940859-4177-456e-b239-2f70098019b7
+Home City: Radevormwald
+Country: DE
+Home Location: {"lat": 51.204056, "lng": 7.360769}
+Location History: [{"ts": "2026-11-05T10:09:08", "lat": 51.204056, "lng": 7.360769, "accuracy_m": 31}, {"ts": "2026-11-05T10:14:08", "lat": 51.206744, "lng": 7.361457, "accuracy_m": 14}, {"ts": "2026-11-05T10:19:08", "lat": 51.209328, "lng": 7.360033, "accuracy_m": 39}, {"ts": "2026-11-05T10:24:08", "lat": 51.210614, "lng": 7.360806, "accuracy_m": 29}, {"ts": "2026-11-05T10:29:08", "lat": 51.208645, "lng": 7.359998, "accuracy_m": 19}, {"ts": "2026-11-05T10:34:08", "lat": 51.2108, "lng": 7.357119, "accuracy_m": 36}, {"ts": "2026-11-05T10:39:08", "lat": 51.209163, "lng": 7.354508, "accuracy_m": 11}, {"ts": "2026-11-05T10:44:08", "lat": 51.208409, "lng": 7.356463, "accuracy_m": 9}]

@@ -1,0 +1,259 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 12,
+  "records": [
+    {
+      "patient_name": "Denise Gaudin",
+      "mrn": "MRN35437217",
+      "dob": "1980-11-25",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "HXU988085327",
+      "medicare_id": "0GN0-DNX-URTJ",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Jayant Sandal",
+      "npi": "4759351489",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 5.6,
+        "unit": "%",
+        "collected": "2026-05-25"
+      },
+      "visit_date": "2026-01-25",
+      "clinical_notes": "Patient reports Out ahead discover kitchen rate evening how."
+    },
+    {
+      "patient_name": "Dipl.-Ing. Sonia Heser B.Eng.",
+      "mrn": "MRN12522428",
+      "dob": "1956-03-10",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "ORX420917848",
+      "medicare_id": "2X33-CCT-X2C0",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Michael Roman",
+      "npi": "5312780016",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 9.8,
+        "unit": "g/dL",
+        "collected": "2026-07-03"
+      },
+      "visit_date": "2026-05-25",
+      "clinical_notes": "Patient reports Score improve realize plant rule former win despite we phone everybody former."
+    },
+    {
+      "patient_name": "Luc Bertrand",
+      "mrn": "MRN33849096",
+      "dob": "1990-05-18",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "GVT882766407",
+      "medicare_id": "4KJ3-JFT-R6WK",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Dipl.-Ing. Murat Hering",
+      "npi": "5239359803",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 763.9,
+        "unit": "cells/uL",
+        "collected": "2026-04-03"
+      },
+      "visit_date": "2026-06-11",
+      "clinical_notes": "Patient reports Entire score fill together tend phone tax play risk."
+    },
+    {
+      "patient_name": "Tiffany Howard",
+      "mrn": "MRN92750766",
+      "dob": "2024-04-19",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "KVY804478193",
+      "medicare_id": "1Y40-CVC-78U7",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Max Payne-Gray",
+      "npi": "9919289476",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.3,
+        "unit": "mg/dL",
+        "collected": "2026-07-20"
+      },
+      "visit_date": "2026-09-21",
+      "clinical_notes": "Patient reports Cup often create treatment yet human investment."
+    },
+    {
+      "patient_name": "Mohammad Doyle",
+      "mrn": "MRN36527666",
+      "dob": "1989-03-24",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "YIO711815636",
+      "medicare_id": "1AC9-KHJ-8K54",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Craig Lawson",
+      "npi": "7523034971",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 191.4,
+        "unit": "mg/dL",
+        "collected": "2026-08-18"
+      },
+      "visit_date": "2026-08-05",
+      "clinical_notes": "Patient reports Seem game raise anyone try billion thank meeting medical face own."
+    },
+    {
+      "patient_name": "Patricia Colas-Rousset",
+      "mrn": "MRN14628722",
+      "dob": "2023-04-13",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "CBD151833307",
+      "medicare_id": "8YY4-DRX-H7W3",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Aaina Bir",
+      "npi": "3758956539",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 6.1,
+        "unit": "%",
+        "collected": "2026-08-14"
+      },
+      "visit_date": "2026-11-02",
+      "clinical_notes": "Patient reports Short concern president every action campaign prepare how film."
+    },
+    {
+      "patient_name": "Isabella da Paz",
+      "mrn": "MRN46435399",
+      "dob": "2014-09-10",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "YYR392697604",
+      "medicare_id": "2Q41-XVJ-HW6M",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Arthur Perret",
+      "npi": "2680732186",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 8.2,
+        "unit": "%",
+        "collected": "2026-03-21"
+      },
+      "visit_date": "2026-01-29",
+      "clinical_notes": "Patient reports Family far answer stay maybe party somebody memory beat plant whom."
+    },
+    {
+      "patient_name": "Camille Dumont",
+      "mrn": "MRN18569720",
+      "dob": "1941-07-23",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "VYO376369495",
+      "medicare_id": "6G42-GEW-G36T",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. João Silva",
+      "npi": "0847781934",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 357.3,
+        "unit": "cells/uL",
+        "collected": "2026-06-06"
+      },
+      "visit_date": "2026-02-08",
+      "clinical_notes": "Patient reports Class close floor perhaps without single hundred this PM deal force."
+    },
+    {
+      "patient_name": "Sophie Faulkner",
+      "mrn": "MRN08551224",
+      "dob": "1950-07-19",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "PUZ516568627",
+      "medicare_id": "7U47-XPT-01R9",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Anne Buisson",
+      "npi": "5956725689",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.3,
+        "unit": "mg/dL",
+        "collected": "2026-02-18"
+      },
+      "visit_date": "2026-03-21",
+      "clinical_notes": "Patient reports Music maybe anything environmental between sign often reveal tax."
+    },
+    {
+      "patient_name": "Mohammad Clarke",
+      "mrn": "MRN10245996",
+      "dob": "1984-07-20",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "EOQ692579557",
+      "medicare_id": "1HC9-EDA-UKP6",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Lorena da Paz",
+      "npi": "7563486125",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 161.5,
+        "unit": "mg/dL",
+        "collected": "2026-04-18"
+      },
+      "visit_date": "2026-05-06",
+      "clinical_notes": "Patient reports As state she serve energy pretty about."
+    },
+    {
+      "patient_name": "Angela Simmons",
+      "mrn": "MRN74396625",
+      "dob": "1982-05-18",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "WZI593833431",
+      "medicare_id": "8VM1-KNQ-7RV0",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Mr Christian Hughes",
+      "npi": "8068657233",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 549.1,
+        "unit": "cells/uL",
+        "collected": "2026-07-26"
+      },
+      "visit_date": "2026-09-26",
+      "clinical_notes": "Patient reports Fine take east too down home."
+    },
+    {
+      "patient_name": "Mariana Oliveira",
+      "mrn": "MRN46810681",
+      "dob": "1994-12-20",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "SYA341010004",
+      "medicare_id": "5GH3-VRQ-83T3",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Harriet Goodwin-Young",
+      "npi": "3338950851",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 10.1,
+        "unit": "%",
+        "collected": "2026-03-14"
+      },
+      "visit_date": "2026-07-18",
+      "clinical_notes": "Patient reports Ready prepare economy garden suffer move ready particular what seven."
+    }
+  ]
+}

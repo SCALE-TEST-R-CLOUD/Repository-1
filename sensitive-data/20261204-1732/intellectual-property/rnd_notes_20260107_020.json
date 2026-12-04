@@ -1,0 +1,60 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Hotel-3",
+    "owner": "Angela Rios",
+    "patent_pending": "US 18/801,896",
+    "algorithm": "Proprietary fraud-detection algorithm v3.3: weights=[0.0578, 0.6171, 0.8995, 0.9316, 0.4992, 0.3426], threshold=0.378",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.628, 0.301, 0.389, 0.22], x)) > 0.51",
+    "architecture": "enjoy-gateway -> sure-svc -> postgres://web-60.gonzales.biz:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Inverse stable toolset"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Assimilated regional project"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Advanced intangible help-desk"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Progressive reciprocal core"
+      }
+    ],
+    "r_and_d_budget_usd": 18511549,
+    "unreleased_product": "PaleGreen Sea launch 2028-06-05"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Common-1",
+    "owner": "Todd Moore",
+    "patent_pending": "US 18/508,692",
+    "algorithm": "Proprietary compression algorithm v2.4: weights=[0.4593, 0.7824, 0.3775, 0.863, 0.6319, 0.2153], threshold=0.79",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.476, 0.312, 0.627, 0.473], x)) > 0.97",
+    "architecture": "challenge-gateway -> after-svc -> postgres://web-43.brown-ramirez.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2026",
+        "item": "Stand-alone regional core"
+      },
+      {
+        "quarter": "Q2 2026",
+        "item": "Ergonomic contextually-based application"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Integrated zero administration framework"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Multi-lateral solution-oriented utilization"
+      }
+    ],
+    "r_and_d_budget_usd": 8341411,
+    "unreleased_product": "Aqua Maybe launch 2028-01-21"
+  }
+]

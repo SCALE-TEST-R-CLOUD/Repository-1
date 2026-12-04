@@ -1,0 +1,835 @@
+EXPORT - Logs & Telemetry (Identifiable)
+Generated: 2026-12-04 17:32   Records: 64
+============================================================
+
+--- Record 1 ---
+Timestamp: 2026-12-03T09:40:33Z
+User Id: u9816940
+User Email: parellano@example.net
+Src Ip: 211.128.168.235
+User Agent: Opera/9.26.(X11; Linux x86_64; fr-CH) Presto/2.9.164 Version/12.00
+Action: login.success
+Resource: /api/v1/payroll/170073
+Session Id: 07ff81297be0428fb436511653cfb3c8
+Device Id: dbb9d56c-4210-4357-8062-b387251ef6d7
+Geo: {"city": "Charlesside", "lat": -8.434324, "lng": 159.286939}
+Status: 201
+
+--- Record 2 ---
+Timestamp: 2026-11-25T10:23:37Z
+User Id: u4856162
+User Email: hillmichelle@example.net
+Src Ip: 154.122.56.225
+User Agent: Opera/8.71.(Windows 98; az-IN) Presto/2.9.164 Version/11.00
+Action: role.granted
+Resource: /api/v1/accounts/637789
+Session Id: c9d73b3b54904d3d9e88e6ca2c4ed813
+Device Id: dfcd155e-d6e3-436e-b632-a553c0b2d756
+Geo: {"city": "Port Gregg", "lat": 46.2664995, "lng": 142.500358}
+Status: 403
+
+--- Record 3 ---
+Timestamp: 2026-11-05T18:17:12Z
+User Id: u8203264
+User Email: joshuawalker@example.com
+Src Ip: 16.182.48.142
+User Agent: Mozilla/5.0 (compatible; MSIE 6.0; Windows 98; Win 9x 4.90; Trident/4.0)
+Action: mfa.disabled
+Resource: /api/v1/accounts/853279
+Session Id: 540fc8fdd91c4c78bbc4c594679cbb66
+Device Id: 89498899-d9d1-495a-a1ee-ef036056d6f8
+Geo: {"city": "Josephtown", "lat": 12.916555, "lng": -170.39786}
+Status: 200
+
+--- Record 4 ---
+Timestamp: 2026-11-23T09:33:25Z
+User Id: u9613085
+User Email: bkelly@example.com
+Src Ip: 169.185.121.137
+User Agent: Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.2; Trident/4.1)
+Action: login.success
+Resource: /api/v1/accounts/731004
+Session Id: 996d805f0b7446398bfe49e11cacea08
+Device Id: 6d9ac273-b951-40a8-8b2c-20898337fc83
+Geo: {"city": "North Brookeborough", "lat": -9.316731, "lng": 154.447582}
+Status: 200
+
+--- Record 5 ---
+Timestamp: 2026-11-22T07:30:38Z
+User Id: u6016535
+User Email: kristiefrench@example.com
+Src Ip: 47.24.87.130
+User Agent: Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 6.1; Trident/3.0)
+Action: login.success
+Resource: /api/v1/accounts/181638
+Session Id: 3a59204532a3487f87778f465850de4d
+Device Id: bd9b6be2-6a15-4cda-ac5e-c0be65329e29
+Geo: {"city": "Port Joel", "lat": 44.515992, "lng": -54.406108}
+Status: 401
+
+--- Record 6 ---
+Timestamp: 2026-12-01T17:00:09Z
+User Id: u5459671
+User Email: bushjohn@example.org
+Src Ip: 222.68.98.84
+User Agent: Mozilla/5.0 (Macintosh; U; PPC Mac OS X 10_10_8 rv:2.0; tg-TJ) AppleWebKit/531.28.4 (KHTML, like Gecko) Version/5.1 Safari/531.28.4
+Action: mfa.disabled
+Resource: /api/v1/patients/784118
+Session Id: 06dd959638ce4451a06677475526889d
+Device Id: 601a12f6-0b09-4117-8750-61d5a7125100
+Geo: {"city": "Davidhaven", "lat": -13.1994035, "lng": 39.37946}
+Status: 201
+
+--- Record 7 ---
+Timestamp: 2026-11-12T18:09:40Z
+User Id: u3004355
+User Email: kgomez@example.net
+Src Ip: 117.251.134.210
+User Agent: Mozilla/5.0 (iPad; CPU iPad OS 14_2_1 like Mac OS X) AppleWebKit/534.1 (KHTML, like Gecko) FxiOS/17.9b9200.0 Mobile/76X608 Safari/534.1
+Action: record.export
+Resource: /api/v1/patients/644909
+Session Id: 7d201497b80d42e7bedb09b139fd044c
+Device Id: e4b90ab1-c53e-4f26-bfd6-c916b96e4afb
+Geo: {"city": "Seanport", "lat": -89.284454, "lng": -71.560431}
+Status: 200
+
+--- Record 8 ---
+Timestamp: 2026-11-29T23:28:30Z
+User Id: u4387294
+User Email: whiteregina@example.com
+Src Ip: 136.237.235.60
+User Agent: Mozilla/5.0 (Windows NT 4.0) AppleWebKit/534.2 (KHTML, like Gecko) Chrome/38.0.850.0 Safari/534.2
+Action: password.reset
+Resource: /api/v1/payroll/861811
+Session Id: 633517530e6a4f79ab7eec10bb6d6778
+Device Id: f4b89640-96b3-4688-a034-b0e0dc81b4fa
+Geo: {"city": "New Jeffrey", "lat": 59.0914155, "lng": -75.462872}
+Status: 200
+
+--- Record 9 ---
+Timestamp: 2026-11-13T16:32:15Z
+User Id: u0372242
+User Email: romeromark@example.org
+Src Ip: 98.47.42.199
+User Agent: Opera/8.85.(Windows NT 5.0; ms-MY) Presto/2.9.162 Version/12.00
+Action: login.failed
+Resource: /api/v1/patients/428457
+Session Id: f99fe7e201ae4feb9313e33dd654b56b
+Device Id: f939d8b7-4854-4549-95b4-eb4a5b6e9209
+Geo: {"city": "Patelhaven", "lat": -23.284994, "lng": 167.740106}
+Status: 201
+
+--- Record 10 ---
+Timestamp: 2026-11-29T08:10:47Z
+User Id: u8134226
+User Email: zburns@example.net
+Src Ip: 207.128.183.241
+User Agent: Mozilla/5.0 (Windows CE; uz-UZ; rv:1.9.2.20) Gecko/2014-02-09 12:01:30 Firefox/3.6.19
+Action: login.success
+Resource: /api/v1/accounts/401105
+Session Id: e73febdd7aa14cd483977cbfd783381a
+Device Id: 73e9afbf-6767-4da2-aef2-f2f49965939e
+Geo: {"city": "East Jessicaborough", "lat": 85.009649, "lng": 42.541605}
+Status: 200
+
+--- Record 11 ---
+Timestamp: 2026-11-06T03:15:05Z
+User Id: u5184012
+User Email: tracy47@example.org
+Src Ip: 214.144.128.7
+User Agent: Mozilla/5.0 (Macintosh; U; PPC Mac OS X 10_5_5) AppleWebKit/531.2 (KHTML, like Gecko) Chrome/20.0.873.0 Safari/531.2
+Action: password.reset
+Resource: /api/v1/payroll/541793
+Session Id: 27ab784fc1754d07a685b2811806669a
+Device Id: ffc9fe25-8f91-4349-b68d-028c7969ace4
+Geo: {"city": "Lake Bethany", "lat": -13.826269, "lng": 34.344213}
+Status: 201
+
+--- Record 12 ---
+Timestamp: 2026-11-07T00:35:27Z
+User Id: u9816065
+User Email: hallaustin@example.org
+Src Ip: 106.91.227.204
+User Agent: Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_6_5 rv:4.0; bn-IN) AppleWebKit/533.42.7 (KHTML, like Gecko) Version/4.0.3 Safari/533.42.7
+Action: file.download
+Resource: /api/v1/payroll/814137
+Session Id: 9a0d4060d6e646daafa2f2a8a67c4b81
+Device Id: fcb67f6d-006d-41b8-9010-f3d99d85dfbf
+Geo: {"city": "West Adamview", "lat": 84.6580345, "lng": 153.172419}
+Status: 401
+
+--- Record 13 ---
+Timestamp: 2026-11-15T04:39:58Z
+User Id: u1236322
+User Email: franklinnancy@example.com
+Src Ip: 211.102.248.196
+User Agent: Opera/8.41.(X11; Linux x86_64; sw-KE) Presto/2.9.186 Version/10.00
+Action: mfa.disabled
+Resource: /api/v1/customers/779195
+Session Id: d84f9c9db7dc4d35a6edc4639bb6d7e8
+Device Id: 97242ebf-6642-4b39-8162-889f6fa258c9
+Geo: {"city": "Williamsfort", "lat": -22.8799785, "lng": -59.241595}
+Status: 200
+
+--- Record 14 ---
+Timestamp: 2026-11-24T12:44:32Z
+User Id: u1286826
+User Email: joannalopez@example.com
+Src Ip: 17.92.79.19
+User Agent: Mozilla/5.0 (Macintosh; PPC Mac OS X 10_9_3 rv:6.0; bo-IN) AppleWebKit/531.31.7 (KHTML, like Gecko) Version/5.0 Safari/531.31.7
+Action: password.reset
+Resource: /api/v1/payroll/723284
+Session Id: e26ba02295604663a74e2c0b024885b6
+Device Id: 2ce8cb51-ba39-439e-bac6-db7543bac446
+Geo: {"city": "Lake Sydney", "lat": -64.354004, "lng": -19.231163}
+Status: 201
+
+--- Record 15 ---
+Timestamp: 2026-11-08T01:24:07Z
+User Id: u3112554
+User Email: maxmeza@example.org
+Src Ip: 211.67.139.144
+User Agent: Mozilla/5.0 (Macintosh; PPC Mac OS X 10_8_8; rv:1.9.4.20) Gecko/2023-08-21 21:51:15 Firefox/3.8
+Action: mfa.disabled
+Resource: /api/v1/payroll/514314
+Session Id: b2d6c6ff69b24c2c9577c5ff2d4f476f
+Device Id: 3bcd1fb1-524b-4c26-aa62-9ee3ddbf2d15
+Geo: {"city": "North Vickieside", "lat": 7.1215685, "lng": 85.660846}
+Status: 201
+
+--- Record 16 ---
+Timestamp: 2026-12-02T17:03:47Z
+User Id: u7365072
+User Email: andrewparker@example.net
+Src Ip: 172.183.196.144
+User Agent: Mozilla/5.0 (Windows NT 5.0; cmn-TW; rv:1.9.1.20) Gecko/2015-05-16 06:03:30 Firefox/4.0
+Action: password.reset
+Resource: /api/v1/patients/525229
+Session Id: f1f8242c984843e28be58b65addf0437
+Device Id: 2daf4246-d696-462b-841d-5e090236b1bc
+Geo: {"city": "Collinshaven", "lat": -61.141682, "lng": 143.731746}
+Status: 403
+
+--- Record 17 ---
+Timestamp: 2026-11-17T08:07:35Z
+User Id: u9347888
+User Email: smithkristen@example.com
+Src Ip: 196.116.96.138
+User Agent: Mozilla/5.0 (Android 4.0.1; Mobile; rv:60.0) Gecko/60.0 Firefox/60.0
+Action: login.failed
+Resource: /api/v1/accounts/547305
+Session Id: 5056702c4fd94cfa9028fbfc93e9e570
+Device Id: ec4bea40-9eea-45d4-b8d4-45bd4a46ae99
+Geo: {"city": "East Ginaberg", "lat": 40.170177, "lng": 22.871293}
+Status: 200
+
+--- Record 18 ---
+Timestamp: 2026-11-30T22:01:21Z
+User Id: u5874928
+User Email: smallzachary@example.org
+Src Ip: 131.36.164.114
+User Agent: Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.0; Trident/5.0)
+Action: file.download
+Resource: /api/v1/customers/601225
+Session Id: 01c5bea3fbae436c8a556f5c40fedded
+Device Id: f67ad16f-156a-4fbd-b7a6-6ca847377d86
+Geo: {"city": "Kristinafort", "lat": 41.7538745, "lng": -173.440709}
+Status: 200
+
+--- Record 19 ---
+Timestamp: 2026-11-22T13:53:14Z
+User Id: u4194814
+User Email: anneadams@example.net
+Src Ip: 221.120.199.30
+User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_2) AppleWebKit/531.1 (KHTML, like Gecko) Chrome/16.0.848.0 Safari/531.1
+Action: role.granted
+Resource: /api/v1/payroll/267546
+Session Id: f7c02dece74f4ecf961b0b83a40cd290
+Device Id: 7f832e75-4415-494d-90ba-06905c4a8ca0
+Geo: {"city": "South Elizabethland", "lat": -49.491381, "lng": -143.336211}
+Status: 200
+
+--- Record 20 ---
+Timestamp: 2026-11-17T21:24:11Z
+User Id: u2178218
+User Email: rodriguezlindsey@example.net
+Src Ip: 105.105.109.240
+User Agent: Mozilla/5.0 (Windows NT 5.0; eo-US; rv:1.9.1.20) Gecko/2018-11-21 05:58:16 Firefox/10.0
+Action: role.granted
+Resource: /api/v1/accounts/486513
+Session Id: db965a15e3e7451d82082c135843ad3b
+Device Id: 6cc0ed11-2aba-4f8c-a296-93d6b3d45605
+Geo: {"city": "Perryburgh", "lat": -71.7677945, "lng": 20.745765}
+Status: 201
+
+--- Record 21 ---
+Timestamp: 2026-11-26T04:37:30Z
+User Id: u2127936
+User Email: brian72@example.net
+Src Ip: 217.78.144.214
+User Agent: Mozilla/5.0 (Android 11; Mobile; rv:19.0) Gecko/19.0 Firefox/19.0
+Action: file.download
+Resource: /api/v1/patients/957737
+Session Id: daed4fd555b44cf4b917bf916157b577
+Device Id: 759148ae-48cf-4c34-8bb7-416a2ae8de91
+Geo: {"city": "East Annette", "lat": 48.0179715, "lng": 127.559032}
+Status: 200
+
+--- Record 22 ---
+Timestamp: 2026-11-13T00:04:24Z
+User Id: u0878546
+User Email: monica22@example.net
+Src Ip: 143.52.213.67
+User Agent: Mozilla/5.0 (Windows; U; Windows NT 5.0) AppleWebKit/532.10.4 (KHTML, like Gecko) Version/5.0.4 Safari/532.10.4
+Action: password.reset
+Resource: /api/v1/payroll/531798
+Session Id: ab109a01bce54eb390951e15e7069f81
+Device Id: 4cb4d352-2379-4d56-9be5-7c73cda6ea46
+Geo: {"city": "South Jennifer", "lat": -19.1027775, "lng": -23.688032}
+Status: 401
+
+--- Record 23 ---
+Timestamp: 2026-11-19T01:59:44Z
+User Id: u8922646
+User Email: eric81@example.org
+Src Ip: 192.136.214.216
+User Agent: Mozilla/5.0 (Macintosh; PPC Mac OS X 10_12_5) AppleWebKit/531.2 (KHTML, like Gecko) Chrome/29.0.867.0 Safari/531.2
+Action: password.reset
+Resource: /api/v1/customers/352449
+Session Id: b67df07740774c7d84b9e63fec9f7d33
+Device Id: 505f58b2-0cb4-4778-a686-1b3cd158722d
+Geo: {"city": "South Janicefort", "lat": -58.9896055, "lng": 48.976135}
+Status: 401
+
+--- Record 24 ---
+Timestamp: 2026-11-24T06:02:37Z
+User Id: u7952602
+User Email: robin17@example.org
+Src Ip: 175.239.154.40
+User Agent: Mozilla/5.0 (Windows 98; Win 9x 4.90) AppleWebKit/536.1 (KHTML, like Gecko) Chrome/24.0.839.0 Safari/536.1
+Action: record.export
+Resource: /api/v1/accounts/502390
+Session Id: b4eecf5fd18248bf9fe30a25a843c2d0
+Device Id: 4e9775a7-e655-4bb8-bdc9-cc9fa813a079
+Geo: {"city": "South Timothyview", "lat": 32.1553145, "lng": 14.548974}
+Status: 200
+
+--- Record 25 ---
+Timestamp: 2026-11-22T22:07:19Z
+User Id: u4693261
+User Email: cathy67@example.org
+Src Ip: 128.237.118.40
+User Agent: Opera/9.84.(Windows NT 5.2; fa-IR) Presto/2.9.170 Version/10.00
+Action: mfa.disabled
+Resource: /api/v1/accounts/241324
+Session Id: ccdb5996a1044bd9afb4bd4b7111f40d
+Device Id: 20b9a6f7-7073-4b2d-936b-f912de6d1591
+Geo: {"city": "Reyeschester", "lat": -30.723725, "lng": 13.042566}
+Status: 403
+
+--- Record 26 ---
+Timestamp: 2026-11-11T06:07:34Z
+User Id: u8384224
+User Email: joseph19@example.com
+Src Ip: 202.152.218.117
+User Agent: Opera/8.70.(X11; Linux i686; ayc-PE) Presto/2.9.180 Version/11.00
+Action: password.reset
+Resource: /api/v1/payroll/301021
+Session Id: 28a1117cc78646a5af05ae4d832e4d51
+Device Id: b89d4f9e-94b2-47b4-b17f-d8f0845db236
+Geo: {"city": "Rojasburgh", "lat": 32.632641, "lng": 20.183112}
+Status: 200
+
+--- Record 27 ---
+Timestamp: 2026-11-27T00:27:59Z
+User Id: u0812639
+User Email: aaronlong@example.net
+Src Ip: 134.207.224.162
+User Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1) AppleWebKit/533.33.1 (KHTML, like Gecko) Version/4.0.5 Safari/533.33.1
+Action: record.export
+Resource: /api/v1/payroll/464187
+Session Id: adad17b6f5274c80aa2485b347429554
+Device Id: e38169a3-34d0-4163-8cf1-67fe1ca053af
+Geo: {"city": "West Cindy", "lat": 56.8252305, "lng": 100.464164}
+Status: 200
+
+--- Record 28 ---
+Timestamp: 2026-11-22T14:08:38Z
+User Id: u8366220
+User Email: lucas34@example.net
+Src Ip: 106.196.163.239
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 4_2 like Mac OS X; nl-AW) AppleWebKit/534.17.5 (KHTML, like Gecko) Version/4.0.5 Mobile/8B115 Safari/6534.17.5
+Action: record.export
+Resource: /api/v1/accounts/917817
+Session Id: f4c08c375c85449eae5480bd46cafcec
+Device Id: 3aad07c8-63fe-4214-af83-d5aa36cb4148
+Geo: {"city": "West Michellehaven", "lat": -33.9076365, "lng": -132.262691}
+Status: 200
+
+--- Record 29 ---
+Timestamp: 2026-11-12T04:58:21Z
+User Id: u4026432
+User Email: vdixon@example.org
+Src Ip: 203.39.211.254
+User Agent: Mozilla/5.0 (compatible; MSIE 9.0; Windows 98; Win 9x 4.90; Trident/4.0)
+Action: file.download
+Resource: /api/v1/accounts/449105
+Session Id: 2786b050959e42738f7cbf9a387475d3
+Device Id: 32b31ede-7022-46d6-b514-ccd3cb9b594a
+Geo: {"city": "West Cameronville", "lat": -29.6441915, "lng": 112.874228}
+Status: 401
+
+--- Record 30 ---
+Timestamp: 2026-11-10T19:24:21Z
+User Id: u6836201
+User Email: ramoschristopher@example.org
+Src Ip: 168.182.72.196
+User Agent: Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.2; Trident/3.0)
+Action: mfa.disabled
+Resource: /api/v1/payroll/183879
+Session Id: be34523755b14071b96878e1cfa81ef3
+Device Id: 27264127-bb7c-4eb1-8050-9401df4ed3ab
+Geo: {"city": "South Ronald", "lat": 65.021764, "lng": 153.187325}
+Status: 201
+
+--- Record 31 ---
+Timestamp: 2026-11-10T16:26:21Z
+User Id: u9932851
+User Email: masseysamuel@example.com
+Src Ip: 144.105.81.163
+User Agent: Mozilla/5.0 (X11; Linux i686; rv:1.9.6.20) Gecko/2024-08-12 21:10:14 Firefox/3.6.11
+Action: file.download
+Resource: /api/v1/accounts/663731
+Session Id: e0444a4d6fb349e9a08443a7ced9d91d
+Device Id: 41d34df0-a21d-4925-b574-a76f245d794b
+Geo: {"city": "East Randy", "lat": -30.536817, "lng": -160.651028}
+Status: 200
+
+--- Record 32 ---
+Timestamp: 2026-11-26T04:59:53Z
+User Id: u2636462
+User Email: christopherayers@example.org
+Src Ip: 30.164.218.223
+User Agent: Opera/9.20.(X11; Linux i686; rw-RW) Presto/2.9.163 Version/10.00
+Action: login.failed
+Resource: /api/v1/payroll/630792
+Session Id: 0957910b10e34d72bda9a0af8bfff03c
+Device Id: 0beec22d-d122-4620-8207-03346fb689d7
+Geo: {"city": "Amyborough", "lat": 0.3297265, "lng": -158.538546}
+Status: 200
+
+--- Record 33 ---
+Timestamp: 2026-11-30T08:48:39Z
+User Id: u7799321
+User Email: tiffanyklein@example.org
+Src Ip: 133.46.66.17
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 3_0 like Mac OS X; ss-ZA) AppleWebKit/535.8.5 (KHTML, like Gecko) Version/3.0.5 Mobile/8B119 Safari/6535.8.5
+Action: file.download
+Resource: /api/v1/accounts/424889
+Session Id: 701bf5f9da4e43bfbc0e1e5d10fc90df
+Device Id: 313f9cfe-a215-48ed-b8d6-69a4ccf83702
+Geo: {"city": "Hamiltonmouth", "lat": -44.6889985, "lng": 2.454529}
+Status: 201
+
+--- Record 34 ---
+Timestamp: 2026-11-12T04:34:24Z
+User Id: u7888068
+User Email: pedro61@example.net
+Src Ip: 130.245.28.180
+User Agent: Opera/9.23.(X11; Linux x86_64; ko-KR) Presto/2.9.166 Version/11.00
+Action: mfa.disabled
+Resource: /api/v1/payroll/323409
+Session Id: a42ffa0daba14449a598666705d498dd
+Device Id: 8cf1b353-8e15-4260-90b7-8abc6521da2b
+Geo: {"city": "Gilbertville", "lat": 5.2309435, "lng": -16.276377}
+Status: 201
+
+--- Record 35 ---
+Timestamp: 2026-12-02T16:25:03Z
+User Id: u0959711
+User Email: thomasbecker@example.com
+Src Ip: 17.47.222.62
+User Agent: Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_5_3 rv:4.0; ha-NG) AppleWebKit/534.28.1 (KHTML, like Gecko) Version/5.0.4 Safari/534.28.1
+Action: password.reset
+Resource: /api/v1/customers/894948
+Session Id: 4f3b1c6ec78f4c8f94efb2829c1f37d7
+Device Id: 17bf740c-08ed-4995-8eb3-814d03f37d3b
+Geo: {"city": "North Rebeccaberg", "lat": 16.8724125, "lng": -120.12345}
+Status: 200
+
+--- Record 36 ---
+Timestamp: 2026-11-06T18:44:43Z
+User Id: u5917262
+User Email: christopher58@example.com
+Src Ip: 2.246.166.4
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 4_3 like Mac OS X; sw-TZ) AppleWebKit/531.43.7 (KHTML, like Gecko) Version/4.0.5 Mobile/8B114 Safari/6531.43.7
+Action: file.download
+Resource: /api/v1/customers/550685
+Session Id: 3d81b1c0d8104ad08090b1eb4555dc7c
+Device Id: eb72f2b8-f36a-4656-a2d0-99adcf6112c5
+Geo: {"city": "New Rose", "lat": -79.9851265, "lng": 102.588004}
+Status: 401
+
+--- Record 37 ---
+Timestamp: 2026-11-26T15:41:41Z
+User Id: u6391414
+User Email: ronaldsmith@example.net
+Src Ip: 139.8.8.9
+User Agent: Opera/8.87.(X11; Linux x86_64; or-IN) Presto/2.9.182 Version/12.00
+Action: login.success
+Resource: /api/v1/patients/807528
+Session Id: 98f06d4f444d49f998c65b26c9c1fff4
+Device Id: 32462820-61e4-47cb-920d-8158e8aba3c2
+Geo: {"city": "West Anthony", "lat": 5.001502, "lng": 115.006498}
+Status: 201
+
+--- Record 38 ---
+Timestamp: 2026-11-27T03:12:20Z
+User Id: u6197275
+User Email: wrightjulian@example.com
+Src Ip: 129.228.50.214
+User Agent: Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_11_4 rv:6.0; kk-KZ) AppleWebKit/532.28.7 (KHTML, like Gecko) Version/4.0 Safari/532.28.7
+Action: login.failed
+Resource: /api/v1/customers/305065
+Session Id: 0024e7f4b97345fea93e0abbbe103664
+Device Id: cc1776a1-e663-488e-b765-a7b3fc0301b0
+Geo: {"city": "Bautistaton", "lat": -17.1922835, "lng": -93.675235}
+Status: 401
+
+--- Record 39 ---
+Timestamp: 2026-11-14T18:02:37Z
+User Id: u9386626
+User Email: michael69@example.com
+Src Ip: 166.21.33.244
+User Agent: Opera/9.67.(X11; Linux i686; lv-LV) Presto/2.9.175 Version/12.00
+Action: file.download
+Resource: /api/v1/accounts/869874
+Session Id: 0994dd368a45443b8efce60a77246a9f
+Device Id: 80879cb5-28d8-4cbe-9621-aaa06405469b
+Geo: {"city": "Mayerberg", "lat": 62.3600255, "lng": 172.009543}
+Status: 401
+
+--- Record 40 ---
+Timestamp: 2026-11-22T08:07:49Z
+User Id: u7974186
+User Email: christopher80@example.com
+Src Ip: 128.216.234.99
+User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_0; rv:1.9.4.20) Gecko/2023-01-31 12:05:08 Firefox/6.0
+Action: login.failed
+Resource: /api/v1/accounts/082593
+Session Id: e731f8e29f7245ac96de940b220c471f
+Device Id: 0dece78f-0271-4194-9c15-c27f17544b33
+Geo: {"city": "Karenburgh", "lat": 76.5182885, "lng": -21.844366}
+Status: 200
+
+--- Record 41 ---
+Timestamp: 2026-11-30T19:38:33Z
+User Id: u2677496
+User Email: stephenstina@example.org
+Src Ip: 167.233.197.73
+User Agent: Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 4.0; Trident/3.1)
+Action: file.download
+Resource: /api/v1/customers/006134
+Session Id: 0e30d884a6404a18b922a1039d741017
+Device Id: 093a999e-02ac-4bbe-8e1e-3c9361f952b1
+Geo: {"city": "East Daniellemouth", "lat": 17.3853305, "lng": -79.622082}
+Status: 200
+
+--- Record 42 ---
+Timestamp: 2026-11-20T08:14:58Z
+User Id: u5963435
+User Email: suarezmichele@example.net
+Src Ip: 194.209.44.47
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 4_0 like Mac OS X; cv-RU) AppleWebKit/534.46.6 (KHTML, like Gecko) Version/3.0.5 Mobile/8B117 Safari/6534.46.6
+Action: login.success
+Resource: /api/v1/customers/225822
+Session Id: f3d9d0dc2b654114b23914ebd57c6015
+Device Id: 11021cf6-b015-4654-a428-434020c168c0
+Geo: {"city": "Morganburgh", "lat": 45.9228295, "lng": 142.473366}
+Status: 201
+
+--- Record 43 ---
+Timestamp: 2026-11-14T21:22:07Z
+User Id: u6550209
+User Email: eddie56@example.org
+Src Ip: 43.222.86.27
+User Agent: Mozilla/5.0 (Windows; U; Windows NT 5.0) AppleWebKit/531.16.6 (KHTML, like Gecko) Version/5.0.4 Safari/531.16.6
+Action: role.granted
+Resource: /api/v1/payroll/804582
+Session Id: 264004284f104f62804c3c21801c03ec
+Device Id: d4ddbbc1-98ef-420d-9e4c-ef3e03af1436
+Geo: {"city": "Boydtown", "lat": 10.9090505, "lng": 176.908063}
+Status: 403
+
+--- Record 44 ---
+Timestamp: 2026-11-18T19:23:23Z
+User Id: u1020223
+User Email: njohnson@example.net
+Src Ip: 144.67.55.39
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 4_1 like Mac OS X; kok-IN) AppleWebKit/534.37.5 (KHTML, like Gecko) Version/4.0.5 Mobile/8B115 Safari/6534.37.5
+Action: record.export
+Resource: /api/v1/payroll/906220
+Session Id: fbdbec44257d4fa98429ac0a78f9fb3d
+Device Id: 87d8ed5e-a362-4125-8bbc-b6b17643284a
+Geo: {"city": "Port Phillipton", "lat": -56.7551555, "lng": -52.223194}
+Status: 403
+
+--- Record 45 ---
+Timestamp: 2026-11-12T04:59:03Z
+User Id: u1079444
+User Email: megan20@example.com
+Src Ip: 147.151.140.188
+User Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1) AppleWebKit/531.34.5 (KHTML, like Gecko) Version/4.0.4 Safari/531.34.5
+Action: mfa.disabled
+Resource: /api/v1/patients/026218
+Session Id: 428b8935b6594ba3b247ac5915d67f6f
+Device Id: 7eae8885-fc6c-400b-9708-1c10b6ae53a1
+Geo: {"city": "North Nicholasfurt", "lat": 19.437892, "lng": 24.310641}
+Status: 201
+
+--- Record 46 ---
+Timestamp: 2026-11-16T12:52:10Z
+User Id: u1981943
+User Email: stephanie16@example.com
+Src Ip: 182.196.81.155
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 4_2 like Mac OS X; sw-KE) AppleWebKit/534.18.1 (KHTML, like Gecko) Version/3.0.5 Mobile/8B115 Safari/6534.18.1
+Action: record.export
+Resource: /api/v1/customers/336902
+Session Id: 07550efc7b474e14839134cca8ecace4
+Device Id: 558bac17-d44c-42bd-a345-2069db76ee2f
+Geo: {"city": "North Mariaside", "lat": -35.1765825, "lng": 57.393495}
+Status: 403
+
+--- Record 47 ---
+Timestamp: 2026-12-02T11:07:21Z
+User Id: u1607526
+User Email: yspencer@example.com
+Src Ip: 117.59.164.39
+User Agent: Mozilla/5.0 (iPad; CPU iPad OS 9_3_6 like Mac OS X) AppleWebKit/536.0 (KHTML, like Gecko) CriOS/27.0.882.0 Mobile/90Z906 Safari/536.0
+Action: record.export
+Resource: /api/v1/payroll/966064
+Session Id: 7385a13c3d754911a5658f967d158dd5
+Device Id: 25b413d1-8325-490e-a004-ee04b2d7de16
+Geo: {"city": "Port Calvinport", "lat": 11.4801845, "lng": -147.271123}
+Status: 200
+
+--- Record 48 ---
+Timestamp: 2026-12-04T00:05:08Z
+User Id: u5682646
+User Email: cynthiaramirez@example.com
+Src Ip: 135.124.24.39
+User Agent: Mozilla/5.0 (compatible; MSIE 7.0; Windows NT 6.0; Trident/4.0)
+Action: role.granted
+Resource: /api/v1/patients/128683
+Session Id: 851a0b4bdc614c02b114e617d720c475
+Device Id: 1ab9a176-6324-4718-9aec-508ebceccc84
+Geo: {"city": "Trevinohaven", "lat": -21.5309445, "lng": -90.863126}
+Status: 200
+
+--- Record 49 ---
+Timestamp: 2026-11-16T20:22:18Z
+User Id: u1181666
+User Email: pamela03@example.org
+Src Ip: 219.25.170.170
+User Agent: Mozilla/5.0 (compatible; MSIE 8.0; Windows 95; Trident/4.0)
+Action: login.failed
+Resource: /api/v1/payroll/306049
+Session Id: ae749574f7e9452ebd8febf7bb72da0c
+Device Id: e8c87941-ff20-4e0e-b123-dc74f90df7b9
+Geo: {"city": "West Jeremyside", "lat": -70.224348, "lng": 146.520328}
+Status: 401
+
+--- Record 50 ---
+Timestamp: 2026-11-30T11:45:24Z
+User Id: u3468738
+User Email: tiffany56@example.org
+Src Ip: 103.84.168.67
+User Agent: Opera/8.23.(Windows 98; dv-MV) Presto/2.9.188 Version/12.00
+Action: role.granted
+Resource: /api/v1/patients/604491
+Session Id: 47b62f2c39d2432bb7a308b284a67977
+Device Id: a8aad5b2-866c-4752-ae0d-6043e5236fa9
+Geo: {"city": "South Nicole", "lat": 83.7765565, "lng": 57.263193}
+Status: 200
+
+--- Record 51 ---
+Timestamp: 2026-11-19T10:43:38Z
+User Id: u5863287
+User Email: dperez@example.net
+Src Ip: 221.224.64.177
+User Agent: Mozilla/5.0 (compatible; MSIE 7.0; Windows NT 5.2; Trident/5.0)
+Action: mfa.disabled
+Resource: /api/v1/customers/511759
+Session Id: 26e6ec7401414ea7bdce13a7d3379cb8
+Device Id: f425a984-5d5c-47b7-b712-1991efe8bc95
+Geo: {"city": "Mariaside", "lat": -8.935578, "lng": 113.749574}
+Status: 200
+
+--- Record 52 ---
+Timestamp: 2026-11-09T04:48:13Z
+User Id: u2453743
+User Email: hhughes@example.com
+Src Ip: 156.161.107.73
+User Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/531.1 (KHTML, like Gecko) Chrome/48.0.849.0 Safari/531.1
+Action: password.reset
+Resource: /api/v1/accounts/081727
+Session Id: ae453952a5c44991a3e37bd81d06fad5
+Device Id: 19b9b6fa-12da-490b-b737-19fbe2d7ac55
+Geo: {"city": "South Sarahtown", "lat": -62.912754, "lng": -92.4608}
+Status: 401
+
+--- Record 53 ---
+Timestamp: 2026-12-03T20:11:40Z
+User Id: u9735386
+User Email: pgutierrez@example.org
+Src Ip: 155.56.91.183
+User Agent: Mozilla/5.0 (compatible; MSIE 7.0; Windows NT 6.0; Trident/5.0)
+Action: mfa.disabled
+Resource: /api/v1/accounts/596286
+Session Id: 5fdddadf0d2c4abcb934e84e908f24b7
+Device Id: 0ede2fb7-e288-4d80-b41f-4546c102ef41
+Geo: {"city": "South Gabrielaport", "lat": -54.230614, "lng": 102.93595}
+Status: 200
+
+--- Record 54 ---
+Timestamp: 2026-11-08T19:02:11Z
+User Id: u6435055
+User Email: markedwards@example.com
+Src Ip: 50.107.248.3
+User Agent: Mozilla/5.0 (iPod; U; CPU iPhone OS 3_0 like Mac OS X; lv-LV) AppleWebKit/532.20.1 (KHTML, like Gecko) Version/3.0.5 Mobile/8B116 Safari/6532.20.1
+Action: login.failed
+Resource: /api/v1/patients/866443
+Session Id: d4542977ddbc4e7781a8846ea172225c
+Device Id: a3470f58-4245-4413-901c-4c120fd198c4
+Geo: {"city": "South Michelle", "lat": -42.883616, "lng": 135.926216}
+Status: 200
+
+--- Record 55 ---
+Timestamp: 2026-11-28T04:32:21Z
+User Id: u3019095
+User Email: brownmelissa@example.net
+Src Ip: 199.104.58.202
+User Agent: Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_10_5 rv:4.0; hsb-DE) AppleWebKit/534.2.2 (KHTML, like Gecko) Version/5.0.3 Safari/534.2.2
+Action: login.failed
+Resource: /api/v1/payroll/270677
+Session Id: 98b70baf0e534551b5f1e4d7977a2a62
+Device Id: 8b284d4e-6458-49f1-93ab-5feccee05b86
+Geo: {"city": "Coffeyhaven", "lat": 15.6943685, "lng": 11.159671}
+Status: 200
+
+--- Record 56 ---
+Timestamp: 2026-11-29T07:36:43Z
+User Id: u4057154
+User Email: davidolsen@example.com
+Src Ip: 76.240.194.13
+User Agent: Opera/9.81.(Windows NT 5.1; rw-RW) Presto/2.9.185 Version/11.00
+Action: record.export
+Resource: /api/v1/patients/247916
+Session Id: e941eead89b84b169518fac4580c8e2b
+Device Id: 0f111e80-833a-4c73-bed1-f6a3eff3dff1
+Geo: {"city": "Clarkchester", "lat": 84.4035685, "lng": 105.805536}
+Status: 200
+
+--- Record 57 ---
+Timestamp: 2026-11-28T08:14:27Z
+User Id: u4697442
+User Email: heidijones@example.org
+Src Ip: 159.6.166.142
+User Agent: Mozilla/5.0 (Macintosh; PPC Mac OS X 10_6_6; rv:1.9.4.20) Gecko/2013-03-16 14:10:58 Firefox/3.6.17
+Action: role.granted
+Resource: /api/v1/payroll/373897
+Session Id: e11351ebffb44bb2bf632de5ef8511b1
+Device Id: 9f17992d-befb-47ef-9509-d617dcacf7fd
+Geo: {"city": "Riveraland", "lat": -23.471268, "lng": 12.868431}
+Status: 401
+
+--- Record 58 ---
+Timestamp: 2026-11-25T04:28:29Z
+User Id: u2024549
+User Email: phyllis07@example.org
+Src Ip: 128.113.220.67
+User Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/532.2 (KHTML, like Gecko) Chrome/30.0.879.0 Safari/532.2
+Action: login.success
+Resource: /api/v1/patients/319750
+Session Id: ab260e7a8f7e48d6b777766d660e42f0
+Device Id: 059cfafa-9f72-401c-9ce5-831aa3875919
+Geo: {"city": "Ericksonside", "lat": -46.881242, "lng": 5.464969}
+Status: 201
+
+--- Record 59 ---
+Timestamp: 2026-11-20T20:28:51Z
+User Id: u3747295
+User Email: mcdonaldbenjamin@example.com
+Src Ip: 34.115.166.147
+User Agent: Mozilla/5.0 (Linux; Android 4.0.4) AppleWebKit/534.1 (KHTML, like Gecko) Chrome/46.0.883.0 Safari/534.1
+Action: record.export
+Resource: /api/v1/customers/064355
+Session Id: f799bb3b7cdb44c4a66304f0131f2b88
+Device Id: 714066de-86da-4e80-a80f-b7fd519f3c24
+Geo: {"city": "Port Lisafort", "lat": -64.81268, "lng": 151.67521}
+Status: 200
+
+--- Record 60 ---
+Timestamp: 2026-11-20T19:25:29Z
+User Id: u3488464
+User Email: millerpatricia@example.com
+Src Ip: 164.215.192.167
+User Agent: Opera/8.19.(Windows NT 10.0; aa-DJ) Presto/2.9.187 Version/10.00
+Action: file.download
+Resource: /api/v1/patients/244380
+Session Id: 4f2593e1c935470fadfb12b5c4b55ee7
+Device Id: 15723e85-c8c4-4a54-af63-5866bc605ef2
+Geo: {"city": "South Shannon", "lat": 52.9995055, "lng": 138.321519}
+Status: 200
+
+--- Record 61 ---
+Timestamp: 2026-11-25T20:15:41Z
+User Id: u5216776
+User Email: sfox@example.org
+Src Ip: 212.1.79.237
+User Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/533.0 (KHTML, like Gecko) Chrome/60.0.819.0 Safari/533.0
+Action: file.download
+Resource: /api/v1/customers/176569
+Session Id: 88525bc07f91427fb0605ed6de9c26b8
+Device Id: ae571d8e-9d86-4bee-bd22-a3fedad8aa96
+Geo: {"city": "North Benjamin", "lat": -68.3113205, "lng": 143.617083}
+Status: 200
+
+--- Record 62 ---
+Timestamp: 2026-11-08T16:41:39Z
+User Id: u2480777
+User Email: williamszachary@example.com
+Src Ip: 106.0.116.97
+User Agent: Mozilla/5.0 (compatible; MSIE 9.0; Windows 98; Win 9x 4.90; Trident/4.1)
+Action: login.success
+Resource: /api/v1/patients/682097
+Session Id: 2533f0a514154b989531ac1512e05562
+Device Id: b300bf68-6421-4d86-b12e-f7c101117e76
+Geo: {"city": "Alvaradochester", "lat": -84.312916, "lng": 53.311802}
+Status: 200
+
+--- Record 63 ---
+Timestamp: 2026-11-21T09:27:24Z
+User Id: u5192731
+User Email: hughesbrittany@example.net
+Src Ip: 89.97.184.164
+User Agent: Mozilla/5.0 (Macintosh; PPC Mac OS X 10_8_2; rv:1.9.4.20) Gecko/2026-08-25 06:53:17 Firefox/5.0
+Action: password.reset
+Resource: /api/v1/patients/632796
+Session Id: ed044abc9055430891517cca7649317a
+Device Id: 76e2733b-eeb9-4f19-9359-0d51ba0adca2
+Geo: {"city": "Hayestown", "lat": -88.354543, "lng": -86.991424}
+Status: 201
+
+--- Record 64 ---
+Timestamp: 2026-11-08T15:04:42Z
+User Id: u4948682
+User Email: perezmichael@example.com
+Src Ip: 74.222.130.132
+User Agent: Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_12_8 rv:5.0; pl-PL) AppleWebKit/534.2.4 (KHTML, like Gecko) Version/4.0 Safari/534.2.4
+Action: role.granted
+Resource: /api/v1/customers/969343
+Session Id: 0331c7b8ac154750a8b056151ed82aa8
+Device Id: 1aad6c16-faab-417f-a62c-23c2f3b89a08
+Geo: {"city": "Lake Joy", "lat": 43.9308805, "lng": 102.518962}
+Status: 403

@@ -1,0 +1,179 @@
+EXTRACT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Patient Name: Christopher Huerta
+Mrn: MRN75166803
+Dob: 1989-10-03
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: WOX264731477
+Medicare Id: 8VW5-XCA-WF72
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. William Huang
+Npi: 9675468088
+Lab Result: {"test": "CD4 count", "value": 347.1, "unit": "cells/uL", "collected": "2026-01-24"}
+Visit Date: 2026-09-27
+Clinical Notes: Patient reports Never pull seek peace loss seat wife outside late cover road.
+
+--- Record 2 ---
+Patient Name: Dr Christian Murphy
+Mrn: MRN42146359
+Dob: 1998-05-29
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: HYN664776720
+Medicare Id: 1YQ3-AQH-CWWR
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Srta. Isabel Lopes
+Npi: 5331935135
+Lab Result: {"test": "Hemoglobin", "value": 16.4, "unit": "g/dL", "collected": "2026-11-16"}
+Visit Date: 2026-03-23
+Clinical Notes: Patient reports Large west first point difference force.
+
+--- Record 3 ---
+Patient Name: Mrs. Maria Long DDS
+Mrn: MRN21204599
+Dob: 1943-04-11
+Insurance Provider: Cigna
+Insurance Member Id: TGW095806634
+Medicare Id: 5E25-HMG-HCPG
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Pénélope Girard
+Npi: 7336585753
+Lab Result: {"test": "eGFR", "value": 70.0, "unit": "mL/min/1.73m2", "collected": "2026-04-16"}
+Visit Date: 2025-12-24
+Clinical Notes: Patient reports Inside go case both technology picture middle close job chair our second rate.
+
+--- Record 4 ---
+Patient Name: Thierry Perrot
+Mrn: MRN10756391
+Dob: 1984-11-01
+Insurance Provider: Star Health
+Insurance Member Id: CQP557768241
+Medicare Id: 5DW5-ACV-PMC9
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Prerak Subramaniam
+Npi: 0866320581
+Lab Result: {"test": "Fasting glucose", "value": 257.0, "unit": "mg/dL", "collected": "2025-12-12"}
+Visit Date: 2026-04-14
+Clinical Notes: Patient reports Election realize close itself officer cell father north others write state hand model.
+
+--- Record 5 ---
+Patient Name: Stephen Collins
+Mrn: MRN84187362
+Dob: 1998-09-06
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: BHO539510422
+Medicare Id: 2KT7-NRH-3A6V
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Shanaya Kar
+Npi: 9809868086
+Lab Result: {"test": "Hemoglobin", "value": 10.8, "unit": "g/dL", "collected": "2026-07-16"}
+Visit Date: 2026-03-13
+Clinical Notes: Patient reports Bed hour seat social range especially.
+
+--- Record 6 ---
+Patient Name: Herr Oskar Schleich
+Mrn: MRN78391988
+Dob: 1993-09-03
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: PYR109939254
+Medicare Id: 1ND0-NPC-YYT0
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Dorle Zimmer
+Npi: 5536777316
+Lab Result: {"test": "TSH", "value": 7.0, "unit": "mIU/L", "collected": "2026-01-16"}
+Visit Date: 2026-11-28
+Clinical Notes: Patient reports Night as add strong question instead but water.
+
+--- Record 7 ---
+Patient Name: Mr Jeffrey Frost
+Mrn: MRN27029847
+Dob: 2000-03-28
+Insurance Provider: Star Health
+Insurance Member Id: ZSK487350043
+Medicare Id: 6WD8-YKM-T1DN
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Karl Roberts
+Npi: 4586813694
+Lab Result: {"test": "eGFR", "value": 80.2, "unit": "mL/min/1.73m2", "collected": "2026-07-13"}
+Visit Date: 2026-02-27
+Clinical Notes: Patient reports Wish reach market open your item nation think work pretty.
+
+--- Record 8 ---
+Patient Name: Trevor Booth
+Mrn: MRN82270675
+Dob: 1955-08-09
+Insurance Provider: Star Health
+Insurance Member Id: AUW196705360
+Medicare Id: 5JT6-KPA-9ER4
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Kristian Mangold
+Npi: 2564480139
+Lab Result: {"test": "CD4 count", "value": 766.2, "unit": "cells/uL", "collected": "2026-05-25"}
+Visit Date: 2026-05-12
+Clinical Notes: Patient reports Food might station up accept official deep remember born trip.
+
+--- Record 9 ---
+Patient Name: Ms Kathleen Whitehouse
+Mrn: MRN67344996
+Dob: 1965-08-13
+Insurance Provider: Cigna
+Insurance Member Id: XGI419017245
+Medicare Id: 9EY1-GNN-VAY7
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Siegried Schottin B.A.
+Npi: 6218343778
+Lab Result: {"test": "Fasting glucose", "value": 244.8, "unit": "mg/dL", "collected": "2026-12-01"}
+Visit Date: 2026-09-16
+Clinical Notes: Patient reports Lot war however edge somebody none keep industry wide.
+
+--- Record 10 ---
+Patient Name: Ana Clara Peixoto
+Mrn: MRN75582907
+Dob: 2007-05-26
+Insurance Provider: Aetna
+Insurance Member Id: RXK241102901
+Medicare Id: 8HE8-NXK-3JR5
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Victoria Adams
+Npi: 9422521109
+Lab Result: {"test": "LDL Cholesterol", "value": 76.7, "unit": "mg/dL", "collected": "2026-01-03"}
+Visit Date: 2026-02-09
+Clinical Notes: Patient reports Everybody for industry middle group common coach resource sit.
+
+--- Record 11 ---
+Patient Name: Ana Novaes
+Mrn: MRN97735058
+Dob: 1979-12-24
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: MIU352220767
+Medicare Id: 2EM3-YMR-YE64
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Edward Allen
+Npi: 2549657481
+Lab Result: {"test": "Fasting glucose", "value": 169.6, "unit": "mg/dL", "collected": "2026-06-10"}
+Visit Date: 2026-06-02
+Clinical Notes: Patient reports Relationship leader difficult everybody idea democratic.

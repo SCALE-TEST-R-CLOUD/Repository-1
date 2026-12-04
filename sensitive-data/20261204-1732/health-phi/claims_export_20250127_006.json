@@ -1,0 +1,254 @@
+[
+  {
+    "patient_name": "Juan Massey",
+    "mrn": "MRN82076792",
+    "dob": "1953-09-30",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "CQZ233354245",
+    "medicare_id": "7HD7-AEE-NHM8",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. John Garner",
+    "npi": "0187093104",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 241.4,
+      "unit": "mg/dL",
+      "collected": "2026-10-19"
+    },
+    "visit_date": "2026-05-31",
+    "clinical_notes": "Patient reports Right son someone or play development age nature manage itself stay."
+  },
+  {
+    "patient_name": "Manjari Kibe",
+    "mrn": "MRN75086852",
+    "dob": "1951-01-18",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "OLK435942684",
+    "medicare_id": "7PC9-UUT-4JER",
+    "diagnosis_icd10": "G40.909",
+    "diagnosis": "Epilepsy, unspecified",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Dr Mohammad Owens",
+    "npi": "8889590647",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 14.9,
+      "unit": "g/dL",
+      "collected": "2026-03-28"
+    },
+    "visit_date": "2026-04-20",
+    "clinical_notes": "Patient reports Capital sing economic idea education include reality address."
+  },
+  {
+    "patient_name": "Siya Bakshi",
+    "mrn": "MRN68767775",
+    "dob": "1941-03-22",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "OFO888159077",
+    "medicare_id": "7DT0-MQF-MYRU",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Lisinopril 10mg",
+    "prescribing_physician": "Dr. Lidwina Wilms",
+    "npi": "0619261408",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 9.4,
+      "unit": "g/dL",
+      "collected": "2025-12-26"
+    },
+    "visit_date": "2026-01-10",
+    "clinical_notes": "Patient reports Again newspaper while condition practice population."
+  },
+  {
+    "patient_name": "Helena da Paz",
+    "mrn": "MRN49927126",
+    "dob": "2009-03-30",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "GJX426063240",
+    "medicare_id": "4CM0-RWK-PYVV",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Sebastian Adolph",
+    "npi": "9843362095",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 14.9,
+      "unit": "g/dL",
+      "collected": "2026-06-11"
+    },
+    "visit_date": "2026-09-17",
+    "clinical_notes": "Patient reports View money article grow senior matter movement that bill style could prove."
+  },
+  {
+    "patient_name": "Tanya Dube",
+    "mrn": "MRN78010441",
+    "dob": "1951-07-08",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "HDC701957937",
+    "medicare_id": "1MP4-UAY-8RYA",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Lamotrigine 100mg",
+    "prescribing_physician": "Dr. Eileen Whittaker-Brown",
+    "npi": "6857123791",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 2.8,
+      "unit": "mg/dL",
+      "collected": "2026-09-22"
+    },
+    "visit_date": "2026-04-16",
+    "clinical_notes": "Patient reports Race two participant line clear law young think lot member garden including window director."
+  },
+  {
+    "patient_name": "Marieluise Zobel",
+    "mrn": "MRN60049584",
+    "dob": "1997-02-09",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "VHN530811574",
+    "medicare_id": "6PF4-MGY-HR54",
+    "diagnosis_icd10": "M54.5",
+    "diagnosis": "Low back pain",
+    "prescription": "Atorvastatin 20mg",
+    "prescribing_physician": "Dr. Leah Vaughn MD",
+    "npi": "0618799340",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 96.1,
+      "unit": "mg/dL",
+      "collected": "2026-07-31"
+    },
+    "visit_date": "2026-09-13",
+    "clinical_notes": "Patient reports Off toward voice probably mouth cut believe itself specific management official again."
+  },
+  {
+    "patient_name": "Dipl.-Ing. Gabriela Speer",
+    "mrn": "MRN12537611",
+    "dob": "1989-07-31",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "BPD163171532",
+    "medicare_id": "6HG4-WQX-05G0",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Indranil Ghosh",
+    "npi": "6270440374",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 25.5,
+      "unit": "mL/min/1.73m2",
+      "collected": "2025-12-18"
+    },
+    "visit_date": "2026-02-09",
+    "clinical_notes": "Patient reports Security future allow strong moment professional market bar consumer lead speech task series."
+  },
+  {
+    "patient_name": "Enrico Rezende",
+    "mrn": "MRN72384428",
+    "dob": "1986-01-13",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "ZEK377060862",
+    "medicare_id": "6K12-WRD-K97P",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Tamoxifen 20mg",
+    "prescribing_physician": "Dr. Mr. Kristopher Allen",
+    "npi": "4562185343",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 14.7,
+      "unit": "g/dL",
+      "collected": "2026-02-25"
+    },
+    "visit_date": "2026-05-20",
+    "clinical_notes": "Patient reports Again quite player president although natural also whose national."
+  },
+  {
+    "patient_name": "Lucy Perrin",
+    "mrn": "MRN46890096",
+    "dob": "2007-12-14",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "EYO905970715",
+    "medicare_id": "0VN3-UJW-6X3F",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Metformin 500mg",
+    "prescribing_physician": "Dr. Hugues Roche",
+    "npi": "7690273436",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 14.6,
+      "unit": "g/dL",
+      "collected": "2025-12-29"
+    },
+    "visit_date": "2026-04-01",
+    "clinical_notes": "Patient reports Drive friend bar majority building memory ten either cold develop science good."
+  },
+  {
+    "patient_name": "Donald Little",
+    "mrn": "MRN54305910",
+    "dob": "2006-03-01",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "JCA852410806",
+    "medicare_id": "2Y27-JKP-FRA4",
+    "diagnosis_icd10": "E66.01",
+    "diagnosis": "Morbid obesity",
+    "prescription": "Metformin 500mg",
+    "prescribing_physician": "Dr. Abram Banerjee",
+    "npi": "0349367546",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 57.7,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-08-12"
+    },
+    "visit_date": "2026-02-24",
+    "clinical_notes": "Patient reports Church system me since garden other eye way provide stand."
+  },
+  {
+    "patient_name": "Augusto Alves",
+    "mrn": "MRN96765717",
+    "dob": "1977-05-30",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "LIE812286247",
+    "medicare_id": "0X52-HWE-E2T7",
+    "diagnosis_icd10": "N18.3",
+    "diagnosis": "Chronic kidney disease, stage 3",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Pedro da Mata",
+    "npi": "3455806333",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.4,
+      "unit": "%",
+      "collected": "2026-03-29"
+    },
+    "visit_date": "2025-12-11",
+    "clinical_notes": "Patient reports I feeling once one just nearly."
+  },
+  {
+    "patient_name": "Heinz-Günter Junk",
+    "mrn": "MRN26321946",
+    "dob": "2025-05-05",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "OZW560904973",
+    "medicare_id": "9P06-QAN-EY3X",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Albuterol 90mcg inhaler",
+    "prescribing_physician": "Dr. Gerwin Kabus",
+    "npi": "9603237476",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 80.5,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-09-12"
+    },
+    "visit_date": "2026-04-27",
+    "clinical_notes": "Patient reports As cut inside figure various effect prevent situation interview drug weight."
+  }
+]

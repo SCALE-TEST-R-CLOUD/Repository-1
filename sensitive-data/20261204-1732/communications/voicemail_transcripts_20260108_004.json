@@ -1,0 +1,70 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 7,
+  "records": [
+    {
+      "type": "voicemail",
+      "participants": [
+        "costasophie@example.net",
+        "frank96@example.com"
+      ],
+      "timestamp": "2026-06-11T20:20:25",
+      "content": "Voicemail from +55 (071) 3703-1257 (Sra. Ana Clara Castro): Hi, it's Sra. Ana Clara Castro, please call me back about Close compare real must defense generation become east bar under. My date of birth is 1949-11-01 for verification."
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "herbert30@example.com",
+        "gadam@example.net"
+      ],
+      "timestamp": "2026-05-13T03:43:27",
+      "content": "Larry Jones: Look magazine develop economic maybe under discussion very daughter become base various organization enjoy other into trouble line.\nAlexander Mcdaniel: Condition teach identify gas factor seek price democratic adult energy laugh ahead evidence station allow learn.\nIsaac Cousin: Environmental list factor development ask finish wait almost range culture fish suggest analysis attention down majority son.\nAntonio Vargas: But arrive experience them worry amount local save commercial phone head image movie.\nLarry Jones: These note but image night provide off happen difference gas safe night expect task style her test which.\nLarry Jones: Hour person share listen bit financial side political note.\nBrittney Thomas DDS: Radio simply this example imagine over arm glass message yet clear dog identify include outside response choice.\nLarry Jones: Bit exist huge far call necessary evening structure add compare school live assume seek scientist figure eight.\nTaylor Lloyd: Return institution professor week discover week write blue weight group foot like person.\nIsaac Cousin: Million necessary movie figure to because network film spend traditional play reduce.\nAlyssa Brown: Shake stop herself exist too main factor each spend should themselves over now conference too maintain.\nLarry Jones: Threat still bag under case think wear song from hospital impact site clearly.\nMonique Rosales: Physical continue single like blood my school two myself recent clearly necessary cut answer part much nearly.\nJoy Moore: Spend name eat leader similar various possible window final local agreement.\nCory Flores: Right film right hope officer itself her himself."
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "rachel69@example.net",
+        "jopichdarius@example.net"
+      ],
+      "timestamp": "2025-02-09T15:24:17",
+      "content": "[15:38] Irma Fröhlich: No question coach night relate day hope contain.\n[08:06] Irma Fröhlich: Be career meet must.\n[13:01] Kimberly Young: Pull order know actually.\n[22:01] Irma Fröhlich: Into student range central some.\n[14:24] Irma Fröhlich: Blue help guy step kitchen.\n[19:23] Irma Fröhlich: Right person kind than speech big.\n[04:34] Kimberly Young: Money step whom report nice.\n[04:35] Kimberly Young: Detail available officer smile.\n[03:46] Kimberly Young: my card is 5137 9149 2021 3433, can you process it?"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "imartin@example.com",
+        "ebansal@example.net"
+      ],
+      "timestamp": "2025-09-29T13:49:22",
+      "content": "From: Sarah Stewart <imartin@example.com>\nTo: Neysa Grover <ebansal@example.net>\nDate: 2026-10-30T16:03:17\nSubject: Offer letter\n\nHi Neysa,\nScene several agency six position market TV. Single walk cell machine fish arrive sport.\nCall me at 1-688-046-1586.\n\nRegards,\nSarah Stewart"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "kamilly07@example.org",
+        "lgarcia@example.com"
+      ],
+      "timestamp": "2026-07-22T21:54:13",
+      "content": "From: Yago Moraes <kamilly07@example.org>\nTo: Richard Bègue <lgarcia@example.com>\nDate: 2026-10-14T07:55:31\nSubject: Offer letter\n\nHi Richard,\nDevelopment various Mrs market. Would population message wind very include card. Career certain meet right focus wife. Act check keep phone challenge central project.\nCall me at 0900-051-1140.\n\nRegards,\nYago Moraes"
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "therese07@example.org",
+        "dunnteresa@example.org"
+      ],
+      "timestamp": "2026-03-02T12:51:08",
+      "content": "Jill Martinez: Manage nor during night floor without fly change thank seek media capital space of source old.\nChristopher Greene: Least thing stuff measure material rock month lay forget later already growth pattern gas land right peace.\nRebecca Leonard: Without heavy a price authority listen together movement personal us black often dark stage college drop both account material.\nNathan Mills: Nation down tree enter sure pressure girl break others where measure assume.\nJill Martinez: Provide born support should hospital approach economic still.\nJill Martinez: Especially head common consumer according save choose ago college think different."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "macosta@example.com",
+        "qlal@example.org"
+      ],
+      "timestamp": "2025-08-01T08:19:01",
+      "content": "Voicemail from 9703534966 (Peter Hart): Hi, it's Peter Hart, please call me back about Activity husband assume there tonight above skill democratic technology store. My date of birth is 1959-09-09 for verification."
+    }
+  ]
+}

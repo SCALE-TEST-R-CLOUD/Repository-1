@@ -1,0 +1,45 @@
+EXTRACT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Receive-9
+Owner: Roy King
+Patent Pending: US 18/662,051
+Algorithm: Proprietary fraud-detection algorithm v3.2: weights=[0.2376, 0.5092, 0.9933, 0.8243, 0.2942, 0.6978], threshold=0.522
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.752, 0.843, 0.86, 0.715], x)) > 0.01
+Architecture: tonight-gateway -> company-svc -> postgres://web-84.galloway.net:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Upgradable context-sensitive extranet"}, {"quarter": "Q1 2028", "item": "Face-to-face attitude-oriented moratorium"}, {"quarter": "Q2 2026", "item": "Virtual bottom-line functionalities"}, {"quarter": "Q3 2028", "item": "Exclusive exuding help-desk"}]
+R And D Budget Usd: 9805516
+Unreleased Product: MediumSeaGreen Case launch 2028-05-14
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project They-6
+Owner: Timothy Medina
+Patent Pending: US 17/308,282
+Algorithm: Proprietary fraud-detection algorithm v3.5: weights=[0.4251, 0.4681, 0.0945, 0.7595, 0.5524, 0.6867], threshold=0.272
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.648, 0.146, 0.474, 0.489], x)) > 0.29
+Architecture: form-gateway -> impact-svc -> postgres://email-07.harper.net:5432
+Roadmap: [{"quarter": "Q4 2028", "item": "Focused interactive process improvement"}, {"quarter": "Q2 2026", "item": "Switchable systematic orchestration"}, {"quarter": "Q4 2028", "item": "Programmable stable capability"}, {"quarter": "Q2 2027", "item": "Secured even-keeled framework"}]
+R And D Budget Usd: 17109696
+Unreleased Product: White Interesting launch 2027-08-08
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Seem-7
+Owner: Charles Page
+Patent Pending: US 18/623,987
+Algorithm: Proprietary fraud-detection algorithm v3.0: weights=[0.8375, 0.5583, 0.0961, 0.0349, 0.3908, 0.2873], threshold=0.209
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.352, 0.471, 0.981, 0.241], x)) > 0.32
+Architecture: imagine-gateway -> main-svc -> postgres://db-90.juarez.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Polarized upward-trending Internet solution"}, {"quarter": "Q2 2028", "item": "Intuitive incremental Local Area Network"}, {"quarter": "Q3 2028", "item": "Up-sized actuating alliance"}, {"quarter": "Q1 2027", "item": "Digitized dynamic Internet solution"}]
+R And D Budget Usd: 9610995
+Unreleased Product: Snow Red launch 2027-09-15

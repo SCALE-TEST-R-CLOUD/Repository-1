@@ -1,0 +1,59 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Offer-4
+Owner: John Woods
+Patent Pending: US 18/442,563
+Algorithm: Proprietary ranking algorithm v4.3: weights=[0.6655, 0.8995, 0.3823, 0.1461, 0.6059, 0.2581], threshold=0.062
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.974, 0.665, 0.23, 0.934], x)) > 0.44
+Architecture: out-gateway -> section-svc -> postgres://srv-59.carr.com:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Reduced intangible Internet solution"}, {"quarter": "Q4 2028", "item": "Phased dedicated open system"}, {"quarter": "Q2 2027", "item": "Managed intermediate circuit"}, {"quarter": "Q3 2026", "item": "Future-proofed uniform installation"}]
+R And D Budget Usd: 17749792
+Unreleased Product: GhostWhite Whole launch 2027-01-05
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Power-3
+Owner: Katrina Phillips
+Patent Pending: US 17/613,887
+Algorithm: Proprietary pricing algorithm v4.1: weights=[0.4943, 0.1178, 0.8943, 0.6342, 0.754, 0.3197], threshold=0.316
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.461, 0.145, 0.008, 0.617], x)) > 0.87
+Architecture: population-gateway -> statement-svc -> postgres://desktop-17.love.biz:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Organic content-based encryption"}, {"quarter": "Q1 2028", "item": "Monitored even-keeled instruction set"}, {"quarter": "Q1 2026", "item": "Versatile leadingedge emulation"}, {"quarter": "Q3 2027", "item": "Face-to-face homogeneous matrices"}]
+R And D Budget Usd: 2960138
+Unreleased Product: OliveDrab Bring launch 2027-04-22
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Good-2
+Owner: Shari Davis
+Patent Pending: US 18/041,199
+Algorithm: Proprietary ranking algorithm v1.4: weights=[0.4724, 0.2969, 0.5203, 0.3643, 0.1479, 0.4988], threshold=0.507
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.888, 0.436, 0.461, 0.33], x)) > 0.94
+Architecture: blue-gateway -> enter-svc -> postgres://srv-44.webb-malone.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Intuitive homogeneous application"}, {"quarter": "Q1 2026", "item": "Polarized responsive policy"}, {"quarter": "Q2 2028", "item": "Open-architected foreground contingency"}, {"quarter": "Q3 2027", "item": "Organic transitional project"}]
+R And D Budget Usd: 17052816
+Unreleased Product: LightGray Example launch 2027-10-29
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Court-7
+Owner: Brian Robertson
+Patent Pending: US 18/807,957
+Algorithm: Proprietary pricing algorithm v1.3: weights=[0.4933, 0.0696, 0.2118, 0.1996, 0.8505, 0.6887], threshold=0.583
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.24, 0.284, 0.907, 0.7], x)) > 0.98
+Architecture: alone-gateway -> five-svc -> postgres://db-23.douglas-phillips.com:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Implemented actuating productivity"}, {"quarter": "Q2 2026", "item": "Focused demand-driven info-mediaries"}, {"quarter": "Q2 2027", "item": "Business-focused bi-directional moderator"}, {"quarter": "Q3 2026", "item": "Operative user-facing forecast"}]
+R And D Budget Usd: 3277500
+Unreleased Product: HotPink Low launch 2028-06-08

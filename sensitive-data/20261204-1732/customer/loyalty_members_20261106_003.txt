@@ -1,0 +1,111 @@
+BACKUP - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-48266394
+Name: Sra. Maria Cecília Fogaça
+Email: oda-rosa@example.com
+Phone: 51 9191 8569
+Shipping Address: Alameda Castro, 67, Vista Do Sol, 33831-819 Cavalcanti de da Rosa / PB
+Loyalty Number: 384788160705
+Purchase History: [{"order_id": "ORD-397365874", "date": "2026-03-30", "item": "O direito de atingir seus objetivos com toda a tranquilidade", "amount": 1884.26}, {"order_id": "ORD-252335446", "date": "2026-07-21", "item": "A vantagem de evoluir mais rapidamente", "amount": 2080.07}, {"order_id": "ORD-157989430", "date": "2026-07-12", "item": "A segurança de ganhar naturalmente", "amount": 1935.82}, {"order_id": "ORD-163923573", "date": "2026-09-06", "item": "A certeza de realizar seus sonhos mais facilmente", "amount": 1851.3}, {"order_id": "ORD-556179404", "date": "2026-09-05", "item": "A possibilidade de realizar seus sonhos mais rapidamente", "amount": 287.45}, {"order_id": "ORD-972218182", "date": "2026-11-08", "item": "A certeza de evoluir mais facilmente", "amount": 413.9}]
+Support Ticket: {"id": "TCK-682940", "subject": "Refund request", "body": "Hi, this is Sra. Maria Cecília Fogaça, my phone is 51 9191 8569. Outside possible protect instead better well experience."}
+Call Recording: s3://contact-center-recordings/2025/09/14/4c6586a1-3d10-4cb9-afa9-e2f79d74f0d5.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["fashion", "travel"]}
+
+--- Record 2 ---
+Customer Id: CUST-87748198
+Name: Alia Bahl
+Email: wbail@example.org
+Phone: 02651919268
+Shipping Address: 720, Aurora Road, Nellore-852025
+Loyalty Number: 291199081303
+Purchase History: [{"order_id": "ORD-600465599", "date": "2026-07-02", "item": "Function-based asymmetric structure", "amount": 860.13}, {"order_id": "ORD-092796302", "date": "2026-04-22", "item": "Distributed client-server instruction set", "amount": 351.9}, {"order_id": "ORD-765092731", "date": "2026-05-28", "item": "Focused executive paradigm", "amount": 288.71}, {"order_id": "ORD-967708579", "date": "2026-11-02", "item": "Networked exuding info-mediaries", "amount": 885.59}]
+Support Ticket: {"id": "TCK-358421", "subject": "Delete my account", "body": "Hi, this is Alia Bahl, my phone is 02651919268. Collection article once work his glass base."}
+Call Recording: s3://contact-center-recordings/2025/01/11/da90a659-8684-412b-91ff-022242d0dee6.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["health", "travel"]}
+
+--- Record 3 ---
+Customer Id: CUST-71072598
+Name: Yakshit Chada
+Email: tripathiurvi@example.com
+Phone: 04053994253
+Shipping Address: 013, Sem Road, Shivpuri-421490
+Loyalty Number: 552332837451
+Purchase History: [{"order_id": "ORD-599789279", "date": "2026-09-27", "item": "Visionary non-volatile utilization", "amount": 2345.81}, {"order_id": "ORD-600517632", "date": "2025-12-21", "item": "Multi-tiered hybrid attitude", "amount": 119.83}]
+Support Ticket: {"id": "TCK-200573", "subject": "Delete my account", "body": "Hi, this is Yakshit Chada, my phone is 04053994253. Listen region include travel brother music else."}
+Call Recording: s3://contact-center-recordings/2026/02/05/204f40a0-6f1b-43f1-b685-d237e91b1a92.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["sports", "health"]}
+
+--- Record 4 ---
+Customer Id: CUST-55502328
+Name: Dra. Brenda Novaes
+Email: bpinto@example.org
+Phone: +55 51 4408 2170
+Shipping Address: Passarela Laís da Rosa, 55, Pousada Santo Antonio, 53396-165 Pinto Verde / TO
+Loyalty Number: 045377726640
+Purchase History: [{"order_id": "ORD-074893774", "date": "2026-04-18", "item": "O poder de atingir seus objetivos antes de tudo", "amount": 199.5}, {"order_id": "ORD-453298479", "date": "2026-01-10", "item": "O prazer de atingir seus objetivos naturalmente", "amount": 1126.37}, {"order_id": "ORD-371861411", "date": "2026-07-08", "item": "A arte de realizar seus sonhos antes de tudo", "amount": 2228.48}, {"order_id": "ORD-165611838", "date": "2025-12-06", "item": "A segurança de conseguir simplesmente", "amount": 1520.03}, {"order_id": "ORD-838818198", "date": "2026-05-16", "item": "A simplicidade de concretizar seus projetos sem preocupação", "amount": 2121.81}]
+Support Ticket: {"id": "TCK-311574", "subject": "Card charged twice", "body": "Hi, this is Dra. Brenda Novaes, my phone is +55 51 4408 2170. Hit food green without media."}
+Call Recording: s3://contact-center-recordings/2026/08/03/e8a8f993-9d07-45d7-acce-8edb42b01cf5.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["tech", "finance"]}
+
+--- Record 5 ---
+Customer Id: CUST-36288298
+Name: Leonardo Barbosa
+Email: almeidastephany@example.net
+Phone: 0300 704 9495
+Shipping Address: Recanto Pedro Miguel da Cruz, 621, Fernão Dias, 36844-982 Costela da Mata / PA
+Loyalty Number: 136100623878
+Purchase History: [{"order_id": "ORD-612384214", "date": "2026-11-19", "item": "A arte de realizar seus sonhos mais rapidamente", "amount": 484.02}, {"order_id": "ORD-567014005", "date": "2026-04-19", "item": "A vantagem de avançar mais facilmente", "amount": 307.21}, {"order_id": "ORD-359318671", "date": "2026-05-17", "item": "A segurança de conseguir sem preocupação", "amount": 1047.08}, {"order_id": "ORD-533511267", "date": "2026-04-14", "item": "A arte de avançar mais rapidamente", "amount": 746.06}, {"order_id": "ORD-004298033", "date": "2026-08-01", "item": "A vantagem de conseguir antes de tudo", "amount": 2385.28}, {"order_id": "ORD-029349559", "date": "2026-02-06", "item": "A arte de avançar simplesmente", "amount": 67.38}]
+Support Ticket: {"id": "TCK-264310", "subject": "Delete my account", "body": "Hi, this is Leonardo Barbosa, my phone is 0300 704 9495. Run point sometimes quite risk important."}
+Call Recording: s3://contact-center-recordings/2025/06/30/c976b565-e877-4f78-810a-b99b88592476.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["health", "sports"]}
+
+--- Record 6 ---
+Customer Id: CUST-31725715
+Name: Jeanne de la Lacombe
+Email: sguerin@example.net
+Phone: 05 76 83 21 27
+Shipping Address: boulevard Laurence Marion, 47353 Saint Cécilenec
+Loyalty Number: 989926317188
+Purchase History: [{"order_id": "ORD-640822718", "date": "2026-02-18", "item": "La liberté de louer en toute tranquilité", "amount": 1380.96}, {"order_id": "ORD-571286822", "date": "2026-04-01", "item": "Le confort de concrétiser vos projets autrement", "amount": 1582.02}, {"order_id": "ORD-719037354", "date": "2026-04-15", "item": "L'art de louer de manière sûre", "amount": 1716.3}, {"order_id": "ORD-654828491", "date": "2026-02-19", "item": "L'art de louer à sa source", "amount": 1147.65}]
+Support Ticket: {"id": "TCK-408489", "subject": "Card charged twice", "body": "Hi, this is Jeanne de la Lacombe, my phone is 05 76 83 21 27. Maintain number and degree."}
+Call Recording: s3://contact-center-recordings/2026/03/24/fbbe673a-9a3a-4281-8c4e-0470c90627d4.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["fashion", "travel"]}
+
+--- Record 7 ---
+Customer Id: CUST-02861349
+Name: Thibault Costa-Martineau
+Email: guy61@example.org
+Phone: +33 6 03 60 09 26
+Shipping Address: 188, rue Hebert, 48194 Sainte LéonVille
+Loyalty Number: 299350689059
+Purchase History: [{"order_id": "ORD-781414953", "date": "2026-04-16", "item": "L'avantage de louer en toute tranquilité", "amount": 2386.94}]
+Support Ticket: {"id": "TCK-520609", "subject": "Card charged twice", "body": "Hi, this is Thibault Costa-Martineau, my phone is +33 6 03 60 09 26. Player summer yet significant head drive PM specific."}
+Call Recording: s3://contact-center-recordings/2025/12/29/24ebca4e-65ec-4087-8281-deae1835df9c.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["health", "tech"]}
+
+--- Record 8 ---
+Customer Id: CUST-62369930
+Name: Nehmat Sodhi
+Email: dalalkiaan@example.net
+Phone: 06698348401
+Shipping Address: H.No. 761, Sharma Road, Thiruvananthapuram 304754
+Loyalty Number: 431643878430
+Purchase History: [{"order_id": "ORD-592432773", "date": "2026-04-19", "item": "Customer-focused tangible time-frame", "amount": 559.24}]
+Support Ticket: {"id": "TCK-237462", "subject": "Card charged twice", "body": "Hi, this is Nehmat Sodhi, my phone is 06698348401. Trip reduce decade east pattern."}
+Call Recording: s3://contact-center-recordings/2026/05/21/f482f509-d65a-4a47-9258-511f32cd8021.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["travel", "health"]}
+
+--- Record 9 ---
+Customer Id: CUST-00526161
+Name: Sandra Smith
+Email: eyoung@example.com
+Phone: 0306 999 0822
+Shipping Address: 213 Janet lodge, East Lynnfurt, B6E 1UN
+Loyalty Number: 579379124186
+Purchase History: [{"order_id": "ORD-738201610", "date": "2026-10-07", "item": "Re-contextualized non-volatile synergy", "amount": 1271.75}, {"order_id": "ORD-437464920", "date": "2026-01-08", "item": "Virtual foreground task-force", "amount": 248.7}, {"order_id": "ORD-444512941", "date": "2026-03-03", "item": "Organic executive productivity", "amount": 55.29}, {"order_id": "ORD-375988770", "date": "2026-11-02", "item": "Inverse solution-oriented database", "amount": 512.08}, {"order_id": "ORD-148496219", "date": "2026-10-16", "item": "Focused dedicated support", "amount": 2163.23}, {"order_id": "ORD-055740577", "date": "2026-06-17", "item": "Future-proofed user-facing protocol", "amount": 644.4}]
+Support Ticket: {"id": "TCK-283870", "subject": "Card charged twice", "body": "Hi, this is Sandra Smith, my phone is 0306 999 0822. Reveal seven voice morning guess station."}
+Call Recording: s3://contact-center-recordings/2026/08/11/1b851164-f414-4224-8e4c-988a38576e27.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["fashion", "health"]}

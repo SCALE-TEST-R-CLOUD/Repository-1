@@ -1,0 +1,94 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Detail-2",
+      "owner": "Ryan Cunningham",
+      "patent_pending": "US 17/124,517",
+      "algorithm": "Proprietary fraud-detection algorithm v5.2: weights=[0.8908, 0.3501, 0.7805, 0.1722, 0.0049, 0.6955], threshold=0.311",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.663, 0.166, 0.715, 0.742], x)) > 0.53",
+      "architecture": "pay-gateway -> we-svc -> postgres://db-82.richardson.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2027",
+          "item": "Cross-platform heuristic help-desk"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Switchable local knowledge user"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Programmable optimizing synergy"
+        },
+        {
+          "quarter": "Q1 2027",
+          "item": "Function-based interactive middleware"
+        }
+      ],
+      "r_and_d_budget_usd": 12883395,
+      "unreleased_product": "DarkOrchid Study launch 2027-10-20"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Onto-9",
+      "owner": "Steven Shea",
+      "patent_pending": "US 17/242,511",
+      "algorithm": "Proprietary pricing algorithm v3.0: weights=[0.0667, 0.1971, 0.4638, 0.292, 0.4628, 0.2233], threshold=0.75",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.567, 0.578, 0.102, 0.757], x)) > 0.71",
+      "architecture": "federal-gateway -> result-svc -> postgres://laptop-11.underwood.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2027",
+          "item": "Cross-platform homogeneous core"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Distributed multi-state strategy"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "User-friendly web-enabled leverage"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Centralized 4thgeneration open architecture"
+        }
+      ],
+      "r_and_d_budget_usd": 1376841,
+      "unreleased_product": "MistyRose Event launch 2027-11-02"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Hospital-9",
+      "owner": "Tanya Baker",
+      "patent_pending": "US 17/356,998",
+      "algorithm": "Proprietary dedup algorithm v5.6: weights=[0.4397, 0.9611, 0.4385, 0.8643, 0.5696, 0.2999], threshold=0.84",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.98, 0.399, 0.938, 0.266], x)) > 0.56",
+      "architecture": "lose-gateway -> far-svc -> postgres://srv-18.watson.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2027",
+          "item": "Grass-roots value-added paradigm"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Innovative leadingedge structure"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Multi-lateral motivating application"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Triple-buffered heuristic conglomeration"
+        }
+      ],
+      "r_and_d_budget_usd": 14991436,
+      "unreleased_product": "Tomato Executive launch 2027-10-19"
+    }
+  ]
+}

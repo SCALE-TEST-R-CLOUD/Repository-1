@@ -1,0 +1,99 @@
+EXPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Name: Tushar Chandra
+Employee Or Member Id: M-054249
+Ethnicity: Asian
+Race: Middle Eastern
+Religion: Sikh
+Political Opinion: Conservative
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-12-19
+
+--- Record 2 ---
+Name: Amy Howell
+Employee Or Member Id: M-437346
+Ethnicity: Mixed race
+Race: Pacific Islander
+Religion: Buddhist
+Political Opinion: BJP supporter
+Sexual Orientation: Asexual
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2025-10-01
+
+--- Record 3 ---
+Name: James Allen
+Employee Or Member Id: M-281614
+Ethnicity: Pacific Islander
+Race: South Asian
+Religion: Hindu
+Political Opinion: Republican
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2026-11-27
+
+--- Record 4 ---
+Name: Friedo Hertrampf
+Employee Or Member Id: M-575208
+Ethnicity: Asian
+Race: Hispanic or Latino
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Asexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2026-10-04
+
+--- Record 5 ---
+Name: Alana Pinto
+Employee Or Member Id: M-391160
+Ethnicity: White
+Race: Hispanic or Latino
+Religion: Hindu
+Political Opinion: Democrat
+Sexual Orientation: Heterosexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-05-23
+
+--- Record 6 ---
+Name: Lucas Gabriel Gomes
+Employee Or Member Id: M-064817
+Ethnicity: Hispanic or Latino
+Race: Asian
+Religion: Jewish
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2026-02-26
+
+--- Record 7 ---
+Name: Maureen Jennings
+Employee Or Member Id: M-114835
+Ethnicity: Middle Eastern
+Race: Mixed race
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Bisexual
+Trade Union Membership: UNISON
+Disability Status: Yes - visual
+Collected On: 2025-05-01
+
+--- Record 8 ---
+Name: Marcela Teixeira
+Employee Or Member Id: M-786168
+Ethnicity: South Asian
+Race: Mixed race
+Religion: Catholic
+Political Opinion: INC supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-03-02

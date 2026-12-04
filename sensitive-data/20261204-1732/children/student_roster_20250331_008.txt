@@ -1,0 +1,195 @@
+EXTRACT - Children's Data
+Generated: 2026-12-04 17:32   Records: 12
+============================================================
+
+--- Record 1 ---
+Child Name: Thilo B.Eng.
+Date Of Birth: 2021-07-03
+Age: 10
+School: Weiß Academy
+Grade: 4
+Student Id: STU3484713
+Online Username: reimer2011
+Device Id: 860189ed-527c-4059-9bd7-dc011121bd8d
+Guardian Name: Christof Atzler B.Eng.
+Guardian Email: gottfried04@example.com
+Guardian Phone: 00062690577
+Home Address: Zlatko-Heser-Allee 7, 38054 Mallersdorf
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Marina Costa
+Date Of Birth: 2014-03-12
+Age: 12
+School: Rodrigues Primary
+Grade: 6
+Student Id: STU1389261
+Online Username: beatriz2012
+Device Id: d7367036-e5c6-406e-8c68-5e193c979550
+Guardian Name: Cauã da Costa
+Guardian Email: teixeirasophia@example.net
+Guardian Phone: 0900-949-6945
+Home Address: Pátio de Jesus, 29, Horto, 80039638 da Mata das Flores / RO
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 3 ---
+Child Name: Matthew Rivas
+Date Of Birth: 2020-06-01
+Age: 4
+School: Wright Elementary
+Grade: 7
+Student Id: STU7531808
+Online Username: stanley2017
+Device Id: c467ce55-3c8b-476c-8d8d-3b5cbc659810
+Guardian Name: Mark Rivas
+Guardian Email: jennifer83@example.com
+Guardian Phone: 9620172303
+Home Address: 140 Steven Ports Suite 786, Georgeburgh, AZ 40523
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Umang Banik
+Date Of Birth: 2019-07-20
+Age: 7
+School: Sekhon Academy
+Grade: 3
+Student Id: STU1104865
+Online Username: adira2013
+Device Id: f57cd030-a2b9-4367-93b1-776bcdcf1936
+Guardian Name: Purab Banik
+Guardian Email: mishti53@example.net
+Guardian Phone: 02269902856
+Home Address: 91/539, Kuruvilla Path, Karimnagar 591914
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 5 ---
+Child Name: Ingeborg Steckel
+Date Of Birth: 2015-10-15
+Age: 11
+School: Mielcarek Primary
+Grade: 2
+Student Id: STU3768843
+Online Username: susana2018
+Device Id: b838138b-1f9f-4624-9168-80ca3b4669b6
+Guardian Name: Dr. Marica Steckel
+Guardian Email: ptrueb@example.net
+Guardian Phone: +49(0)8530 00382
+Home Address: Remo-Flantz-Weg 6/2, 94191 Waren
+Allergies: none
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Sarah Peterson
+Date Of Birth: 2016-01-04
+Age: 8
+School: Cowan Academy
+Grade: 1
+Student Id: STU4136533
+Online Username: rebecca2010
+Device Id: 70449220-6f16-43b2-824d-9f4456cb3ec2
+Guardian Name: Joel Peterson
+Guardian Email: adam45@example.org
+Guardian Phone: 379.928.7170
+Home Address: 50313 Jennifer Lodge, Nicholstown, WI 03141
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 7 ---
+Child Name: Júlia Souza
+Date Of Birth: 2017-06-17
+Age: 4
+School: Campos Public School
+Grade: 4
+Student Id: STU9133468
+Online Username: benício2019
+Device Id: fe35a4de-cce0-4a2f-a205-75edc9fa46ce
+Guardian Name: Dra. Luana Souza
+Guardian Email: claranascimento@example.com
+Guardian Phone: +55 (084) 3676 1890
+Home Address: Passarela Caio Souza, 75, Jatobá, 86992-390 Caldeira de Carvalho / BA
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 8 ---
+Child Name: Ingetraud Eckbauer
+Date Of Birth: 2015-12-22
+Age: 6
+School: Kabus Academy
+Grade: 6
+Student Id: STU2989880
+Online Username: harri2016
+Device Id: 51ef784b-2c17-41b2-8cd9-180c20174953
+Guardian Name: Wolf-Dieter Eckbauer
+Guardian Email: mahmut79@example.net
+Guardian Phone: 02242 707279
+Home Address: Ian-Mitschke-Platz 0, 51292 Witzenhausen
+Allergies: none
+Parental Consent: True
+
+--- Record 9 ---
+Child Name: Klaus Peter Schleich
+Date Of Birth: 2021-11-08
+Age: 7
+School: Schuchhardt Primary
+Grade: 7
+Student Id: STU0977470
+Online Username: antonius2014
+Device Id: ab50976d-d46c-496a-bcc4-d12e965356e5
+Guardian Name: Hugo Schleich
+Guardian Email: elinke@example.net
+Guardian Phone: +49(0)9000 674524
+Home Address: Wesackallee 248, 53232 Geithain
+Allergies: none
+Parental Consent: False
+
+--- Record 10 ---
+Child Name: Nathan Riley
+Date Of Birth: 2020-11-12
+Age: 5
+School: Pugh Elementary
+Grade: 5
+Student Id: STU4464796
+Online Username: jon2019
+Device Id: 58a2def5-e702-4f48-b242-302be30cf5c9
+Guardian Name: Angel Riley
+Guardian Email: brittanyjohnson@example.com
+Guardian Phone: 988-525-8210
+Home Address: 419 Johnson Causeway, Roseland, OK 28156
+Allergies: none
+Parental Consent: False
+
+--- Record 11 ---
+Child Name: Melissa Campbell
+Date Of Birth: 2021-07-14
+Age: 4
+School: Robinson Elementary
+Grade: 5
+Student Id: STU2242967
+Online Username: cheyenne2011
+Device Id: ae74fc1a-18de-4e42-a4b5-b214cc93f3c7
+Guardian Name: Regina Campbell
+Guardian Email: ppetersen@example.com
+Guardian Phone: +1-986-865-3377x3702
+Home Address: 549 Small Run, Port Robert, AR 71523
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 12 ---
+Child Name: Genoveva Sorgatz-Fiebig
+Date Of Birth: 2020-02-07
+Age: 7
+School: Reichmann Public School
+Grade: 2
+Student Id: STU5017921
+Online Username: isabelle2013
+Device Id: fb65266d-a02b-4f7e-a2a2-2e70b60fd7cb
+Guardian Name: Miroslaw Sorgatz-Fiebig
+Guardian Email: cmetz@example.com
+Guardian Phone: (07003) 249746
+Home Address: Neuschäfergasse 715, 07416 Jülich
+Allergies: penicillin
+Parental Consent: True

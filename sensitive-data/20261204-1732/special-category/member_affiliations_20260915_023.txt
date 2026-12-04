@@ -1,0 +1,207 @@
+REPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Name: Caroline Lima
+Employee Or Member Id: M-079325
+Ethnicity: Middle Eastern
+Race: Mixed race
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2026-05-21
+
+--- Record 2 ---
+Name: Gérard-Jean Boucher
+Employee Or Member Id: M-462069
+Ethnicity: Middle Eastern
+Race: South Asian
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Heterosexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-12-15
+
+--- Record 3 ---
+Name: Frau Aysel Hofmann
+Employee Or Member Id: M-203838
+Ethnicity: South Asian
+Race: Middle Eastern
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2025-03-05
+
+--- Record 4 ---
+Name: Miss Susan Walsh
+Employee Or Member Id: M-289421
+Ethnicity: Pacific Islander
+Race: Middle Eastern
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Bisexual
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-08-31
+
+--- Record 5 ---
+Name: Gabriela Gonçalves
+Employee Or Member Id: M-281592
+Ethnicity: Hispanic or Latino
+Race: Middle Eastern
+Religion: Jewish
+Political Opinion: Green Party supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2024-12-21
+
+--- Record 6 ---
+Name: Jayesh Borde
+Employee Or Member Id: M-432342
+Ethnicity: Mixed race
+Race: Asian
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2025-06-03
+
+--- Record 7 ---
+Name: Caroline Langlois-Jean
+Employee Or Member Id: M-919145
+Ethnicity: Pacific Islander
+Race: South Asian
+Religion: Jewish
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: Teamsters Local 705
+Disability Status: None
+Collected On: 2026-09-20
+
+--- Record 8 ---
+Name: Miss Kirsty Harris
+Employee Or Member Id: M-664453
+Ethnicity: Pacific Islander
+Race: White
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2026-07-20
+
+--- Record 9 ---
+Name: Nicole Martins
+Employee Or Member Id: M-001024
+Ethnicity: Middle Eastern
+Race: White
+Religion: Buddhist
+Political Opinion: Conservative
+Sexual Orientation: Heterosexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2026-09-20
+
+--- Record 10 ---
+Name: Dorothée Gauthier
+Employee Or Member Id: M-829585
+Ethnicity: Middle Eastern
+Race: Middle Eastern
+Religion: Muslim
+Political Opinion: Republican
+Sexual Orientation: Bisexual
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2026-05-11
+
+--- Record 11 ---
+Name: Melissa Campbell
+Employee Or Member Id: M-963803
+Ethnicity: Mixed race
+Race: Black or African American
+Religion: Buddhist
+Political Opinion: Conservative
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2025-02-23
+
+--- Record 12 ---
+Name: Ellen Davis
+Employee Or Member Id: M-102050
+Ethnicity: Mixed race
+Race: Pacific Islander
+Religion: Atheist
+Political Opinion: Independent
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: None
+Collected On: 2025-06-05
+
+--- Record 13 ---
+Name: Thiago Lima
+Employee Or Member Id: M-395534
+Ethnicity: Pacific Islander
+Race: Mixed race
+Religion: Muslim
+Political Opinion: Republican
+Sexual Orientation: Asexual
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2026-07-25
+
+--- Record 14 ---
+Name: Patrick Blackburn
+Employee Or Member Id: M-524265
+Ethnicity: Black or African American
+Race: White
+Religion: Hindu
+Political Opinion: Libertarian
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2026-02-09
+
+--- Record 15 ---
+Name: Herr Horst-Dieter Heydrich B.Eng.
+Employee Or Member Id: M-330279
+Ethnicity: Native American
+Race: South Asian
+Religion: Muslim
+Political Opinion: BJP supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2026-03-18
+
+--- Record 16 ---
+Name: Nehmat Mall
+Employee Or Member Id: M-477302
+Ethnicity: Middle Eastern
+Race: Black or African American
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Gay
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-03-07
+
+--- Record 17 ---
+Name: Gordon Jones-Robinson
+Employee Or Member Id: M-196204
+Ethnicity: White
+Race: Pacific Islander
+Religion: Jewish
+Political Opinion: Labour Party member
+Sexual Orientation: Bisexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: None
+Collected On: 2026-08-23

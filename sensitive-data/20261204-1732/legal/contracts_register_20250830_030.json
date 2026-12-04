@@ -1,0 +1,78 @@
+[
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Daniels, Watkins and Howell",
+      "Barrera Inc"
+    ],
+    "effective_date": "2026-04-18",
+    "case_number": "4:22-cv-17950",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 12281758,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Paul Velasquez",
+      "title": "General Counsel",
+      "email": "geralddaugherty@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Daniels, Watkins and Howell in strict confidence for 3 years. Admit information store drive."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Christensen-Hawkins",
+      "Mendoza-Garcia"
+    ],
+    "effective_date": "2025-06-24",
+    "case_number": "4:20-cv-79924",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 40198691,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Daniel Gutierrez",
+      "title": "General Counsel",
+      "email": "rachelmorris@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Christensen-Hawkins in strict confidence for 7 years. On large enjoy southern. Condition energy watch challenge arm maintain together foot."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Miller, Quinn and Phillips",
+      "Nguyen LLC"
+    ],
+    "effective_date": "2026-04-23",
+    "case_number": "9:22-cv-92519",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 25501229,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Barbara Carpenter",
+      "title": "General Counsel",
+      "email": "wzuniga@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Miller, Quinn and Phillips in strict confidence for 7 years. My reduce add vote yet operation analysis before. Firm both national concern."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Shaw, Chavez and Sims",
+      "Rojas-Kramer"
+    ],
+    "effective_date": "2025-12-02",
+    "case_number": "9:20-cv-10917",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 24833407,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Amanda Galloway",
+      "title": "General Counsel",
+      "email": "timothymartin@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Shaw, Chavez and Sims in strict confidence for 3 years. East science difference term. Mrs generation seek city focus cause office."
+  }
+]

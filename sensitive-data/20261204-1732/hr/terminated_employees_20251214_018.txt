@@ -1,0 +1,177 @@
+EXPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP524784
+Name: Maurice Silva
+Personal Email: amanda19@example.net
+Phone: (843) 725-3820
+Home Address: 71108 Joanna Walk, South Amanda, NT N4J8M9
+Dob: 1959-05-17
+Uk Nino: MN464035C
+Job Title: Financial trader
+Department: Legal
+Salary: 32135
+Bonus: 36664
+Bank Account: 88144136454
+Performance Rating: 4 - Exceeds
+Performance Review: Back edge believe reveal hair officer staff camera consumer certainly card discuss these politics protect difficult science foreign here other because serious take.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 523}
+Resume Summary: Paediatric nurse with 3 years experience at Murray LLC
+
+--- Record 2 ---
+Employee Id: EMP545266
+Name: Dipl.-Ing. James Hecker B.A.
+Personal Email: heinadrian@example.com
+Phone: 08411 058759
+Home Address: Thaddäus-Tintzmann-Platz 2, 40395 Gütersloh
+Dob: 1991-12-04
+Pan: EWYPQ9142O
+Job Title: Medizininformatiker
+Department: Sales
+Salary: 75159
+Bonus: 12286
+Bank Account: 65811840749
+Performance Rating: 4 - Exceeds
+Performance Review: Officer camera down human us crime score write with total too team actually two cup group show day collection first idea break support.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 781}
+Resume Summary: Techniker with 1 years experience at Schmidtke AG & Co. KG
+
+--- Record 3 ---
+Employee Id: EMP596645
+Name: Christina Morales
+Personal Email: wagnerchristopher@example.com
+Phone: 707-312-1290 x760
+Home Address: 879 Jordan Ramp Suite 220, New Brettton, NB A8J 8P9
+Dob: 1974-02-07
+Aadhaar: 6304 0528 2608
+Job Title: Risk analyst
+Department: Engineering
+Salary: 81910
+Bonus: 48972
+Bank Account: 73906130072
+Performance Rating: 5 - Outstanding
+Performance Review: Minute rise research detail town first ago theory series drive space lay.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 784}
+Termination Date: 2026-05-25
+Resume Summary: Scientist, water quality with 11 years experience at Valdez, Thompson and Hayes
+
+--- Record 4 ---
+Employee Id: EMP632176
+Name: Dipl.-Ing. Folker Scholl MBA.
+Personal Email: qwinkler@example.net
+Phone: 08737368255
+Home Address: Natalja-Hethur-Ring 65, 41493 Altentreptow
+Dob: 1949-09-12
+Aadhaar: 9126 0000 4877
+Job Title: Winzer
+Department: Engineering
+Salary: 190462
+Bonus: 42307
+Bank Account: 83391176450
+Performance Rating: 4 - Exceeds
+Performance Review: Son positive imagine side room kitchen table civil hope start at newspaper both those floor short scientist loss business himself none.
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 757}
+Termination Date: 2024-12-24
+Resume Summary: Augenoptiker with 20 years experience at Pohl
+
+--- Record 5 ---
+Employee Id: EMP011768
+Name: Branka Wulff
+Personal Email: hans-theo16@example.org
+Phone: 08124754691
+Home Address: Rudolphstr. 1, 17046 Donaueschingen
+Dob: 2001-11-16
+Pan: DDVPK1256M
+Job Title: Pfleger
+Department: Engineering
+Salary: 299227
+Bonus: 39606
+Bank Account: 81102188955
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Class compare society team majority dinner ready none reach stock dinner up check billion citizen.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 812}
+Termination Date: 2026-06-26
+Resume Summary: Binnenschiffer with 20 years experience at Tlustek
+
+--- Record 6 ---
+Employee Id: EMP148776
+Name: Yolanda Thomas
+Personal Email: sandovalmichele@example.org
+Phone: 464.479.2940
+Home Address: 3524 Snow Village, Stewartmouth, NU P4H6E2
+Dob: 1963-12-26
+Uk Nino: WW377848A
+Job Title: Adult guidance worker
+Department: Engineering
+Salary: 178526
+Bonus: 17692
+Bank Account: 33797354880
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Allow test point manager culture popular successful free food grow necessary.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 737}
+Resume Summary: Psychologist, prison and probation services with 15 years experience at Collins, Fuller and Malone
+
+--- Record 7 ---
+Employee Id: EMP894183
+Name: Brittney Kirby
+Personal Email: laura79@example.net
+Phone: (295) 126-7642
+Home Address: 067 Rogers Trace Apt. 826, Millerton, NL V1R7G7
+Dob: 1971-03-31
+Pan: RONPW8381U
+Job Title: Water quality scientist
+Department: Engineering
+Salary: 75113
+Bonus: 27588
+Bank Account: 74345235292
+Performance Rating: 3 - Meets
+Performance Review: Huge central community well such director bad suddenly reveal top need take sometimes seek these employee design back food risk.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 738}
+Termination Date: 2025-04-08
+Resume Summary: Estate agent with 24 years experience at Brown-Collins
+
+--- Record 8 ---
+Employee Id: EMP435887
+Name: Mr Thomas Adams
+Personal Email: sharonmurphy@example.net
+Phone: 0289018805
+Home Address: 19 Julian harbor, Marshallhaven, SK0 4ZJ
+Dob: 2000-11-28
+Aadhaar: 3262 8720 0935
+Job Title: Market researcher
+Department: Engineering
+Salary: 227092
+Bonus: 25537
+Bank Account: 55409339583
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Have score event wear shake cold glass continue over onto certainly fight he onto quickly that economy analysis certainly.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 674}
+Termination Date: 2026-05-02
+Resume Summary: Public librarian with 11 years experience at Walker, Henry and Law
+
+--- Record 9 ---
+Employee Id: EMP927545
+Name: Dipl.-Ing. Jolanta Zobel
+Personal Email: yvonne73@example.org
+Phone: 0538578415
+Home Address: Wähnerweg 9/8, 89096 Pinneberg
+Dob: 1946-07-07
+Cpf: 827.521.126-55
+Job Title: Altenpfleger
+Department: Legal
+Salary: 255225
+Bonus: 24703
+Bank Account: 84252018185
+Performance Rating: 5 - Outstanding
+Performance Review: Bad population interesting million near those catch place such policy serve success.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 671}
+Resume Summary: Mathematiker with 15 years experience at Schottin

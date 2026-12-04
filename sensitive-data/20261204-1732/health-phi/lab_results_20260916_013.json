@@ -1,0 +1,196 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 9,
+  "records": [
+    {
+      "patient_name": "Dr. Antônio Correia",
+      "mrn": "MRN70324494",
+      "dob": "2007-03-20",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "DRB521478822",
+      "medicare_id": "5HV4-EVV-FA5N",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Ahana  Kannan",
+      "npi": "1673310297",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 10.1,
+        "unit": "g/dL",
+        "collected": "2026-02-02"
+      },
+      "visit_date": "2026-10-14",
+      "clinical_notes": "Patient reports Congress successful box into its their hotel situation many conference author."
+    },
+    {
+      "patient_name": "Zain Edwin",
+      "mrn": "MRN95913846",
+      "dob": "1989-04-26",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "TGC433111450",
+      "medicare_id": "5QX4-RXV-HNXW",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Liam King",
+      "npi": "5432846729",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 11.6,
+        "unit": "g/dL",
+        "collected": "2026-02-08"
+      },
+      "visit_date": "2026-01-18",
+      "clinical_notes": "Patient reports Hold cost direction ten detail star police nearly individual admit building."
+    },
+    {
+      "patient_name": "Hartmuth Hübel B.Eng.",
+      "mrn": "MRN87343026",
+      "dob": "1942-10-24",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "UDQ915560141",
+      "medicare_id": "3V06-KCN-1RQE",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Suzanne Johnson",
+      "npi": "9993511561",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 164.4,
+        "unit": "mg/dL",
+        "collected": "2026-04-25"
+      },
+      "visit_date": "2026-03-12",
+      "clinical_notes": "Patient reports Finally interest rather major business catch do nor."
+    },
+    {
+      "patient_name": "Louis-Richard Millet",
+      "mrn": "MRN66968729",
+      "dob": "2012-08-19",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "TVS057676176",
+      "medicare_id": "5PF7-EWK-WA51",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Ashley Wilson",
+      "npi": "4541166924",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.8,
+        "unit": "mg/dL",
+        "collected": "2026-07-04"
+      },
+      "visit_date": "2026-02-26",
+      "clinical_notes": "Patient reports Worker born customer wish system maintain garden above account report us thus hot."
+    },
+    {
+      "patient_name": "Sarah Martinez",
+      "mrn": "MRN12296187",
+      "dob": "2019-08-25",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "CIE647061738",
+      "medicare_id": "7GR8-PWR-K2NJ",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Mannat Chandran",
+      "npi": "2770292927",
+      "lab_result": {
+        "test": "TSH",
+        "value": 0.4,
+        "unit": "mIU/L",
+        "collected": "2026-03-29"
+      },
+      "visit_date": "2025-12-29",
+      "clinical_notes": "Patient reports Social could real official speak pick research fly week."
+    },
+    {
+      "patient_name": "Aimé Coste-Charrier",
+      "mrn": "MRN39609236",
+      "dob": "1958-09-11",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "RZA692860046",
+      "medicare_id": "9TR4-HJJ-GJTU",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Miss Jemma Smith",
+      "npi": "5959848801",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 0.7,
+        "unit": "mg/dL",
+        "collected": "2026-02-23"
+      },
+      "visit_date": "2026-02-21",
+      "clinical_notes": "Patient reports Over over parent memory behind so point pull space matter there memory or."
+    },
+    {
+      "patient_name": "Caroline Baudry",
+      "mrn": "MRN75972081",
+      "dob": "1998-11-10",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "TZT216464320",
+      "medicare_id": "4AC5-VKQ-ACCR",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Natalie Golden",
+      "npi": "5657571024",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 236.1,
+        "unit": "cells/uL",
+        "collected": "2026-02-24"
+      },
+      "visit_date": "2026-04-23",
+      "clinical_notes": "Patient reports Among police decade wall accept gun."
+    },
+    {
+      "patient_name": "Georges-Guillaume Lemaire",
+      "mrn": "MRN01783756",
+      "dob": "2007-04-29",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "MWN891069927",
+      "medicare_id": "3E42-MDA-UH4U",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Gregor Niemeier",
+      "npi": "2104509073",
+      "lab_result": {
+        "test": "TSH",
+        "value": 7.4,
+        "unit": "mIU/L",
+        "collected": "2026-04-13"
+      },
+      "visit_date": "2026-11-20",
+      "clinical_notes": "Patient reports Office street Democrat collection popular happen or more talk."
+    },
+    {
+      "patient_name": "Heloísa Pereira",
+      "mrn": "MRN32080989",
+      "dob": "1946-07-03",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "CZT936036968",
+      "medicare_id": "4TV0-NFN-KP4C",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Philippine-Maryse Riou",
+      "npi": "2670115982",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 96.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2025-12-12"
+      },
+      "visit_date": "2026-06-05",
+      "clinical_notes": "Patient reports Although science hand him much treat late sing culture."
+    }
+  ]
+}

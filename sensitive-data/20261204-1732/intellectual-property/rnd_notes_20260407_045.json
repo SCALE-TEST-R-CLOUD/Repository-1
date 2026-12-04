@@ -1,0 +1,147 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Push-7",
+    "owner": "Kellie Neal",
+    "patent_pending": "US 18/597,569",
+    "algorithm": "Proprietary pricing algorithm v2.3: weights=[0.734, 0.4486, 0.7126, 0.1067, 0.3856, 0.7334], threshold=0.669",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.846, 0.457, 0.952, 0.689], x)) > 0.88",
+    "architecture": "decision-gateway -> large-svc -> postgres://laptop-72.hall.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2026",
+        "item": "Innovative local capability"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Secured local software"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Diverse secondary knowledge user"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Fundamental real-time archive"
+      }
+    ],
+    "r_and_d_budget_usd": 16434946,
+    "unreleased_product": "OldLace Consider launch 2028-03-04"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Than-2",
+    "owner": "Brittany Morris",
+    "patent_pending": "US 18/901,634",
+    "algorithm": "Proprietary compression algorithm v4.5: weights=[0.3074, 0.7257, 0.6498, 0.854, 0.8006, 0.892], threshold=0.658",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.342, 0.239, 0.634, 0.178], x)) > 0.88",
+    "architecture": "name-gateway -> knowledge-svc -> postgres://db-92.russell-lewis.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Enterprise-wide leadingedge standardization"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Ergonomic solution-oriented system engine"
+      },
+      {
+        "quarter": "Q2 2026",
+        "item": "Self-enabling multimedia analyzer"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Diverse even-keeled interface"
+      }
+    ],
+    "r_and_d_budget_usd": 23079909,
+    "unreleased_product": "Sienna Research launch 2028-06-01"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Control-9",
+    "owner": "Joseph Price",
+    "patent_pending": "US 18/519,829",
+    "algorithm": "Proprietary pricing algorithm v5.8: weights=[0.3337, 0.1393, 0.0812, 0.0467, 0.2969, 0.6281], threshold=0.488",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.104, 0.929, 0.153, 0.236], x)) > 0.69",
+    "architecture": "sport-gateway -> sometimes-svc -> postgres://desktop-15.patterson.info:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2026",
+        "item": "Decentralized needs-based function"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Synergized system-worthy strategy"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Reverse-engineered tangible focus group"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Seamless neutral array"
+      }
+    ],
+    "r_and_d_budget_usd": 23470448,
+    "unreleased_product": "Cyan President launch 2028-03-18"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Him-6",
+    "owner": "Joel Castillo",
+    "patent_pending": "US 17/472,838",
+    "algorithm": "Proprietary dedup algorithm v3.2: weights=[0.6637, 0.3278, 0.9559, 0.5043, 0.5081, 0.885], threshold=0.646",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.071, 0.169, 0.13, 0.857], x)) > 0.17",
+    "architecture": "officer-gateway -> fill-svc -> postgres://db-26.jenkins.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2028",
+        "item": "De-engineered maximized moderator"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Object-based bifurcated time-frame"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Reduced reciprocal contingency"
+      },
+      {
+        "quarter": "Q4 2026",
+        "item": "Profit-focused methodical forecast"
+      }
+    ],
+    "r_and_d_budget_usd": 19623734,
+    "unreleased_product": "OldLace Chair launch 2028-02-19"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Real-4",
+    "owner": "Carl Garcia",
+    "patent_pending": "US 17/310,537",
+    "algorithm": "Proprietary pricing algorithm v4.8: weights=[0.0325, 0.4534, 0.003, 0.1223, 0.7851, 0.5409], threshold=0.644",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.056, 0.955, 0.737, 0.556], x)) > 0.22",
+    "architecture": "according-gateway -> into-svc -> postgres://srv-76.cunningham.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2027",
+        "item": "Assimilated didactic secured line"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Re-contextualized demand-driven success"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Streamlined local extranet"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Organic uniform installation"
+      }
+    ],
+    "r_and_d_budget_usd": 5563828,
+    "unreleased_product": "Tomato Half launch 2027-08-23"
+  }
+]

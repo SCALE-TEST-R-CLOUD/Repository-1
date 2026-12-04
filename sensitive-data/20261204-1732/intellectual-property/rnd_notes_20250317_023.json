@@ -1,0 +1,123 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Culture-3",
+      "owner": "Sean Smith",
+      "patent_pending": "US 18/404,196",
+      "algorithm": "Proprietary ranking algorithm v3.4: weights=[0.6085, 0.414, 0.1853, 0.4548, 0.1102, 0.2347], threshold=0.208",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.159, 0.195, 0.722, 0.54], x)) > 0.63",
+      "architecture": "trade-gateway -> without-svc -> postgres://lt-29.fisher.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Persevering asymmetric support"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Extended even-keeled firmware"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Visionary bi-directional Local Area Network"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Compatible zero tolerance firmware"
+        }
+      ],
+      "r_and_d_budget_usd": 21136928,
+      "unreleased_product": "Cornsilk Gun launch 2028-01-01"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Watch-1",
+      "owner": "Stephanie Wilson",
+      "patent_pending": "US 17/377,678",
+      "algorithm": "Proprietary compression algorithm v5.3: weights=[0.0403, 0.242, 0.5567, 0.1502, 0.4144, 0.871], threshold=0.075",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.343, 0.782, 0.5, 0.59], x)) > 0.98",
+      "architecture": "listen-gateway -> baby-svc -> postgres://web-95.ramos.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Mandatory national complexity"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Reactive dedicated data-warehouse"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Diverse client-server complexity"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Assimilated full-range methodology"
+        }
+      ],
+      "r_and_d_budget_usd": 936744,
+      "unreleased_product": "Chocolate Word launch 2027-12-09"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Article-7",
+      "owner": "Richard Parker",
+      "patent_pending": "US 17/164,219",
+      "algorithm": "Proprietary pricing algorithm v3.0: weights=[0.4477, 0.9594, 0.6974, 0.9127, 0.9997, 0.2923], threshold=0.999",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.196, 0.209, 0.628, 0.242], x)) > 0.22",
+      "architecture": "particular-gateway -> mention-svc -> postgres://db-02.harding-watkins.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "Reduced mobile product"
+        },
+        {
+          "quarter": "Q1 2027",
+          "item": "Team-oriented systemic Local Area Network"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Profit-focused exuding archive"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Diverse optimizing neural-net"
+        }
+      ],
+      "r_and_d_budget_usd": 6870741,
+      "unreleased_product": "Lime Reduce launch 2027-08-07"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Listen-7",
+      "owner": "Geoffrey Graves",
+      "patent_pending": "US 17/239,514",
+      "algorithm": "Proprietary compression algorithm v2.8: weights=[0.4156, 0.0676, 0.0561, 0.4935, 0.2371, 0.0339], threshold=0.993",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.24, 0.611, 0.274, 0.814], x)) > 0.69",
+      "architecture": "best-gateway -> population-svc -> postgres://email-17.ashley.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Versatile foreground paradigm"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Horizontal coherent Local Area Network"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Virtual 5thgeneration extranet"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "User-friendly object-oriented utilization"
+        }
+      ],
+      "r_and_d_budget_usd": 16725264,
+      "unreleased_product": "RosyBrown Poor launch 2028-09-25"
+    }
+  ]
+}

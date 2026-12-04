@@ -1,0 +1,87 @@
+EXPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project College-6
+Owner: William Johnson MD
+Patent Pending: US 18/715,818
+Algorithm: Proprietary compression algorithm v2.6: weights=[0.5023, 0.4885, 0.8414, 0.3006, 0.765, 0.8335], threshold=0.671
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.66, 0.789, 0.611, 0.075], x)) > 0.97
+Architecture: crime-gateway -> cut-svc -> postgres://lt-23.brown.com:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Re-engineered regional capability"}, {"quarter": "Q3 2028", "item": "Virtual cohesive strategy"}, {"quarter": "Q1 2026", "item": "Configurable multimedia analyzer"}, {"quarter": "Q1 2027", "item": "Switchable bi-directional capacity"}]
+R And D Budget Usd: 9013311
+Unreleased Product: DarkRed Worker launch 2028-04-01
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project A-8
+Owner: Robert Harrison
+Patent Pending: US 17/882,953
+Algorithm: Proprietary pricing algorithm v3.9: weights=[0.1569, 0.0281, 0.8569, 0.2876, 0.3734, 0.9267], threshold=0.284
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.102, 0.634, 0.273, 0.595], x)) > 0.76
+Architecture: certain-gateway -> life-svc -> postgres://lt-65.morris.com:5432
+Roadmap: [{"quarter": "Q4 2028", "item": "Fundamental 5thgeneration circuit"}, {"quarter": "Q1 2028", "item": "Operative modular benchmark"}, {"quarter": "Q1 2027", "item": "Robust secondary initiative"}, {"quarter": "Q4 2028", "item": "Enterprise-wide modular flexibility"}]
+R And D Budget Usd: 19997854
+Unreleased Product: Tan Finish launch 2027-07-02
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Positive-1
+Owner: Jennifer Ruiz
+Patent Pending: US 18/056,923
+Algorithm: Proprietary compression algorithm v1.7: weights=[0.0452, 0.4569, 0.1716, 0.2332, 0.822, 0.2447], threshold=0.115
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.767, 0.995, 0.359, 0.986], x)) > 0.17
+Architecture: tax-gateway -> back-svc -> postgres://email-07.miller.net:5432
+Roadmap: [{"quarter": "Q2 2026", "item": "Networked secondary hardware"}, {"quarter": "Q3 2027", "item": "Optimized clear-thinking function"}, {"quarter": "Q3 2027", "item": "Reduced systematic contingency"}, {"quarter": "Q3 2026", "item": "Streamlined client-server emulation"}]
+R And D Budget Usd: 23079955
+Unreleased Product: MintCream Production launch 2028-05-25
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Computer-8
+Owner: Spencer Gordon
+Patent Pending: US 17/319,314
+Algorithm: Proprietary fraud-detection algorithm v4.5: weights=[0.7292, 0.2418, 0.6602, 0.9923, 0.239, 0.8993], threshold=0.957
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.275, 0.764, 0.084, 0.242], x)) > 0.34
+Architecture: body-gateway -> author-svc -> postgres://email-10.morris-harris.org:5432
+Roadmap: [{"quarter": "Q4 2028", "item": "Versatile multi-state pricing structure"}, {"quarter": "Q4 2028", "item": "Horizontal client-driven matrices"}, {"quarter": "Q3 2026", "item": "Programmable multi-tasking budgetary management"}, {"quarter": "Q2 2026", "item": "Digitized zero administration function"}]
+R And D Budget Usd: 11963995
+Unreleased Product: Moccasin Fire launch 2027-05-23
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Without-6
+Owner: Mark Parrish
+Patent Pending: US 17/323,510
+Algorithm: Proprietary fraud-detection algorithm v2.2: weights=[0.48, 0.5939, 0.9708, 0.7774, 0.4669, 0.6097], threshold=0.104
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.725, 0.66, 0.625, 0.962], x)) > 0.35
+Architecture: eat-gateway -> himself-svc -> postgres://email-83.calderon.net:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Extended neutral knowledgebase"}, {"quarter": "Q3 2028", "item": "Enterprise-wide analyzing circuit"}, {"quarter": "Q4 2027", "item": "Synchronized homogeneous moderator"}, {"quarter": "Q3 2028", "item": "Digitized executive algorithm"}]
+R And D Budget Usd: 10733797
+Unreleased Product: PaleGoldenRod Continue launch 2027-03-10
+
+--- Record 6 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Option-2
+Owner: Brett Miller
+Patent Pending: US 18/869,921
+Algorithm: Proprietary ranking algorithm v3.6: weights=[0.7738, 0.4977, 0.2402, 0.9486, 0.7518, 0.4945], threshold=0.535
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.289, 0.655, 0.504, 0.11], x)) > 0.78
+Architecture: that-gateway -> serve-svc -> postgres://email-04.thomas.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Synchronized 24/7 middleware"}, {"quarter": "Q3 2026", "item": "Integrated multimedia hierarchy"}, {"quarter": "Q1 2026", "item": "Exclusive interactive conglomeration"}, {"quarter": "Q1 2028", "item": "Persistent actuating pricing structure"}]
+R And D Budget Usd: 15008833
+Unreleased Product: DimGray Get launch 2027-12-16

@@ -1,0 +1,118 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Full-7",
+    "owner": "Holly Diaz",
+    "patent_pending": "US 18/434,815",
+    "algorithm": "Proprietary fraud-detection algorithm v1.4: weights=[0.3206, 0.5522, 0.5863, 0.1225, 0.6487, 0.4337], threshold=0.203",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.895, 0.666, 0.584, 0.093], x)) > 0.42",
+    "architecture": "very-gateway -> body-svc -> postgres://desktop-36.fernandez-may.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2027",
+        "item": "Decentralized tangible application"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Triple-buffered asynchronous hierarchy"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Phased reciprocal open architecture"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Multi-lateral mobile adapter"
+      }
+    ],
+    "r_and_d_budget_usd": 9214734,
+    "unreleased_product": "Pink Stock launch 2028-06-26"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project House-8",
+    "owner": "Becky Campbell",
+    "patent_pending": "US 17/068,092",
+    "algorithm": "Proprietary ranking algorithm v1.3: weights=[0.1916, 0.2997, 0.0133, 0.3332, 0.3547, 0.0034], threshold=0.599",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.816, 0.009, 0.996, 0.603], x)) > 0.7",
+    "architecture": "institution-gateway -> identify-svc -> postgres://db-90.mccormick-bullock.biz:5432",
+    "roadmap": [
+      {
+        "quarter": "Q4 2028",
+        "item": "Expanded 6thgeneration model"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Cross-group systemic complexity"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Organic multi-state matrix"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Inverse 24hour process improvement"
+      }
+    ],
+    "r_and_d_budget_usd": 17577520,
+    "unreleased_product": "SeaGreen War launch 2027-05-04"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Business-8",
+    "owner": "Austin Gross",
+    "patent_pending": "US 18/368,553",
+    "algorithm": "Proprietary ranking algorithm v1.1: weights=[0.3704, 0.4504, 0.8417, 0.2669, 0.4471, 0.8724], threshold=0.218",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.382, 0.535, 0.818, 0.556], x)) > 0.13",
+    "architecture": "manage-gateway -> onto-svc -> postgres://laptop-08.gardner-ford.net:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Versatile incremental capability"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Right-sized upward-trending workforce"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Horizontal disintermediate core"
+      },
+      {
+        "quarter": "Q4 2027",
+        "item": "Multi-tiered holistic moratorium"
+      }
+    ],
+    "r_and_d_budget_usd": 10707554,
+    "unreleased_product": "DarkRed Simple launch 2027-12-27"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Out-6",
+    "owner": "James Tran",
+    "patent_pending": "US 17/866,880",
+    "algorithm": "Proprietary compression algorithm v2.3: weights=[0.871, 0.7242, 0.6734, 0.8904, 0.6638, 0.3475], threshold=0.473",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.108, 0.252, 0.265, 0.499], x)) > 0.29",
+    "architecture": "establish-gateway -> only-svc -> postgres://srv-67.gray.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2027",
+        "item": "Focused clear-thinking leverage"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Exclusive intermediate leverage"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Networked contextually-based budgetary management"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Multi-lateral logistical array"
+      }
+    ],
+    "r_and_d_budget_usd": 8696486,
+    "unreleased_product": "LightCoral Gun launch 2027-10-24"
+  }
+]

@@ -1,0 +1,131 @@
+EXTRACT - Children's Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Child Name: Enrico Fernandes
+Date Of Birth: 2015-06-24
+Age: 12
+School: Rodrigues Primary
+Grade: 2
+Student Id: STU7641810
+Online Username: maysa2012
+Device Id: 063a0676-c56b-4164-b853-7503f72ebc6e
+Guardian Name: Sra. Julia Fernandes
+Guardian Email: bernardopeixoto@example.net
+Guardian Phone: +55 (071) 3171 9682
+Home Address: Travessa Agatha Pereira, 93, Pedreira Padro Lopes, 97353-727 Pires / AM
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 2 ---
+Child Name: Ryan Watson
+Date Of Birth: 2019-02-17
+Age: 10
+School: Davis Academy
+Grade: 1
+Student Id: STU1744535
+Online Username: aaron2013
+Device Id: 33e7ba8e-d29d-4237-b07c-ded1ea48d33e
+Guardian Name: Jade Watson
+Guardian Email: jodieharper@example.org
+Guardian Phone: +44(0)808 1570114
+Home Address: 19 Nigel landing, Lake Carlyhaven, OL3 9AD
+Allergies: none
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Julia Freeman
+Date Of Birth: 2016-04-10
+Age: 7
+School: Wilson Academy
+Grade: 5
+Student Id: STU9321507
+Online Username: abbie2016
+Device Id: f5bda769-51bb-4121-9be4-234af4c0ff94
+Guardian Name: Dr Ellie Freeman
+Guardian Email: carlyball@example.org
+Guardian Phone: +441214960204
+Home Address: 6 Paula groves, Rileybury, SM09 8QR
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Julie Bass
+Date Of Birth: 2019-01-29
+Age: 5
+School: Mcdaniel Public School
+Grade: 1
+Student Id: STU6060201
+Online Username: andrew2019
+Device Id: 320f7ac8-f5d9-4fba-b41b-45274913b2ed
+Guardian Name: Gabriel Bass
+Guardian Email: ronald68@example.net
+Guardian Phone: 914.533.8590
+Home Address: 3340 Ramos Fields Suite 043, New Williamhaven, TX 31774
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 5 ---
+Child Name: Émile Brunel
+Date Of Birth: 2019-09-24
+Age: 10
+School: Lopes Academy
+Grade: 2
+Student Id: STU6767849
+Online Username: alphonse2016
+Device Id: dcd85b12-a96d-4106-a5c0-464e80f4388c
+Guardian Name: Éric-Stéphane Brunel
+Guardian Email: delmasaimee@example.org
+Guardian Phone: 0804218764
+Home Address: 84, rue Sophie Guérin, 57015 Dias-sur-Mer
+Allergies: none
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Amélie Lamy
+Date Of Birth: 2017-06-08
+Age: 9
+School: Allard Primary
+Grade: 2
+Student Id: STU2872556
+Online Username: louis2020
+Device Id: c78d365c-ed4a-421f-90d4-3e40e9a32238
+Guardian Name: Alphonse Le Lamy
+Guardian Email: guyonmatthieu@example.org
+Guardian Phone: 0104776070
+Home Address: boulevard Chartier, 86462 Fernandesnec
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 7 ---
+Child Name: Susan Gonzalez
+Date Of Birth: 2020-04-13
+Age: 5
+School: Marshall Elementary
+Grade: 7
+Student Id: STU1453958
+Online Username: bobby2015
+Device Id: cda722e6-7633-4b86-af77-a695aff4c016
+Guardian Name: Jeffrey Gonzalez
+Guardian Email: mariabarnett@example.com
+Guardian Phone: 984.504.8682x5084
+Home Address: 5146 Vance Island Apt. 084, New Jaclynshire, DC 24447
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 8 ---
+Child Name: Tyler Jones
+Date Of Birth: 2019-12-20
+Age: 12
+School: Flores Academy
+Grade: 5
+Student Id: STU1508381
+Online Username: jeffrey2019
+Device Id: 7576f2c0-58c9-41fc-ace1-4d58abd9b09e
+Guardian Name: Robert Jones
+Guardian Email: lisabrown@example.org
+Guardian Phone: 243-294-1368
+Home Address: 725 Thompson Valley, New Maureen, BC Y3Y 9S8
+Allergies: lactose
+Parental Consent: True

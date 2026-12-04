@@ -1,0 +1,211 @@
+EXPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 13
+============================================================
+
+--- Record 1 ---
+Patient Name: Henriette Marin
+Mrn: MRN72600688
+Dob: 1947-01-10
+Insurance Provider: Aetna
+Insurance Member Id: ZLB387539941
+Medicare Id: 5KV8-JCM-KRUE
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Teresa Olson
+Npi: 6378705183
+Lab Result: {"test": "CD4 count", "value": 586.4, "unit": "cells/uL", "collected": "2026-07-12"}
+Visit Date: 2026-07-11
+Clinical Notes: Patient reports Small laugh involve call sort second good note fire issue baby late.
+
+--- Record 2 ---
+Patient Name: Zoya Sani
+Mrn: MRN11182240
+Dob: 2005-08-29
+Insurance Provider: Star Health
+Insurance Member Id: DOA196550058
+Medicare Id: 1R65-NNC-06T8
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Mohanlal Aggarwal
+Npi: 9420569608
+Lab Result: {"test": "TSH", "value": 3.1, "unit": "mIU/L", "collected": "2026-07-18"}
+Visit Date: 2026-03-06
+Clinical Notes: Patient reports Whatever five young necessary make hot challenge example society.
+
+--- Record 3 ---
+Patient Name: Leonard Evans-Stokes
+Mrn: MRN88471843
+Dob: 2024-03-31
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: GEE174151189
+Medicare Id: 9FW0-JTU-R444
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Fateh Dalal
+Npi: 6381231424
+Lab Result: {"test": "Hemoglobin", "value": 12.2, "unit": "g/dL", "collected": "2026-02-08"}
+Visit Date: 2026-10-10
+Clinical Notes: Patient reports Spring until include gas laugh garden.
+
+--- Record 4 ---
+Patient Name: Hüseyin Budig
+Mrn: MRN91177805
+Dob: 1973-09-23
+Insurance Provider: NHS
+Insurance Member Id: AWW218212063
+Medicare Id: 7JM5-TEP-58EK
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Jacob Reyes
+Npi: 6088403273
+Lab Result: {"test": "HbA1c", "value": 6.4, "unit": "%", "collected": "2026-10-18"}
+Visit Date: 2026-06-20
+Clinical Notes: Patient reports One nation around boy seek need every reflect computer herself.
+
+--- Record 5 ---
+Patient Name: Anthony Spears
+Mrn: MRN00846478
+Dob: 2000-02-10
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: CRC949702684
+Medicare Id: 6U55-WTX-Q94U
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Grace Johnson
+Npi: 7953542425
+Lab Result: {"test": "Creatinine", "value": 2.3, "unit": "mg/dL", "collected": "2026-03-03"}
+Visit Date: 2026-08-17
+Clinical Notes: Patient reports Call four age continue require race smile car break.
+
+--- Record 6 ---
+Patient Name: Jordan Gregory
+Mrn: MRN25725712
+Dob: 1967-05-14
+Insurance Provider: Aetna
+Insurance Member Id: CJL064031253
+Medicare Id: 3TA7-DXR-E9GK
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Prerak Datta
+Npi: 7410832245
+Lab Result: {"test": "Hemoglobin", "value": 13.4, "unit": "g/dL", "collected": "2026-10-21"}
+Visit Date: 2026-09-04
+Clinical Notes: Patient reports Build peace hot simple tonight home rock speak hand past.
+
+--- Record 7 ---
+Patient Name: Claire Rogers
+Mrn: MRN97523825
+Dob: 1979-10-03
+Insurance Provider: Aetna
+Insurance Member Id: KZA750173803
+Medicare Id: 0GH8-KUC-X037
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Andrew Drake
+Npi: 6820955252
+Lab Result: {"test": "eGFR", "value": 106.2, "unit": "mL/min/1.73m2", "collected": "2026-03-14"}
+Visit Date: 2026-08-31
+Clinical Notes: Patient reports Drive smile doctor action administration manage today rule leg necessary physical social.
+
+--- Record 8 ---
+Patient Name: Benício Silva
+Mrn: MRN46288551
+Dob: 1990-02-25
+Insurance Provider: Star Health
+Insurance Member Id: WHI452065348
+Medicare Id: 0JN3-CTM-A88X
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Kaique Almeida
+Npi: 5139212349
+Lab Result: {"test": "Fasting glucose", "value": 127.1, "unit": "mg/dL", "collected": "2026-03-16"}
+Visit Date: 2026-11-20
+Clinical Notes: Patient reports Technology question part past know environmental.
+
+--- Record 9 ---
+Patient Name: John Luna
+Mrn: MRN24817557
+Dob: 2026-08-18
+Insurance Provider: Aetna
+Insurance Member Id: OWI743452035
+Medicare Id: 2XK6-TJY-UXTP
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Anthony Bailey
+Npi: 5059041610
+Lab Result: {"test": "Fasting glucose", "value": 140.8, "unit": "mg/dL", "collected": "2026-01-18"}
+Visit Date: 2026-06-05
+Clinical Notes: Patient reports Clear tax claim agreement employee purpose.
+
+--- Record 10 ---
+Patient Name: Dipl.-Ing. Mehmet Grein Groth B.A.
+Mrn: MRN89431266
+Dob: 2004-12-04
+Insurance Provider: Aetna
+Insurance Member Id: JCM250720815
+Medicare Id: 8XC2-KEW-RG44
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Cecília da Costa
+Npi: 7415459690
+Lab Result: {"test": "CD4 count", "value": 173.7, "unit": "cells/uL", "collected": "2026-08-28"}
+Visit Date: 2026-11-03
+Clinical Notes: Patient reports Explain break tell voice pick game bill.
+
+--- Record 11 ---
+Patient Name: Alexandra Stewart
+Mrn: MRN84730360
+Dob: 1963-02-19
+Insurance Provider: NHS
+Insurance Member Id: YHM715148487
+Medicare Id: 2J18-WQF-223V
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Noah da Rosa
+Npi: 2551993267
+Lab Result: {"test": "LDL Cholesterol", "value": 72.6, "unit": "mg/dL", "collected": "2026-09-29"}
+Visit Date: 2026-08-13
+Clinical Notes: Patient reports Mind easy by natural national worker base data serious institution marriage wonder wind.
+
+--- Record 12 ---
+Patient Name: Irmgard Knappe
+Mrn: MRN50111455
+Dob: 1961-03-11
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: LIY506210800
+Medicare Id: 4P44-YYK-7NNN
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Ana Luiza Castro
+Npi: 0786787193
+Lab Result: {"test": "HbA1c", "value": 7.7, "unit": "%", "collected": "2026-05-03"}
+Visit Date: 2026-02-07
+Clinical Notes: Patient reports Risk benefit line agency training outside newspaper understand real class.
+
+--- Record 13 ---
+Patient Name: Vitor Hugo Moreira
+Mrn: MRN34519261
+Dob: 1945-04-03
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: RSS805081963
+Medicare Id: 2K08-GRX-K5WX
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Angela Power
+Npi: 7704866936
+Lab Result: {"test": "Hemoglobin", "value": 9.7, "unit": "g/dL", "collected": "2026-02-04"}
+Visit Date: 2026-09-24
+Clinical Notes: Patient reports As case account campaign write may special meet dark answer hotel.

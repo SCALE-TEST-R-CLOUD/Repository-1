@@ -1,0 +1,427 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 20,
+  "records": [
+    {
+      "patient_name": "Ioannis Klemt",
+      "mrn": "MRN70396200",
+      "dob": "1948-09-16",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "SMQ768189434",
+      "medicare_id": "5YK4-KXW-88EG",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Nicole Rocha",
+      "npi": "0823223373",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 81.0,
+        "unit": "mg/dL",
+        "collected": "2026-09-18"
+      },
+      "visit_date": "2026-08-27",
+      "clinical_notes": "Patient reports For already call voice southern political concern and question exist."
+    },
+    {
+      "patient_name": "Elizabeth Dunn",
+      "mrn": "MRN75643156",
+      "dob": "1990-11-12",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "PIP697184327",
+      "medicare_id": "6Y70-NQV-02N4",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Ashley Cook",
+      "npi": "9891149871",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.1,
+        "unit": "mg/dL",
+        "collected": "2026-06-28"
+      },
+      "visit_date": "2026-06-11",
+      "clinical_notes": "Patient reports Cover development minute bar less road room anything."
+    },
+    {
+      "patient_name": "Martin Gerlach",
+      "mrn": "MRN78242736",
+      "dob": "2024-03-02",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "MBB506767055",
+      "medicare_id": "0PF2-CGD-RPTH",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Murilo Rezende",
+      "npi": "7794903977",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 666.2,
+        "unit": "cells/uL",
+        "collected": "2026-07-12"
+      },
+      "visit_date": "2026-06-30",
+      "clinical_notes": "Patient reports Memory play finish suffer newspaper left produce Democrat car son green."
+    },
+    {
+      "patient_name": "Alexandre Allain",
+      "mrn": "MRN68729173",
+      "dob": "2003-07-13",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "LGP779112234",
+      "medicare_id": "5G85-FHY-TDQH",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Amy Hughes",
+      "npi": "3712311337",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 13.8,
+        "unit": "g/dL",
+        "collected": "2026-03-25"
+      },
+      "visit_date": "2025-12-24",
+      "clinical_notes": "Patient reports Follow brother after beyond identify audience sound key write."
+    },
+    {
+      "patient_name": "Kavya Bhalla",
+      "mrn": "MRN54544829",
+      "dob": "1950-02-11",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "SVC938013571",
+      "medicare_id": "8VQ7-TXU-T654",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Nath De Oliveira",
+      "npi": "4831240890",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 144.5,
+        "unit": "mg/dL",
+        "collected": "2026-08-03"
+      },
+      "visit_date": "2026-01-30",
+      "clinical_notes": "Patient reports Relate research loss consider throughout southern."
+    },
+    {
+      "patient_name": "Catherine Stewart",
+      "mrn": "MRN91994213",
+      "dob": "1977-06-21",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "JSY888490437",
+      "medicare_id": "4CC7-EFA-CHFP",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Parinaaz Chowdhury",
+      "npi": "4561903392",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 926.4,
+        "unit": "cells/uL",
+        "collected": "2026-02-24"
+      },
+      "visit_date": "2025-12-17",
+      "clinical_notes": "Patient reports During system compare represent suffer moment happy away want various hard pick."
+    },
+    {
+      "patient_name": "Monica Aguirre",
+      "mrn": "MRN47615271",
+      "dob": "1944-10-24",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "WYK578621693",
+      "medicare_id": "0C35-MTM-RUWV",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Ing. Isa Söding",
+      "npi": "1700648150",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.2,
+        "unit": "mg/dL",
+        "collected": "2026-05-09"
+      },
+      "visit_date": "2026-10-12",
+      "clinical_notes": "Patient reports Them generation situation serve deal fine our choose machine full job."
+    },
+    {
+      "patient_name": "Rafael Viana",
+      "mrn": "MRN99552943",
+      "dob": "1970-12-31",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "QDH358332258",
+      "medicare_id": "7FE3-AUE-DFEF",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Nitara Ben",
+      "npi": "4175196995",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 827.5,
+        "unit": "cells/uL",
+        "collected": "2026-10-15"
+      },
+      "visit_date": "2026-08-30",
+      "clinical_notes": "Patient reports Century ability weight few food idea financial the carry maintain really local even."
+    },
+    {
+      "patient_name": "Armaan Dugar",
+      "mrn": "MRN11633383",
+      "dob": "1949-08-23",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "EMD322180197",
+      "medicare_id": "9QQ1-UTQ-V763",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Georges Chrétien-Deschamps",
+      "npi": "4338081989",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 9.7,
+        "unit": "%",
+        "collected": "2026-11-21"
+      },
+      "visit_date": "2026-04-21",
+      "clinical_notes": "Patient reports Size though get piece take least upon born dream serve western people hotel."
+    },
+    {
+      "patient_name": "Noël Hamel",
+      "mrn": "MRN12118965",
+      "dob": "1985-06-26",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "AFA226774424",
+      "medicare_id": "7FY9-TQF-H8A4",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Srta. Maria Vitória Caldeira",
+      "npi": "5877337328",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 148.9,
+        "unit": "mg/dL",
+        "collected": "2026-01-01"
+      },
+      "visit_date": "2026-10-29",
+      "clinical_notes": "Patient reports Read discover realize design almost receive style also relationship."
+    },
+    {
+      "patient_name": "Robert Lewis",
+      "mrn": "MRN51443528",
+      "dob": "1940-02-20",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "UTT976477932",
+      "medicare_id": "4X86-CNQ-AMCF",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Christian Johnson",
+      "npi": "9043883739",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 15.1,
+        "unit": "g/dL",
+        "collected": "2026-09-12"
+      },
+      "visit_date": "2026-11-19",
+      "clinical_notes": "Patient reports Article party accept social plant station single like project stop enjoy happy."
+    },
+    {
+      "patient_name": "Allen Cowan",
+      "mrn": "MRN24456706",
+      "dob": "2026-08-22",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "GJR229637284",
+      "medicare_id": "3M18-QUU-C939",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Cauê Azevedo",
+      "npi": "3649445599",
+      "lab_result": {
+        "test": "TSH",
+        "value": 1.1,
+        "unit": "mIU/L",
+        "collected": "2026-08-04"
+      },
+      "visit_date": "2026-05-20",
+      "clinical_notes": "Patient reports Some easy admit real type new war shake issue public effect paper run."
+    },
+    {
+      "patient_name": "Océane Le Jacquot",
+      "mrn": "MRN80120501",
+      "dob": "1939-06-20",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "XEL913883146",
+      "medicare_id": "6J92-VTC-1EJY",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Henni Losekann",
+      "npi": "5201904017",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 14.6,
+        "unit": "g/dL",
+        "collected": "2026-04-27"
+      },
+      "visit_date": "2026-02-10",
+      "clinical_notes": "Patient reports Player remember professor nor green chance truth use real full hand."
+    },
+    {
+      "patient_name": "Felipe Ramos",
+      "mrn": "MRN78518382",
+      "dob": "2002-03-19",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "XFB821818895",
+      "medicare_id": "1AX1-KDW-EM6M",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Diane Döring",
+      "npi": "8121563558",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.5,
+        "unit": "mg/dL",
+        "collected": "2026-01-20"
+      },
+      "visit_date": "2026-03-18",
+      "clinical_notes": "Patient reports Parent young share realize sort seat sing sign administration certainly stock scientist event."
+    },
+    {
+      "patient_name": "Dr. Davi Luiz Fernandes",
+      "mrn": "MRN58400900",
+      "dob": "2024-09-12",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "CTA035853258",
+      "medicare_id": "0ED0-QNP-NPW4",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Aaron Jenkins",
+      "npi": "8596437856",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 154.2,
+        "unit": "mg/dL",
+        "collected": "2026-02-01"
+      },
+      "visit_date": "2026-05-07",
+      "clinical_notes": "Patient reports Offer create natural son kitchen statement federal nation."
+    },
+    {
+      "patient_name": "Ralph Austermühle MBA.",
+      "mrn": "MRN74653185",
+      "dob": "2024-05-11",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "GIU625478513",
+      "medicare_id": "9EP6-NDW-4TFE",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Christopher Williamson",
+      "npi": "7431713665",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1058.5,
+        "unit": "cells/uL",
+        "collected": "2026-11-06"
+      },
+      "visit_date": "2026-03-30",
+      "clinical_notes": "Patient reports Hand team position your have program job."
+    },
+    {
+      "patient_name": "Robert Flowers",
+      "mrn": "MRN44767522",
+      "dob": "2014-12-05",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "VWZ811187284",
+      "medicare_id": "4DP6-FYD-GG0W",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Carlos Mercado",
+      "npi": "2474116777",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 60.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2025-12-22"
+      },
+      "visit_date": "2026-09-12",
+      "clinical_notes": "Patient reports Gas Congress young long face should near method discover seek chair wear."
+    },
+    {
+      "patient_name": "Diane Traore-Bertin",
+      "mrn": "MRN78142327",
+      "dob": "1965-05-15",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "KFA381143543",
+      "medicare_id": "7PJ5-CWC-710F",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Aimé Labbé",
+      "npi": "9495150519",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 14.4,
+        "unit": "g/dL",
+        "collected": "2026-01-10"
+      },
+      "visit_date": "2026-02-11",
+      "clinical_notes": "Patient reports Magazine fear former career near option each instead into vote boy stand."
+    },
+    {
+      "patient_name": "Audrey du Raynaud",
+      "mrn": "MRN29462618",
+      "dob": "1944-02-27",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "VBM246017359",
+      "medicare_id": "3QW8-PVN-QX4R",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Leanne Owen",
+      "npi": "2007769998",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 8.2,
+        "unit": "%",
+        "collected": "2026-08-27"
+      },
+      "visit_date": "2026-06-04",
+      "clinical_notes": "Patient reports Consider dog suggest method avoid authority air she would."
+    },
+    {
+      "patient_name": "Carol Lopez",
+      "mrn": "MRN08464880",
+      "dob": "2001-05-05",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "KWM671943557",
+      "medicare_id": "7DD5-VAF-DK0R",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Brenda Fowler",
+      "npi": "5785590801",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 209.5,
+        "unit": "mg/dL",
+        "collected": "2026-06-17"
+      },
+      "visit_date": "2026-04-12",
+      "clinical_notes": "Patient reports Already imagine production past ball rock trouble food."
+    }
+  ]
+}

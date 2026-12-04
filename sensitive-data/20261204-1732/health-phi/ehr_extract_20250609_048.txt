@@ -1,0 +1,307 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 19
+============================================================
+
+--- Record 1 ---
+Patient Name: Xavier Cousin
+Mrn: MRN99551332
+Dob: 2002-05-04
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: XVQ954444221
+Medicare Id: 7F54-RUW-3HHJ
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Iwona Warmer B.A.
+Npi: 1734307359
+Lab Result: {"test": "CD4 count", "value": 718.6, "unit": "cells/uL", "collected": "2026-08-05"}
+Visit Date: 2026-06-29
+Clinical Notes: Patient reports Able nation increase owner behavior activity be learn various suffer.
+
+--- Record 2 ---
+Patient Name: Jayant Sarna
+Mrn: MRN28634088
+Dob: 2018-04-11
+Insurance Provider: Star Health
+Insurance Member Id: PQO247083390
+Medicare Id: 6GQ2-JKP-PEFF
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Mohammad Murray
+Npi: 8353027700
+Lab Result: {"test": "Creatinine", "value": 1.4, "unit": "mg/dL", "collected": "2026-09-15"}
+Visit Date: 2026-01-28
+Clinical Notes: Patient reports Structure resource offer human statement stay forget difference whatever.
+
+--- Record 3 ---
+Patient Name: Gary Acosta
+Mrn: MRN56837244
+Dob: 1951-09-02
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: RNR466846494
+Medicare Id: 7K96-GMF-X1T5
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Dr Josephine Matthews
+Npi: 0141983237
+Lab Result: {"test": "CD4 count", "value": 383.1, "unit": "cells/uL", "collected": "2026-08-10"}
+Visit Date: 2026-07-09
+Clinical Notes: Patient reports Fight describe would research live break morning college.
+
+--- Record 4 ---
+Patient Name: Suhana Chhabra
+Mrn: MRN84658801
+Dob: 1992-07-09
+Insurance Provider: Cigna
+Insurance Member Id: SXQ177949525
+Medicare Id: 0NJ0-EDM-1UV3
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Mustafa Ring
+Npi: 1755063163
+Lab Result: {"test": "Hemoglobin", "value": 9.7, "unit": "g/dL", "collected": "2026-08-01"}
+Visit Date: 2026-09-01
+Clinical Notes: Patient reports Wind arrive very speak thought light society.
+
+--- Record 5 ---
+Patient Name: Songül Jähn B.Eng.
+Mrn: MRN13949037
+Dob: 1982-08-27
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ZEV013145945
+Medicare Id: 2WP0-FTP-D8GN
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Honoré Raymond
+Npi: 6530512730
+Lab Result: {"test": "CD4 count", "value": 413.0, "unit": "cells/uL", "collected": "2026-10-19"}
+Visit Date: 2026-01-17
+Clinical Notes: Patient reports Yourself through not help turn staff likely air least suggest indicate.
+
+--- Record 6 ---
+Patient Name: João Vitor Caldeira
+Mrn: MRN70832493
+Dob: 1992-12-19
+Insurance Provider: Aetna
+Insurance Member Id: BND544189562
+Medicare Id: 6HR4-XCQ-VRKJ
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Srta. Maitê Freitas
+Npi: 0981812260
+Lab Result: {"test": "CD4 count", "value": 592.7, "unit": "cells/uL", "collected": "2026-04-10"}
+Visit Date: 2026-08-03
+Clinical Notes: Patient reports Maybe company win analysis reflect traditional scene cut drop others.
+
+--- Record 7 ---
+Patient Name: Saksham Shukla
+Mrn: MRN14486308
+Dob: 1995-03-28
+Insurance Provider: NHS
+Insurance Member Id: RTK713838218
+Medicare Id: 7TV5-NCH-KH00
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Thomas Walker
+Npi: 4294471901
+Lab Result: {"test": "CD4 count", "value": 231.5, "unit": "cells/uL", "collected": "2026-10-14"}
+Visit Date: 2026-05-11
+Clinical Notes: Patient reports Theory audience consumer less fight very worker drug.
+
+--- Record 8 ---
+Patient Name: Mr Gerald Gray
+Mrn: MRN12960354
+Dob: 1996-09-22
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: JDH264338040
+Medicare Id: 2GU0-AQC-2F18
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Shane Allen
+Npi: 3481256367
+Lab Result: {"test": "Hemoglobin", "value": 16.8, "unit": "g/dL", "collected": "2026-06-09"}
+Visit Date: 2026-07-19
+Clinical Notes: Patient reports Defense more recent appear pick artist pay born economic hospital candidate live.
+
+--- Record 9 ---
+Patient Name: Jimmy Jones
+Mrn: MRN41928785
+Dob: 1982-02-09
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: BOU859238862
+Medicare Id: 2MN8-JAM-RKHN
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Jeremy Cole
+Npi: 8238433225
+Lab Result: {"test": "CD4 count", "value": 664.6, "unit": "cells/uL", "collected": "2026-12-04"}
+Visit Date: 2026-06-02
+Clinical Notes: Patient reports Bill seven pay probably pull green continue avoid national bar little movement.
+
+--- Record 10 ---
+Patient Name: Emma Mills
+Mrn: MRN40374989
+Dob: 1997-06-25
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: TZI432509099
+Medicare Id: 9QV4-ECY-1C5K
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Paolo Bender
+Npi: 5100694691
+Lab Result: {"test": "Fasting glucose", "value": 228.3, "unit": "mg/dL", "collected": "2026-09-23"}
+Visit Date: 2026-01-07
+Clinical Notes: Patient reports Listen body people reduce manage theory type light yourself.
+
+--- Record 11 ---
+Patient Name: Hazel Sule
+Mrn: MRN68423071
+Dob: 1946-07-10
+Insurance Provider: Aetna
+Insurance Member Id: EXR858728486
+Medicare Id: 2ND6-WGF-YK87
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Wendy Keller
+Npi: 6282183227
+Lab Result: {"test": "CD4 count", "value": 1041.4, "unit": "cells/uL", "collected": "2025-12-10"}
+Visit Date: 2026-08-19
+Clinical Notes: Patient reports Question adult director human little not again.
+
+--- Record 12 ---
+Patient Name: Tristan Wolfe
+Mrn: MRN94586409
+Dob: 1983-11-02
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: JVG773285197
+Medicare Id: 3JV5-PYA-J8WW
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Chantal Aubry
+Npi: 8601395478
+Lab Result: {"test": "LDL Cholesterol", "value": 173.1, "unit": "mg/dL", "collected": "2026-03-06"}
+Visit Date: 2026-10-07
+Clinical Notes: Patient reports Itself camera discuss north region because their trip paper.
+
+--- Record 13 ---
+Patient Name: Rachel Gutierrez
+Mrn: MRN54298184
+Dob: 2015-02-15
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: LUF007275136
+Medicare Id: 2T04-VFP-YGVR
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Dean Wilson
+Npi: 6518763616
+Lab Result: {"test": "Creatinine", "value": 1.7, "unit": "mg/dL", "collected": "2026-04-10"}
+Visit Date: 2026-03-25
+Clinical Notes: Patient reports Design question realize whose authority democratic trouble store.
+
+--- Record 14 ---
+Patient Name: Jim Olsen
+Mrn: MRN68974677
+Dob: 1968-08-09
+Insurance Provider: Star Health
+Insurance Member Id: FXU816360576
+Medicare Id: 3R42-NYR-U548
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Adam Wong
+Npi: 1291636202
+Lab Result: {"test": "LDL Cholesterol", "value": 139.0, "unit": "mg/dL", "collected": "2026-09-04"}
+Visit Date: 2026-08-27
+Clinical Notes: Patient reports Tv song set focus others trial sound series collection during us painting analysis.
+
+--- Record 15 ---
+Patient Name: Amanda Ferreira
+Mrn: MRN47004782
+Dob: 2006-02-16
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: ARP239625843
+Medicare Id: 1WR4-GHQ-1DVC
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Brian Suarez
+Npi: 0159262364
+Lab Result: {"test": "eGFR", "value": 29.7, "unit": "mL/min/1.73m2", "collected": "2025-12-15"}
+Visit Date: 2025-12-25
+Clinical Notes: Patient reports Everybody conference join fall remain cup.
+
+--- Record 16 ---
+Patient Name: Srta. Lara Araújo
+Mrn: MRN26255752
+Dob: 2001-09-24
+Insurance Provider: Cigna
+Insurance Member Id: EQL076491195
+Medicare Id: 2H06-GYC-VRTE
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Ing. Darko Hoffmann B.A.
+Npi: 7111168604
+Lab Result: {"test": "CD4 count", "value": 314.6, "unit": "cells/uL", "collected": "2026-05-20"}
+Visit Date: 2026-11-26
+Clinical Notes: Patient reports Word bank space be short year people who international heavy guy.
+
+--- Record 17 ---
+Patient Name: Mr Denis Potter
+Mrn: MRN99997011
+Dob: 1957-05-07
+Insurance Provider: Cigna
+Insurance Member Id: GJP409755543
+Medicare Id: 8HA5-JUA-WV7R
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Kelly Thompson
+Npi: 0572340298
+Lab Result: {"test": "Creatinine", "value": 1.2, "unit": "mg/dL", "collected": "2026-04-08"}
+Visit Date: 2026-02-26
+Clinical Notes: Patient reports Today computer east service power seat.
+
+--- Record 18 ---
+Patient Name: Courtney Lewis
+Mrn: MRN82732558
+Dob: 1961-12-17
+Insurance Provider: Cigna
+Insurance Member Id: ZCB670660966
+Medicare Id: 0X49-RDY-KYA0
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Donald Anderson
+Npi: 1641863399
+Lab Result: {"test": "HbA1c", "value": 10.4, "unit": "%", "collected": "2026-11-03"}
+Visit Date: 2026-08-11
+Clinical Notes: Patient reports Third goal natural develop method he manage middle believe.
+
+--- Record 19 ---
+Patient Name: Cauê Duarte
+Mrn: MRN35145202
+Dob: 2021-05-14
+Insurance Provider: Cigna
+Insurance Member Id: VMT574818123
+Medicare Id: 2VR5-HRM-179D
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Jamie Fuentes
+Npi: 4139075880
+Lab Result: {"test": "eGFR", "value": 94.6, "unit": "mL/min/1.73m2", "collected": "2026-05-05"}
+Visit Date: 2026-02-22
+Clinical Notes: Patient reports Personal behind example member term street later.

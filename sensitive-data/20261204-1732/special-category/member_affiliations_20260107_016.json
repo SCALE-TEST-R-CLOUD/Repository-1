@@ -1,0 +1,163 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 13,
+  "records": [
+    {
+      "name": "Shlok Varkey",
+      "employee_or_member_id": "M-848313",
+      "ethnicity": "Mixed race",
+      "race": "Middle Eastern",
+      "religion": "Hindu",
+      "political_opinion": "Conservative",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "AFL-CIO",
+      "disability_status": "None",
+      "collected_on": "2026-10-06"
+    },
+    {
+      "name": "Tina Aguilar",
+      "employee_or_member_id": "M-461739",
+      "ethnicity": "Hispanic or Latino",
+      "race": "South Asian",
+      "religion": "Sikh",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-02-26"
+    },
+    {
+      "name": "Sabine Warmer B.A.",
+      "employee_or_member_id": "M-847033",
+      "ethnicity": "Asian",
+      "race": "White",
+      "religion": "Atheist",
+      "political_opinion": "Independent",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-05-13"
+    },
+    {
+      "name": "Justin Dillon",
+      "employee_or_member_id": "M-437164",
+      "ethnicity": "Native American",
+      "race": "Asian",
+      "religion": "Jewish",
+      "political_opinion": "INC supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "CITU",
+      "disability_status": "None",
+      "collected_on": "2026-05-25"
+    },
+    {
+      "name": "Casey Meadows",
+      "employee_or_member_id": "M-966403",
+      "ethnicity": "Asian",
+      "race": "White",
+      "religion": "Hindu",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-06-02"
+    },
+    {
+      "name": "Tanya Leonard",
+      "employee_or_member_id": "M-771528",
+      "ethnicity": "Middle Eastern",
+      "race": "Mixed race",
+      "religion": "Buddhist",
+      "political_opinion": "Libertarian",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "SEIU",
+      "disability_status": "None",
+      "collected_on": "2025-08-13"
+    },
+    {
+      "name": "Caroline Benard",
+      "employee_or_member_id": "M-768628",
+      "ethnicity": "Native American",
+      "race": "Native American",
+      "religion": "Catholic",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "None",
+      "collected_on": "2024-12-15"
+    },
+    {
+      "name": "Bruno Barros",
+      "employee_or_member_id": "M-262015",
+      "ethnicity": "Black or African American",
+      "race": "Asian",
+      "religion": "Jain",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-04-30"
+    },
+    {
+      "name": "Juan Smith",
+      "employee_or_member_id": "M-078969",
+      "ethnicity": "Asian",
+      "race": "Native American",
+      "religion": "Sikh",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "UNISON",
+      "disability_status": "None",
+      "collected_on": "2025-08-04"
+    },
+    {
+      "name": "Natalie Strickland",
+      "employee_or_member_id": "M-904426",
+      "ethnicity": "White",
+      "race": "Pacific Islander",
+      "religion": "Atheist",
+      "political_opinion": "BJP supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "CITU",
+      "disability_status": "None",
+      "collected_on": "2025-03-10"
+    },
+    {
+      "name": "Stewart Evans",
+      "employee_or_member_id": "M-598264",
+      "ethnicity": "Mixed race",
+      "race": "South Asian",
+      "religion": "Jewish",
+      "political_opinion": "Independent",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-09-08"
+    },
+    {
+      "name": "Tatjana Kreusel",
+      "employee_or_member_id": "M-548937",
+      "ethnicity": "South Asian",
+      "race": "Pacific Islander",
+      "religion": "Atheist",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "CITU",
+      "disability_status": "None",
+      "collected_on": "2025-04-03"
+    },
+    {
+      "name": "Mr Peter Holmes",
+      "employee_or_member_id": "M-698976",
+      "ethnicity": "South Asian",
+      "race": "South Asian",
+      "religion": "Christian",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-08-09"
+    }
+  ]
+}

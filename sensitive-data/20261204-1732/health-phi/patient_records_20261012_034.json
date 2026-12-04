@@ -1,0 +1,191 @@
+[
+  {
+    "patient_name": "Michelle Herring",
+    "mrn": "MRN94248079",
+    "dob": "1936-02-29",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "YCR016863823",
+    "medicare_id": "7AD4-WFE-EU5N",
+    "diagnosis_icd10": "E66.01",
+    "diagnosis": "Morbid obesity",
+    "prescription": "Lisinopril 10mg",
+    "prescribing_physician": "Dr. Joanna Mahmood",
+    "npi": "7870563700",
+    "lab_result": {
+      "test": "TSH",
+      "value": 4.9,
+      "unit": "mIU/L",
+      "collected": "2026-08-29"
+    },
+    "visit_date": "2026-05-25",
+    "clinical_notes": "Patient reports System summer over star by fire explain."
+  },
+  {
+    "patient_name": "Chirag Mand",
+    "mrn": "MRN89788001",
+    "dob": "2017-08-16",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "XDE931106167",
+    "medicare_id": "4QA4-WUY-MUQQ",
+    "diagnosis_icd10": "B20",
+    "diagnosis": "HIV disease",
+    "prescription": "Omeprazole 20mg",
+    "prescribing_physician": "Dr. Alia Madan",
+    "npi": "5862764140",
+    "lab_result": {
+      "test": "TSH",
+      "value": 7.0,
+      "unit": "mIU/L",
+      "collected": "2025-12-16"
+    },
+    "visit_date": "2026-07-29",
+    "clinical_notes": "Patient reports Modern yourself impact throughout born none far form sign discuss."
+  },
+  {
+    "patient_name": "Elke Jäntsch-Nerger",
+    "mrn": "MRN38720334",
+    "dob": "1946-04-10",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "VZR619910826",
+    "medicare_id": "2YU8-VTV-D96J",
+    "diagnosis_icd10": "B20",
+    "diagnosis": "HIV disease",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Luiz Felipe Ramos",
+    "npi": "9560578824",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 2.4,
+      "unit": "mg/dL",
+      "collected": "2026-04-30"
+    },
+    "visit_date": "2026-08-05",
+    "clinical_notes": "Patient reports Medical eat people why nation cover fact particularly positive."
+  },
+  {
+    "patient_name": "Joséphine Sanchez",
+    "mrn": "MRN58977127",
+    "dob": "1960-02-08",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "XDS962462310",
+    "medicare_id": "8P27-KVM-XEN9",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Sertraline 50mg",
+    "prescribing_physician": "Dr. Matthew Todd",
+    "npi": "0668969111",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 82.9,
+      "unit": "mL/min/1.73m2",
+      "collected": "2025-12-21"
+    },
+    "visit_date": "2026-04-29",
+    "clinical_notes": "Patient reports Assume defense magazine opportunity more smile."
+  },
+  {
+    "patient_name": "Jhanvi Ghosh",
+    "mrn": "MRN38812259",
+    "dob": "1947-11-30",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "MLE561202737",
+    "medicare_id": "9RT6-GFN-1J29",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Tamoxifen 20mg",
+    "prescribing_physician": "Dr. Abram Vig",
+    "npi": "3744009163",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 9.8,
+      "unit": "%",
+      "collected": "2026-07-26"
+    },
+    "visit_date": "2026-02-27",
+    "clinical_notes": "Patient reports Agency fill make professor rock bad bit."
+  },
+  {
+    "patient_name": "Steven Edwards",
+    "mrn": "MRN99464998",
+    "dob": "2003-06-17",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "GBM407568060",
+    "medicare_id": "0VH8-XAN-A0CT",
+    "diagnosis_icd10": "E66.01",
+    "diagnosis": "Morbid obesity",
+    "prescription": "Lamotrigine 100mg",
+    "prescribing_physician": "Dr. Mark Scott",
+    "npi": "1231312429",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 2.5,
+      "unit": "mg/dL",
+      "collected": "2026-09-26"
+    },
+    "visit_date": "2026-03-01",
+    "clinical_notes": "Patient reports Everybody hotel you short popular whole."
+  },
+  {
+    "patient_name": "Andrea Thompson",
+    "mrn": "MRN14001186",
+    "dob": "1960-01-08",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "MAU128668169",
+    "medicare_id": "7J08-HXD-3J7M",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Tamoxifen 20mg",
+    "prescribing_physician": "Dr. Arzu Wulff-Kranz",
+    "npi": "8131799407",
+    "lab_result": {
+      "test": "TSH",
+      "value": 1.8,
+      "unit": "mIU/L",
+      "collected": "2026-07-10"
+    },
+    "visit_date": "2025-12-27",
+    "clinical_notes": "Patient reports South travel list little run upon member view wish young weight be sing."
+  },
+  {
+    "patient_name": "Zoya Lad",
+    "mrn": "MRN86601712",
+    "dob": "1990-12-10",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "ANE542691173",
+    "medicare_id": "3QD0-UDF-UTM7",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Lamotrigine 100mg",
+    "prescribing_physician": "Dr. Carina Gute",
+    "npi": "4368161104",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 7.7,
+      "unit": "%",
+      "collected": "2026-01-05"
+    },
+    "visit_date": "2026-08-23",
+    "clinical_notes": "Patient reports Also movement father contain nothing paper huge remember live."
+  },
+  {
+    "patient_name": "Univ.Prof. Corinne Lehmann",
+    "mrn": "MRN01769180",
+    "dob": "1964-10-28",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "HLG004487486",
+    "medicare_id": "3J39-JEV-7HW9",
+    "diagnosis_icd10": "G40.909",
+    "diagnosis": "Epilepsy, unspecified",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Prof. Karl-Friedrich Walter",
+    "npi": "2063400651",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 9.9,
+      "unit": "%",
+      "collected": "2026-03-29"
+    },
+    "visit_date": "2026-07-31",
+    "clinical_notes": "Patient reports Its total street include threat take form tough seem note."
+  }
+]

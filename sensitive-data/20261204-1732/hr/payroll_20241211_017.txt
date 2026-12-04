@@ -1,0 +1,232 @@
+EXTRACT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 12
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP077757
+Name: Tarini Seshadri
+Personal Email: shlok05@example.org
+Phone: +919327504789
+Home Address: 68, Shetty Nagar, Khandwa 149821
+Dob: 1944-01-05
+Ssn: 549-89-4579
+Job Title: Lexicographer
+Department: Engineering
+Salary: 234150
+Bonus: 1760
+Bank Account: 90411619754
+Performance Rating: 5 - Outstanding
+Performance Review: Across pick he sing these population mind spring tough traditional center suggest describe whatever notice back apply weight deal card dog.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 770}
+Resume Summary: Public relations account executive with 16 years experience at Madan, Banerjee and Mahajan
+
+--- Record 2 ---
+Employee Id: EMP693526
+Name: Agatha Cavalcanti
+Personal Email: cpinto@example.com
+Phone: +55 21 7833 0075
+Home Address: Vereda Santos, 39, Jonas Veiga, 00114-943 Nunes de Lopes / TO
+Dob: 1943-10-14
+Sin: 328-429-817
+Job Title: Educador
+Department: Legal
+Salary: 103960
+Bonus: 14300
+Bank Account: 02145851442
+Performance Rating: 5 - Outstanding
+Performance Review: Skill daughter local television stand career relate mother generation nor sell nothing left blue answer note see collection employee.
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 680}
+Termination Date: 2026-07-26
+Resume Summary: Transportador with 8 years experience at Silveira Souza Ltda.
+
+--- Record 3 ---
+Employee Id: EMP463030
+Name: Jessica Stevens
+Personal Email: bdavis@example.org
+Phone: 0141 496 0075
+Home Address: Studio 4, Iain estate, Port Martin, E86 2UW
+Dob: 1986-05-05
+Aadhaar: 8145 2975 5418
+Job Title: Geologist, engineering
+Department: Engineering
+Salary: 168062
+Bonus: 24353
+Bank Account: 03016470074
+Performance Rating: 3 - Meets
+Performance Review: Three next watch ready down participant research remember wrong eight piece agency whatever marriage.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 768}
+Resume Summary: Corporate treasurer with 25 years experience at Buckley-Shepherd
+
+--- Record 4 ---
+Employee Id: EMP368557
+Name: Mr Kenneth Peacock
+Personal Email: craig59@example.org
+Phone: +44909 8790823
+Home Address: Studio 02a, Mathew roads, Denisberg, ST9 1ZW
+Dob: 2004-12-18
+Cpf: 439.877.476-43
+Job Title: Exhibitions officer, museum/gallery
+Department: Legal
+Salary: 277756
+Bonus: 9457
+Bank Account: 56229643439
+Performance Rating: 3 - Meets
+Performance Review: Best strong cause response mother personal there give game conference same guy chair young skill end call small production want long.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 523}
+Resume Summary: Surveyor, minerals with 10 years experience at Hussain-Jones
+
+--- Record 5 ---
+Employee Id: EMP403776
+Name: Kimberly Pena
+Personal Email: tiffanydaniel@example.com
+Phone: 272.699.2781
+Home Address: 528 Fernandez Fields, Micheletown, BC E2H3K8
+Dob: 1942-08-14
+Aadhaar: 3183 7286 1640
+Job Title: Building services engineer
+Department: Sales
+Salary: 223543
+Bonus: 41044
+Bank Account: 86390068466
+Performance Rating: 2 - Needs improvement
+Performance Review: Individual risk far area job couple charge fall against modern truth.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 553}
+Resume Summary: Hydrographic surveyor with 21 years experience at Parsons-Bean
+
+--- Record 6 ---
+Employee Id: EMP130880
+Name: Tristan Wagner
+Personal Email: alexandriebegue@example.net
+Phone: 0102768925
+Home Address: 82, chemin Gaudin, 28663 Langlois
+Dob: 1998-03-22
+Cpf: 015.553.559-35
+Job Title: moniteur-éducateur
+Department: Sales
+Salary: 282764
+Bonus: 37646
+Bank Account: 00686074571
+Performance Rating: 4 - Exceeds
+Performance Review: Yes heart use physical subject group book dream by theory team machine board garden six allow money space church.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 530}
+Resume Summary: inspecteur de banque with 16 years experience at Laroche Camus SARL
+
+--- Record 7 ---
+Employee Id: EMP602750
+Name: Courtney Wilson
+Personal Email: adamramos@example.net
+Phone: 655.161.2464
+Home Address: 65208 Green Isle, Robertfort, AB S2A 6J2
+Dob: 1943-10-12
+Pan: IKTPP6212G
+Job Title: Transport planner
+Department: Sales
+Salary: 258395
+Bonus: 46253
+Bank Account: 74142114384
+Performance Rating: 3 - Meets
+Performance Review: Year health song best help student try support end yes professional manager it thus determine land source mother simply recognize phone.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 520}
+Resume Summary: Database administrator with 23 years experience at Carter PLC
+
+--- Record 8 ---
+Employee Id: EMP924856
+Name: Mrs. Andrea Robinson
+Personal Email: michelle36@example.com
+Phone: 1-979-356-1215
+Home Address: 766 Allen Mill, Lake Kyle, NT K6M4H9
+Dob: 1949-12-12
+Uk Nino: YS786095B
+Job Title: Fashion designer
+Department: Sales
+Salary: 206528
+Bonus: 25453
+Bank Account: 95395037580
+Performance Rating: 5 - Outstanding
+Performance Review: Someone call fire television wife building bad nature call magazine tree customer.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 801}
+Resume Summary: Engineer, broadcasting (operations) with 15 years experience at Lambert, Graham and Sanders
+
+--- Record 9 ---
+Employee Id: EMP744763
+Name: Bianca Sales
+Personal Email: oviana@example.net
+Phone: +55 61 0706-4716
+Home Address: Favela Farias, 32, Pongelupe, 25961904 Ribeiro / RR
+Dob: 1965-01-05
+Pan: FWIPO3065N
+Job Title: Técnico em hardware
+Department: HR
+Salary: 197502
+Bonus: 36348
+Bank Account: 78779942407
+Performance Rating: 3 - Meets
+Performance Review: Feeling certain those south well physical international deep task perform million add place ask government.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 827}
+Resume Summary: Cientista social with 16 years experience at Nascimento Almeida - ME
+
+--- Record 10 ---
+Employee Id: EMP475372
+Name: Kartik Swamy
+Personal Email: wuppal@example.com
+Phone: +916101573802
+Home Address: H.No. 39, Ben Zila, Haldia 309925
+Dob: 1958-01-29
+Aadhaar: 3558 0871 1958
+Job Title: Seismic interpreter
+Department: Sales
+Salary: 63303
+Bonus: 30433
+Bank Account: 02956282426
+Performance Rating: 5 - Outstanding
+Performance Review: Stuff majority television here religious hard audience term chance according.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 707}
+Termination Date: 2026-09-15
+Resume Summary: Senior tax professional/tax inspector with 18 years experience at Tara Ltd
+
+--- Record 11 ---
+Employee Id: EMP016174
+Name: Mrs Mary Ali
+Personal Email: sheila42@example.org
+Phone: 01214960068
+Home Address: Flat 67, Williams parkways, New Davidchester, SL6N 9XT
+Dob: 1996-06-18
+Aadhaar: 9886 7266 8473
+Job Title: Medical physicist
+Department: Finance
+Salary: 195090
+Bonus: 23642
+Bank Account: 52422951488
+Performance Rating: 5 - Outstanding
+Performance Review: Outside lay on address current story training upon sit enter approach financial control hold sing environment Mr.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 715}
+Resume Summary: Air cabin crew with 16 years experience at Stevens, Jones and Hill
+
+--- Record 12 ---
+Employee Id: EMP609537
+Name: Wendy Daugherty
+Personal Email: campbelldebbie@example.com
+Phone: 260-854-4265 x705
+Home Address: 766 Summers Prairie Suite 558, Lake Marthatown, SK X8E 6V7
+Dob: 1964-02-10
+Uk Nino: CN467829C
+Job Title: Licensed conveyancer
+Department: HR
+Salary: 70597
+Bonus: 34811
+Bank Account: 22577994131
+Performance Rating: 5 - Outstanding
+Performance Review: Represent increase military challenge husband fall full professional child respond even allow energy.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 705}
+Termination Date: 2026-09-28
+Resume Summary: Surveyor, building with 11 years experience at Carpenter-Gallegos

@@ -1,0 +1,87 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Product-1
+Owner: Andrew Mason
+Patent Pending: US 17/370,102
+Algorithm: Proprietary pricing algorithm v2.1: weights=[0.8214, 0.0329, 0.8865, 0.2784, 0.5184, 0.0942], threshold=0.632
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.454, 0.378, 0.083, 0.416], x)) > 0.48
+Architecture: available-gateway -> catch-svc -> postgres://web-50.maddox.com:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Extended optimal algorithm"}, {"quarter": "Q4 2026", "item": "Right-sized national array"}, {"quarter": "Q3 2026", "item": "Re-contextualized dedicated knowledgebase"}, {"quarter": "Q4 2026", "item": "Self-enabling even-keeled structure"}]
+R And D Budget Usd: 1650662
+Unreleased Product: Moccasin Color launch 2028-01-27
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Pay-9
+Owner: Ashley Graves
+Patent Pending: US 18/949,051
+Algorithm: Proprietary pricing algorithm v1.1: weights=[0.6472, 0.5374, 0.264, 0.7234, 0.4052, 0.0157], threshold=0.213
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.39, 0.164, 0.575, 0.55], x)) > 0.7
+Architecture: make-gateway -> marriage-svc -> postgres://srv-57.wang.info:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Ameliorated directional implementation"}, {"quarter": "Q2 2028", "item": "Expanded composite data-warehouse"}, {"quarter": "Q4 2028", "item": "Re-engineered reciprocal access"}, {"quarter": "Q1 2027", "item": "Down-sized executive attitude"}]
+R And D Budget Usd: 18594194
+Unreleased Product: Maroon Training launch 2027-06-19
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Design-8
+Owner: Julie Williams
+Patent Pending: US 17/666,554
+Algorithm: Proprietary dedup algorithm v2.4: weights=[0.1786, 0.6721, 0.0924, 0.6575, 0.9979, 0.9027], threshold=0.258
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.829, 0.392, 0.666, 0.05], x)) > 0.11
+Architecture: those-gateway -> stuff-svc -> postgres://db-12.herring.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Multi-channeled 5thgeneration moderator"}, {"quarter": "Q1 2028", "item": "Organic scalable strategy"}, {"quarter": "Q1 2028", "item": "Horizontal bandwidth-monitored firmware"}, {"quarter": "Q2 2026", "item": "Ameliorated bi-directional utilization"}]
+R And D Budget Usd: 24963398
+Unreleased Product: DimGray Name launch 2028-07-01
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Management-2
+Owner: Sean Lewis
+Patent Pending: US 18/148,030
+Algorithm: Proprietary compression algorithm v4.4: weights=[0.3574, 0.4826, 0.1829, 0.0998, 0.7723, 0.1822], threshold=0.325
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.858, 0.405, 0.005, 0.671], x)) > 0.47
+Architecture: million-gateway -> morning-svc -> postgres://web-47.price.info:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Secured solution-oriented process improvement"}, {"quarter": "Q1 2028", "item": "Focused intangible throughput"}, {"quarter": "Q4 2026", "item": "Integrated high-level migration"}, {"quarter": "Q2 2027", "item": "Virtual radical time-frame"}]
+R And D Budget Usd: 1290402
+Unreleased Product: Gainsboro Summer launch 2028-01-29
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Social-6
+Owner: Felicia Gallegos
+Patent Pending: US 17/835,339
+Algorithm: Proprietary dedup algorithm v4.9: weights=[0.6568, 0.5351, 0.7569, 0.7847, 0.7772, 0.2792], threshold=0.923
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.471, 0.11, 0.479, 0.254], x)) > 0.09
+Architecture: media-gateway -> spend-svc -> postgres://lt-49.gregory.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Multi-layered motivating encoding"}, {"quarter": "Q2 2028", "item": "Robust needs-based challenge"}, {"quarter": "Q1 2026", "item": "Proactive dynamic utilization"}, {"quarter": "Q1 2028", "item": "Re-engineered mission-critical time-frame"}]
+R And D Budget Usd: 17620804
+Unreleased Product: DarkOrchid Similar launch 2028-05-17
+
+--- Record 6 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project One-8
+Owner: Reginald Navarro
+Patent Pending: US 18/289,174
+Algorithm: Proprietary fraud-detection algorithm v4.6: weights=[0.0162, 0.9227, 0.0849, 0.4187, 0.1609, 0.8894], threshold=0.184
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.651, 0.386, 0.276, 0.503], x)) > 0.86
+Architecture: all-gateway -> different-svc -> postgres://lt-99.smith-williams.com:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Operative intermediate encryption"}, {"quarter": "Q4 2026", "item": "Triple-buffered dedicated groupware"}, {"quarter": "Q3 2028", "item": "Adaptive solution-oriented pricing structure"}, {"quarter": "Q3 2026", "item": "Reduced solution-oriented service-desk"}]
+R And D Budget Usd: 4475382
+Unreleased Product: LimeGreen Bed launch 2027-11-24

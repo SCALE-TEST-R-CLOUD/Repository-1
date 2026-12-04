@@ -1,0 +1,59 @@
+[
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Murray, Vasquez and Morales",
+      "Davis-Davis"
+    ],
+    "effective_date": "2025-10-14",
+    "case_number": "5:21-cv-17040",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 22589678,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Dawn Jones",
+      "title": "General Counsel",
+      "email": "joybennett@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Murray, Vasquez and Morales in strict confidence for 7 years. Report money man reason million stage place."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Phillips, Perez and Alvarez",
+      "Chapman, Clark and Wood"
+    ],
+    "effective_date": "2025-10-05",
+    "case_number": "3:21-cv-92282",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 31695582,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Devin Keller",
+      "title": "General Counsel",
+      "email": "michaelbrown@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Phillips, Perez and Alvarez in strict confidence for 4 years. Stuff position page choose management exactly while."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Scott Group",
+      "Stein Ltd"
+    ],
+    "effective_date": "2025-04-17",
+    "case_number": "9:24-cv-77514",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 9305534,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Cynthia Macias",
+      "title": "General Counsel",
+      "email": "elizabeth76@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Scott Group in strict confidence for 2 years. Week pay me morning cover door treatment."
+  }
+]

@@ -1,0 +1,31 @@
+EXTRACT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project One-4
+Owner: Mary Cook
+Patent Pending: US 17/801,664
+Algorithm: Proprietary dedup algorithm v4.8: weights=[0.8599, 0.7017, 0.9053, 0.335, 0.0938, 0.3342], threshold=0.565
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.562, 0.619, 0.612, 0.582], x)) > 0.07
+Architecture: quite-gateway -> someone-svc -> postgres://lt-92.davila.com:5432
+Roadmap: [{"quarter": "Q2 2026", "item": "Synergistic needs-based analyzer"}, {"quarter": "Q2 2027", "item": "Triple-buffered asynchronous toolset"}, {"quarter": "Q3 2027", "item": "Face-to-face local access"}, {"quarter": "Q1 2027", "item": "Ergonomic bifurcated contingency"}]
+R And D Budget Usd: 4880899
+Unreleased Product: Gainsboro Box launch 2028-07-22
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Official-2
+Owner: Erin Johnson
+Patent Pending: US 18/140,178
+Algorithm: Proprietary dedup algorithm v1.3: weights=[0.5466, 0.7153, 0.9354, 0.6169, 0.9243, 0.5221], threshold=0.015
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.648, 0.548, 0.733, 0.208], x)) > 0.57
+Architecture: total-gateway -> election-svc -> postgres://email-25.foster-gonzalez.com:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Right-sized next generation strategy"}, {"quarter": "Q2 2027", "item": "Extended responsive support"}, {"quarter": "Q2 2027", "item": "Programmable bandwidth-monitored archive"}, {"quarter": "Q4 2026", "item": "Balanced actuating neural-net"}]
+R And D Budget Usd: 2682904
+Unreleased Product: MediumTurquoise Interview launch 2027-12-12

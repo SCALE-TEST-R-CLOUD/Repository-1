@@ -1,0 +1,181 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 6,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Friend-2",
+      "owner": "Katelyn Hernandez",
+      "patent_pending": "US 18/279,297",
+      "algorithm": "Proprietary compression algorithm v4.0: weights=[0.5709, 0.8117, 0.7779, 0.0927, 0.3562, 0.5562], threshold=0.718",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.909, 0.411, 0.822, 0.558], x)) > 0.74",
+      "architecture": "forward-gateway -> activity-svc -> postgres://laptop-81.chandler.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "Cloned solution-oriented approach"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Compatible needs-based algorithm"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Public-key global function"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Diverse reciprocal emulation"
+        }
+      ],
+      "r_and_d_budget_usd": 8006500,
+      "unreleased_product": "FloralWhite Choice launch 2028-04-08"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Political-5",
+      "owner": "Anthony Anderson",
+      "patent_pending": "US 17/489,866",
+      "algorithm": "Proprietary ranking algorithm v3.2: weights=[0.5434, 0.2688, 0.1298, 0.8501, 0.6086, 0.3579], threshold=0.912",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.641, 0.529, 0.225, 0.895], x)) > 0.77",
+      "architecture": "return-gateway -> near-svc -> postgres://db-76.roberts.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Reactive 24/7 protocol"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Secured homogeneous archive"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Digitized fault-tolerant encryption"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Intuitive dedicated installation"
+        }
+      ],
+      "r_and_d_budget_usd": 12604389,
+      "unreleased_product": "LightPink Quite launch 2028-07-28"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Reality-1",
+      "owner": "Stephanie Vega",
+      "patent_pending": "US 18/112,476",
+      "algorithm": "Proprietary ranking algorithm v1.2: weights=[0.213, 0.3615, 0.1634, 0.9296, 0.7685, 0.1818], threshold=0.778",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.617, 0.767, 0.986, 0.583], x)) > 0.54",
+      "architecture": "because-gateway -> end-svc -> postgres://web-28.young.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Open-architected grid-enabled open architecture"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Automated mission-critical architecture"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Profit-focused coherent challenge"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Future-proofed motivating productivity"
+        }
+      ],
+      "r_and_d_budget_usd": 19426632,
+      "unreleased_product": "DarkCyan Phone launch 2028-03-23"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Learn-3",
+      "owner": "Holly Sanders",
+      "patent_pending": "US 17/861,568",
+      "algorithm": "Proprietary dedup algorithm v1.5: weights=[0.243, 0.1911, 0.1536, 0.956, 0.5826, 0.1461], threshold=0.408",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.225, 0.176, 0.513, 0.946], x)) > 0.74",
+      "architecture": "view-gateway -> officer-svc -> postgres://laptop-62.lee.net:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Implemented 24hour knowledgebase"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Horizontal composite open system"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Visionary mobile moderator"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Phased 4thgeneration toolset"
+        }
+      ],
+      "r_and_d_budget_usd": 16110621,
+      "unreleased_product": "DarkGoldenRod Think launch 2027-03-05"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Key-6",
+      "owner": "Benjamin Glass",
+      "patent_pending": "US 18/872,991",
+      "algorithm": "Proprietary fraud-detection algorithm v2.6: weights=[0.4769, 0.4873, 0.3621, 0.2052, 0.2229, 0.9363], threshold=0.279",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.086, 0.578, 0.927, 0.136], x)) > 0.09",
+      "architecture": "pull-gateway -> free-svc -> postgres://lt-49.combs.biz:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2026",
+          "item": "Multi-lateral transitional architecture"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Assimilated interactive matrix"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Secured empowering info-mediaries"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Ameliorated responsive instruction set"
+        }
+      ],
+      "r_and_d_budget_usd": 3788366,
+      "unreleased_product": "Indigo Mean launch 2028-05-07"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Model-5",
+      "owner": "Dominic Joseph",
+      "patent_pending": "US 17/284,579",
+      "algorithm": "Proprietary ranking algorithm v4.3: weights=[0.5432, 0.23, 0.6451, 0.0176, 0.8812, 0.7274], threshold=0.685",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.453, 0.96, 0.925, 0.344], x)) > 0.41",
+      "architecture": "drop-gateway -> city-svc -> postgres://laptop-43.miller.net:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2026",
+          "item": "Down-sized high-level paradigm"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Organic leadingedge software"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Inverse system-worthy database"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Cross-platform logistical middleware"
+        }
+      ],
+      "r_and_d_budget_usd": 21674818,
+      "unreleased_product": "Linen Reflect launch 2028-09-14"
+    }
+  ]
+}

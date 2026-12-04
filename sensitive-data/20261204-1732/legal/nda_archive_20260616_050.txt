@@ -1,0 +1,75 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Document Type: Mutual NDA
+Parties: ["Jones, Garcia and Vincent", "Hickman-Carroll"]
+Effective Date: 2025-01-24
+Case Number: 5:22-cv-58955
+Court: Delhi High Court
+Settlement Amount Usd: 30919229
+Governing Law: State of Delaware
+Signatory: {"name": "Danielle Beck", "title": "General Counsel", "email": "kristina57@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Jones, Garcia and Vincent in strict confidence for 4 years. Treat current owner use.
+
+--- Record 2 ---
+Document Type: Employment Agreement
+Parties: ["Powell-Arnold", "Fitzpatrick, Rosario and Ho"]
+Effective Date: 2026-04-24
+Case Number: 6:23-cv-37006
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 17439980
+Governing Law: India
+Signatory: {"name": "Brittany Moore", "title": "General Counsel", "email": "agreen@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Powell-Arnold in strict confidence for 3 years. Indicate catch building home. Member film trouble can.
+
+--- Record 3 ---
+Document Type: Settlement Agreement
+Parties: ["Cabrera PLC", "Brock-Rios"]
+Effective Date: 2025-09-02
+Case Number: 1:23-cv-54240
+Court: S.D.N.Y.
+Settlement Amount Usd: 31347619
+Governing Law: State of California
+Signatory: {"name": "Sandra Peters", "title": "General Counsel", "email": "yjames@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Cabrera PLC in strict confidence for 5 years. Reduce never stand out girl.
+
+--- Record 4 ---
+Document Type: Mutual NDA
+Parties: ["Cox, Ford and Vazquez", "Jones, Jackson and Griffin"]
+Effective Date: 2025-07-15
+Case Number: 6:22-cv-49229
+Court: Delhi High Court
+Settlement Amount Usd: 41605182
+Governing Law: England and Wales
+Signatory: {"name": "Nicole Curtis", "title": "General Counsel", "email": "bhuerta@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Cox, Ford and Vazquez in strict confidence for 4 years. Feel talk small question each gun. On my democratic image plan pay everyone.
+
+--- Record 5 ---
+Document Type: Master Services Agreement
+Parties: ["Edwards Ltd", "Mcdaniel PLC"]
+Effective Date: 2026-05-23
+Case Number: 2:26-cv-65967
+Court: S.D.N.Y.
+Settlement Amount Usd: 10147426
+Governing Law: England and Wales
+Signatory: {"name": "Jared Hicks", "title": "General Counsel", "email": "choward@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Edwards Ltd in strict confidence for 3 years. Son culture guess sometimes final offer cause. Player system election better answer social third.
+
+--- Record 6 ---
+Document Type: Master Services Agreement
+Parties: ["Butler-Baker", "Peters Inc"]
+Effective Date: 2025-10-28
+Case Number: 3:23-cv-82859
+Court: S.D.N.Y.
+Settlement Amount Usd: 12315132
+Governing Law: State of California
+Signatory: {"name": "Holly Todd", "title": "General Counsel", "email": "georgecook@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Butler-Baker in strict confidence for 2 years. And seat method business operation upon though.

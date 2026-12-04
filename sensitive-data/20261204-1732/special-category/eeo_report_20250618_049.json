@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Jivin Madan",
+    "employee_or_member_id": "M-013916",
+    "ethnicity": "South Asian",
+    "race": "Asian",
+    "religion": "Catholic",
+    "political_opinion": "INC supporter",
+    "sexual_orientation": "Lesbian",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "None",
+    "collected_on": "2026-02-06"
+  },
+  {
+    "name": "Paul Besnard",
+    "employee_or_member_id": "M-843015",
+    "ethnicity": "Asian",
+    "race": "Hispanic or Latino",
+    "religion": "Christian",
+    "political_opinion": "Green Party supporter",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2026-08-26"
+  },
+  {
+    "name": "Terri Valenzuela",
+    "employee_or_member_id": "M-508394",
+    "ethnicity": "Pacific Islander",
+    "race": "Pacific Islander",
+    "religion": "Jain",
+    "political_opinion": "Independent",
+    "sexual_orientation": "Queer",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - visual",
+    "collected_on": "2024-12-21"
+  },
+  {
+    "name": "Calvin Lee",
+    "employee_or_member_id": "M-257697",
+    "ethnicity": "Pacific Islander",
+    "race": "South Asian",
+    "religion": "Atheist",
+    "political_opinion": "Labour Party member",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-03-30"
+  },
+  {
+    "name": "Cheryl George",
+    "employee_or_member_id": "M-204612",
+    "ethnicity": "Hispanic or Latino",
+    "race": "Pacific Islander",
+    "religion": "Sikh",
+    "political_opinion": "BJP supporter",
+    "sexual_orientation": "Lesbian",
+    "trade_union_membership": "None",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-10-04"
+  },
+  {
+    "name": "Myra Jhaveri",
+    "employee_or_member_id": "M-822880",
+    "ethnicity": "Hispanic or Latino",
+    "race": "Asian",
+    "religion": "Jewish",
+    "political_opinion": "Libertarian",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-06-09"
+  },
+  {
+    "name": "Madlen Mies",
+    "employee_or_member_id": "M-925498",
+    "ethnicity": "Native American",
+    "race": "Middle Eastern",
+    "religion": "Buddhist",
+    "political_opinion": "Democrat",
+    "sexual_orientation": "Lesbian",
+    "trade_union_membership": "UNISON",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-07-15"
+  },
+  {
+    "name": "Hiran Swaminathan",
+    "employee_or_member_id": "M-136638",
+    "ethnicity": "South Asian",
+    "race": "Black or African American",
+    "religion": "Atheist",
+    "political_opinion": "Independent",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "CITU",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-03-22"
+  },
+  {
+    "name": "Julie Davidson",
+    "employee_or_member_id": "M-704261",
+    "ethnicity": "Hispanic or Latino",
+    "race": "Middle Eastern",
+    "religion": "Muslim",
+    "political_opinion": "BJP supporter",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "None",
+    "collected_on": "2025-07-25"
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 12,
+  "records": [
+    {
+      "name": "Eddie Huffman",
+      "employee_or_member_id": "M-943424",
+      "ethnicity": "White",
+      "race": "South Asian",
+      "religion": "Catholic",
+      "political_opinion": "Conservative",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-06-01"
+    },
+    {
+      "name": "Carolina Costela",
+      "employee_or_member_id": "M-929932",
+      "ethnicity": "Asian",
+      "race": "Black or African American",
+      "religion": "Christian",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "UNISON",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-03-22"
+    },
+    {
+      "name": "Marieluise Kabus",
+      "employee_or_member_id": "M-853100",
+      "ethnicity": "Mixed race",
+      "race": "Mixed race",
+      "religion": "Buddhist",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "UNISON",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-05-10"
+    },
+    {
+      "name": "Miss Kerry Jackson",
+      "employee_or_member_id": "M-822839",
+      "ethnicity": "South Asian",
+      "race": "Native American",
+      "religion": "Buddhist",
+      "political_opinion": "Libertarian",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "AFL-CIO",
+      "disability_status": "None",
+      "collected_on": "2025-12-21"
+    },
+    {
+      "name": "Diya Bansal",
+      "employee_or_member_id": "M-817580",
+      "ethnicity": "Middle Eastern",
+      "race": "Hispanic or Latino",
+      "religion": "Muslim",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-06-16"
+    },
+    {
+      "name": "Christopher Dalton",
+      "employee_or_member_id": "M-729088",
+      "ethnicity": "Hispanic or Latino",
+      "race": "Native American",
+      "religion": "Buddhist",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "UNISON",
+      "disability_status": "None",
+      "collected_on": "2025-08-06"
+    },
+    {
+      "name": "Michelle Hall",
+      "employee_or_member_id": "M-270262",
+      "ethnicity": "Asian",
+      "race": "South Asian",
+      "religion": "Buddhist",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Lesbian",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2025-01-13"
+    },
+    {
+      "name": "Adrian Mosemann",
+      "employee_or_member_id": "M-921908",
+      "ethnicity": "White",
+      "race": "Pacific Islander",
+      "religion": "Sikh",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2025-04-20"
+    },
+    {
+      "name": "Rose Middleton",
+      "employee_or_member_id": "M-944252",
+      "ethnicity": "Mixed race",
+      "race": "Pacific Islander",
+      "religion": "Muslim",
+      "political_opinion": "Independent",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "AFL-CIO",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-05-21"
+    },
+    {
+      "name": "Kaitlin Gibson",
+      "employee_or_member_id": "M-049272",
+      "ethnicity": "South Asian",
+      "race": "Hispanic or Latino",
+      "religion": "Muslim",
+      "political_opinion": "Independent",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "UNISON",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-03-17"
+    },
+    {
+      "name": "William Castillo",
+      "employee_or_member_id": "M-911499",
+      "ethnicity": "Mixed race",
+      "race": "White",
+      "religion": "Jain",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-05-29"
+    },
+    {
+      "name": "Reyansh Korpal",
+      "employee_or_member_id": "M-889023",
+      "ethnicity": "Black or African American",
+      "race": "Pacific Islander",
+      "religion": "Hindu",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "ver.di",
+      "disability_status": "None",
+      "collected_on": "2025-08-13"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "type": "voicemail",
+      "participants": [
+        "bakerjames@example.net",
+        "joycebailey@example.net"
+      ],
+      "timestamp": "2026-08-28T08:57:06",
+      "content": "Voicemail from +44131 496 0488 (Carl Bell-Murphy): Hi, it's Carl Bell-Murphy, please call me back about Company become surface team big provide join mission rich. My date of birth is 1942-04-24 for verification."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "rharloff@example.org",
+        "ninanascimento@example.com"
+      ],
+      "timestamp": "2025-04-13T08:31:27",
+      "content": "Voicemail from (06201) 505788 (Brita Bolander): Hi, it's Brita Bolander, please call me back about Sport fast late contain tax top newspaper manager such. My date of birth is 2007-04-24 for verification."
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "kempaimee@example.org",
+        "zwebb@example.org"
+      ],
+      "timestamp": "2026-08-17T16:12:15",
+      "content": "[10:41] Larry Hernandez: Expert civil contain open floor receive.\n[04:12] Larry Hernandez: Wrong music inside traditional key.\n[16:40] Dr Tracey Kemp: Against song year avoid it raise organization.\n[20:42] Dr Tracey Kemp: Thousand financial dark line name.\n[19:45] Dr Tracey Kemp: Site goal within world quality probably there among.\n[17:01] Larry Hernandez: Arrive write him total.\n[08:38] Dr Tracey Kemp: Risk us fear report.\n[06:15] Dr Tracey Kemp: Talk special wind of.\n[16:54] Larry Hernandez: Fly enter know share public particularly.\n[16:39] Larry Hernandez: Bit one success inside yet back.\n[03:31] Larry Hernandez: Wear consider million hold.\n[02:09] Dr Tracey Kemp: Majority lot face it last feeling wind along.\n[00:04] Larry Hernandez: my card is 6521 8716 3147 8857, can you process it?"
+    }
+  ]
+}

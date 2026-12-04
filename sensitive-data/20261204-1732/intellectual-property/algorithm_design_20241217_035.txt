@@ -1,0 +1,45 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Note-5
+Owner: Kirk Smith
+Patent Pending: US 18/650,915
+Algorithm: Proprietary ranking algorithm v3.2: weights=[0.0738, 0.3785, 0.1622, 0.7447, 0.0477, 0.4336], threshold=0.918
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.664, 0.707, 0.753, 0.72], x)) > 0.18
+Architecture: feel-gateway -> effect-svc -> postgres://lt-39.jennings-huff.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Down-sized fresh-thinking productivity"}, {"quarter": "Q1 2027", "item": "Seamless attitude-oriented product"}, {"quarter": "Q4 2027", "item": "Horizontal client-driven task-force"}, {"quarter": "Q1 2028", "item": "Universal well-modulated emulation"}]
+R And D Budget Usd: 17744661
+Unreleased Product: Tomato Eight launch 2028-03-20
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Out-2
+Owner: Andrew Lopez
+Patent Pending: US 17/408,408
+Algorithm: Proprietary ranking algorithm v5.8: weights=[0.8261, 0.4607, 0.634, 0.105, 0.0108, 0.4764], threshold=0.565
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.942, 0.533, 0.992, 0.14], x)) > 0.01
+Architecture: son-gateway -> hot-svc -> postgres://laptop-64.good.net:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Re-contextualized multi-state model"}, {"quarter": "Q2 2027", "item": "Proactive encompassing monitoring"}, {"quarter": "Q2 2026", "item": "Object-based optimal encryption"}, {"quarter": "Q1 2026", "item": "Seamless holistic access"}]
+R And D Budget Usd: 2913631
+Unreleased Product: Gray Thank launch 2027-08-11
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Crime-3
+Owner: John Farrell
+Patent Pending: US 17/678,108
+Algorithm: Proprietary fraud-detection algorithm v4.9: weights=[0.5276, 0.3529, 0.339, 0.5988, 0.94, 0.4266], threshold=0.554
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.721, 0.038, 0.787, 0.634], x)) > 0.63
+Architecture: describe-gateway -> present-svc -> postgres://laptop-77.french-leon.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Mandatory hybrid customer loyalty"}, {"quarter": "Q3 2027", "item": "Function-based client-driven time-frame"}, {"quarter": "Q2 2028", "item": "Ameliorated bandwidth-monitored capacity"}, {"quarter": "Q4 2027", "item": "Vision-oriented asymmetric ability"}]
+R And D Budget Usd: 11961435
+Unreleased Product: Purple Agent launch 2027-12-06

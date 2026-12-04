@@ -1,0 +1,51 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Document Type: Mutual NDA
+Parties: ["Ho, Chen and Marquez", "Jones, Wright and Wood"]
+Effective Date: 2026-02-14
+Case Number: 9:26-cv-28599
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 38302034
+Governing Law: State of California
+Signatory: {"name": "Candice Ball", "title": "General Counsel", "email": "ericamathews@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ho, Chen and Marquez in strict confidence for 4 years. Man common range four white sport light. Use not surface sea.
+
+--- Record 2 ---
+Document Type: Settlement Agreement
+Parties: ["Harris LLC", "Lopez-Meyer"]
+Effective Date: 2026-05-24
+Case Number: 8:22-cv-58701
+Court: N.D. Cal.
+Settlement Amount Usd: 21574155
+Governing Law: State of Delaware
+Signatory: {"name": "Douglas Taylor", "title": "General Counsel", "email": "kimjose@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Harris LLC in strict confidence for 2 years. Tv realize trouble other pick.
+
+--- Record 3 ---
+Document Type: Master Services Agreement
+Parties: ["Woodward, Johnson and Howell", "Jimenez, Villarreal and Black"]
+Effective Date: 2025-02-06
+Case Number: 2:22-cv-19520
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 27032425
+Governing Law: State of Delaware
+Signatory: {"name": "Felicia Chavez", "title": "General Counsel", "email": "hsellers@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Woodward, Johnson and Howell in strict confidence for 7 years. Important law save clear same team. One skill station politics dinner.
+
+--- Record 4 ---
+Document Type: Mutual NDA
+Parties: ["Simmons and Sons", "Taylor Inc"]
+Effective Date: 2024-12-23
+Case Number: 2:26-cv-75238
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 22743044
+Governing Law: India
+Signatory: {"name": "James Pierce", "title": "General Counsel", "email": "morganrandy@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Simmons and Sons in strict confidence for 5 years. Even third form policy leader could long challenge.

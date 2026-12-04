@@ -1,0 +1,135 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Name: Anna Taylor
+Employee Or Member Id: M-853713
+Ethnicity: Middle Eastern
+Race: Native American
+Religion: Atheist
+Political Opinion: Republican
+Sexual Orientation: Lesbian
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2025-09-21
+
+--- Record 2 ---
+Name: Lorena Alves
+Employee Or Member Id: M-013962
+Ethnicity: Mixed race
+Race: Mixed race
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-02-15
+
+--- Record 3 ---
+Name: Kashvi Dhar
+Employee Or Member Id: M-286173
+Ethnicity: Middle Eastern
+Race: Hispanic or Latino
+Religion: Buddhist
+Political Opinion: INC supporter
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2025-10-09
+
+--- Record 4 ---
+Name: João Lucas Rezende
+Employee Or Member Id: M-457601
+Ethnicity: White
+Race: White
+Religion: Buddhist
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2026-04-01
+
+--- Record 5 ---
+Name: Enzo Barbosa
+Employee Or Member Id: M-110620
+Ethnicity: Native American
+Race: Pacific Islander
+Religion: Buddhist
+Political Opinion: INC supporter
+Sexual Orientation: Bisexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-03-15
+
+--- Record 6 ---
+Name: Michelle Hurst-Kelly
+Employee Or Member Id: M-177054
+Ethnicity: South Asian
+Race: South Asian
+Religion: Christian
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2025-08-30
+
+--- Record 7 ---
+Name: Matteo Käster-Dörr
+Employee Or Member Id: M-738154
+Ethnicity: Mixed race
+Race: Black or African American
+Religion: Jain
+Political Opinion: Socialist
+Sexual Orientation: Asexual
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2026-01-18
+
+--- Record 8 ---
+Name: Sabine Legrand Le Garcia
+Employee Or Member Id: M-233049
+Ethnicity: Middle Eastern
+Race: Middle Eastern
+Religion: Hindu
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2026-04-11
+
+--- Record 9 ---
+Name: Raghav Yohannan
+Employee Or Member Id: M-249269
+Ethnicity: Native American
+Race: Hispanic or Latino
+Religion: Sikh
+Political Opinion: INC supporter
+Sexual Orientation: Queer
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-02-27
+
+--- Record 10 ---
+Name: Ana Dias
+Employee Or Member Id: M-105185
+Ethnicity: Asian
+Race: Native American
+Religion: Buddhist
+Political Opinion: Conservative
+Sexual Orientation: Asexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-04-20
+
+--- Record 11 ---
+Name: Univ.Prof. Sandra Paffrath B.Eng.
+Employee Or Member Id: M-746475
+Ethnicity: Pacific Islander
+Race: Black or African American
+Religion: Catholic
+Political Opinion: Green Party supporter
+Sexual Orientation: Gay
+Trade Union Membership: UNISON
+Disability Status: None
+Collected On: 2026-11-23

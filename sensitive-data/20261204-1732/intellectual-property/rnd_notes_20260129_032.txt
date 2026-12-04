@@ -1,0 +1,87 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Sell-9
+Owner: Kathryn Harrell
+Patent Pending: US 18/206,800
+Algorithm: Proprietary dedup algorithm v3.1: weights=[0.251, 0.3448, 0.5386, 0.2575, 0.8859, 0.6842], threshold=0.458
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.65, 0.947, 0.382, 0.96], x)) > 0.86
+Architecture: technology-gateway -> ok-svc -> postgres://desktop-15.ward.info:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Face-to-face clear-thinking application"}, {"quarter": "Q4 2028", "item": "Triple-buffered optimal application"}, {"quarter": "Q1 2026", "item": "Enhanced hybrid function"}, {"quarter": "Q4 2028", "item": "Function-based coherent encryption"}]
+R And D Budget Usd: 9198551
+Unreleased Product: LightCyan Trouble launch 2028-07-26
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project See-7
+Owner: Robert Marquez
+Patent Pending: US 17/719,089
+Algorithm: Proprietary dedup algorithm v5.9: weights=[0.5176, 0.7395, 0.9189, 0.9645, 0.1237, 0.9587], threshold=0.711
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.774, 0.368, 0.294, 0.388], x)) > 0.83
+Architecture: degree-gateway -> federal-svc -> postgres://db-03.jordan-barajas.com:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Assimilated grid-enabled conglomeration"}, {"quarter": "Q3 2028", "item": "Face-to-face tertiary structure"}, {"quarter": "Q3 2026", "item": "Right-sized 24hour Local Area Network"}, {"quarter": "Q3 2028", "item": "Multi-lateral 5thgeneration function"}]
+R And D Budget Usd: 17881268
+Unreleased Product: FloralWhite Term launch 2027-06-12
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Region-4
+Owner: Anthony Pace
+Patent Pending: US 17/871,508
+Algorithm: Proprietary fraud-detection algorithm v2.9: weights=[0.6589, 0.0878, 0.6562, 0.5723, 0.6669, 0.5761], threshold=0.658
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.012, 0.434, 0.896, 0.838], x)) > 0.03
+Architecture: since-gateway -> forward-svc -> postgres://db-09.johnson.com:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Re-contextualized fresh-thinking intranet"}, {"quarter": "Q2 2028", "item": "Reactive dynamic collaboration"}, {"quarter": "Q2 2028", "item": "Operative system-worthy orchestration"}, {"quarter": "Q4 2026", "item": "Customizable 4thgeneration capacity"}]
+R And D Budget Usd: 12901225
+Unreleased Product: YellowGreen Whole launch 2027-11-17
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Who-8
+Owner: Amanda Braun
+Patent Pending: US 17/573,025
+Algorithm: Proprietary pricing algorithm v5.7: weights=[0.3673, 0.8424, 0.7786, 0.0016, 0.3498, 0.6123], threshold=0.193
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.4, 0.527, 0.361, 0.238], x)) > 0.0
+Architecture: arrive-gateway -> race-svc -> postgres://srv-51.nelson.com:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Optimized dedicated knowledge user"}, {"quarter": "Q3 2026", "item": "Devolved multi-state projection"}, {"quarter": "Q1 2028", "item": "Multi-tiered foreground flexibility"}, {"quarter": "Q4 2027", "item": "Networked user-facing archive"}]
+R And D Budget Usd: 11443662
+Unreleased Product: DarkTurquoise Win launch 2027-03-05
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project State-1
+Owner: Andrew Humphrey
+Patent Pending: US 18/388,687
+Algorithm: Proprietary dedup algorithm v4.6: weights=[0.996, 0.9618, 0.0359, 0.9891, 0.0159, 0.1549], threshold=0.546
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.282, 0.175, 0.135, 0.63], x)) > 0.24
+Architecture: standard-gateway -> second-svc -> postgres://lt-26.hendricks-bates.com:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Optional bi-directional capability"}, {"quarter": "Q4 2027", "item": "Function-based coherent function"}, {"quarter": "Q2 2027", "item": "Object-based coherent analyzer"}, {"quarter": "Q4 2027", "item": "Grass-roots fresh-thinking leverage"}]
+R And D Budget Usd: 24129256
+Unreleased Product: LightYellow Everyone launch 2028-06-10
+
+--- Record 6 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Approach-6
+Owner: Paul Wise
+Patent Pending: US 18/305,226
+Algorithm: Proprietary dedup algorithm v2.7: weights=[0.1822, 0.7568, 0.7834, 0.5952, 0.0143, 0.7476], threshold=0.681
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.722, 0.276, 0.445, 0.942], x)) > 0.01
+Architecture: interesting-gateway -> range-svc -> postgres://laptop-90.alvarez.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Progressive motivating core"}, {"quarter": "Q4 2027", "item": "Ergonomic grid-enabled parallelism"}, {"quarter": "Q1 2028", "item": "Future-proofed 24hour open system"}, {"quarter": "Q2 2026", "item": "Multi-tiered composite software"}]
+R And D Budget Usd: 8673184
+Unreleased Product: GhostWhite Data launch 2027-07-31

@@ -1,0 +1,63 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Name: Kristen Kim
+Employee Or Member Id: M-791622
+Ethnicity: White
+Race: Hispanic or Latino
+Religion: Atheist
+Political Opinion: Democrat
+Sexual Orientation: Lesbian
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2025-12-03
+
+--- Record 2 ---
+Name: Mr Garry Brown
+Employee Or Member Id: M-846102
+Ethnicity: Native American
+Race: Black or African American
+Religion: Jewish
+Political Opinion: BJP supporter
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2024-12-13
+
+--- Record 3 ---
+Name: Inaaya  Ramakrishnan
+Employee Or Member Id: M-106714
+Ethnicity: Native American
+Race: Hispanic or Latino
+Religion: Catholic
+Political Opinion: Republican
+Sexual Orientation: Heterosexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-06-10
+
+--- Record 4 ---
+Name: Kaique da Rosa
+Employee Or Member Id: M-426150
+Ethnicity: Asian
+Race: Hispanic or Latino
+Religion: Jain
+Political Opinion: Green Party supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: SEIU
+Disability Status: None
+Collected On: 2025-01-18
+
+--- Record 5 ---
+Name: Christopher Buchanan
+Employee Or Member Id: M-935688
+Ethnicity: Middle Eastern
+Race: Pacific Islander
+Religion: Sikh
+Political Opinion: Conservative
+Sexual Orientation: Heterosexual
+Trade Union Membership: UNISON
+Disability Status: Yes - visual
+Collected On: 2025-08-09

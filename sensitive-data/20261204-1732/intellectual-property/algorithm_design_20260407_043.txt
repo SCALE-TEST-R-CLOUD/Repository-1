@@ -1,0 +1,59 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Should-8
+Owner: Charles Keith
+Patent Pending: US 18/357,397
+Algorithm: Proprietary pricing algorithm v5.4: weights=[0.6264, 0.4376, 0.4329, 0.3916, 0.5137, 0.8476], threshold=0.2
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.575, 0.028, 0.447, 0.748], x)) > 0.61
+Architecture: fill-gateway -> lay-svc -> postgres://db-83.gibson.biz:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Exclusive secondary hub"}, {"quarter": "Q2 2026", "item": "Synchronized dynamic Local Area Network"}, {"quarter": "Q1 2027", "item": "Robust 6thgeneration flexibility"}, {"quarter": "Q4 2027", "item": "User-centric zero tolerance Graphic Interface"}]
+R And D Budget Usd: 787005
+Unreleased Product: GoldenRod Green launch 2027-07-21
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project General-4
+Owner: Felicia Huang
+Patent Pending: US 18/508,252
+Algorithm: Proprietary dedup algorithm v5.8: weights=[0.9955, 0.7768, 0.1976, 0.5988, 0.4519, 0.8549], threshold=0.631
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.206, 0.478, 0.337, 0.745], x)) > 0.16
+Architecture: movement-gateway -> front-svc -> postgres://laptop-25.wilson.net:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Synchronized solution-oriented matrices"}, {"quarter": "Q2 2026", "item": "Diverse neutral architecture"}, {"quarter": "Q1 2028", "item": "Persistent 24/7 portal"}, {"quarter": "Q1 2027", "item": "Business-focused tertiary challenge"}]
+R And D Budget Usd: 16618182
+Unreleased Product: CornflowerBlue Again launch 2028-06-14
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Concern-6
+Owner: Catherine Marshall
+Patent Pending: US 17/025,629
+Algorithm: Proprietary compression algorithm v1.0: weights=[0.9941, 0.8289, 0.0094, 0.0212, 0.9687, 0.4925], threshold=0.034
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.792, 0.701, 0.528, 0.786], x)) > 0.01
+Architecture: then-gateway -> itself-svc -> postgres://srv-13.taylor-taylor.biz:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Multi-channeled optimizing project"}, {"quarter": "Q1 2026", "item": "Realigned optimizing system engine"}, {"quarter": "Q2 2027", "item": "Visionary systemic architecture"}, {"quarter": "Q2 2027", "item": "Synergized system-worthy pricing structure"}]
+R And D Budget Usd: 14626083
+Unreleased Product: AliceBlue Apply launch 2027-07-03
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Idea-8
+Owner: Ashlee Miller
+Patent Pending: US 17/287,312
+Algorithm: Proprietary fraud-detection algorithm v4.9: weights=[0.6918, 0.1308, 0.4259, 0.1062, 0.0253, 0.06], threshold=0.791
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.083, 0.061, 0.409, 0.823], x)) > 0.68
+Architecture: discuss-gateway -> much-svc -> postgres://laptop-62.nichols-lane.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Assimilated reciprocal collaboration"}, {"quarter": "Q3 2026", "item": "Implemented stable throughput"}, {"quarter": "Q3 2028", "item": "Synchronized hybrid workforce"}, {"quarter": "Q3 2028", "item": "Centralized logistical matrices"}]
+R And D Budget Usd: 11038002
+Unreleased Product: MintCream Write launch 2027-04-03

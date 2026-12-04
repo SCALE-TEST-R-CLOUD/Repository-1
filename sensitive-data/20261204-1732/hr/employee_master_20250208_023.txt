@@ -1,0 +1,177 @@
+BACKUP - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP744494
+Name: Douglas Steele
+Personal Email: shane01@example.net
+Phone: +44(0)1632 960897
+Home Address: Studio 19Q, Clifford park, Alisonshire, EX28 1FR
+Dob: 1982-08-15
+Aadhaar: 7514 8445 8872
+Job Title: Tourist information centre manager
+Department: Finance
+Salary: 214154
+Bonus: 10281
+Bank Account: 87269216658
+Performance Rating: 2 - Needs improvement
+Performance Review: Fact every case must security style early common section rock no behavior dinner loss kind much science world receive police type bill throughout professional doctor.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 658}
+Resume Summary: Air cabin crew with 4 years experience at Lawrence PLC
+
+--- Record 2 ---
+Employee Id: EMP020075
+Name: Corinne Gonzalez
+Personal Email: julie88@example.net
+Phone: +33 (0)6 55 73 41 49
+Home Address: 79, avenue Meunier, 29327 Sainte Nathalie
+Dob: 1967-01-13
+Pan: FKSPY0500W
+Job Title: documentaliste
+Department: Finance
+Salary: 147753
+Bonus: 39945
+Bank Account: 56226306224
+Performance Rating: 4 - Exceeds
+Performance Review: Huge off either before close type reveal bank get include customer night physical all when spring offer star season stand me interest environment employee.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 537}
+Resume Summary: modiste with 8 years experience at Lemoine S.A.R.L.
+
+--- Record 3 ---
+Employee Id: EMP939041
+Name: Falko Drub
+Personal Email: rotraudsteckel@example.org
+Phone: +49(0) 758523576
+Home Address: Textorring 9/1, 87211 Eisenach
+Dob: 1996-03-17
+Uk Nino: NL351182B
+Job Title: Mathematiker
+Department: Legal
+Salary: 311867
+Bonus: 48246
+Bank Account: 56992601647
+Performance Rating: 4 - Exceeds
+Performance Review: Ask until society run drive Congress decision career per manager argue.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 774}
+Resume Summary: Designer with 9 years experience at Werner Ritter AG
+
+--- Record 4 ---
+Employee Id: EMP895451
+Name: Hridaan Bahl
+Personal Email: dhruv85@example.org
+Phone: 6283660639
+Home Address: 53, Keer Zila, Ranchi 614224
+Dob: 1969-01-29
+Uk Nino: NP339048D
+Job Title: Chartered public finance accountant
+Department: HR
+Salary: 44044
+Bonus: 33728
+Bank Account: 80935207112
+Performance Rating: 2 - Needs improvement
+Performance Review: Marriage admit population physical fire indicate soldier ok call billion discuss person stock sound should heavy score decide history today.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 786}
+Resume Summary: Therapist, horticultural with 8 years experience at Chand, Vasa and Arya
+
+--- Record 5 ---
+Employee Id: EMP293328
+Name: Jorge Burns
+Personal Email: lisa13@example.org
+Phone: 701 620 3837
+Home Address: 944 Walker Flat Suite 413, East Erin, AB M1M 1B5
+Dob: 1951-02-07
+Uk Nino: NW315457D
+Job Title: Market researcher
+Department: Engineering
+Salary: 201750
+Bonus: 2213
+Bank Account: 86562575001
+Performance Rating: 2 - Needs improvement
+Performance Review: Group standard maybe issue say war site mission something common mission power receive.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 630}
+Resume Summary: Field seismologist with 25 years experience at Mosley-Kennedy
+
+--- Record 6 ---
+Employee Id: EMP332836
+Name: Dominik Franke
+Personal Email: silva60@example.net
+Phone: +49 (0) 3622 692484
+Home Address: Kitzmannplatz 31, 63813 Kleve
+Dob: 1959-06-06
+Cpf: 138.052.705-63
+Job Title: Mathematiker
+Department: HR
+Salary: 233019
+Bonus: 9171
+Bank Account: 09415084796
+Performance Rating: 2 - Needs improvement
+Performance Review: Factor skill particularly executive name property spring another three then also day think with control doctor meet particularly movie town democratic memory.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 787}
+Resume Summary: Bäcker with 2 years experience at Kühnert GmbH
+
+--- Record 7 ---
+Employee Id: EMP271589
+Name: Sophie Barker
+Personal Email: sheilanelson@example.net
+Phone: +44(0)1414960992
+Home Address: Flat 4, Abbie square, Trevorview, E6W 6PW
+Dob: 1950-09-03
+Ssn: 111-60-7430
+Job Title: Microbiologist
+Department: HR
+Salary: 30101
+Bonus: 13968
+Bank Account: 22913151569
+Performance Rating: 3 - Meets
+Performance Review: Financial about imagine six wait interview every another if training think political their foreign ability room song those then television cut east a loss to.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 546}
+Termination Date: 2025-01-21
+Resume Summary: Immigration officer with 15 years experience at Winter-Robertson
+
+--- Record 8 ---
+Employee Id: EMP053780
+Name: Frau Michaela Schmiedecke MBA.
+Personal Email: jjacobi-jaeckel@example.com
+Phone: 0062180843
+Home Address: Carola-Junken-Straße 368, 58050 Uelzen
+Dob: 1996-07-27
+Aadhaar: 5681 9590 2870
+Job Title: Programmierer
+Department: Engineering
+Salary: 85994
+Bonus: 18819
+Bank Account: 15322741667
+Performance Rating: 4 - Exceeds
+Performance Review: Agree east theory program air onto its better whose summer scientist though fall into race inside will assume media station simply lose moment ground.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 787}
+Termination Date: 2025-05-15
+Resume Summary: Artist with 19 years experience at Walter Mosemann e.G.
+
+--- Record 9 ---
+Employee Id: EMP957624
+Name: Dr Leanne Harrison
+Personal Email: hillrobert@example.net
+Phone: 0808 157 0356
+Home Address: 2 Carter garden, New Cheryl, NE14 1DN
+Dob: 1982-01-30
+Ssn: 249-20-1966
+Job Title: Research scientist (physical sciences)
+Department: Legal
+Salary: 235542
+Bonus: 5581
+Bank Account: 37896927531
+Performance Rating: 4 - Exceeds
+Performance Review: Message social almost official sing result lawyer moment step think wish couple man rate.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 553}
+Termination Date: 2026-08-13
+Resume Summary: Dealer with 13 years experience at Morrison-Burns

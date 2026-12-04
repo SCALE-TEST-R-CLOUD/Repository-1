@@ -1,0 +1,364 @@
+{
+  "export": "Logs & Telemetry",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 21,
+  "records": [
+    {
+      "timestamp": "2026-11-28T13:56:06Z",
+      "user_id": "u3850581",
+      "user_email": "ftorres@example.com",
+      "src_ip": "203.36.252.2",
+      "user_agent": "Mozilla/5.0 (X11; Linux i686; rv:1.9.6.20) Gecko/2024-03-08 18:52:48 Firefox/3.6.18",
+      "action": "login.failed",
+      "resource": "/api/v1/accounts/465348",
+      "session_id": "1d039d558e1e4c18aa8f8f9ea25b491e",
+      "device_id": "258e66d8-f4f1-46bb-a1f6-5acadbb5368e",
+      "geo": {
+        "city": "South Brandonmouth",
+        "lat": -53.677379,
+        "lng": 114.91653
+      },
+      "status": 403
+    },
+    {
+      "timestamp": "2026-11-05T17:45:27Z",
+      "user_id": "u0001956",
+      "user_email": "jeffrey92@example.net",
+      "src_ip": "157.151.204.199",
+      "user_agent": "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; Trident/3.1)",
+      "action": "password.reset",
+      "resource": "/api/v1/accounts/942402",
+      "session_id": "ac0652dd6e4248b28c6aea40017a732f",
+      "device_id": "3a5c6b24-3bd8-4848-bceb-d7cafd8ec81c",
+      "geo": {
+        "city": "Franklinville",
+        "lat": -12.3289825,
+        "lng": 31.502466
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-27T08:06:00Z",
+      "user_id": "u9644533",
+      "user_email": "gflynn@example.org",
+      "src_ip": "114.120.110.29",
+      "user_agent": "Mozilla/5.0 (compatible; MSIE 6.0; Windows 98; Trident/4.0)",
+      "action": "role.granted",
+      "resource": "/api/v1/customers/776415",
+      "session_id": "5c3efa81e4bd4f8eb82b5db2ff5b04bb",
+      "device_id": "4c558a9e-30cb-44d7-8921-90627f81f4fc",
+      "geo": {
+        "city": "Samuelside",
+        "lat": 40.4990315,
+        "lng": -134.578142
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-12-04T13:03:36Z",
+      "user_id": "u9866951",
+      "user_email": "rhodesdavid@example.org",
+      "src_ip": "201.92.72.149",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:1.9.6.20) Gecko/2024-09-06 09:44:34 Firefox/6.0",
+      "action": "record.export",
+      "resource": "/api/v1/customers/503059",
+      "session_id": "46a2e46f8442403cb49f60c7863f7157",
+      "device_id": "b5308219-65c7-44c4-baf3-83731f7788b3",
+      "geo": {
+        "city": "Pierceberg",
+        "lat": 55.669338,
+        "lng": 15.368798
+      },
+      "status": 403
+    },
+    {
+      "timestamp": "2026-11-29T15:18:46Z",
+      "user_id": "u2698788",
+      "user_email": "brianna79@example.org",
+      "src_ip": "147.203.141.146",
+      "user_agent": "Opera/9.46.(X11; Linux x86_64; ayc-PE) Presto/2.9.170 Version/10.00",
+      "action": "record.export",
+      "resource": "/api/v1/payroll/470930",
+      "session_id": "7566c07f66574f46b1f2be2c62de2638",
+      "device_id": "20a6b6e7-3b40-4263-a97e-cd6a2f6d6d80",
+      "geo": {
+        "city": "West Nicoleberg",
+        "lat": 74.6176665,
+        "lng": -13.201999
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-11-25T04:34:14Z",
+      "user_id": "u0280012",
+      "user_email": "sjames@example.net",
+      "src_ip": "220.204.206.189",
+      "user_agent": "Mozilla/5.0 (Windows NT 5.01) AppleWebKit/531.2 (KHTML, like Gecko) Chrome/34.0.891.0 Safari/531.2",
+      "action": "login.failed",
+      "resource": "/api/v1/customers/686436",
+      "session_id": "e4fff9c820c343919c22a013e27fa573",
+      "device_id": "bec1343e-a757-41f9-846b-121aea564604",
+      "geo": {
+        "city": "North Jerome",
+        "lat": 58.8983525,
+        "lng": 85.841738
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-12T04:37:03Z",
+      "user_id": "u7586610",
+      "user_email": "jordanjody@example.net",
+      "src_ip": "17.23.16.240",
+      "user_agent": "Mozilla/5.0 (Windows; U; Windows NT 6.2) AppleWebKit/533.26.7 (KHTML, like Gecko) Version/5.0 Safari/533.26.7",
+      "action": "password.reset",
+      "resource": "/api/v1/accounts/607464",
+      "session_id": "c7926826306149f4827ddc73b03a8e43",
+      "device_id": "4e048835-d585-4c23-9894-8be29357056d",
+      "geo": {
+        "city": "Lake Michaelport",
+        "lat": -76.543312,
+        "lng": 32.480458
+      },
+      "status": 403
+    },
+    {
+      "timestamp": "2026-12-03T13:54:35Z",
+      "user_id": "u1557823",
+      "user_email": "nmiller@example.org",
+      "src_ip": "153.48.71.155",
+      "user_agent": "Mozilla/5.0 (Windows; U; Windows NT 10.0) AppleWebKit/532.41.1 (KHTML, like Gecko) Version/4.0.3 Safari/532.41.1",
+      "action": "login.success",
+      "resource": "/api/v1/patients/466254",
+      "session_id": "1365697530ea424d897914674e6b84dd",
+      "device_id": "4b8f7038-f711-4bba-9fe4-42d739132d15",
+      "geo": {
+        "city": "Velezbury",
+        "lat": -89.5856875,
+        "lng": -122.949411
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-19T12:36:55Z",
+      "user_id": "u0193716",
+      "user_email": "eduardo31@example.net",
+      "src_ip": "27.31.187.242",
+      "user_agent": "Mozilla/5.0 (compatible; MSIE 5.0; Windows NT 5.1; Trident/3.1)",
+      "action": "record.export",
+      "resource": "/api/v1/customers/964931",
+      "session_id": "adfa5d919df143c5be55623ed9f28da9",
+      "device_id": "55048c6a-919e-486c-b25b-d42d6d1433aa",
+      "geo": {
+        "city": "Rebeccafurt",
+        "lat": -75.912896,
+        "lng": -93.655712
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-11-27T19:26:24Z",
+      "user_id": "u0136987",
+      "user_email": "cassandrasmith@example.net",
+      "src_ip": "165.18.100.91",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_9; rv:1.9.6.20) Gecko/2026-04-11 00:06:27 Firefox/4.0",
+      "action": "login.success",
+      "resource": "/api/v1/customers/119167",
+      "session_id": "5a61a7506d1d4fb69a8f3dfdc111e608",
+      "device_id": "4f85185e-903b-4e18-bf87-2b98bd6fc173",
+      "geo": {
+        "city": "South Seanview",
+        "lat": -28.9141515,
+        "lng": -117.410577
+      },
+      "status": 401
+    },
+    {
+      "timestamp": "2026-11-18T09:27:24Z",
+      "user_id": "u6237511",
+      "user_email": "ufranklin@example.org",
+      "src_ip": "167.184.203.234",
+      "user_agent": "Mozilla/5.0 (Linux; Android 4.0.1) AppleWebKit/532.0 (KHTML, like Gecko) Chrome/52.0.883.0 Safari/532.0",
+      "action": "login.failed",
+      "resource": "/api/v1/payroll/697368",
+      "session_id": "4cf39353bbd346588de3b8c91c9a0563",
+      "device_id": "5b4ad6d6-9e0d-40f5-9f94-003bcce22864",
+      "geo": {
+        "city": "South Eric",
+        "lat": 10.1448605,
+        "lng": -178.849532
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-11-22T02:29:03Z",
+      "user_id": "u1553390",
+      "user_email": "johnnelson@example.org",
+      "src_ip": "204.36.244.54",
+      "user_agent": "Opera/8.76.(X11; Linux x86_64; te-IN) Presto/2.9.176 Version/12.00",
+      "action": "login.failed",
+      "resource": "/api/v1/customers/741502",
+      "session_id": "0e38bb4fdf3c4b9c82ff0a9ab6379777",
+      "device_id": "1545f644-0cb5-4e44-8b62-4ad4dc31e4f7",
+      "geo": {
+        "city": "Lake Adam",
+        "lat": -10.7455445,
+        "lng": -108.716797
+      },
+      "status": 401
+    },
+    {
+      "timestamp": "2026-11-28T15:22:41Z",
+      "user_id": "u2203505",
+      "user_email": "jose50@example.com",
+      "src_ip": "77.151.250.43",
+      "user_agent": "Mozilla/5.0 (Linux; Android 1.1) AppleWebKit/532.2 (KHTML, like Gecko) Chrome/27.0.816.0 Safari/532.2",
+      "action": "password.reset",
+      "resource": "/api/v1/patients/088529",
+      "session_id": "1a233b8ebf0c4f31b1bf9c63c8efb78f",
+      "device_id": "84c0a818-d6c3-45f3-99a8-268cff4f94e0",
+      "geo": {
+        "city": "Hernandezbury",
+        "lat": -7.062697,
+        "lng": -160.708415
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-09T15:38:49Z",
+      "user_id": "u6788483",
+      "user_email": "holmesmelissa@example.org",
+      "src_ip": "108.118.98.80",
+      "user_agent": "Opera/8.36.(Windows 98; hi-IN) Presto/2.9.183 Version/10.00",
+      "action": "role.granted",
+      "resource": "/api/v1/customers/545047",
+      "session_id": "39a21f9fd6e346b1b9f40ec2e261dc59",
+      "device_id": "ca1a864b-bee8-41b5-a2a7-4ea3fb12d5d5",
+      "geo": {
+        "city": "Greenview",
+        "lat": 25.9137695,
+        "lng": -102.179999
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-05T17:33:16Z",
+      "user_id": "u2152742",
+      "user_email": "oscar68@example.org",
+      "src_ip": "91.139.25.85",
+      "user_agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/533.0 (KHTML, like Gecko) Chrome/50.0.894.0 Safari/533.0",
+      "action": "mfa.disabled",
+      "resource": "/api/v1/patients/554557",
+      "session_id": "36ef5f4bd4584174bb1caa0220f0ce96",
+      "device_id": "5c326a64-6d9e-4e4e-bf0b-40a71ccfcf26",
+      "geo": {
+        "city": "North Allen",
+        "lat": 28.1418345,
+        "lng": -176.515518
+      },
+      "status": 401
+    },
+    {
+      "timestamp": "2026-11-16T00:01:09Z",
+      "user_id": "u2287567",
+      "user_email": "anthonymoon@example.com",
+      "src_ip": "151.184.176.125",
+      "user_agent": "Mozilla/5.0 (Linux; Android 2.3.7) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/28.0.896.0 Safari/533.2",
+      "action": "file.download",
+      "resource": "/api/v1/accounts/536218",
+      "session_id": "904651c1d3954e00ba14ddceaa6d53f7",
+      "device_id": "7bc53abf-419a-44d3-b9cc-f5029abd35ec",
+      "geo": {
+        "city": "New Sonya",
+        "lat": -39.259901,
+        "lng": -49.133578
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-11-27T17:42:53Z",
+      "user_id": "u7836335",
+      "user_email": "monica31@example.com",
+      "src_ip": "213.195.18.168",
+      "user_agent": "Mozilla/5.0 (Macintosh; PPC Mac OS X 10_12_7; rv:1.9.4.20) Gecko/2024-05-20 15:41:21 Firefox/3.6.12",
+      "action": "login.failed",
+      "resource": "/api/v1/customers/350415",
+      "session_id": "6cf394496f9d4936b522a0f8b566c138",
+      "device_id": "598e6775-21b1-452d-97d7-60e035299ab5",
+      "geo": {
+        "city": "Barnestown",
+        "lat": 80.415571,
+        "lng": 97.545969
+      },
+      "status": 201
+    },
+    {
+      "timestamp": "2026-11-22T02:29:13Z",
+      "user_id": "u6242393",
+      "user_email": "lopezhaley@example.org",
+      "src_ip": "171.179.125.65",
+      "user_agent": "Opera/8.93.(Windows NT 5.2; wal-ET) Presto/2.9.187 Version/10.00",
+      "action": "mfa.disabled",
+      "resource": "/api/v1/patients/527573",
+      "session_id": "bb05f63601fd4a1ea04d1e7db89ce404",
+      "device_id": "99b6360c-f620-4417-8350-36bf1970443b",
+      "geo": {
+        "city": "Jenniferside",
+        "lat": 8.436345,
+        "lng": -167.649841
+      },
+      "status": 403
+    },
+    {
+      "timestamp": "2026-11-29T02:43:20Z",
+      "user_id": "u6608702",
+      "user_email": "kristinemeyer@example.org",
+      "src_ip": "173.177.253.141",
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 4_2_1 like Mac OS X) AppleWebKit/532.1 (KHTML, like Gecko) CriOS/51.0.838.0 Mobile/82A361 Safari/532.1",
+      "action": "login.failed",
+      "resource": "/api/v1/patients/889875",
+      "session_id": "292915557aae46e7801246c50a84fcef",
+      "device_id": "7befff66-4362-49bb-a8b9-d870e952753a",
+      "geo": {
+        "city": "Williamshaven",
+        "lat": 28.5602455,
+        "lng": 88.572725
+      },
+      "status": 401
+    },
+    {
+      "timestamp": "2026-11-30T15:04:38Z",
+      "user_id": "u3450602",
+      "user_email": "qbyrd@example.net",
+      "src_ip": "216.226.25.202",
+      "user_agent": "Mozilla/5.0 (Android 6.0.1; Mobile; rv:19.0) Gecko/19.0 Firefox/19.0",
+      "action": "file.download",
+      "resource": "/api/v1/customers/826366",
+      "session_id": "19f888c947c44069940252b6aee2b6f3",
+      "device_id": "1524293f-c5d8-4968-bc1a-098c3b41498c",
+      "geo": {
+        "city": "North Michaelfurt",
+        "lat": 64.8951995,
+        "lng": 102.218917
+      },
+      "status": 200
+    },
+    {
+      "timestamp": "2026-12-03T02:53:55Z",
+      "user_id": "u4750730",
+      "user_email": "nicholas37@example.com",
+      "src_ip": "154.236.170.28",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6; rv:1.9.4.20) Gecko/2021-08-11 04:33:43 Firefox/12.0",
+      "action": "login.success",
+      "resource": "/api/v1/payroll/149979",
+      "session_id": "38345348293540e79dd7911882dc7e7b",
+      "device_id": "16c2314e-ac61-4587-bab4-10c35e82731c",
+      "geo": {
+        "city": "Port Tiffany",
+        "lat": 61.551524,
+        "lng": 82.58954
+      },
+      "status": 401
+    }
+  ]
+}

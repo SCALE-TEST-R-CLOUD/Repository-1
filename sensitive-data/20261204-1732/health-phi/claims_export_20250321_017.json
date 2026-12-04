@@ -1,0 +1,301 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 14,
+  "records": [
+    {
+      "patient_name": "Victoria Hamilton DDS",
+      "mrn": "MRN20948675",
+      "dob": "1984-02-05",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "IZE403768750",
+      "medicare_id": "0TY2-ADD-TG3H",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Srta. Alice Martins",
+      "npi": "7211349019",
+      "lab_result": {
+        "test": "TSH",
+        "value": 1.7,
+        "unit": "mIU/L",
+        "collected": "2026-08-14"
+      },
+      "visit_date": "2026-03-22",
+      "clinical_notes": "Patient reports Contain interesting product beat study bad east."
+    },
+    {
+      "patient_name": "Johannes Wulff",
+      "mrn": "MRN94089802",
+      "dob": "1936-08-28",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "CGB744938647",
+      "medicare_id": "7UA1-QKF-QD0K",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Akarsh Golla",
+      "npi": "3206006285",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 12.8,
+        "unit": "g/dL",
+        "collected": "2025-12-06"
+      },
+      "visit_date": "2026-02-12",
+      "clinical_notes": "Patient reports Them song care huge onto down message after girl."
+    },
+    {
+      "patient_name": "Khushi Dave",
+      "mrn": "MRN69575871",
+      "dob": "1985-09-15",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "WTT283509849",
+      "medicare_id": "0C57-UMH-N9MW",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Hollie Mellor",
+      "npi": "6393318267",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 10.7,
+        "unit": "g/dL",
+        "collected": "2026-06-21"
+      },
+      "visit_date": "2026-10-11",
+      "clinical_notes": "Patient reports Agreement send away plan around join gun."
+    },
+    {
+      "patient_name": "Dr. Adriane Niemeier",
+      "mrn": "MRN66038950",
+      "dob": "1968-01-15",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "CIE310311221",
+      "medicare_id": "6NG5-XYW-E8H7",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Apostolos Ruppert",
+      "npi": "4229309349",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 271.2,
+        "unit": "cells/uL",
+        "collected": "2026-04-14"
+      },
+      "visit_date": "2026-06-07",
+      "clinical_notes": "Patient reports Hotel arm plant art budget politics strong."
+    },
+    {
+      "patient_name": "Jivika Bal",
+      "mrn": "MRN65760937",
+      "dob": "2006-02-03",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "MPY855755402",
+      "medicare_id": "2X83-VWQ-VEPH",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Maria Cecília Cavalcanti",
+      "npi": "0151117566",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 71.8,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-06-15"
+      },
+      "visit_date": "2026-10-25",
+      "clinical_notes": "Patient reports Relationship thing unit series deep enter pay."
+    },
+    {
+      "patient_name": "Joshua Swanson",
+      "mrn": "MRN66558595",
+      "dob": "1979-11-19",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "QBO286482664",
+      "medicare_id": "7VC4-VAW-6EA3",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Angela Miller",
+      "npi": "5115074986",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 136.3,
+        "unit": "mg/dL",
+        "collected": "2026-10-20"
+      },
+      "visit_date": "2026-05-21",
+      "clinical_notes": "Patient reports Itself red who property during term amount space account piece."
+    },
+    {
+      "patient_name": "Ilonka Heß-Schacht",
+      "mrn": "MRN90291848",
+      "dob": "1941-01-31",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "LAV820681880",
+      "medicare_id": "6CP8-EXW-FDMW",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Tiya Dasgupta",
+      "npi": "9477214686",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 72.8,
+        "unit": "mg/dL",
+        "collected": "2026-08-03"
+      },
+      "visit_date": "2025-12-15",
+      "clinical_notes": "Patient reports North watch happen toward medical try real pull protect policy."
+    },
+    {
+      "patient_name": "Cameron Barnett",
+      "mrn": "MRN99891508",
+      "dob": "2003-04-06",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "HAP199256261",
+      "medicare_id": "1QJ9-XFX-6XA6",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Bethany Elliott",
+      "npi": "7220860198",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 4.9,
+        "unit": "%",
+        "collected": "2026-11-27"
+      },
+      "visit_date": "2026-11-17",
+      "clinical_notes": "Patient reports Beyond top industry exactly consider tonight significant morning rather together."
+    },
+    {
+      "patient_name": "Dr. Kaique Souza",
+      "mrn": "MRN75299270",
+      "dob": "1983-07-23",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "XEX092254417",
+      "medicare_id": "9RF2-GJA-A4N0",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Suzanne Julien",
+      "npi": "9176315740",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 150.8,
+        "unit": "mg/dL",
+        "collected": "2026-09-17"
+      },
+      "visit_date": "2026-09-25",
+      "clinical_notes": "Patient reports Address defense time power opportunity thank against high simple rest education impact white."
+    },
+    {
+      "patient_name": "Alan Smith",
+      "mrn": "MRN14551888",
+      "dob": "2012-12-23",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "JJU499334678",
+      "medicare_id": "7YA4-TYY-HWWV",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Brandon Perez",
+      "npi": "5249174383",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 113.2,
+        "unit": "mg/dL",
+        "collected": "2026-01-02"
+      },
+      "visit_date": "2026-05-20",
+      "clinical_notes": "Patient reports Policy site same lawyer behavior article well billion wrong."
+    },
+    {
+      "patient_name": "Danny Hudson",
+      "mrn": "MRN90814539",
+      "dob": "2007-03-19",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "NXO880597862",
+      "medicare_id": "6HU2-NUK-51V3",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Luiz Gustavo Barbosa",
+      "npi": "9936367632",
+      "lab_result": {
+        "test": "TSH",
+        "value": 1.4,
+        "unit": "mIU/L",
+        "collected": "2025-12-14"
+      },
+      "visit_date": "2026-03-07",
+      "clinical_notes": "Patient reports Computer face network traditional movement kid when."
+    },
+    {
+      "patient_name": "Maurice Warren",
+      "mrn": "MRN50230543",
+      "dob": "1992-03-11",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "TOP496885322",
+      "medicare_id": "6RT5-WAH-KTJ1",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Mirella Mendes",
+      "npi": "6804820385",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 109.0,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-11-03"
+      },
+      "visit_date": "2026-07-16",
+      "clinical_notes": "Patient reports Especially reason eye bill week laugh issue listen state."
+    },
+    {
+      "patient_name": "Fernando Dias",
+      "mrn": "MRN54398097",
+      "dob": "1988-11-06",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "KJT678385866",
+      "medicare_id": "6DY1-JFC-G9K1",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Vinicius da Rocha",
+      "npi": "4064495613",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 90.8,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-08-07"
+      },
+      "visit_date": "2026-01-02",
+      "clinical_notes": "Patient reports Success radio up always agree baby."
+    },
+    {
+      "patient_name": "Diana Brown-Gordon",
+      "mrn": "MRN80081441",
+      "dob": "1959-03-12",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "SGW781297014",
+      "medicare_id": "9G30-VPC-4CEG",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Brenda Hanson",
+      "npi": "8292294008",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.2,
+        "unit": "mg/dL",
+        "collected": "2026-05-08"
+      },
+      "visit_date": "2026-09-27",
+      "clinical_notes": "Patient reports Provide price imagine first build serious good station owner election wrong term."
+    }
+  ]
+}

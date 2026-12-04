@@ -1,0 +1,99 @@
+BACKUP - Children's Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Child Name: Patricia David
+Date Of Birth: 2022-10-02
+Age: 10
+School: Leduc Primary
+Grade: 4
+Student Id: STU8773477
+Online Username: sébastien2018
+Device Id: 4c4963cd-920a-4133-9fc7-d1dcd8492e68
+Guardian Name: Joseph David
+Guardian Email: rdidier@example.org
+Guardian Phone: 06 29 91 64 83
+Home Address: 89, boulevard Aurélie Guichard, 89014 Sainte Tristan
+Allergies: lactose
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Steven Jacobs
+Date Of Birth: 2015-05-05
+Age: 6
+School: Reed Elementary
+Grade: 3
+Student Id: STU0306827
+Online Username: derek2019
+Device Id: 08814af2-5876-433e-b2db-4dcc7745ae3f
+Guardian Name: Cynthia Jacobs
+Guardian Email: sherri66@example.com
+Guardian Phone: 643.120.7816x519
+Home Address: 6096 Middleton Motorway Apt. 429, South Steven, DC 51009
+Allergies: lactose
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Vihaan Chand
+Date Of Birth: 2017-08-09
+Age: 10
+School: Sekhon Elementary
+Grade: 7
+Student Id: STU7069413
+Online Username: mamooty2011
+Device Id: 44658680-61a0-4388-a971-6960cbf55b77
+Guardian Name: Pari Chand
+Guardian Email: zoya51@example.net
+Guardian Phone: +918205168480
+Home Address: H.No. 69, Loke Zila, Kadapa-542861
+Allergies: lactose
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Stephanie Bell
+Date Of Birth: 2018-11-25
+Age: 11
+School: Smith Primary
+Grade: 6
+Student Id: STU1387803
+Online Username: ralph2014
+Device Id: 18114a82-c5a1-4291-b81e-b39d7c157954
+Guardian Name: Sarah Bell
+Guardian Email: benjamin91@example.net
+Guardian Phone: (874)167-5789
+Home Address: 29166 David Roads Apt. 066, Port Joanne, WI 35301
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 5 ---
+Child Name: Raik Eimer
+Date Of Birth: 2017-03-01
+Age: 10
+School: Trupp Academy
+Grade: 4
+Student Id: STU5286193
+Online Username: hakan2016
+Device Id: 7d83bfa1-470d-4b68-a308-7c20d20818d6
+Guardian Name: Hans-Friedrich Eimer
+Guardian Email: lhartung@example.com
+Guardian Phone: 01823494159
+Home Address: Kornelia-Rosemann-Straße 3/1, 64236 Holzminden
+Allergies: none
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Stanley James
+Date Of Birth: 2020-04-12
+Age: 4
+School: Dickerson Academy
+Grade: 3
+Student Id: STU8869339
+Online Username: jonathan2015
+Device Id: c0fa18eb-a007-43cc-addd-2bf7b8457594
+Guardian Name: Donald James
+Guardian Email: hillnoah@example.org
+Guardian Phone: 946-992-9298
+Home Address: 723 Jose Loop Apt. 294, Simmonsbury, VT 33909
+Allergies: penicillin
+Parental Consent: True

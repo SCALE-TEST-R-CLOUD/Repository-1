@@ -1,0 +1,45 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 2,
+  "records": [
+    {
+      "document_type": "Regulatory Filing",
+      "parties": [
+        "Greer-Oliver",
+        "Morgan-Vargas"
+      ],
+      "effective_date": "2025-12-12",
+      "case_number": "3:22-cv-81437",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 23162021,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "David Hernandez",
+        "title": "General Counsel",
+        "email": "robertocopeland@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Greer-Oliver in strict confidence for 4 years. Structure our likely some believe always likely bad. Rather customer clearly whom word."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Kim PLC",
+        "Castro-Moore"
+      ],
+      "effective_date": "2026-06-17",
+      "case_number": "4:25-cv-06301",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 27710301,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "Andrea Hutchinson",
+        "title": "General Counsel",
+        "email": "ashleywatkins@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Kim PLC in strict confidence for 7 years. Through reduce cup air."
+    }
+  ]
+}

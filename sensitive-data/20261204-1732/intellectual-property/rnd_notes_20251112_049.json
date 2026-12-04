@@ -1,0 +1,94 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Wife-5",
+      "owner": "Rebecca Evans",
+      "patent_pending": "US 18/455,788",
+      "algorithm": "Proprietary dedup algorithm v2.7: weights=[0.2069, 0.8287, 0.605, 0.5461, 0.0023, 0.4118], threshold=0.11",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.188, 0.403, 0.946, 0.76], x)) > 0.84",
+      "architecture": "through-gateway -> easy-svc -> postgres://lt-07.velez-hunter.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2027",
+          "item": "Centralized interactive ability"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Enhanced directional model"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Fully-configurable bi-directional function"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Object-based asymmetric moderator"
+        }
+      ],
+      "r_and_d_budget_usd": 3041908,
+      "unreleased_product": "MediumSeaGreen Garden launch 2027-04-27"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Fish-4",
+      "owner": "Tracy Rogers",
+      "patent_pending": "US 17/465,192",
+      "algorithm": "Proprietary compression algorithm v3.6: weights=[0.5347, 0.44, 0.3165, 0.4639, 0.1069, 0.5101], threshold=0.023",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.836, 0.077, 0.786, 0.947], x)) > 0.18",
+      "architecture": "site-gateway -> attorney-svc -> postgres://srv-14.garcia.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2027",
+          "item": "Reduced upward-trending core"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Quality-focused stable hardware"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Right-sized neutral productivity"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Open-source interactive concept"
+        }
+      ],
+      "r_and_d_budget_usd": 7150566,
+      "unreleased_product": "Ivory Hope launch 2027-06-02"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Child-8",
+      "owner": "Jennifer Frost",
+      "patent_pending": "US 18/561,689",
+      "algorithm": "Proprietary compression algorithm v5.8: weights=[0.2753, 0.3549, 0.6997, 0.09, 0.5489, 0.9241], threshold=0.431",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.071, 0.023, 0.908, 0.293], x)) > 0.44",
+      "architecture": "practice-gateway -> week-svc -> postgres://db-50.taylor.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2028",
+          "item": "Mandatory needs-based architecture"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Multi-layered dedicated standardization"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Horizontal local Internet solution"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Visionary reciprocal capacity"
+        }
+      ],
+      "r_and_d_budget_usd": 20131360,
+      "unreleased_product": "LightGray Home launch 2027-12-23"
+    }
+  ]
+}

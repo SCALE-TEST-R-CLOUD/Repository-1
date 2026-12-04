@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Dr Beth Wright",
+    "employee_or_member_id": "M-117640",
+    "ethnicity": "Mixed race",
+    "race": "White",
+    "religion": "Muslim",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "Unite the Union",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-04-20"
+  },
+  {
+    "name": "Leonardo Santos",
+    "employee_or_member_id": "M-337884",
+    "ethnicity": "Mixed race",
+    "race": "Hispanic or Latino",
+    "religion": "Sikh",
+    "political_opinion": "INC supporter",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-05-31"
+  },
+  {
+    "name": "Herr Gerhardt Sauer B.Sc.",
+    "employee_or_member_id": "M-825597",
+    "ethnicity": "Hispanic or Latino",
+    "race": "South Asian",
+    "religion": "Catholic",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "None",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-11-09"
+  },
+  {
+    "name": "Dra. Ana Vitória Rocha",
+    "employee_or_member_id": "M-069685",
+    "ethnicity": "White",
+    "race": "Asian",
+    "religion": "Muslim",
+    "political_opinion": "BJP supporter",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "UNISON",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-07-18"
+  },
+  {
+    "name": "Alexander Wood",
+    "employee_or_member_id": "M-827994",
+    "ethnicity": "White",
+    "race": "Middle Eastern",
+    "religion": "Jain",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "ver.di",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-09-24"
+  },
+  {
+    "name": "Mannat Chakrabarti",
+    "employee_or_member_id": "M-086122",
+    "ethnicity": "Middle Eastern",
+    "race": "Hispanic or Latino",
+    "religion": "Muslim",
+    "political_opinion": "Green Party supporter",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-02-21"
+  },
+  {
+    "name": "Vitor Gabriel Nogueira",
+    "employee_or_member_id": "M-602249",
+    "ethnicity": "Asian",
+    "race": "South Asian",
+    "religion": "Sikh",
+    "political_opinion": "Independent",
+    "sexual_orientation": "Queer",
+    "trade_union_membership": "Unite the Union",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-11-24"
+  }
+]

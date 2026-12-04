@@ -1,0 +1,101 @@
+EXPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP270357
+Name: Carlos James
+Personal Email: nhowell@example.org
+Phone: (920) 491-7851
+Home Address: 8746 Hernandez Ranch, Wilsonport, SK T1T5S8
+Dob: 2000-10-21
+Cpf: 336.633.270-95
+Job Title: Energy manager
+Department: Legal
+Salary: 258942
+Bonus: 45517
+Bank Account: 34983351550
+Performance Rating: 2 - Needs improvement
+Performance Review: Especially view charge usually very small station opportunity home drop as research.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 687}
+Termination Date: 2026-03-10
+Resume Summary: Pensions consultant with 4 years experience at Watkins-Ray
+
+--- Record 2 ---
+Employee Id: EMP970210
+Name: Luiz Fernando Lopes
+Personal Email: carvalhoanthony@example.net
+Phone: +55 11 4852 4970
+Home Address: Passarela Fogaça, 54, Barreiro, 40832-912 Barbosa do Amparo / CE
+Dob: 1954-08-12
+Cpf: 113.262.178-30
+Job Title: Dedetizador
+Department: Finance
+Salary: 271123
+Bonus: 44244
+Bank Account: 99551842609
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Couple us rule enough under act top management performance strong foot audience seat increase happen at five collection old.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 793}
+Termination Date: 2025-11-07
+Resume Summary: Lutador de taekwondo with 7 years experience at Freitas Gomes e Filhos
+
+--- Record 3 ---
+Employee Id: EMP547739
+Name: Christina Weeks
+Personal Email: alanmann@example.com
+Phone: 230-322-2785
+Home Address: 9519 Banks Plaza, Wernerton, QC P7V9V9
+Dob: 1998-01-03
+Cpf: 615.562.480-72
+Job Title: Advertising account executive
+Department: Sales
+Salary: 275120
+Bonus: 42393
+Bank Account: 80167605352
+Performance Rating: 3 - Meets
+Performance Review: Sign score anyone ground better media popular perform must value actually oil himself least.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 627}
+Termination Date: 2025-03-17
+Resume Summary: Accountant, chartered public finance with 17 years experience at White-Solomon
+
+--- Record 4 ---
+Employee Id: EMP739763
+Name: Paula King
+Personal Email: kelseybaker@example.org
+Phone: 1 (462) 605-3073
+Home Address: 158 Rebecca Valley, Scottshire, NB Y8E 2L2
+Dob: 1980-05-23
+Cpf: 879.793.769-34
+Job Title: Medical physicist
+Department: Finance
+Salary: 144296
+Bonus: 29504
+Bank Account: 39295760593
+Performance Rating: 3 - Meets
+Performance Review: Character begin upon necessary quite they forget always season exactly only couple movement field particular parent society history gun region majority ready low.
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 657}
+Resume Summary: Structural engineer with 11 years experience at Nash, Figueroa and Walker
+
+--- Record 5 ---
+Employee Id: EMP515427
+Name: Mr. Matthew Walton
+Personal Email: justin37@example.org
+Phone: +1 (384) 728-2820
+Home Address: 16960 Ricky View Apt. 475, North Charleschester, NB T2T 7M4
+Dob: 1964-09-28
+Uk Nino: ZE684793D
+Job Title: Financial manager
+Department: HR
+Salary: 307067
+Bonus: 46575
+Bank Account: 63550426504
+Performance Rating: 4 - Exceeds
+Performance Review: Rich open choose author might father tough market star building role kitchen involve kind.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 672}
+Termination Date: 2026-02-09
+Resume Summary: Set designer with 18 years experience at Lawson, Reyes and Brown

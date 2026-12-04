@@ -1,0 +1,219 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 18
+============================================================
+
+--- Record 1 ---
+Name: Victor King
+Employee Or Member Id: M-523359
+Ethnicity: Mixed race
+Race: Hispanic or Latino
+Religion: Buddhist
+Political Opinion: BJP supporter
+Sexual Orientation: Queer
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2026-05-09
+
+--- Record 2 ---
+Name: Yuri Duarte
+Employee Or Member Id: M-620284
+Ethnicity: Middle Eastern
+Race: White
+Religion: Buddhist
+Political Opinion: Labour Party member
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2026-03-19
+
+--- Record 3 ---
+Name: Emanuella da Mota
+Employee Or Member Id: M-318927
+Ethnicity: Pacific Islander
+Race: South Asian
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2025-07-25
+
+--- Record 4 ---
+Name: Robin Howell
+Employee Or Member Id: M-317851
+Ethnicity: Mixed race
+Race: White
+Religion: Muslim
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2026-07-07
+
+--- Record 5 ---
+Name: Rafael Silva
+Employee Or Member Id: M-599885
+Ethnicity: Black or African American
+Race: Hispanic or Latino
+Religion: Buddhist
+Political Opinion: Libertarian
+Sexual Orientation: Lesbian
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2026-05-16
+
+--- Record 6 ---
+Name: Yuvaan Tella
+Employee Or Member Id: M-748320
+Ethnicity: South Asian
+Race: Pacific Islander
+Religion: Jain
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2026-02-08
+
+--- Record 7 ---
+Name: Sean Wilson
+Employee Or Member Id: M-782143
+Ethnicity: White
+Race: White
+Religion: Atheist
+Political Opinion: Socialist
+Sexual Orientation: Queer
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2026-02-04
+
+--- Record 8 ---
+Name: Maryse Legros
+Employee Or Member Id: M-177034
+Ethnicity: Black or African American
+Race: Hispanic or Latino
+Religion: Jewish
+Political Opinion: Labour Party member
+Sexual Orientation: Lesbian
+Trade Union Membership: CITU
+Disability Status: Yes - visual
+Collected On: 2025-04-23
+
+--- Record 9 ---
+Name: James Davis
+Employee Or Member Id: M-572116
+Ethnicity: Mixed race
+Race: White
+Religion: Jewish
+Political Opinion: Conservative
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-07-09
+
+--- Record 10 ---
+Name: Luke Marshall-Graham
+Employee Or Member Id: M-499078
+Ethnicity: South Asian
+Race: South Asian
+Religion: Buddhist
+Political Opinion: Conservative
+Sexual Orientation: Bisexual
+Trade Union Membership: UNISON
+Disability Status: None
+Collected On: 2025-06-09
+
+--- Record 11 ---
+Name: Rosl Seifert
+Employee Or Member Id: M-088299
+Ethnicity: Black or African American
+Race: White
+Religion: Buddhist
+Political Opinion: Republican
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: None
+Collected On: 2025-06-18
+
+--- Record 12 ---
+Name: Reece Wade
+Employee Or Member Id: M-109833
+Ethnicity: Asian
+Race: Asian
+Religion: Sikh
+Political Opinion: BJP supporter
+Sexual Orientation: Queer
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2025-12-30
+
+--- Record 13 ---
+Name: Aleksandar Loos
+Employee Or Member Id: M-003885
+Ethnicity: Black or African American
+Race: Mixed race
+Religion: Sikh
+Political Opinion: Conservative
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-01-17
+
+--- Record 14 ---
+Name: Émile De Oliveira
+Employee Or Member Id: M-574458
+Ethnicity: Asian
+Race: Hispanic or Latino
+Religion: Christian
+Political Opinion: Green Party supporter
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-07-18
+
+--- Record 15 ---
+Name: Sophia Ribeiro
+Employee Or Member Id: M-670807
+Ethnicity: Hispanic or Latino
+Race: Middle Eastern
+Religion: Atheist
+Political Opinion: Labour Party member
+Sexual Orientation: Heterosexual
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2026-05-15
+
+--- Record 16 ---
+Name: Dr. Uta Haering B.A.
+Employee Or Member Id: M-705036
+Ethnicity: Middle Eastern
+Race: Asian
+Religion: Christian
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2026-02-07
+
+--- Record 17 ---
+Name: Emanuel Ribeiro
+Employee Or Member Id: M-188438
+Ethnicity: Mixed race
+Race: Hispanic or Latino
+Religion: Catholic
+Political Opinion: INC supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2025-10-12
+
+--- Record 18 ---
+Name: Himmat Sarna
+Employee Or Member Id: M-862533
+Ethnicity: Mixed race
+Race: Pacific Islander
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2026-03-05

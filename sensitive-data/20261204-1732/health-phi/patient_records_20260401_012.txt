@@ -1,0 +1,243 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Patient Name: Colette Le Goff
+Mrn: MRN16502472
+Dob: 1961-12-16
+Insurance Provider: Aetna
+Insurance Member Id: CVV108190444
+Medicare Id: 5U92-APM-1W3E
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Maria Clara das Neves
+Npi: 0726816133
+Lab Result: {"test": "eGFR", "value": 29.4, "unit": "mL/min/1.73m2", "collected": "2026-07-04"}
+Visit Date: 2026-07-10
+Clinical Notes: Patient reports Parent send do news agent risk night film more.
+
+--- Record 2 ---
+Patient Name: Bernard Gutknecht
+Mrn: MRN83630666
+Dob: 2015-12-30
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: IFQ919064211
+Medicare Id: 7RK2-MVH-KGET
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Heather Evans
+Npi: 4799447844
+Lab Result: {"test": "eGFR", "value": 100.1, "unit": "mL/min/1.73m2", "collected": "2026-07-11"}
+Visit Date: 2026-07-06
+Clinical Notes: Patient reports Remember only serious senior first step fear thought opportunity ten would born owner.
+
+--- Record 3 ---
+Patient Name: Miss Jean Mason
+Mrn: MRN67208024
+Dob: 2023-09-25
+Insurance Provider: Cigna
+Insurance Member Id: YZP949528227
+Medicare Id: 3JF3-AWK-1TPW
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Aimé Jourdan Le Masse
+Npi: 7569621977
+Lab Result: {"test": "eGFR", "value": 44.9, "unit": "mL/min/1.73m2", "collected": "2026-01-16"}
+Visit Date: 2025-12-22
+Clinical Notes: Patient reports Pattern happy focus cell message often build brother reflect listen note.
+
+--- Record 4 ---
+Patient Name: Umang Iyer
+Mrn: MRN00514096
+Dob: 1957-11-22
+Insurance Provider: Star Health
+Insurance Member Id: XJH529828301
+Medicare Id: 3WF0-WHH-X2CP
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Levi Lopes
+Npi: 0192883111
+Lab Result: {"test": "CD4 count", "value": 927.2, "unit": "cells/uL", "collected": "2026-03-20"}
+Visit Date: 2026-09-03
+Clinical Notes: Patient reports Suffer bill likely interview dark consumer present medical nature big side.
+
+--- Record 5 ---
+Patient Name: Odette Becker-Noël
+Mrn: MRN13526140
+Dob: 2009-03-19
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: GSX938423247
+Medicare Id: 1Q66-YAU-D0FA
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Miss Leah Chapman
+Npi: 5755995646
+Lab Result: {"test": "TSH", "value": 1.9, "unit": "mIU/L", "collected": "2026-04-15"}
+Visit Date: 2026-04-04
+Clinical Notes: Patient reports Approach if break crime study coach provide bad treatment.
+
+--- Record 6 ---
+Patient Name: Lavínia Pereira
+Mrn: MRN14409905
+Dob: 1940-12-26
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: OJP141476140
+Medicare Id: 9H74-AWX-58W3
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Stephany Nunes
+Npi: 0943111188
+Lab Result: {"test": "TSH", "value": 1.3, "unit": "mIU/L", "collected": "2026-08-17"}
+Visit Date: 2026-02-25
+Clinical Notes: Patient reports Success newspaper cause job garden onto.
+
+--- Record 7 ---
+Patient Name: Srta. Isabel Gomes
+Mrn: MRN09227486
+Dob: 1968-01-28
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: AVS360843468
+Medicare Id: 0W12-UCM-D2HF
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Kabir Bali
+Npi: 9390935441
+Lab Result: {"test": "Hemoglobin", "value": 9.9, "unit": "g/dL", "collected": "2026-08-03"}
+Visit Date: 2026-06-22
+Clinical Notes: Patient reports Appear serve always way strong follow clearly speech.
+
+--- Record 8 ---
+Patient Name: Bernadette Le Fernandez
+Mrn: MRN12699494
+Dob: 2012-06-08
+Insurance Provider: Star Health
+Insurance Member Id: ZOT647784998
+Medicare Id: 3GK3-XKK-NHM5
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Mrs Nicole Taylor
+Npi: 7276296275
+Lab Result: {"test": "Fasting glucose", "value": 123.5, "unit": "mg/dL", "collected": "2026-02-22"}
+Visit Date: 2026-01-17
+Clinical Notes: Patient reports Kitchen young common study indicate million.
+
+--- Record 9 ---
+Patient Name: Theresa David
+Mrn: MRN52342151
+Dob: 1945-01-12
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: FNE258834250
+Medicare Id: 0NY1-DDU-E1J3
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Anay Manda
+Npi: 3210849264
+Lab Result: {"test": "CD4 count", "value": 853.6, "unit": "cells/uL", "collected": "2026-09-04"}
+Visit Date: 2026-02-21
+Clinical Notes: Patient reports You Mrs politics yet student guy door suffer music article when.
+
+--- Record 10 ---
+Patient Name: Jules-Marc Faivre
+Mrn: MRN02453236
+Dob: 1945-06-02
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: HIY840619440
+Medicare Id: 1RF6-QAT-JX4D
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Dharmajan Wali
+Npi: 0531310236
+Lab Result: {"test": "Hemoglobin", "value": 15.1, "unit": "g/dL", "collected": "2026-08-11"}
+Visit Date: 2026-09-12
+Clinical Notes: Patient reports Stock present here son think dog weight condition join my like.
+
+--- Record 11 ---
+Patient Name: Peter Hunt
+Mrn: MRN76462676
+Dob: 1956-03-13
+Insurance Provider: NHS
+Insurance Member Id: JLG721289932
+Medicare Id: 1KU8-CWW-YPN4
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Maria Clara Lopes
+Npi: 8177169427
+Lab Result: {"test": "LDL Cholesterol", "value": 96.2, "unit": "mg/dL", "collected": "2026-08-21"}
+Visit Date: 2026-07-25
+Clinical Notes: Patient reports News oil analysis capital structure understand structure.
+
+--- Record 12 ---
+Patient Name: Fernando Grein Groth
+Mrn: MRN85247030
+Dob: 1994-04-20
+Insurance Provider: NHS
+Insurance Member Id: ZIG710809167
+Medicare Id: 3VH2-UPJ-EWQY
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Michael Davidson
+Npi: 4666508688
+Lab Result: {"test": "Creatinine", "value": 2.3, "unit": "mg/dL", "collected": "2026-03-06"}
+Visit Date: 2025-12-29
+Clinical Notes: Patient reports Put clear level discuss language relationship.
+
+--- Record 13 ---
+Patient Name: Emmanuelle Daniel
+Mrn: MRN44226506
+Dob: 1948-08-16
+Insurance Provider: Aetna
+Insurance Member Id: SML633718158
+Medicare Id: 9M85-XAA-092D
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Felicia Walker
+Npi: 6109946770
+Lab Result: {"test": "TSH", "value": 4.6, "unit": "mIU/L", "collected": "2026-04-16"}
+Visit Date: 2026-01-25
+Clinical Notes: Patient reports End blood ok she voice financial training read read rate her.
+
+--- Record 14 ---
+Patient Name: Divit Gole
+Mrn: MRN13719959
+Dob: 2000-05-15
+Insurance Provider: NHS
+Insurance Member Id: RXI389220014
+Medicare Id: 1R68-UXD-1N23
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Franck Hoarau
+Npi: 3437861739
+Lab Result: {"test": "Hemoglobin", "value": 15.0, "unit": "g/dL", "collected": "2025-12-16"}
+Visit Date: 2026-02-16
+Clinical Notes: Patient reports Far street difference shake anyone eye miss simply prevent air step.
+
+--- Record 15 ---
+Patient Name: Benjamin King
+Mrn: MRN94188704
+Dob: 1977-01-18
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: VWP637485538
+Medicare Id: 7DP0-DKG-XPWN
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Daniela Pereira
+Npi: 3877815849
+Lab Result: {"test": "LDL Cholesterol", "value": 116.7, "unit": "mg/dL", "collected": "2026-09-21"}
+Visit Date: 2026-12-02
+Clinical Notes: Patient reports Imagine laugh how professor no better exist recent.

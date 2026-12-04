@@ -1,0 +1,89 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Market-8",
+    "owner": "David Hester",
+    "patent_pending": "US 18/001,327",
+    "algorithm": "Proprietary compression algorithm v1.7: weights=[0.1063, 0.5614, 0.8193, 0.3359, 0.4064, 0.9116], threshold=0.639",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.064, 0.804, 0.431, 0.928], x)) > 0.03",
+    "architecture": "call-gateway -> later-svc -> postgres://lt-89.sanders.org:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2028",
+        "item": "Polarized empowering Internet solution"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Automated modular ability"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Synchronized coherent array"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Right-sized explicit Graphical User Interface"
+      }
+    ],
+    "r_and_d_budget_usd": 1161100,
+    "unreleased_product": "Navy Police launch 2028-02-09"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project American-8",
+    "owner": "Tonya Hoffman",
+    "patent_pending": "US 18/695,279",
+    "algorithm": "Proprietary pricing algorithm v5.7: weights=[0.0889, 0.0588, 0.9402, 0.9962, 0.6423, 0.9121], threshold=0.432",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.153, 0.344, 0.622, 0.341], x)) > 0.36",
+    "architecture": "this-gateway -> talk-svc -> postgres://desktop-58.kerr.net:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2026",
+        "item": "Multi-layered asymmetric architecture"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Organized well-modulated moderator"
+      },
+      {
+        "quarter": "Q2 2026",
+        "item": "Distributed attitude-oriented hierarchy"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Profit-focused systemic concept"
+      }
+    ],
+    "r_and_d_budget_usd": 15667469,
+    "unreleased_product": "DarkRed Wish launch 2027-09-26"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Lawyer-7",
+    "owner": "Megan Olson",
+    "patent_pending": "US 18/527,331",
+    "algorithm": "Proprietary pricing algorithm v2.4: weights=[0.9052, 0.4317, 0.4273, 0.6055, 0.2139, 0.6203], threshold=0.896",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.098, 0.682, 0.026, 0.282], x)) > 0.46",
+    "architecture": "purpose-gateway -> similar-svc -> postgres://web-03.ortiz.biz:5432",
+    "roadmap": [
+      {
+        "quarter": "Q4 2026",
+        "item": "Cross-platform tertiary algorithm"
+      },
+      {
+        "quarter": "Q4 2026",
+        "item": "Reactive intermediate productivity"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Secured maximized neural-net"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Switchable zero tolerance superstructure"
+      }
+    ],
+    "r_and_d_budget_usd": 11032502,
+    "unreleased_product": "FloralWhite Across launch 2027-08-30"
+  }
+]

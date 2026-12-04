@@ -1,0 +1,67 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "name": "João Oliveira",
+      "employee_or_member_id": "M-412924",
+      "ethnicity": "White",
+      "race": "Native American",
+      "religion": "Atheist",
+      "political_opinion": "Republican",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "UNISON",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-01-15"
+    },
+    {
+      "name": "Hunar Jayaraman",
+      "employee_or_member_id": "M-394704",
+      "ethnicity": "Black or African American",
+      "race": "Mixed race",
+      "religion": "Christian",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "AFL-CIO",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-07-10"
+    },
+    {
+      "name": "Gatik Wali",
+      "employee_or_member_id": "M-589149",
+      "ethnicity": "Asian",
+      "race": "Asian",
+      "religion": "Catholic",
+      "political_opinion": "INC supporter",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-02-12"
+    },
+    {
+      "name": "Alexandria Smith",
+      "employee_or_member_id": "M-199610",
+      "ethnicity": "Middle Eastern",
+      "race": "South Asian",
+      "religion": "Buddhist",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "ver.di",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-01-06"
+    },
+    {
+      "name": "Vanessa Boyer",
+      "employee_or_member_id": "M-857511",
+      "ethnicity": "Pacific Islander",
+      "race": "Mixed race",
+      "religion": "Jewish",
+      "political_opinion": "Democrat",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "Unite the Union",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-03-22"
+    }
+  ]
+}

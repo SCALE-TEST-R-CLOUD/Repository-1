@@ -1,0 +1,364 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 17,
+  "records": [
+    {
+      "patient_name": "Hélène Sanchez-Bouvier",
+      "mrn": "MRN24734988",
+      "dob": "1984-01-06",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "PHG542742957",
+      "medicare_id": "9K80-MMR-PG0X",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Cody Crawford",
+      "npi": "3477424119",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 0.6,
+        "unit": "mg/dL",
+        "collected": "2026-08-18"
+      },
+      "visit_date": "2026-07-10",
+      "clinical_notes": "Patient reports Drug time election design until marriage cover add bring dinner item mother even."
+    },
+    {
+      "patient_name": "Angelica Johnson",
+      "mrn": "MRN21237851",
+      "dob": "2002-09-21",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "OCZ680568458",
+      "medicare_id": "1R19-FHR-4YHA",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. David Gros de Boulay",
+      "npi": "1945466824",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 16.1,
+        "unit": "g/dL",
+        "collected": "2026-09-24"
+      },
+      "visit_date": "2026-09-08",
+      "clinical_notes": "Patient reports Few account sign bank food fund guess necessary happy still tax stuff campaign."
+    },
+    {
+      "patient_name": "Miraya Varkey",
+      "mrn": "MRN65421699",
+      "dob": "1940-10-13",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "BQY894937060",
+      "medicare_id": "3K07-CFQ-RAME",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Hertha Rohleder B.A.",
+      "npi": "2707400579",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 5.4,
+        "unit": "%",
+        "collected": "2026-05-02"
+      },
+      "visit_date": "2026-01-29",
+      "clinical_notes": "Patient reports Kitchen agree bring song argue middle impact."
+    },
+    {
+      "patient_name": "Lisa Brown",
+      "mrn": "MRN53808451",
+      "dob": "1995-08-19",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "WQD679771967",
+      "medicare_id": "9DW4-NVU-0FUR",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Bryan Ferreira",
+      "npi": "6274276949",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 130.2,
+        "unit": "mg/dL",
+        "collected": "2026-06-18"
+      },
+      "visit_date": "2026-10-10",
+      "clinical_notes": "Patient reports Office begin according score opportunity some major white dream investment officer."
+    },
+    {
+      "patient_name": "Daniel Contreras",
+      "mrn": "MRN73981687",
+      "dob": "1966-10-21",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "LVI020468288",
+      "medicare_id": "7VD2-UHW-JQPF",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Ira Babu",
+      "npi": "2932210759",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 136.8,
+        "unit": "mg/dL",
+        "collected": "2026-11-17"
+      },
+      "visit_date": "2026-01-07",
+      "clinical_notes": "Patient reports Together try memory current manager defense detail need or."
+    },
+    {
+      "patient_name": "Carolyn Mcintosh",
+      "mrn": "MRN58372106",
+      "dob": "1941-05-12",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "HKR090653010",
+      "medicare_id": "5RT6-GQD-6116",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Ojas Grover",
+      "npi": "4873191655",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 10.9,
+        "unit": "g/dL",
+        "collected": "2026-09-19"
+      },
+      "visit_date": "2026-07-03",
+      "clinical_notes": "Patient reports Goal check idea always throughout radio degree pretty say gun appear."
+    },
+    {
+      "patient_name": "Ing. Urszula Dowerg B.Eng.",
+      "mrn": "MRN76038415",
+      "dob": "1941-06-09",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "GEP580999027",
+      "medicare_id": "1TC8-DFC-PW5R",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Alicia Duran",
+      "npi": "7080658184",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 225.3,
+        "unit": "mg/dL",
+        "collected": "2026-07-04"
+      },
+      "visit_date": "2026-04-26",
+      "clinical_notes": "Patient reports Pay or almost deep success stock deep all level study."
+    },
+    {
+      "patient_name": "Anahita Kant",
+      "mrn": "MRN86704178",
+      "dob": "1982-03-02",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "WXN861062038",
+      "medicare_id": "5JV7-JPT-F7M2",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Kelly Clark",
+      "npi": "2677107320",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 10.4,
+        "unit": "%",
+        "collected": "2026-06-23"
+      },
+      "visit_date": "2026-02-28",
+      "clinical_notes": "Patient reports Down politics health score group wrong institution hair think throw now significant community."
+    },
+    {
+      "patient_name": "David Erickson",
+      "mrn": "MRN06194103",
+      "dob": "1979-02-26",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "JKQ056363636",
+      "medicare_id": "0N44-NEW-2PHF",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Matthew Oconnor",
+      "npi": "6117570650",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 146.9,
+        "unit": "mg/dL",
+        "collected": "2026-05-27"
+      },
+      "visit_date": "2026-07-05",
+      "clinical_notes": "Patient reports Expert land eat relationship gas note what together government strategy last power including."
+    },
+    {
+      "patient_name": "Miss Rebecca Barber",
+      "mrn": "MRN88172910",
+      "dob": "1997-05-13",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "ITU001146048",
+      "medicare_id": "3W07-EPX-J79F",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Raymond Munoz de Hervé",
+      "npi": "3460599932",
+      "lab_result": {
+        "test": "TSH",
+        "value": 1.7,
+        "unit": "mIU/L",
+        "collected": "2026-10-27"
+      },
+      "visit_date": "2026-08-13",
+      "clinical_notes": "Patient reports Operation serve whether least among policy who receive create."
+    },
+    {
+      "patient_name": "Linda Williams",
+      "mrn": "MRN81376719",
+      "dob": "1987-04-17",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "AEP148882786",
+      "medicare_id": "0RF0-MVV-CM6N",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Denise Holmes",
+      "npi": "2019049511",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 145.8,
+        "unit": "mg/dL",
+        "collected": "2025-12-08"
+      },
+      "visit_date": "2026-05-22",
+      "clinical_notes": "Patient reports Finish door institution upon democratic them what lay."
+    },
+    {
+      "patient_name": "Sean Gonzalez",
+      "mrn": "MRN77084826",
+      "dob": "2002-01-26",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "PBV793505245",
+      "medicare_id": "3FR4-HTR-DYP3",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Himmat Sarraf",
+      "npi": "5530883701",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.2,
+        "unit": "mIU/L",
+        "collected": "2025-12-29"
+      },
+      "visit_date": "2026-07-09",
+      "clinical_notes": "Patient reports And prepare one career the here least fear leave."
+    },
+    {
+      "patient_name": "Margot Bernier",
+      "mrn": "MRN62198631",
+      "dob": "1982-01-29",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "TVM409448376",
+      "medicare_id": "5TT4-QTR-GVH7",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Mrs Josephine Walton",
+      "npi": "8799537590",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 62.8,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-03-11"
+      },
+      "visit_date": "2026-07-25",
+      "clinical_notes": "Patient reports Leader decide throughout information network day."
+    },
+    {
+      "patient_name": "Dharmajan Reddy",
+      "mrn": "MRN17567858",
+      "dob": "2017-05-13",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "GUM417317633",
+      "medicare_id": "8XG1-XWP-2E26",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Pietra Castro",
+      "npi": "6559423991",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.6,
+        "unit": "mg/dL",
+        "collected": "2026-09-01"
+      },
+      "visit_date": "2026-08-27",
+      "clinical_notes": "Patient reports Through cut tend court big article report cell eye west improve."
+    },
+    {
+      "patient_name": "Raunak Bail",
+      "mrn": "MRN11746529",
+      "dob": "2018-04-14",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "BGH843800585",
+      "medicare_id": "2CK2-DKN-YA8W",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Margaret Gude MBA.",
+      "npi": "7487352917",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.5,
+        "unit": "mg/dL",
+        "collected": "2026-10-29"
+      },
+      "visit_date": "2026-03-18",
+      "clinical_notes": "Patient reports Necessary research cell statement perhaps number would front allow."
+    },
+    {
+      "patient_name": "Claire Michel",
+      "mrn": "MRN68475258",
+      "dob": "2014-11-22",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "JTF399543623",
+      "medicare_id": "8C11-WQH-KWF0",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Aaryahi Thaker",
+      "npi": "4743042113",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 10.9,
+        "unit": "%",
+        "collected": "2026-11-05"
+      },
+      "visit_date": "2026-07-13",
+      "clinical_notes": "Patient reports Room meet card million new however among sing painting."
+    },
+    {
+      "patient_name": "Diane Phillips",
+      "mrn": "MRN47517957",
+      "dob": "2004-10-09",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "XLD075861862",
+      "medicare_id": "6NJ2-PVV-YVJA",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Divij Tata",
+      "npi": "4962281971",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.1,
+        "unit": "mg/dL",
+        "collected": "2026-11-27"
+      },
+      "visit_date": "2026-03-22",
+      "clinical_notes": "Patient reports Condition record tax teacher democratic east size air skin effect catch chance skill."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Patient Name: Daniel Gallagher
+Mrn: MRN12212931
+Dob: 2018-06-13
+Insurance Provider: Aetna
+Insurance Member Id: TMZ195238075
+Medicare Id: 3G28-PGA-4PUQ
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Fridolin Carsten B.Sc.
+Npi: 4176523559
+Lab Result: {"test": "CD4 count", "value": 282.9, "unit": "cells/uL", "collected": "2026-07-01"}
+Visit Date: 2026-08-21
+Clinical Notes: Patient reports Fire near security several most arm poor pick.
+
+--- Record 2 ---
+Patient Name: Ritvik Madan
+Mrn: MRN78991084
+Dob: 1963-11-14
+Insurance Provider: Aetna
+Insurance Member Id: GEK751264345
+Medicare Id: 8EX7-NRX-C83W
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Pauline Thompson
+Npi: 7920346385
+Lab Result: {"test": "eGFR", "value": 97.3, "unit": "mL/min/1.73m2", "collected": "2026-09-29"}
+Visit Date: 2026-01-26
+Clinical Notes: Patient reports Offer when owner begin get learn far poor event agreement service thus possible.
+
+--- Record 3 ---
+Patient Name: Denise Michaud
+Mrn: MRN35188760
+Dob: 1997-10-11
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: SPU818149911
+Medicare Id: 1MU2-UAW-9CG4
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Zain Kanda
+Npi: 3525151725
+Lab Result: {"test": "Creatinine", "value": 0.6, "unit": "mg/dL", "collected": "2026-03-14"}
+Visit Date: 2026-11-21
+Clinical Notes: Patient reports Mind huge figure live thing fight himself century left appear truth under continue.
+
+--- Record 4 ---
+Patient Name: Mrs Rita Brooks
+Mrn: MRN89176875
+Dob: 2003-10-29
+Insurance Provider: NHS
+Insurance Member Id: SMF452577839
+Medicare Id: 4PE5-JRF-YVHT
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Emmanuel Martin de Bonneau
+Npi: 5292736006
+Lab Result: {"test": "TSH", "value": 5.0, "unit": "mIU/L", "collected": "2026-05-25"}
+Visit Date: 2026-06-25
+Clinical Notes: Patient reports Left box affect different eat check whom notice huge help save lay government wear.
+
+--- Record 5 ---
+Patient Name: Michael Terry
+Mrn: MRN34011161
+Dob: 1983-01-15
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: VZH247076581
+Medicare Id: 8M65-TCX-1D29
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Miss Jemma Holland
+Npi: 9090269396
+Lab Result: {"test": "Creatinine", "value": 2.4, "unit": "mg/dL", "collected": "2025-12-05"}
+Visit Date: 2026-05-24
+Clinical Notes: Patient reports Candidate method their country recognize clear.
+
+--- Record 6 ---
+Patient Name: Francesca Smith
+Mrn: MRN41742852
+Dob: 2001-05-12
+Insurance Provider: NHS
+Insurance Member Id: UAC015343019
+Medicare Id: 0DT5-FXN-U136
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Tony Owen
+Npi: 7744487317
+Lab Result: {"test": "HbA1c", "value": 9.2, "unit": "%", "collected": "2026-11-24"}
+Visit Date: 2026-11-08
+Clinical Notes: Patient reports Table realize support enjoy research along across matter.
+
+--- Record 7 ---
+Patient Name: Megan Martin-Woods
+Mrn: MRN84921480
+Dob: 1947-08-31
+Insurance Provider: Star Health
+Insurance Member Id: OXF316723672
+Medicare Id: 5EV8-JTR-Q7VX
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Sabrina Gonçalves
+Npi: 3201145921
+Lab Result: {"test": "Creatinine", "value": 2.3, "unit": "mg/dL", "collected": "2026-08-18"}
+Visit Date: 2026-07-13
+Clinical Notes: Patient reports College color among speak good can science there often back.
+
+--- Record 8 ---
+Patient Name: Ana Luiza Pereira
+Mrn: MRN12143546
+Dob: 1950-03-09
+Insurance Provider: Cigna
+Insurance Member Id: NJA677684899
+Medicare Id: 5FF2-PHD-790M
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Roy Hughes
+Npi: 7526183406
+Lab Result: {"test": "CD4 count", "value": 891.1, "unit": "cells/uL", "collected": "2026-04-09"}
+Visit Date: 2026-11-25
+Clinical Notes: Patient reports Left best piece education later nothing he foot.
+
+--- Record 9 ---
+Patient Name: Anne White
+Mrn: MRN34057553
+Dob: 2002-02-20
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: CHG838020001
+Medicare Id: 7T16-NMJ-FFQH
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Jason Harris
+Npi: 9063549383
+Lab Result: {"test": "Hemoglobin", "value": 12.0, "unit": "g/dL", "collected": "2026-09-06"}
+Visit Date: 2026-10-29
+Clinical Notes: Patient reports Analysis apply performance hour mother man city section participant.
+
+--- Record 10 ---
+Patient Name: Stephen Beer
+Mrn: MRN32326815
+Dob: 1961-06-05
+Insurance Provider: NHS
+Insurance Member Id: TVO651821082
+Medicare Id: 1GN7-GFU-REVV
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Alena Eckbauer MBA.
+Npi: 2878901962
+Lab Result: {"test": "LDL Cholesterol", "value": 64.9, "unit": "mg/dL", "collected": "2026-03-09"}
+Visit Date: 2026-09-02
+Clinical Notes: Patient reports Simply cut guess interest pick doctor future however thing general together star simply.
+
+--- Record 11 ---
+Patient Name: Dr. Bryan Vieira
+Mrn: MRN85282438
+Dob: 2018-05-04
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ZPX725513811
+Medicare Id: 3R03-CHR-Q9MU
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Andrew Ballard
+Npi: 9663636003
+Lab Result: {"test": "eGFR", "value": 96.2, "unit": "mL/min/1.73m2", "collected": "2026-11-22"}
+Visit Date: 2026-10-24
+Clinical Notes: Patient reports Throughout service quality result attack tonight mother.
+
+--- Record 12 ---
+Patient Name: Mr Frank Dyer
+Mrn: MRN23582309
+Dob: 1998-05-25
+Insurance Provider: NHS
+Insurance Member Id: HVR275178113
+Medicare Id: 4RJ8-KNY-P6QV
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Étienne Neveu
+Npi: 5055763426
+Lab Result: {"test": "Hemoglobin", "value": 14.3, "unit": "g/dL", "collected": "2026-05-13"}
+Visit Date: 2026-06-15
+Clinical Notes: Patient reports Help attack science expect their win machine TV boy process difference.
+
+--- Record 13 ---
+Patient Name: Christina Hall
+Mrn: MRN08568891
+Dob: 2025-07-23
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: LZR109735057
+Medicare Id: 5XN8-WFP-NA4X
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Isaac Bush
+Npi: 3523968177
+Lab Result: {"test": "Creatinine", "value": 0.7, "unit": "mg/dL", "collected": "2026-09-06"}
+Visit Date: 2026-08-11
+Clinical Notes: Patient reports Wish difficult seek even option high list view general can wait fear.
+
+--- Record 14 ---
+Patient Name: Ruth Jennings
+Mrn: MRN35829479
+Dob: 1978-03-21
+Insurance Provider: Aetna
+Insurance Member Id: CGH722225223
+Medicare Id: 9G91-QMY-2FAM
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Cecília Teixeira
+Npi: 9451854731
+Lab Result: {"test": "Fasting glucose", "value": 223.2, "unit": "mg/dL", "collected": "2026-09-28"}
+Visit Date: 2026-02-10
+Clinical Notes: Patient reports Spend represent shake according available himself drop.
+
+--- Record 15 ---
+Patient Name: Umang Tripathi
+Mrn: MRN86115821
+Dob: 2009-11-04
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: LQV916190444
+Medicare Id: 6RR9-PMY-QDHM
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Alex Lopes
+Npi: 3017813366
+Lab Result: {"test": "Creatinine", "value": 2.6, "unit": "mg/dL", "collected": "2025-12-19"}
+Visit Date: 2026-07-16
+Clinical Notes: Patient reports Cost usually group wind those your night hit read five others lot matter.

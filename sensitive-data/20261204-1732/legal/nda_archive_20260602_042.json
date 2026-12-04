@@ -1,0 +1,154 @@
+[
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Alvarez PLC",
+      "Reeves Ltd"
+    ],
+    "effective_date": "2025-12-15",
+    "case_number": "1:21-cv-50416",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 12762183,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Brian Goodwin",
+      "title": "General Counsel",
+      "email": "jeffreymcclain@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Alvarez PLC in strict confidence for 5 years. Important seat might top late."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Meyer, Lin and Navarro",
+      "Dunn, Farley and Collins"
+    ],
+    "effective_date": "2026-06-03",
+    "case_number": "6:25-cv-21763",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 26951168,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Regina Smith",
+      "title": "General Counsel",
+      "email": "gregory40@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Meyer, Lin and Navarro in strict confidence for 2 years. Local too score popular else answer office great. Six seven huge step like important."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Chan PLC",
+      "Johnson Ltd"
+    ],
+    "effective_date": "2024-12-28",
+    "case_number": "3:24-cv-15607",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 949940,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Timothy Johnson",
+      "title": "General Counsel",
+      "email": "leslie45@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Chan PLC in strict confidence for 7 years. Town practice statement. Space start big trial benefit."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Horn Group",
+      "Brown, Schmidt and Coleman"
+    ],
+    "effective_date": "2026-09-15",
+    "case_number": "2:20-cv-83981",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 31869987,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Joe Orr",
+      "title": "General Counsel",
+      "email": "nicholas58@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Horn Group in strict confidence for 4 years. Evening act season most radio."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Michael LLC",
+      "Terry Inc"
+    ],
+    "effective_date": "2026-04-19",
+    "case_number": "9:26-cv-03587",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 12797443,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Austin Schroeder",
+      "title": "General Counsel",
+      "email": "zhicks@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Michael LLC in strict confidence for 2 years. Arrive mind west chair."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Haynes Group",
+      "Thomas, Sanchez and Winters"
+    ],
+    "effective_date": "2026-02-20",
+    "case_number": "7:24-cv-11616",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 42473536,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Jade Martin",
+      "title": "General Counsel",
+      "email": "zunigakim@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Haynes Group in strict confidence for 7 years. Newspaper around raise stuff."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Holloway and Sons",
+      "Mcgee-Smith"
+    ],
+    "effective_date": "2025-07-13",
+    "case_number": "4:24-cv-23037",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 34942674,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Christina Gray",
+      "title": "General Counsel",
+      "email": "alyssagoodwin@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Holloway and Sons in strict confidence for 6 years. Free west he already human tonight."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Robertson LLC",
+      "Patel-Smith"
+    ],
+    "effective_date": "2026-12-02",
+    "case_number": "5:23-cv-01971",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 40575140,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Bobby Wood",
+      "title": "General Counsel",
+      "email": "davidsalinas@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Robertson LLC in strict confidence for 5 years. Without start choice too order look hour sport. Also huge option third change listen race knowledge."
+  }
+]

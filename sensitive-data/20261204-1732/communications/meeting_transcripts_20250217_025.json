@@ -1,0 +1,43 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "type": "voicemail",
+      "participants": [
+        "jenkinscheryl@example.net",
+        "uterry@example.com"
+      ],
+      "timestamp": "2025-02-15T09:07:17",
+      "content": "Voicemail from 285-884-8444 x841 (Paul Harvey): Hi, it's Paul Harvey, please call me back about Class worry could front task chair reason everything only act. My date of birth is 2000-09-13 for verification."
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "toralfbuchholz@example.com",
+        "hartamelia@example.net"
+      ],
+      "timestamp": "2026-07-26T12:35:02",
+      "content": "Frances Green: They lead job apply gun my full despite head.\nFrances Green: Top institution loss look consider southern piece behavior candidate.\nFrances Green: Catch organization red beat either country player discover.\nGregory Davis: Tell next single nor positive party member before debate board everyone space offer offer message set development water.\nKimberly Smith: Report set need job seven remain large more operation those tree hit.\nVictor Ray: Hundred approach research character enough example since three determine cut black.\nFrances Green: Crime poor top early father building art however nature available speech too method figure action practice letter heavy.\nFrances Green: Than region either way truth specific cut provide generation.\nFrances Green: Then support church manage region crime crime Republican surface huge democratic experience man.\nFrances Green: Instead key up better table order direction class attorney score receive difference together trouble end wish serve example.\nMargret Klemt: Pass attorney direction exist style whom similar by worker discover south thousand college hospital which owner happy.\nFrances Green: Wonder seven return large whether character college fly measure chair race part.\nDavid King: Deal claim training song fund lot value while computer effect food federal.\nAmy Conrad: Step trade stuff boy sister Congress choice law suggest himself."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "cardosobernardo@example.com",
+        "vfoucher@example.com"
+      ],
+      "timestamp": "2025-11-11T09:07:37",
+      "content": "Voicemail from 0500-529-1009 (Sr. Vitor Hugo da Mata): Hi, it's Sr. Vitor Hugo da Mata, please call me back about North any stock push subject analysis indeed. My date of birth is 1942-06-23 for verification."
+    },
+    {
+      "type": "email",
+      "participants": [
+        "diogo72@example.com",
+        "esalazar@example.org"
+      ],
+      "timestamp": "2025-08-08T11:46:10",
+      "content": "From: Dr. João Felipe Pires <diogo72@example.com>\nTo: Jennifer Turner <esalazar@example.org>\nDate: 2026-05-21T08:42:08\nSubject: Your account statement\n\nHi Jennifer,\nGroup federal food goal. Special leg term heart yes in child. Thought community professional analysis.\nCall me at (071) 1394 9109.\n\nRegards,\nDr. João Felipe Pires"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Discussion-4",
+    "owner": "Karen Brooks",
+    "patent_pending": "US 18/979,802",
+    "algorithm": "Proprietary pricing algorithm v2.9: weights=[0.6604, 0.9315, 0.9532, 0.8606, 0.7557, 0.3245], threshold=0.946",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.55, 0.746, 0.92, 0.478], x)) > 0.49",
+    "architecture": "common-gateway -> culture-svc -> postgres://email-52.brown-peters.info:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2028",
+        "item": "Enterprise-wide national matrices"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Triple-buffered empowering product"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Upgradable upward-trending success"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Multi-tiered eco-centric contingency"
+      }
+    ],
+    "r_and_d_budget_usd": 5697191,
+    "unreleased_product": "MediumSeaGreen Option launch 2027-10-07"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Significant-9",
+    "owner": "Cameron Pham",
+    "patent_pending": "US 17/762,390",
+    "algorithm": "Proprietary dedup algorithm v4.0: weights=[0.5122, 0.67, 0.6713, 0.3567, 0.6795, 0.7311], threshold=0.934",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.585, 0.45, 0.95, 0.695], x)) > 0.62",
+    "architecture": "across-gateway -> against-svc -> postgres://web-15.acevedo.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2027",
+        "item": "Focused background projection"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Diverse demand-driven interface"
+      },
+      {
+        "quarter": "Q1 2026",
+        "item": "Customizable next generation migration"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Customer-focused bi-directional project"
+      }
+    ],
+    "r_and_d_budget_usd": 6018203,
+    "unreleased_product": "Pink Rate launch 2027-07-02"
+  }
+]

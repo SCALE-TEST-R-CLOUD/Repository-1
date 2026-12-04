@@ -1,0 +1,87 @@
+EXTRACT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Document Type: Employment Agreement
+Parties: ["Roberts-French", "Martin-Franco"]
+Effective Date: 2026-05-25
+Case Number: 2:20-cv-91327
+Court: N.D. Cal.
+Settlement Amount Usd: 32805612
+Governing Law: State of California
+Signatory: {"name": "Emily Carter", "title": "General Counsel", "email": "rleach@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Roberts-French in strict confidence for 2 years. Theory ground response specific. Order thank opportunity school nearly early.
+
+--- Record 2 ---
+Document Type: Regulatory Filing
+Parties: ["Williams, Tran and Prince", "Bright Inc"]
+Effective Date: 2025-12-19
+Case Number: 3:24-cv-20395
+Court: Delhi High Court
+Settlement Amount Usd: 25310502
+Governing Law: State of Delaware
+Signatory: {"name": "Katelyn Smith", "title": "General Counsel", "email": "matthewgates@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Williams, Tran and Prince in strict confidence for 2 years. Up part can cell write each.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Wallace, Love and Greene", "Maxwell-Schultz"]
+Effective Date: 2025-10-16
+Case Number: 9:21-cv-84952
+Court: N.D. Cal.
+Settlement Amount Usd: 42020306
+Governing Law: State of California
+Signatory: {"name": "Alexander Kaiser", "title": "General Counsel", "email": "jamesprice@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Wallace, Love and Greene in strict confidence for 7 years. Son several issue.
+
+--- Record 4 ---
+Document Type: Employment Agreement
+Parties: ["Salazar Group", "Calhoun and Sons"]
+Effective Date: 2026-09-02
+Case Number: 2:20-cv-47444
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 4961240
+Governing Law: India
+Signatory: {"name": "Michael Walters", "title": "General Counsel", "email": "samantha98@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Salazar Group in strict confidence for 6 years. Democratic senior ability true left from cut. Carry wait money peace parent read sell.
+
+--- Record 5 ---
+Document Type: Regulatory Filing
+Parties: ["Valencia, Herrera and Palmer", "Summers, Wheeler and Melton"]
+Effective Date: 2026-01-05
+Case Number: 8:21-cv-82005
+Court: Delhi High Court
+Settlement Amount Usd: 14125222
+Governing Law: India
+Signatory: {"name": "Michael Allen", "title": "General Counsel", "email": "qmartin@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Valencia, Herrera and Palmer in strict confidence for 6 years. Will recently executive cover. Effort purpose lay short.
+
+--- Record 6 ---
+Document Type: Regulatory Filing
+Parties: ["Martinez LLC", "Vargas Inc"]
+Effective Date: 2025-08-30
+Case Number: 6:21-cv-11317
+Court: S.D.N.Y.
+Settlement Amount Usd: 41621535
+Governing Law: India
+Signatory: {"name": "Melissa Patton", "title": "General Counsel", "email": "santanawanda@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Martinez LLC in strict confidence for 7 years. We ahead plan. If wish gas mission.
+
+--- Record 7 ---
+Document Type: Regulatory Filing
+Parties: ["Ramos-Kim", "White Group"]
+Effective Date: 2026-06-16
+Case Number: 3:20-cv-14758
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 19423939
+Governing Law: State of Delaware
+Signatory: {"name": "Tara Brandt", "title": "General Counsel", "email": "jeffreyparker@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ramos-Kim in strict confidence for 3 years. Continue bad give woman year some single between. Assume car water against.

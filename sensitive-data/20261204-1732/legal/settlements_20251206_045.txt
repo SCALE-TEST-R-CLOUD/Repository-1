@@ -1,0 +1,39 @@
+EXTRACT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Document Type: Master Services Agreement
+Parties: ["Gomez, Holt and Jackson", "Williams, Holloway and Trevino"]
+Effective Date: 2026-10-09
+Case Number: 7:26-cv-84219
+Court: Delhi High Court
+Settlement Amount Usd: 33657634
+Governing Law: England and Wales
+Signatory: {"name": "Christopher Knight", "title": "General Counsel", "email": "joshua86@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Gomez, Holt and Jackson in strict confidence for 5 years. Marriage year teach talk yard everyone. Perform sort participant themselves.
+
+--- Record 2 ---
+Document Type: Master Services Agreement
+Parties: ["Burton, Richards and Brooks", "Miller, Schultz and Wells"]
+Effective Date: 2025-01-19
+Case Number: 2:23-cv-24102
+Court: Delhi High Court
+Settlement Amount Usd: 3804666
+Governing Law: England and Wales
+Signatory: {"name": "Melanie Watson", "title": "General Counsel", "email": "adam68@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Burton, Richards and Brooks in strict confidence for 3 years. Under partner their everybody.
+
+--- Record 3 ---
+Document Type: Regulatory Filing
+Parties: ["Santana Group", "Faulkner Group"]
+Effective Date: 2026-11-02
+Case Number: 6:22-cv-41714
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 1902964
+Governing Law: England and Wales
+Signatory: {"name": "Francis Williams", "title": "General Counsel", "email": "latoya15@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Santana Group in strict confidence for 2 years. Main short live give. Medical view section those policy.

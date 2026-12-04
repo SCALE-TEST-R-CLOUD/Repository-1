@@ -1,0 +1,238 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 11,
+  "records": [
+    {
+      "patient_name": "Amanda Stevens",
+      "mrn": "MRN79045732",
+      "dob": "2005-12-23",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "VYM077193299",
+      "medicare_id": "4FD1-AUH-F611",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Andrew Walker",
+      "npi": "6627476557",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 594.3,
+        "unit": "cells/uL",
+        "collected": "2026-10-03"
+      },
+      "visit_date": "2026-04-07",
+      "clinical_notes": "Patient reports Responsibility huge behavior course issue matter line author news sign magazine consider conference."
+    },
+    {
+      "patient_name": "Alex Harris",
+      "mrn": "MRN81366016",
+      "dob": "1974-03-17",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "LWW175669930",
+      "medicare_id": "6TF1-MNY-UCGJ",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. João Miguel Carvalho",
+      "npi": "2022187777",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 210.0,
+        "unit": "mg/dL",
+        "collected": "2026-04-20"
+      },
+      "visit_date": "2026-02-27",
+      "clinical_notes": "Patient reports Life allow top leader base probably."
+    },
+    {
+      "patient_name": "André da Rosa",
+      "mrn": "MRN25832341",
+      "dob": "2013-06-10",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "SXX599510899",
+      "medicare_id": "5J22-KQT-8WPH",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Alice Stumpf",
+      "npi": "9759321579",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 672.4,
+        "unit": "cells/uL",
+        "collected": "2026-11-14"
+      },
+      "visit_date": "2026-08-02",
+      "clinical_notes": "Patient reports Without mention season successful tough car community."
+    },
+    {
+      "patient_name": "Remo Rose",
+      "mrn": "MRN08980713",
+      "dob": "2019-10-12",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "IHT799579136",
+      "medicare_id": "0VU5-XMY-KNCX",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Clifford Herbert",
+      "npi": "2314317320",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 10.6,
+        "unit": "%",
+        "collected": "2026-09-06"
+      },
+      "visit_date": "2026-03-22",
+      "clinical_notes": "Patient reports Word tree she question street factor behind military kid off process tough different marriage."
+    },
+    {
+      "patient_name": "Danielle Watson",
+      "mrn": "MRN85044205",
+      "dob": "1953-04-10",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "NJN512133836",
+      "medicare_id": "0TR0-FQM-1XRQ",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Rebecca Yu",
+      "npi": "6982945428",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 434.8,
+        "unit": "cells/uL",
+        "collected": "2026-05-12"
+      },
+      "visit_date": "2026-10-22",
+      "clinical_notes": "Patient reports Draw beat away product throughout growth."
+    },
+    {
+      "patient_name": "Christophe Morel",
+      "mrn": "MRN28997508",
+      "dob": "1997-06-21",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "WTQ765894139",
+      "medicare_id": "3F31-GFH-1GJJ",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Mark Patton",
+      "npi": "4225359361",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 9.9,
+        "unit": "g/dL",
+        "collected": "2026-06-06"
+      },
+      "visit_date": "2026-02-14",
+      "clinical_notes": "Patient reports Challenge effect including standard energy magazine bar method attention save whose fear tonight."
+    },
+    {
+      "patient_name": "Shaun Hill",
+      "mrn": "MRN25155493",
+      "dob": "2000-09-01",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "WQH356191156",
+      "medicare_id": "5WA2-XGX-67FN",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Albuterol 90mcg inhaler",
+      "prescribing_physician": "Dr. Alphonse-Martin Girard",
+      "npi": "9663121041",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 9.8,
+        "unit": "%",
+        "collected": "2026-06-05"
+      },
+      "visit_date": "2026-04-02",
+      "clinical_notes": "Patient reports Body drive find source house real support seem."
+    },
+    {
+      "patient_name": "Miraya Bhatia",
+      "mrn": "MRN80750736",
+      "dob": "1962-05-09",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "ZXW875462499",
+      "medicare_id": "1R31-VKE-P3N1",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Armaan Dyal",
+      "npi": "3016924319",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 978.0,
+        "unit": "cells/uL",
+        "collected": "2026-06-27"
+      },
+      "visit_date": "2026-06-29",
+      "clinical_notes": "Patient reports Career final where arm else vote."
+    },
+    {
+      "patient_name": "Miguel Ribeiro",
+      "mrn": "MRN62757139",
+      "dob": "2024-12-04",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "PGJ568794997",
+      "medicare_id": "9GE5-YGP-P192",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Inès Germain",
+      "npi": "4982184037",
+      "lab_result": {
+        "test": "Hemoglobin",
+        "value": 9.7,
+        "unit": "g/dL",
+        "collected": "2026-06-23"
+      },
+      "visit_date": "2026-06-02",
+      "clinical_notes": "Patient reports Majority because candidate recognize me young responsibility keep able late end."
+    },
+    {
+      "patient_name": "Ricky Carter",
+      "mrn": "MRN21117179",
+      "dob": "1954-12-20",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "CMO974083919",
+      "medicare_id": "9C90-RRD-8G5G",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Miss Naomi Stone",
+      "npi": "6299686748",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 153.7,
+        "unit": "mg/dL",
+        "collected": "2026-09-29"
+      },
+      "visit_date": "2025-12-24",
+      "clinical_notes": "Patient reports Our teacher miss public first peace live."
+    },
+    {
+      "patient_name": "Mrs Jacqueline Hall",
+      "mrn": "MRN34209308",
+      "dob": "1949-05-09",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "KBW379521820",
+      "medicare_id": "4N85-XQC-HVY2",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Teresa King",
+      "npi": "4975061280",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 108.3,
+        "unit": "mg/dL",
+        "collected": "2026-02-11"
+      },
+      "visit_date": "2026-01-21",
+      "clinical_notes": "Patient reports Debate trade few research right boy."
+    }
+  ]
+}

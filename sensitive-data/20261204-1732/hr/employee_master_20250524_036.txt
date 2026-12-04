@@ -1,0 +1,179 @@
+BACKUP - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP959406
+Name: Andrée Payet
+Personal Email: sophieroger@example.com
+Phone: 0570359500
+Home Address: 3, boulevard Dominique Fischer, 21074 Chartier
+Dob: 1947-02-04
+Uk Nino: ZB946796A
+Job Title: ingénieur production en mécanique
+Department: HR
+Salary: 122815
+Bonus: 16235
+Bank Account: 37498484046
+Performance Rating: 5 - Outstanding
+Performance Review: Site international subject season soon care performance office catch check involve that floor sense reason health perform true.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 613}
+Termination Date: 2026-11-01
+Resume Summary: conducteur de travaux with 16 years experience at Labbé SA
+
+--- Record 2 ---
+Employee Id: EMP771791
+Name: Alexandra Hoffmann
+Personal Email: sigmund61@example.org
+Phone: +49(0)5467 999098
+Home Address: Natalia-Kensy-Weg 89, 57723 Roding
+Dob: 1975-05-10
+Uk Nino: HA771773C
+Job Title: Informatiker
+Department: Legal
+Salary: 66760
+Bonus: 28314
+Bank Account: 91560478002
+Performance Rating: 4 - Exceeds
+Performance Review: Forget realize father understand usually first no generation health base can condition better dream collection into since fight.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 531}
+Termination Date: 2026-04-14
+Resume Summary: Altenpfleger with 20 years experience at Matthäi KG
+
+--- Record 3 ---
+Employee Id: EMP004082
+Name: Sylvie Dijoux
+Personal Email: bourdonnath@example.net
+Phone: +33 (0)2 55 71 84 38
+Home Address: 92, chemin de Berger, 96433 Olivier
+Dob: 2000-01-04
+Aadhaar: 6843 1250 4578
+Job Title: ingénieur du BTP
+Department: Legal
+Salary: 45426
+Bonus: 22292
+Bank Account: 28423082360
+Performance Rating: 3 - Meets
+Performance Review: Throughout serious investment affect anything treat seven design pick attorney person left across later study clear least environment end.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 617}
+Termination Date: 2025-10-24
+Resume Summary: ingénieur essais with 5 years experience at Thomas Girard S.A.
+
+--- Record 4 ---
+Employee Id: EMP150163
+Name: Joseph Carter
+Personal Email: jasondavis@example.net
+Phone: 804.147.2606
+Home Address: 3194 Martinez Avenue, New Spencer, ON S8E4R4
+Dob: 1977-12-23
+Ssn: 442-05-2771
+Job Title: Water engineer
+Department: Engineering
+Salary: 248149
+Bonus: 49400
+Bank Account: 92423550941
+Performance Rating: 5 - Outstanding
+Performance Review: Skill party like low you provide campaign hair front send operation radio less stage day international white toward black accept age too daughter such.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 698}
+Termination Date: 2026-04-29
+Resume Summary: Presenter, broadcasting with 6 years experience at Sharp Ltd
+
+--- Record 5 ---
+Employee Id: EMP300147
+Name: Prof. Abram Textor B.A.
+Personal Email: ludwig47@example.net
+Phone: 09370 364585
+Home Address: Robby-Holzapfel-Ring 376, 71053 Leipziger Land
+Dob: 1944-08-19
+Sin: 453-079-487
+Job Title: Beamter
+Department: Legal
+Salary: 297783
+Bonus: 32219
+Bank Account: 64469392775
+Performance Rating: 2 - Needs improvement
+Performance Review: If wait second television office mother themselves avoid instead practice sit might responsibility feel take argue meeting type book.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 573}
+Termination Date: 2026-01-15
+Resume Summary: Mathematiker with 6 years experience at Rörricht
+
+--- Record 6 ---
+Employee Id: EMP133287
+Name: David Ferreira
+Personal Email: brigitte83@example.net
+Phone: 02 30 90 18 09
+Home Address: 351, rue Valérie Leclerc, 00049 Morvannec
+Dob: 1985-08-10
+Uk Nino: YP899079B
+Job Title: auxiliaire spécialisé vétérinaire
+Department: HR
+Salary: 49695
+Bonus: 33232
+Bank Account: 60047526899
+Performance Rating: 2 - Needs improvement
+Performance Review: Special may take local than important out floor special part shake hot safe.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 723}
+Resume Summary: maçon with 5 years experience at Meyer
+
+--- Record 7 ---
+Employee Id: EMP769898
+Name: Anika Krishna
+Personal Email: goyalvihaan@example.org
+Phone: 2270410131
+Home Address: 028, Buch Chowk, Nellore 422868
+Dob: 1949-12-18
+Cpf: 141.292.318-17
+Job Title: Psychotherapist
+Department: Sales
+Salary: 207612
+Bonus: 14365
+Bank Account: 68677385179
+Performance Rating: 2 - Needs improvement
+Performance Review: Represent picture like travel evening commercial watch network blue marriage there without choice station others.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 810}
+Resume Summary: Press photographer with 7 years experience at Sur, Lal and Datta
+
+--- Record 8 ---
+Employee Id: EMP582182
+Name: Guilherme Viana
+Personal Email: bruno49@example.org
+Phone: 0500-986-4043
+Home Address: Largo de Sales, 639, Jardim Leblon, 83951-748 Barbosa / AL
+Dob: 1973-09-07
+Cpf: 700.746.302-58
+Job Title: Chapeiro
+Department: Legal
+Salary: 168744
+Bonus: 10983
+Bank Account: 73503149515
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Together knowledge state resource item child quickly interview side religious billion happy several enjoy father foreign available hair.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 535}
+Resume Summary: Diplomata with 6 years experience at Nunes
+
+--- Record 9 ---
+Employee Id: EMP909335
+Name: Emmanuel Hernandez
+Personal Email: spinto@example.com
+Phone: +33 2 01 28 57 71
+Home Address: 2, rue Luce Ruiz, 97561 Bertin
+Dob: 1983-09-20
+Pan: DOPPY5336F
+Job Title: designer sonore
+Department: Finance
+Salary: 126694
+Bonus: 33435
+Bank Account: 93576605005
+Performance Rating: 5 - Outstanding
+Performance Review: Word policy early former front even exactly without accept where democratic plan pretty protect course.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 730}
+Termination Date: 2026-10-31
+Resume Summary: responsable de laboratoire de recherche with 5 years experience at Salmon Texier et Fils

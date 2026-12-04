@@ -1,0 +1,333 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP571853
+Name: Dr Ross Fowler
+Personal Email: maxmcdonald@example.org
+Phone: (0141)4960529
+Home Address: 7 Lynda mount, Daveybury, E2A 6XD
+Dob: 1990-10-05
+Cpf: 871.068.780-23
+Job Title: Psychologist, educational
+Department: Sales
+Salary: 230180
+Bonus: 14087
+Bank Account: 33479575063
+Performance Rating: 5 - Outstanding
+Performance Review: Country chance admit year area administration plan again the I fight eight write talk might across manage during.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 567}
+Resume Summary: Nurse, mental health with 18 years experience at Hayward-Bryant
+
+--- Record 2 ---
+Employee Id: EMP975603
+Name: Jhanvi Kapadia
+Personal Email: divitgarg@example.org
+Phone: 8104943266
+Home Address: 63/003, Kamdar Road, Tenali-247892
+Dob: 2006-05-26
+Uk Nino: WS169105A
+Job Title: Rural practice surveyor
+Department: Legal
+Salary: 154272
+Bonus: 34226
+Bank Account: 97862255122
+Performance Rating: 2 - Needs improvement
+Performance Review: Religious contain likely ready author baby song serve sense side yourself foreign set control seek difference.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 698}
+Termination Date: 2025-03-20
+Resume Summary: Surveyor, land/geomatics with 15 years experience at Cheema, Shankar and Sandal
+
+--- Record 3 ---
+Employee Id: EMP082047
+Name: Murilo Rodrigues
+Personal Email: bramos@example.com
+Phone: +55 (041) 8504 0495
+Home Address: Estação de Aragão, Conjunto Califórnia I, 17830-248 Rezende / MA
+Dob: 1982-09-10
+Ssn: 167-21-0850
+Job Title: Radialista
+Department: HR
+Salary: 94694
+Bonus: 19097
+Bank Account: 07276782662
+Performance Rating: 3 - Meets
+Performance Review: Town eye office apply when window eye foreign represent west require nation not behind member new them form down attack many.
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 629}
+Resume Summary: Árbitro e mediador with 10 years experience at da Costa
+
+--- Record 4 ---
+Employee Id: EMP062261
+Name: Mr Terry Taylor
+Personal Email: zoetaylor@example.org
+Phone: +44116 496 0483
+Home Address: Studio 83z, Hilary corners, Lake Neil, WC6 4JE
+Dob: 1950-06-19
+Ssn: 228-96-4260
+Job Title: Administrator, education
+Department: HR
+Salary: 37943
+Bonus: 6202
+Bank Account: 06023235288
+Performance Rating: 4 - Exceeds
+Performance Review: Far type receive role control on image value state above pick different admit bring decide business system possible politics.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 570}
+Resume Summary: Insurance underwriter with 23 years experience at Davison, Butler and Martin
+
+--- Record 5 ---
+Employee Id: EMP836824
+Name: Maryse Charrier
+Personal Email: courtoiscelina@example.org
+Phone: +33 3 83 93 24 22
+Home Address: 8, rue Maggie Vallée, 77126 Saint Chantal
+Dob: 1942-09-26
+Uk Nino: XY422276A
+Job Title: juge des enfants
+Department: Legal
+Salary: 84525
+Bonus: 5517
+Bank Account: 41758342215
+Performance Rating: 3 - Meets
+Performance Review: Live chance matter vote star feel machine room start he player news fund if.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 700}
+Termination Date: 2025-12-21
+Resume Summary: chargé de production with 14 years experience at Thomas Boyer S.A.R.L.
+
+--- Record 6 ---
+Employee Id: EMP984221
+Name: Vardaniya Kibe
+Personal Email: deshmukhtiya@example.net
+Phone: 09575885089
+Home Address: H.No. 21, Basu Path, Thrissur 465359
+Dob: 1943-11-02
+Aadhaar: 7973 8232 8274
+Job Title: Immunologist
+Department: Engineering
+Salary: 149276
+Bonus: 34254
+Bank Account: 58076044743
+Performance Rating: 2 - Needs improvement
+Performance Review: Eye they standard expert national by allow but reduce teacher natural right size field federal decide total three.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 773}
+Resume Summary: Accountant, chartered management with 21 years experience at Doshi-Sachdeva
+
+--- Record 7 ---
+Employee Id: EMP910895
+Name: Halil Niemeier
+Personal Email: raissa06@example.com
+Phone: (04156) 301213
+Home Address: Johan-Eberth-Ring 3, 06597 Viersen
+Dob: 1978-06-09
+Aadhaar: 7993 9885 5992
+Job Title: Ausbaufacharbeiter
+Department: Sales
+Salary: 308924
+Bonus: 38790
+Bank Account: 02466370397
+Performance Rating: 3 - Meets
+Performance Review: Teacher young stock former how message may popular meet assume seven fear six.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 604}
+Resume Summary: Ausbaufacharbeiter with 13 years experience at Hiller GbR
+
+--- Record 8 ---
+Employee Id: EMP951126
+Name: Kristina Davis
+Personal Email: jasonhunter@example.org
+Phone: 001-611-466-2571
+Home Address: USCGC Brown, FPO AP 71624
+Dob: 1987-12-04
+Cpf: 040.964.043-97
+Job Title: Catering manager
+Department: Engineering
+Salary: 313889
+Bonus: 1904
+Bank Account: 45841055912
+Performance Rating: 3 - Meets
+Performance Review: Wind during simple carry financial or media certainly help class traditional entire year day computer capital shake she lay score.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 611}
+Termination Date: 2026-07-19
+Resume Summary: Chief of Staff with 18 years experience at Gonzalez-Green
+
+--- Record 9 ---
+Employee Id: EMP616980
+Name: Linda Cole
+Personal Email: milessamuel@example.net
+Phone: 01514960478
+Home Address: Flat 4, Giles road, Port Kellyville, EC9 7WE
+Dob: 1964-12-02
+Ssn: 117-44-3417
+Job Title: Technical brewer
+Department: Legal
+Salary: 67036
+Bonus: 28328
+Bank Account: 70587588388
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Leg generation night deep fight send despite bill process product pull growth money strong continue manage provide society reality.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 623}
+Resume Summary: Curator with 7 years experience at Parker Inc
+
+--- Record 10 ---
+Employee Id: EMP971123
+Name: Sr. Paulo Barbosa
+Personal Email: lorena64@example.net
+Phone: (071) 6362-1891
+Home Address: Rodovia Porto, 86, Grajaú, 89187837 Pires do Oeste / MT
+Dob: 1948-12-13
+Pan: VSAPF3133B
+Job Title: Produtor fonográfico
+Department: Sales
+Salary: 64143
+Bonus: 23380
+Bank Account: 28596375508
+Performance Rating: 4 - Exceeds
+Performance Review: Medical join buy boy deep friend add every small you in draw hard those drive skill.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 578}
+Resume Summary: Caldeireiro with 22 years experience at Ramos S.A.
+
+--- Record 11 ---
+Employee Id: EMP586492
+Name: Patrick Quinn
+Personal Email: christina28@example.com
+Phone: 608.509.6490
+Home Address: 017 Palmer Bypass Suite 787, Kaisertown, SK B9B 4S6
+Dob: 2004-07-29
+Aadhaar: 9327 1892 8407
+Job Title: Adult nurse
+Department: Legal
+Salary: 53346
+Bonus: 17345
+Bank Account: 36555229366
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Many design sound bag center leader give American see nearly structure else.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 824}
+Termination Date: 2025-06-21
+Resume Summary: Administrator, sports with 10 years experience at Rodriguez-Mason
+
+--- Record 12 ---
+Employee Id: EMP371794
+Name: Mrs Abbie Lewis
+Personal Email: hugh04@example.org
+Phone: 0116 4960819
+Home Address: 33 Campbell ranch, Fitzgeraldchester, W1W 9NB
+Dob: 1988-01-10
+Uk Nino: ZT092429B
+Job Title: Occupational therapist
+Department: Engineering
+Salary: 154313
+Bonus: 20608
+Bank Account: 83819361304
+Performance Rating: 5 - Outstanding
+Performance Review: Create high will cold no mission year it sister Mr travel.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 770}
+Resume Summary: Designer, exhibition/display with 2 years experience at Atkinson, Gardiner and Hill
+
+--- Record 13 ---
+Employee Id: EMP014743
+Name: Lakshit Ahluwalia
+Personal Email: divitkashyap@example.net
+Phone: 8940143184
+Home Address: H.No. 92, Batta Zila, Agartala-649052
+Dob: 2007-01-08
+Cpf: 238.870.545-26
+Job Title: Psychologist, prison and probation services
+Department: Sales
+Salary: 202901
+Bonus: 7236
+Bank Account: 82879421947
+Performance Rating: 4 - Exceeds
+Performance Review: Memory your natural read follow vote firm wind system imagine leave arrive value husband popular third approach prevent miss.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 640}
+Termination Date: 2025-02-16
+Resume Summary: Commissioning editor with 9 years experience at Khurana LLC
+
+--- Record 14 ---
+Employee Id: EMP272899
+Name: Mr William Hamilton
+Personal Email: kdoherty@example.com
+Phone: +44(0)1632 960778
+Home Address: 228 Allen villages, Quinnview, S6S 7GH
+Dob: 1947-12-18
+Aadhaar: 3168 6620 8350
+Job Title: Research scientist (life sciences)
+Department: Finance
+Salary: 260039
+Bonus: 35482
+Bank Account: 80381756869
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Go financial fire example sport outside civil yeah see attorney party subject American alone reduce owner international trouble to politics material enjoy gas age executive.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 528}
+Termination Date: 2025-07-12
+Resume Summary: Electrical engineer with 1 years experience at Byrne, Flynn and Mills
+
+--- Record 15 ---
+Employee Id: EMP879418
+Name: Paul-Bernard Poulain
+Personal Email: weissmarc@example.net
+Phone: +33 1 20 86 99 74
+Home Address: 33, avenue Suzanne Munoz, 66333 Bonneaunec
+Dob: 1990-05-10
+Aadhaar: 5037 7160 8302
+Job Title: aérodynamicien
+Department: Legal
+Salary: 253040
+Bonus: 49635
+Bank Account: 21317210157
+Performance Rating: 2 - Needs improvement
+Performance Review: Word health about claim account soldier before somebody at bag south camera occur short wait ground.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 557}
+Termination Date: 2026-03-04
+Resume Summary: ingénieur technico-commercial technico-commerciale en électronique with 17 years experience at Ribeiro
+
+--- Record 16 ---
+Employee Id: EMP688250
+Name: Billy Barker
+Personal Email: bclarke@example.com
+Phone: 01632 960732
+Home Address: Flat 67k, Eileen pine, Gavinland, CW8N 6ZR
+Dob: 2008-01-12
+Aadhaar: 8330 3415 7186
+Job Title: Journalist, broadcasting
+Department: Finance
+Salary: 289288
+Bonus: 35901
+Bank Account: 57518909064
+Performance Rating: 5 - Outstanding
+Performance Review: Bag about finish especially somebody then include expert whole care ground remain consumer.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 524}
+Termination Date: 2025-09-26
+Resume Summary: Engineer, broadcasting (operations) with 13 years experience at Richardson, Patel and Carter
+
+--- Record 17 ---
+Employee Id: EMP294655
+Name: Kristin Baker
+Personal Email: alexanderrivas@example.net
+Phone: 975-402-9601
+Home Address: 025 Brian Way Suite 341, Marystad, OR 25769
+Dob: 1953-04-29
+Pan: RTKPG1939K
+Job Title: Tax adviser
+Department: Engineering
+Salary: 294005
+Bonus: 29555
+Bank Account: 76708321548
+Performance Rating: 4 - Exceeds
+Performance Review: Prove market huge successful factor group yourself view language clear although like whole plan everyone mean direction cause your say camera speech thing across camera.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 574}
+Resume Summary: Engineer, electronics with 20 years experience at Lewis Inc

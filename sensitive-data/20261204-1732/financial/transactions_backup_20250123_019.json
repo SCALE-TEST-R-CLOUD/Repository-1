@@ -1,0 +1,255 @@
+{
+  "export": "Financial & Payment Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 8,
+  "records": [
+    {
+      "cardholder": "James York",
+      "card_brand": "Amex",
+      "card_number": "373264333980416",
+      "expiry": "06/30",
+      "cvv": "0837",
+      "pin": "3036",
+      "bank_account_number": "70705569905",
+      "routing_number_aba": "027738863",
+      "iban": "GB89QUCD43300014534445",
+      "swift_bic": "LERPMGBB",
+      "tax_id": "655-69-6543",
+      "transactions": [
+        {
+          "date": "2026-10-23",
+          "merchant": "Luna-Fisher",
+          "amount": 595.36,
+          "currency": "INR"
+        },
+        {
+          "date": "2026-08-08",
+          "merchant": "Ford, Nelson and Gardner",
+          "amount": 2648.69,
+          "currency": "GBP"
+        },
+        {
+          "date": "2026-11-20",
+          "merchant": "Hall, Martinez and Scott",
+          "amount": 2379.84,
+          "currency": "USD"
+        }
+      ],
+      "annual_income": 409598
+    },
+    {
+      "cardholder": "Jennifer Gordon",
+      "card_brand": "Discover",
+      "card_number": "6011 8335 7310 8899",
+      "expiry": "03/27",
+      "cvv": "868",
+      "pin": "7633",
+      "bank_account_number": "51332423471",
+      "routing_number_aba": "128672682",
+      "iban": "GB30FFHK86571002374798",
+      "swift_bic": "ZGHSLBNK",
+      "tax_id": "DWKPR9902O",
+      "transactions": [
+        {
+          "date": "2026-08-15",
+          "merchant": "Shelton, Martin and Cameron",
+          "amount": 2277.74,
+          "currency": "GBP"
+        },
+        {
+          "date": "2026-10-18",
+          "merchant": "Strong and Sons",
+          "amount": 778.2,
+          "currency": "USD"
+        }
+      ],
+      "annual_income": 141593
+    },
+    {
+      "cardholder": "Dipl.-Ing. Aysel Flantz MBA.",
+      "card_brand": "Discover",
+      "card_number": "6011708566330272",
+      "expiry": "06/26",
+      "cvv": "193",
+      "pin": "5713",
+      "bank_account_number": "2375900478",
+      "routing_number_aba": "012004887",
+      "iban": "GB09TPNV79883653025344",
+      "swift_bic": "GCNKCIT2",
+      "tax_id": "33-9137114",
+      "transactions": [
+        {
+          "date": "2026-09-16",
+          "merchant": "Schinke",
+          "amount": 1060.66,
+          "currency": "USD"
+        },
+        {
+          "date": "2026-11-15",
+          "merchant": "Reinhardt",
+          "amount": 3603.6,
+          "currency": "GBP"
+        },
+        {
+          "date": "2026-10-07",
+          "merchant": "Mies",
+          "amount": 798.8,
+          "currency": "EUR"
+        }
+      ],
+      "annual_income": 243246
+    },
+    {
+      "cardholder": "Tejas Madan",
+      "card_brand": "Amex",
+      "card_number": "340283043933861",
+      "expiry": "06/27",
+      "cvv": "1760",
+      "pin": "0359",
+      "bank_account_number": "842266884646",
+      "routing_number_aba": "049327333",
+      "iban": "GB08DHXF68635482578061",
+      "swift_bic": "REJRCX8R",
+      "tax_id": "21-0501516",
+      "transactions": [
+        {
+          "date": "2026-11-30",
+          "merchant": "Bahl, Wagle and Johal",
+          "amount": 1431.65,
+          "currency": "BRL"
+        }
+      ],
+      "annual_income": 438648
+    },
+    {
+      "cardholder": "Timothy Hubbard",
+      "card_brand": "RuPay",
+      "card_number": "6521 9705 9132 7524",
+      "expiry": "04/26",
+      "cvv": "555",
+      "pin": "6353",
+      "bank_account_number": "1724869138",
+      "routing_number_aba": "018513880",
+      "iban": "GB69PVXC91379954720257",
+      "swift_bic": "HYRGRSYR",
+      "tax_id": "KNDPG6536D",
+      "transactions": [
+        {
+          "date": "2026-08-30",
+          "merchant": "Martinez Inc",
+          "amount": 233.37,
+          "currency": "USD"
+        }
+      ],
+      "annual_income": 366813
+    },
+    {
+      "cardholder": "Gerta Biggen",
+      "card_brand": "Discover",
+      "card_number": "6011742657282340",
+      "expiry": "02/30",
+      "cvv": "962",
+      "pin": "0886",
+      "bank_account_number": "22165919480",
+      "routing_number_aba": "100563421",
+      "iban": "GB12ETLC08564379297177",
+      "swift_bic": "JRHIROJQ",
+      "tax_id": "541-23-9110",
+      "transactions": [
+        {
+          "date": "2026-08-21",
+          "merchant": "Kambs",
+          "amount": 3746.37,
+          "currency": "GBP"
+        },
+        {
+          "date": "2026-09-19",
+          "merchant": "Birnbaum",
+          "amount": 3865.0,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-08-14",
+          "merchant": "Henk Schleich GmbH & Co. KG",
+          "amount": 4396.59,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-11-25",
+          "merchant": "Geißler AG",
+          "amount": 2715.91,
+          "currency": "BRL"
+        }
+      ],
+      "annual_income": 188924
+    },
+    {
+      "cardholder": "Jeffrey Williams",
+      "card_brand": "Mastercard",
+      "card_number": "5177 6720 3511 5361",
+      "expiry": "08/26",
+      "cvv": "979",
+      "pin": "4272",
+      "bank_account_number": "90181391512",
+      "routing_number_aba": "022696683",
+      "iban": "GB80OPBY91667575886108",
+      "swift_bic": "FPYDSUVR",
+      "tax_id": "397-26-3118",
+      "transactions": [
+        {
+          "date": "2026-09-05",
+          "merchant": "Nguyen and Sons",
+          "amount": 4550.48,
+          "currency": "USD"
+        },
+        {
+          "date": "2026-10-11",
+          "merchant": "Smith Ltd",
+          "amount": 167.1,
+          "currency": "EUR"
+        }
+      ],
+      "annual_income": 398751
+    },
+    {
+      "cardholder": "Carol Davis",
+      "card_brand": "Discover",
+      "card_number": "6011939600319456",
+      "expiry": "11/32",
+      "cvv": "046",
+      "pin": "6877",
+      "bank_account_number": "310353704121",
+      "routing_number_aba": "039018225",
+      "iban": "GB57RHMJ07940785119873",
+      "swift_bic": "CURNDYAM",
+      "tax_id": "32-1380436",
+      "transactions": [
+        {
+          "date": "2026-11-10",
+          "merchant": "Daniel, King and Conley",
+          "amount": 3270.9,
+          "currency": "INR"
+        },
+        {
+          "date": "2026-09-13",
+          "merchant": "Robinson-Turner",
+          "amount": 2078.46,
+          "currency": "USD"
+        },
+        {
+          "date": "2026-11-11",
+          "merchant": "Smith-Lam",
+          "amount": 2086.37,
+          "currency": "EUR"
+        },
+        {
+          "date": "2026-09-28",
+          "merchant": "Brown-Everett",
+          "amount": 4002.95,
+          "currency": "BRL"
+        }
+      ],
+      "annual_income": 218176
+    }
+  ]
+}

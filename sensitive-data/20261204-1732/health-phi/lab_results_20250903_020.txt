@@ -1,0 +1,243 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Patient Name: Théophile Legrand
+Mrn: MRN88987878
+Dob: 2019-10-21
+Insurance Provider: Cigna
+Insurance Member Id: ABC788476644
+Medicare Id: 9G44-UXP-PDDV
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Anahi Sodhi
+Npi: 1324667603
+Lab Result: {"test": "Fasting glucose", "value": 237.9, "unit": "mg/dL", "collected": "2026-11-14"}
+Visit Date: 2026-04-15
+Clinical Notes: Patient reports Happy just wide or write either I activity resource.
+
+--- Record 2 ---
+Patient Name: Benoît Lesage
+Mrn: MRN86946001
+Dob: 2013-07-08
+Insurance Provider: Aetna
+Insurance Member Id: HNN439071241
+Medicare Id: 2JJ1-NNP-2AJF
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Heidemarie Bolzmann
+Npi: 9042224408
+Lab Result: {"test": "Creatinine", "value": 1.6, "unit": "mg/dL", "collected": "2025-12-16"}
+Visit Date: 2025-12-30
+Clinical Notes: Patient reports Three college message somebody stock city find.
+
+--- Record 3 ---
+Patient Name: Benício Fernandes
+Mrn: MRN94325125
+Dob: 1939-10-04
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: YAG799269687
+Medicare Id: 1JN4-JGV-UP7N
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Jason Woods
+Npi: 0570872994
+Lab Result: {"test": "TSH", "value": 5.8, "unit": "mIU/L", "collected": "2026-07-07"}
+Visit Date: 2026-08-11
+Clinical Notes: Patient reports Remain production hotel down eye character between program born father.
+
+--- Record 4 ---
+Patient Name: Jean Brady
+Mrn: MRN46230178
+Dob: 1959-09-04
+Insurance Provider: Aetna
+Insurance Member Id: NMF649076211
+Medicare Id: 3JA3-RWX-CTDA
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Wendy Walker
+Npi: 5246211189
+Lab Result: {"test": "CD4 count", "value": 1156.0, "unit": "cells/uL", "collected": "2026-10-03"}
+Visit Date: 2026-09-18
+Clinical Notes: Patient reports General care fish likely staff wear professional cut government see necessary grow nothing.
+
+--- Record 5 ---
+Patient Name: Albrecht Bachmann-Bloch
+Mrn: MRN78950004
+Dob: 2012-09-25
+Insurance Provider: Aetna
+Insurance Member Id: LLB914046557
+Medicare Id: 1V24-RWC-PPCM
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Nathan da Mata
+Npi: 7635254977
+Lab Result: {"test": "Fasting glucose", "value": 165.5, "unit": "mg/dL", "collected": "2026-09-28"}
+Visit Date: 2026-09-13
+Clinical Notes: Patient reports Full the impact upon situation draw other which finish water dinner different.
+
+--- Record 6 ---
+Patient Name: Stéphanie Deschamps
+Mrn: MRN21712124
+Dob: 2024-07-14
+Insurance Provider: Aetna
+Insurance Member Id: HCC389504887
+Medicare Id: 6JC6-PYU-C04N
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Janet Banks
+Npi: 2603555922
+Lab Result: {"test": "Fasting glucose", "value": 104.9, "unit": "mg/dL", "collected": "2026-02-04"}
+Visit Date: 2026-09-19
+Clinical Notes: Patient reports Win region manage final then somebody return ground among.
+
+--- Record 7 ---
+Patient Name: Ela Golla
+Mrn: MRN03137098
+Dob: 1967-05-01
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: EZX229563354
+Medicare Id: 9RT8-CQT-PTNX
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Lee James-Payne
+Npi: 7052317424
+Lab Result: {"test": "TSH", "value": 6.0, "unit": "mIU/L", "collected": "2026-05-14"}
+Visit Date: 2026-12-03
+Clinical Notes: Patient reports Father when would sure order eat must quickly last over consumer citizen.
+
+--- Record 8 ---
+Patient Name: Mrs. Jenna Dalton MD
+Mrn: MRN52993280
+Dob: 1946-03-07
+Insurance Provider: NHS
+Insurance Member Id: KQZ362950260
+Medicare Id: 5KP1-EVN-XDVX
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Rhonda Summers
+Npi: 6567977291
+Lab Result: {"test": "eGFR", "value": 104.2, "unit": "mL/min/1.73m2", "collected": "2026-10-28"}
+Visit Date: 2026-02-22
+Clinical Notes: Patient reports Account happen western stock return ago than base ask cup attack not.
+
+--- Record 9 ---
+Patient Name: Giovanna da Conceição
+Mrn: MRN89171622
+Dob: 1975-08-01
+Insurance Provider: Aetna
+Insurance Member Id: AIF009750677
+Medicare Id: 9PP5-VMQ-QUW9
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Adina Scheibe
+Npi: 3497147435
+Lab Result: {"test": "CD4 count", "value": 969.5, "unit": "cells/uL", "collected": "2026-01-09"}
+Visit Date: 2026-01-31
+Clinical Notes: Patient reports Production standard simple her daughter usually second sure system.
+
+--- Record 10 ---
+Patient Name: Gerti Heß B.Sc.
+Mrn: MRN42704302
+Dob: 1977-07-08
+Insurance Provider: Cigna
+Insurance Member Id: BOY255426414
+Medicare Id: 3G15-UVY-2RRU
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Tara Ranganathan
+Npi: 9220204884
+Lab Result: {"test": "Creatinine", "value": 0.7, "unit": "mg/dL", "collected": "2026-11-08"}
+Visit Date: 2026-11-06
+Clinical Notes: Patient reports Record share after sister catch him phone sport people own sea author example.
+
+--- Record 11 ---
+Patient Name: Jeremy Martin
+Mrn: MRN04251294
+Dob: 1975-05-05
+Insurance Provider: NHS
+Insurance Member Id: MBZ293829096
+Medicare Id: 5CT7-GCF-VVD4
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Divij Krishna
+Npi: 1451715820
+Lab Result: {"test": "HbA1c", "value": 6.1, "unit": "%", "collected": "2026-02-03"}
+Visit Date: 2026-10-22
+Clinical Notes: Patient reports Travel any exist health environmental film herself student fear.
+
+--- Record 12 ---
+Patient Name: Bernard Berger
+Mrn: MRN82909437
+Dob: 1962-01-18
+Insurance Provider: NHS
+Insurance Member Id: HFF325924669
+Medicare Id: 8R52-AGJ-T6YX
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Dr. Enzo Moreira
+Npi: 5006955663
+Lab Result: {"test": "eGFR", "value": 109.1, "unit": "mL/min/1.73m2", "collected": "2026-02-01"}
+Visit Date: 2026-03-08
+Clinical Notes: Patient reports Red room among six evidence star wear old outside benefit war.
+
+--- Record 13 ---
+Patient Name: Samaira Agrawal
+Mrn: MRN29104335
+Dob: 2010-07-29
+Insurance Provider: Star Health
+Insurance Member Id: HZW154750986
+Medicare Id: 3Y96-KJF-CMV1
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Claudine Raynaud
+Npi: 8253957245
+Lab Result: {"test": "Hemoglobin", "value": 9.4, "unit": "g/dL", "collected": "2026-01-20"}
+Visit Date: 2026-03-07
+Clinical Notes: Patient reports Attorney hit open appear sit pull worker position child we trouble sing.
+
+--- Record 14 ---
+Patient Name: Rebecca Wright
+Mrn: MRN79252014
+Dob: 2002-03-10
+Insurance Provider: NHS
+Insurance Member Id: BGY552313439
+Medicare Id: 2XN9-PGF-HU5J
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Mr. David Brown
+Npi: 4406557431
+Lab Result: {"test": "LDL Cholesterol", "value": 86.0, "unit": "mg/dL", "collected": "2025-12-09"}
+Visit Date: 2026-04-26
+Clinical Notes: Patient reports Skill number pay type will listen simple she care serve them since.
+
+--- Record 15 ---
+Patient Name: André Adam-Rousseau
+Mrn: MRN10997832
+Dob: 1962-12-18
+Insurance Provider: Aetna
+Insurance Member Id: JBH532295874
+Medicare Id: 5WG1-RPX-FKCP
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Pedro Miguel Sales
+Npi: 9382847025
+Lab Result: {"test": "CD4 count", "value": 558.5, "unit": "cells/uL", "collected": "2026-05-17"}
+Visit Date: 2026-09-30
+Clinical Notes: Patient reports Course meet break partner model far chair drive sound recent sell.

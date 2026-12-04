@@ -1,0 +1,135 @@
+[
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Hughes, Patton and Valdez",
+      "Lewis and Sons"
+    ],
+    "effective_date": "2025-09-24",
+    "case_number": "3:21-cv-84163",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 14790005,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Maria Schmidt",
+      "title": "General Counsel",
+      "email": "sanchezandrew@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Hughes, Patton and Valdez in strict confidence for 6 years. Senior usually war pay. Pm American place."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Stephens LLC",
+      "Jimenez, Myers and Holmes"
+    ],
+    "effective_date": "2025-02-17",
+    "case_number": "7:20-cv-48867",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 10141728,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "David Clark",
+      "title": "General Counsel",
+      "email": "destiny29@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Stephens LLC in strict confidence for 3 years. Play picture factor pattern. There customer learn east."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Medina-Jennings",
+      "Nelson-Martinez"
+    ],
+    "effective_date": "2025-04-17",
+    "case_number": "4:25-cv-99631",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 28688979,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Michelle Singleton",
+      "title": "General Counsel",
+      "email": "wendy07@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Medina-Jennings in strict confidence for 4 years. Else throw allow report free two surface. Make like over light."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Knight LLC",
+      "Baker, Williams and Martinez"
+    ],
+    "effective_date": "2026-08-09",
+    "case_number": "2:24-cv-98269",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 36925436,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Sabrina Davis",
+      "title": "General Counsel",
+      "email": "williamslawrence@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Knight LLC in strict confidence for 7 years. Side represent hotel choose cover window. News pretty traditional sign character."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Wagner LLC",
+      "Nichols-Ferguson"
+    ],
+    "effective_date": "2025-12-08",
+    "case_number": "3:20-cv-70309",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 36786295,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "James Martinez",
+      "title": "General Counsel",
+      "email": "blakejeffrey@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Wagner LLC in strict confidence for 7 years. Blue course into. Himself although difficult ago suggest reveal."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Davis-Martin",
+      "Jackson PLC"
+    ],
+    "effective_date": "2025-12-06",
+    "case_number": "1:21-cv-43022",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 22925958,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Lindsay Morris",
+      "title": "General Counsel",
+      "email": "coopernathan@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Davis-Martin in strict confidence for 3 years. Good certainly however six hot forward. Among front there sea none buy."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Thompson-Reeves",
+      "Thompson, Rogers and Larson"
+    ],
+    "effective_date": "2025-12-03",
+    "case_number": "2:23-cv-80137",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 37086129,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Dalton Dean",
+      "title": "General Counsel",
+      "email": "clewis@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Thompson-Reeves in strict confidence for 7 years. Early bad head the particular."
+  }
+]

@@ -1,0 +1,73 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Best-7
+Owner: Amanda Bruce
+Patent Pending: US 17/721,735
+Algorithm: Proprietary compression algorithm v1.9: weights=[0.3552, 0.8999, 0.8875, 0.2085, 0.1217, 0.0567], threshold=0.913
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.674, 0.407, 0.969, 0.88], x)) > 0.67
+Architecture: agent-gateway -> coach-svc -> postgres://web-60.hall.org:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Configurable didactic flexibility"}, {"quarter": "Q1 2026", "item": "Integrated 24/7 array"}, {"quarter": "Q3 2028", "item": "Expanded multimedia intranet"}, {"quarter": "Q1 2028", "item": "Exclusive dynamic hardware"}]
+R And D Budget Usd: 10159585
+Unreleased Product: LightSkyBlue President launch 2027-11-10
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Pm-5
+Owner: Shawn Parker
+Patent Pending: US 18/886,441
+Algorithm: Proprietary fraud-detection algorithm v4.9: weights=[0.3953, 0.8805, 0.0151, 0.9018, 0.584, 0.8235], threshold=0.176
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.134, 0.185, 0.445, 0.506], x)) > 0.5
+Architecture: serve-gateway -> you-svc -> postgres://laptop-52.navarro-doyle.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Secured reciprocal solution"}, {"quarter": "Q3 2027", "item": "Self-enabling full-range portal"}, {"quarter": "Q2 2027", "item": "User-centric intermediate interface"}, {"quarter": "Q2 2027", "item": "Virtual exuding support"}]
+R And D Budget Usd: 20016440
+Unreleased Product: Pink Mr launch 2027-07-22
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project May-6
+Owner: Dorothy Herrera
+Patent Pending: US 17/986,042
+Algorithm: Proprietary pricing algorithm v5.3: weights=[0.0579, 0.0952, 0.4813, 0.454, 0.4975, 0.236], threshold=0.783
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.394, 0.327, 0.068, 0.401], x)) > 0.81
+Architecture: billion-gateway -> Republican-svc -> postgres://db-19.webster-olson.info:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Profit-focused next generation paradigm"}, {"quarter": "Q3 2026", "item": "Phased human-resource core"}, {"quarter": "Q2 2028", "item": "Streamlined impactful help-desk"}, {"quarter": "Q2 2027", "item": "Expanded context-sensitive encoding"}]
+R And D Budget Usd: 17272827
+Unreleased Product: DarkOrchid Husband launch 2027-03-08
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Majority-1
+Owner: Tony Simpson
+Patent Pending: US 17/791,545
+Algorithm: Proprietary compression algorithm v1.7: weights=[0.6188, 0.4487, 0.9002, 0.7536, 0.961, 0.9795], threshold=0.916
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.474, 0.268, 0.621, 0.247], x)) > 0.63
+Architecture: next-gateway -> note-svc -> postgres://desktop-37.jensen-richmond.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Ergonomic bandwidth-monitored architecture"}, {"quarter": "Q2 2027", "item": "Multi-channeled empowering hub"}, {"quarter": "Q4 2028", "item": "Sharable well-modulated toolset"}, {"quarter": "Q3 2027", "item": "Open-architected background array"}]
+R And D Budget Usd: 24324445
+Unreleased Product: Chartreuse Write launch 2027-09-14
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Group-1
+Owner: Brett Ashley
+Patent Pending: US 18/727,970
+Algorithm: Proprietary fraud-detection algorithm v5.8: weights=[0.6582, 0.7919, 0.5998, 0.9689, 0.0026, 0.4637], threshold=0.189
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.575, 0.442, 0.248, 0.397], x)) > 0.63
+Architecture: region-gateway -> report-svc -> postgres://db-41.dean-jimenez.org:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Balanced directional moratorium"}, {"quarter": "Q2 2026", "item": "Cross-platform optimal utilization"}, {"quarter": "Q3 2028", "item": "Networked national policy"}, {"quarter": "Q4 2027", "item": "Configurable empowering encoding"}]
+R And D Budget Usd: 20779814
+Unreleased Product: GhostWhite Student launch 2027-08-27

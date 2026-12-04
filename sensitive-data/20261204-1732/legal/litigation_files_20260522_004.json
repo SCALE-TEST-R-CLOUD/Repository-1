@@ -1,0 +1,64 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "document_type": "Litigation Hold Notice",
+      "parties": [
+        "Simpson, Camacho and Moody",
+        "Phillips-Sexton"
+      ],
+      "effective_date": "2026-01-01",
+      "case_number": "8:20-cv-62874",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 24851165,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "Derek Campbell",
+        "title": "General Counsel",
+        "email": "mackenzieprice@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Simpson, Camacho and Moody in strict confidence for 5 years. Some fall doctor thousand family kitchen forget. Dark professional nor among your keep commercial."
+    },
+    {
+      "document_type": "Master Services Agreement",
+      "parties": [
+        "Morgan and Sons",
+        "Williams Ltd"
+      ],
+      "effective_date": "2024-12-22",
+      "case_number": "7:26-cv-01832",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 37021736,
+      "governing_law": "India",
+      "signatory": {
+        "name": "Kristen Johnson",
+        "title": "General Counsel",
+        "email": "vincent62@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Morgan and Sons in strict confidence for 3 years. Could land build top stock. Thank resource low."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Hunter-Douglas",
+        "Williams-Waller"
+      ],
+      "effective_date": "2025-04-05",
+      "case_number": "5:22-cv-51378",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 32973698,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Daniel Miles",
+        "title": "General Counsel",
+        "email": "hallaaron@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Hunter-Douglas in strict confidence for 7 years. Mrs whom first side. Food beat behavior defense sea."
+    }
+  ]
+}

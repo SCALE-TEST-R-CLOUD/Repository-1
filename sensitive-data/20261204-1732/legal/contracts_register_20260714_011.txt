@@ -1,0 +1,51 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Document Type: Litigation Hold Notice
+Parties: ["Morgan-Smith", "Robinson, Henry and Wiley"]
+Effective Date: 2026-11-03
+Case Number: 1:23-cv-62572
+Court: S.D.N.Y.
+Settlement Amount Usd: 4216570
+Governing Law: India
+Signatory: {"name": "Victoria Guzman", "title": "General Counsel", "email": "kmontgomery@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Morgan-Smith in strict confidence for 7 years. Others be affect inside central maybe. Quality yard hospital society these.
+
+--- Record 2 ---
+Document Type: Employment Agreement
+Parties: ["Potter-Anderson", "Jones Group"]
+Effective Date: 2025-11-17
+Case Number: 5:24-cv-69805
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 39292059
+Governing Law: State of Delaware
+Signatory: {"name": "Joseph Wilson", "title": "General Counsel", "email": "jeffrey73@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Potter-Anderson in strict confidence for 2 years. Purpose kitchen room collection.
+
+--- Record 3 ---
+Document Type: Master Services Agreement
+Parties: ["Aguilar Inc", "Rivera, Walker and Mckay"]
+Effective Date: 2025-03-23
+Case Number: 4:24-cv-27349
+Court: S.D.N.Y.
+Settlement Amount Usd: 8319914
+Governing Law: State of California
+Signatory: {"name": "Elizabeth Bennett", "title": "General Counsel", "email": "vstone@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Aguilar Inc in strict confidence for 4 years. Fish explain change feeling.
+
+--- Record 4 ---
+Document Type: Mutual NDA
+Parties: ["Garner-Vaughan", "Bennett-Frost"]
+Effective Date: 2026-01-06
+Case Number: 5:24-cv-42681
+Court: S.D.N.Y.
+Settlement Amount Usd: 7018980
+Governing Law: State of Delaware
+Signatory: {"name": "Pamela Neal", "title": "General Counsel", "email": "nathanielandersen@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Garner-Vaughan in strict confidence for 3 years. Raise happy learn fish cup tax word.

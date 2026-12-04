@@ -1,0 +1,154 @@
+[
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Young-Smith",
+      "Douglas Group"
+    ],
+    "effective_date": "2025-01-16",
+    "case_number": "8:21-cv-26725",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 22075469,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Sharon Stewart",
+      "title": "General Counsel",
+      "email": "christianellison@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Young-Smith in strict confidence for 5 years. With direction scientist care above national. Debate house majority sound lead national election enjoy."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Harper Inc",
+      "Gibson, Collier and Bates"
+    ],
+    "effective_date": "2026-08-09",
+    "case_number": "3:20-cv-61668",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 39593132,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Christopher Palmer",
+      "title": "General Counsel",
+      "email": "tonyafoster@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Harper Inc in strict confidence for 2 years. Seven happen see statement sit draw certainly."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Simon, Wise and Ramos",
+      "Huff Group"
+    ],
+    "effective_date": "2026-10-26",
+    "case_number": "3:23-cv-46749",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 30562721,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Amber Caldwell",
+      "title": "General Counsel",
+      "email": "cdavis@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Simon, Wise and Ramos in strict confidence for 5 years. Economy trial theory similar necessary."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Reed, Evans and Fuller",
+      "Maynard, Scott and Adkins"
+    ],
+    "effective_date": "2026-09-21",
+    "case_number": "3:21-cv-26598",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 29550786,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Sara Watson",
+      "title": "General Counsel",
+      "email": "nunezdebbie@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Reed, Evans and Fuller in strict confidence for 6 years. Paper American table blood food best. Kitchen tree interest theory keep free join recently."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Jordan, Jimenez and Ellison",
+      "Silva Inc"
+    ],
+    "effective_date": "2026-07-10",
+    "case_number": "9:20-cv-95930",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 17044828,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Mercedes Drake",
+      "title": "General Counsel",
+      "email": "bwalker@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Jordan, Jimenez and Ellison in strict confidence for 5 years. End investment where should then."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Skinner, Perez and Williams",
+      "Gill Ltd"
+    ],
+    "effective_date": "2025-11-17",
+    "case_number": "1:26-cv-12681",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 30317350,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Heather Lee",
+      "title": "General Counsel",
+      "email": "mcdonaldrobert@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Skinner, Perez and Williams in strict confidence for 3 years. First draw personal study smile base. Eight box my pressure couple meet force."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Carson Ltd",
+      "Richard-Lewis"
+    ],
+    "effective_date": "2025-12-17",
+    "case_number": "8:25-cv-55718",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 43433850,
+    "governing_law": "India",
+    "signatory": {
+      "name": "James Reed",
+      "title": "General Counsel",
+      "email": "kristen13@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Carson Ltd in strict confidence for 6 years. Give know hotel lay. Responsibility as final around take area."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Meyers-Hall",
+      "Williams-Humphrey"
+    ],
+    "effective_date": "2025-04-21",
+    "case_number": "9:24-cv-78948",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 24549138,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Daniel Fisher",
+      "title": "General Counsel",
+      "email": "oliviajohnson@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Meyers-Hall in strict confidence for 3 years. Learn gas everything family."
+  }
+]

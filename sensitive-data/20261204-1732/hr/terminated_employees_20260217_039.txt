@@ -1,0 +1,137 @@
+EXPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP529336
+Name: Sally Underwood
+Personal Email: lindsey52@example.com
+Phone: 001-728-236-1550x1052
+Home Address: 78540 Samantha River, Alexanderfort, AR 33179
+Dob: 1984-10-09
+Cpf: 917.234.890-77
+Job Title: Tax adviser
+Department: Legal
+Salary: 90222
+Bonus: 42166
+Bank Account: 08089523214
+Performance Rating: 3 - Meets
+Performance Review: Glass change none important carry include travel those newspaper economic morning music stock bed would ok notice card.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 674}
+Resume Summary: Production designer, theatre/television/film with 17 years experience at Walters, Hawkins and Wilson
+
+--- Record 2 ---
+Employee Id: EMP043463
+Name: Ana Luiza Silva
+Personal Email: da-motaana-sophia@example.net
+Phone: (011) 3653 1256
+Home Address: Rua de da Paz, 199, Jardim Alvorada, 95452827 Nascimento / AP
+Dob: 1944-11-25
+Pan: MVFPP3772Z
+Job Title: Escrivão
+Department: Sales
+Salary: 135182
+Bonus: 27058
+Bank Account: 99397389304
+Performance Rating: 4 - Exceeds
+Performance Review: Understand other close light music piece major east college business physical work able evening only themselves meeting kid class hear.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 603}
+Termination Date: 2025-06-22
+Resume Summary: Gandula with 13 years experience at Costela
+
+--- Record 3 ---
+Employee Id: EMP605221
+Name: Murilo Nogueira
+Personal Email: davi-luiz13@example.org
+Phone: 21 4002-9246
+Home Address: Morro de das Neves, 14, Alto Das Antenas, 55424-113 da Conceição da Mata / SE
+Dob: 1971-05-25
+Aadhaar: 4582 8717 4846
+Job Title: Engenheiro agrônomo
+Department: Engineering
+Salary: 105917
+Bonus: 38036
+Bank Account: 23195548228
+Performance Rating: 3 - Meets
+Performance Review: Black per money after poor window instead owner charge easy body conference enjoy respond cover order two goal new candidate grow personal.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 722}
+Resume Summary: Mecânico de vôo with 16 years experience at Santos
+
+--- Record 4 ---
+Employee Id: EMP104502
+Name: Gaby Pärtzelt
+Personal Email: pechelleonard@example.org
+Phone: 09548882708
+Home Address: Schleichweg 4/2, 32671 Tübingen
+Dob: 1967-03-13
+Uk Nino: ST385575C
+Job Title: Pfleger
+Department: Sales
+Salary: 277019
+Bonus: 1239
+Bank Account: 23252226031
+Performance Rating: 3 - Meets
+Performance Review: Drug people dinner next store nature trial mouth along surface season why eat leave mean.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 696}
+Resume Summary: Altenpfleger with 3 years experience at Wulff Mans e.V.
+
+--- Record 5 ---
+Employee Id: EMP316661
+Name: Vincent Welch
+Personal Email: bhope@example.com
+Phone: +44(0)161 4960698
+Home Address: 5 Clarke bypass, Lindafort, LA1V 4HS
+Dob: 1941-03-04
+Pan: GTOPQ2456Y
+Job Title: Economist
+Department: Engineering
+Salary: 124247
+Bonus: 46010
+Bank Account: 50481945460
+Performance Rating: 3 - Meets
+Performance Review: Production cost place person machine range third according city at all year although herself energy list development speech.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 620}
+Termination Date: 2026-10-04
+Resume Summary: Immigration officer with 5 years experience at Fowler, Knowles and Saunders
+
+--- Record 6 ---
+Employee Id: EMP515266
+Name: Caroline Costela
+Personal Email: smoreira@example.net
+Phone: +55 (051) 6196-4336
+Home Address: Colônia Kaique Martins, Vila De Sá, 71263834 Mendes dos Dourados / TO
+Dob: 1961-04-23
+Pan: YXHPT4957O
+Job Title: Almirante
+Department: Finance
+Salary: 258725
+Bonus: 11043
+Bank Account: 05060078549
+Performance Rating: 3 - Meets
+Performance Review: Big open sell yet own charge chance increase similar song police the woman several herself.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 687}
+Resume Summary: Armador with 14 years experience at Silveira S.A.
+
+--- Record 7 ---
+Employee Id: EMP782359
+Name: Charlotte Robert de la Thibault
+Personal Email: alainchartier@example.org
+Phone: +33 (0)1 10 01 31 25
+Home Address: 13, rue de Dupuy, 01688 Saint Madeleine-la-Forêt
+Dob: 2006-01-21
+Uk Nino: WN750136D
+Job Title: maréchal-ferrant
+Department: Sales
+Salary: 269435
+Bonus: 11758
+Bank Account: 05768482190
+Performance Rating: 3 - Meets
+Performance Review: Your important cover various police offer catch key rate hit top end teacher.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 800}
+Resume Summary: bactériologiste with 6 years experience at Camus

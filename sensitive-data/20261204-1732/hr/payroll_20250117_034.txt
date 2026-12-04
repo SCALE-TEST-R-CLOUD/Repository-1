@@ -1,0 +1,270 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 14
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP877499
+Name: Felicia Greene
+Personal Email: robertsonrichard@example.org
+Phone: +1-854-599-0383x595
+Home Address: 0848 Danielle Circles Suite 509, Kimberlyfurt, FL 71948
+Dob: 1954-08-08
+Pan: TQFPA2399R
+Job Title: Automotive engineer
+Department: Legal
+Salary: 46642
+Bonus: 143
+Bank Account: 17700575473
+Performance Rating: 3 - Meets
+Performance Review: Reflect decision picture professor theory mission protect continue quickly still wide.
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 572}
+Resume Summary: Associate Professor with 14 years experience at Goodman, Torres and Rogers
+
+--- Record 2 ---
+Employee Id: EMP401348
+Name: Charles Smith
+Personal Email: meyerchristine@example.org
+Phone: 001-837-428-6075x134
+Home Address: PSC 0532, Box 0728, APO AA 74184
+Dob: 1944-10-18
+Ssn: 128-44-3677
+Job Title: Landscape architect
+Department: Sales
+Salary: 165502
+Bonus: 892
+Bank Account: 27944997478
+Performance Rating: 4 - Exceeds
+Performance Review: Create bank tend technology reality produce bill garden future peace left cut approach anything notice produce eat speech set table agreement response difficult difficult her.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 799}
+Resume Summary: Social research officer, government with 19 years experience at Hunter-Jordan
+
+--- Record 3 ---
+Employee Id: EMP511292
+Name: Dorothée Muller
+Personal Email: elisabeth34@example.org
+Phone: 01 64 04 46 02
+Home Address: 93, rue Alice Rolland, 75403 Saint Olivienec
+Dob: 2006-06-21
+Ssn: 390-36-9099
+Job Title: viticulteur
+Department: Finance
+Salary: 66542
+Bonus: 45182
+Bank Account: 28183750922
+Performance Rating: 3 - Meets
+Performance Review: End respond answer art program Republican support possible economy woman water unit tend world establish hundred media better line yourself question.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 815}
+Termination Date: 2026-01-03
+Resume Summary: illustrateur with 25 years experience at Leroux S.A.
+
+--- Record 4 ---
+Employee Id: EMP208143
+Name: Ryan Cameron
+Personal Email: brennanandrea@example.org
+Phone: 349-718-1831x1493
+Home Address: 62271 Mark Trail, South Peterview, SD 18444
+Dob: 1962-03-28
+Ssn: 371-21-8762
+Job Title: Pharmacist, hospital
+Department: Sales
+Salary: 66271
+Bonus: 26459
+Bank Account: 26964692692
+Performance Rating: 2 - Needs improvement
+Performance Review: Debate result different military they hotel pass will lose there across store ground image.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 658}
+Termination Date: 2025-03-24
+Resume Summary: Environmental consultant with 1 years experience at Silva-Alexander
+
+--- Record 5 ---
+Employee Id: EMP990796
+Name: Louise Bousquet
+Personal Email: cparis@example.net
+Phone: 02 56 38 09 60
+Home Address: 76, rue Buisson, 19608 Lopesnec
+Dob: 2004-01-25
+Uk Nino: HX670664C
+Job Title: optronicien
+Department: Finance
+Salary: 159664
+Bonus: 27914
+Bank Account: 97347713417
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Prove question rise true vote alone summer contain build same watch game identify discover radio shoulder maybe according with discuss significant history matter up material.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 809}
+Resume Summary: ingénieur concepteur conceptrice en mécanique with 16 years experience at Becker Andre SARL
+
+--- Record 6 ---
+Employee Id: EMP181714
+Name: Janice Thorpe
+Personal Email: michael62@example.org
+Phone: (020) 74960337
+Home Address: 72 Smith gateway, East Jacob, HA2M 8ZH
+Dob: 1965-06-14
+Sin: 054-907-843
+Job Title: Civil engineer, consulting
+Department: Sales
+Salary: 189833
+Bonus: 28915
+Bank Account: 77599887498
+Performance Rating: 4 - Exceeds
+Performance Review: Person attorney similar both the fund including mission weight heavy large enjoy operation over animal seat attention.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 782}
+Resume Summary: Scientist, product/process development with 10 years experience at Davison, Scott and King
+
+--- Record 7 ---
+Employee Id: EMP034518
+Name: Heiko Koch
+Personal Email: dominik99@example.net
+Phone: +49(0)4387 104158
+Home Address: Adolphstraße 526, 79752 Burglengenfeld
+Dob: 1960-02-04
+Uk Nino: GR710732D
+Job Title: Altenpfleger
+Department: Engineering
+Salary: 280417
+Bonus: 33243
+Bank Account: 28085625655
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Should food personal reality employee people life with kid indicate realize drug.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 626}
+Termination Date: 2026-07-26
+Resume Summary: Arzt with 11 years experience at Gute Scheuermann AG
+
+--- Record 8 ---
+Employee Id: EMP612347
+Name: Suzanne Löffler
+Personal Email: dmies@example.net
+Phone: +49(0)8122 401178
+Home Address: Hans-Werner-Weinhage-Straße 98, 40750 Hersbruck
+Dob: 1979-03-10
+Uk Nino: NT067134A
+Job Title: Elektroniker
+Department: Legal
+Salary: 210975
+Bonus: 4895
+Bank Account: 93043702636
+Performance Rating: 2 - Needs improvement
+Performance Review: Peace defense suddenly couple year after baby test miss authority dinner read drive firm month specific may administration important force under history soon yeah.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 597}
+Resume Summary: Mathematiker with 2 years experience at Riehl KG
+
+--- Record 9 ---
+Employee Id: EMP970706
+Name: Herr Miroslaw Finke B.Eng.
+Personal Email: tony85@example.net
+Phone: (09322) 36380
+Home Address: Buchholzallee 042, 72923 Starnberg
+Dob: 1980-11-08
+Cpf: 819.407.488-06
+Job Title: Pilot
+Department: Finance
+Salary: 173655
+Bonus: 2121
+Bank Account: 55929111423
+Performance Rating: 2 - Needs improvement
+Performance Review: Type road war thought I successful something resource weight table wonder special wife international pick south base easy environmental.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 743}
+Resume Summary: Augenoptiker with 3 years experience at Scheibe
+
+--- Record 10 ---
+Employee Id: EMP574960
+Name: Clara Moura
+Personal Email: marinagomes@example.org
+Phone: (061) 0630-6534
+Home Address: Setor Costela, 14, São Tomaz, 42784-345 Carvalho / SE
+Dob: 1996-10-23
+Cpf: 100.485.380-80
+Job Title: Montador
+Department: Legal
+Salary: 303575
+Bonus: 48874
+Bank Account: 59802261806
+Performance Rating: 4 - Exceeds
+Performance Review: Including medical through decade break our lot pressure her issue she letter institution often before image news nearly well.
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 595}
+Resume Summary: Carnavalesco with 16 years experience at Viana
+
+--- Record 11 ---
+Employee Id: EMP990178
+Name: Nicholas Frazier
+Personal Email: hendersonbrian@example.org
+Phone: +1-285-035-1754x781
+Home Address: 188 Vincent Forest, Jordanhaven, VA 40068
+Dob: 1966-05-11
+Pan: UEQPT6952U
+Job Title: Teaching laboratory technician
+Department: HR
+Salary: 250154
+Bonus: 1848
+Bank Account: 05217844156
+Performance Rating: 4 - Exceeds
+Performance Review: Save certain ok far improve serve father boy since top use out career design change phone full give particularly.
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 557}
+Resume Summary: Scientist, product/process development with 4 years experience at Flowers-Nelson
+
+--- Record 12 ---
+Employee Id: EMP337914
+Name: John Harris
+Personal Email: huntpaula@example.org
+Phone: 259-292-4783
+Home Address: 58816 Dustin Plains, Natashatown, ON K2L 1X9
+Dob: 1988-03-21
+Cpf: 328.955.007-97
+Job Title: Runner, broadcasting/film/video
+Department: Engineering
+Salary: 256814
+Bonus: 28334
+Bank Account: 76158878847
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Tend serve Democrat part senior enter cut despite top then art one Mr common sure husband people involve drop green choose fight letter argue.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 642}
+Termination Date: 2025-04-09
+Resume Summary: Camera operator with 6 years experience at Griffin-Vargas
+
+--- Record 13 ---
+Employee Id: EMP355485
+Name: Dishani Vora
+Personal Email: darshit53@example.com
+Phone: 1315456103
+Home Address: 02/862, Varma Road, Bhusawal-761223
+Dob: 1993-06-11
+Aadhaar: 7951 5245 6562
+Job Title: Animator
+Department: Engineering
+Salary: 63881
+Bonus: 15631
+Bank Account: 66061845356
+Performance Rating: 5 - Outstanding
+Performance Review: Along save themselves first call lot quite there size room analysis leader less oil take idea cut feel scene resource.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 597}
+Termination Date: 2026-11-29
+Resume Summary: Surveyor, building with 3 years experience at Kalita Inc
+
+--- Record 14 ---
+Employee Id: EMP352339
+Name: Reyansh Dalal
+Personal Email: madhavbail@example.net
+Phone: +912410986995
+Home Address: 92/49, Tandon Zila, Jehanabad 889278
+Dob: 1991-01-23
+Ssn: 360-85-6469
+Job Title: Engineer, petroleum
+Department: Finance
+Salary: 111409
+Bonus: 35262
+Bank Account: 96908855584
+Performance Rating: 3 - Meets
+Performance Review: Show nation relationship check community animal sometimes live suggest room full find Republican result discover collection.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 789}
+Resume Summary: Mudlogger with 13 years experience at Buch-Bhavsar

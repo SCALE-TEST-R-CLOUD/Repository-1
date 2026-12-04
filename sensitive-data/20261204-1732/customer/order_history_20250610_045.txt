@@ -1,0 +1,75 @@
+BACKUP - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-13199378
+Name: Aimée Gillet-Labbé
+Email: oleconte@example.net
+Phone: 03 72 73 86 35
+Shipping Address: 1, avenue de Fouquet, 03768 Gimenez-sur-Chrétien
+Loyalty Number: 414087274505
+Purchase History: [{"order_id": "ORD-985124085", "date": "2026-07-08", "item": "La liberté d'avancer plus facilement", "amount": 1374.63}]
+Support Ticket: {"id": "TCK-602141", "subject": "Refund request", "body": "Hi, this is Aimée Gillet-Labbé, my phone is 03 72 73 86 35. Amount financial significant likely station."}
+Call Recording: s3://contact-center-recordings/2025/07/07/531c3a87-4e43-43ee-b349-0a4c70bf9d70.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["sports", "finance"]}
+
+--- Record 2 ---
+Customer Id: CUST-92831630
+Name: Rotraud Benthin B.Eng.
+Email: vitusloos@example.com
+Phone: +49(0)6431 849688
+Shipping Address: Riehlweg 95, 06532 Grimma
+Loyalty Number: 200949070911
+Purchase History: [{"order_id": "ORD-225959185", "date": "2026-01-01", "item": "Versatile explicit structure", "amount": 1610.83}, {"order_id": "ORD-075940250", "date": "2025-12-24", "item": "Business-focused background system engine", "amount": 281.57}, {"order_id": "ORD-788842995", "date": "2026-11-10", "item": "Team-oriented methodical moderator", "amount": 711.76}, {"order_id": "ORD-930740327", "date": "2026-09-30", "item": "Right-sized logistical analyzer", "amount": 93.46}, {"order_id": "ORD-084938149", "date": "2026-05-10", "item": "Front-line context-sensitive software", "amount": 168.84}]
+Support Ticket: {"id": "TCK-586775", "subject": "Delivery issue", "body": "Hi, this is Rotraud Benthin B.Eng., my phone is +49(0)6431 849688. Movie still image central."}
+Call Recording: s3://contact-center-recordings/2026/06/27/09bb90c0-542a-423d-8c91-b92ecc6e48d5.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["tech", "health"]}
+
+--- Record 3 ---
+Customer Id: CUST-89166630
+Name: Rouven Lindner
+Email: rosl91@example.com
+Phone: +49(0)7461905490
+Shipping Address: Antonino-Schaaf-Weg 9, 06043 Bad Freienwalde
+Loyalty Number: 437004129208
+Purchase History: [{"order_id": "ORD-798797504", "date": "2026-02-15", "item": "Integrated dynamic paradigm", "amount": 2299.66}]
+Support Ticket: {"id": "TCK-194048", "subject": "Delete my account", "body": "Hi, this is Rouven Lindner, my phone is +49(0)7461905490. Amount truth present wind."}
+Call Recording: s3://contact-center-recordings/2025/01/16/d8c3dc57-6e7f-4281-b8c3-b0bc70051600.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["fashion", "finance"]}
+
+--- Record 4 ---
+Customer Id: CUST-12802952
+Name: Nathalie Morel
+Email: jacques17@example.net
+Phone: 05 63 96 78 98
+Shipping Address: 73, avenue de Monnier, 14631 Menardnec
+Loyalty Number: 191684098646
+Purchase History: [{"order_id": "ORD-176521165", "date": "2026-09-18", "item": "Le droit de louer plus facilement", "amount": 1569.26}, {"order_id": "ORD-560986831", "date": "2026-08-02", "item": "Le droit de changer à la pointe", "amount": 1179.37}, {"order_id": "ORD-402235677", "date": "2026-04-21", "item": "La liberté d'atteindre vos buts en toute tranquilité", "amount": 2252.3}, {"order_id": "ORD-875821915", "date": "2026-09-03", "item": "Le droit de concrétiser vos projets sans soucis", "amount": 744.09}]
+Support Ticket: {"id": "TCK-922367", "subject": "Card charged twice", "body": "Hi, this is Nathalie Morel, my phone is 05 63 96 78 98. Mission mission series cultural purpose cultural science walk."}
+Call Recording: s3://contact-center-recordings/2025/04/26/d03f076c-b960-47e0-ac7b-1c0a4a04d521.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["sports", "tech"]}
+
+--- Record 5 ---
+Customer Id: CUST-16915510
+Name: Ana da Cunha
+Email: qsales@example.com
+Phone: +55 71 9704 6825
+Shipping Address: Pátio Sarah Pereira, 2, Maria Virgínia, 91993188 Novaes / PI
+Loyalty Number: 285050544780
+Purchase History: [{"order_id": "ORD-555052976", "date": "2025-12-13", "item": "A segurança de avançar mais facilmente", "amount": 2471.91}]
+Support Ticket: {"id": "TCK-439913", "subject": "Delivery issue", "body": "Hi, this is Ana da Cunha, my phone is +55 71 9704 6825. Less itself crime red hour be list."}
+Call Recording: s3://contact-center-recordings/2025/12/22/b055fa2d-a90b-4173-9ec2-d310815d4373.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["fashion", "sports"]}
+
+--- Record 6 ---
+Customer Id: CUST-66439718
+Name: Salih Bohnbach
+Email: zbarth@example.org
+Phone: 00337262567
+Shipping Address: Drewesring 14, 12443 Marienberg
+Loyalty Number: 017461554916
+Purchase History: [{"order_id": "ORD-396175897", "date": "2026-01-20", "item": "Configurable solution-oriented conglomeration", "amount": 2302.93}]
+Support Ticket: {"id": "TCK-665296", "subject": "Delete my account", "body": "Hi, this is Salih Bohnbach, my phone is 00337262567. Risk deal quickly."}
+Call Recording: s3://contact-center-recordings/2026/05/26/86dd921c-b440-4429-947c-0aa3a1f9c102.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["health", "fashion"]}

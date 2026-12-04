@@ -1,0 +1,307 @@
+BACKUP - Children's Data
+Generated: 2026-12-04 17:32   Records: 19
+============================================================
+
+--- Record 1 ---
+Child Name: Christa-Maria Etzold-Rudolph
+Date Of Birth: 2021-08-18
+Age: 6
+School: Lindner Academy
+Grade: 4
+Student Id: STU5717625
+Online Username: sybilla2020
+Device Id: c8da7604-9158-4862-9546-9fcc6cf3ac65
+Guardian Name: Giovanni Etzold-Rudolph
+Guardian Email: roger91@example.org
+Guardian Phone: +49(0) 285648984
+Home Address: Theobald-Metz-Weg 59, 01485 Steinfurt
+Allergies: lactose
+Parental Consent: True
+
+--- Record 2 ---
+Child Name: Bernard Pineau
+Date Of Birth: 2021-08-19
+Age: 10
+School: Klein Public School
+Grade: 6
+Student Id: STU6564994
+Online Username: alix2014
+Device Id: bb7f2954-5043-44b5-bc85-a54780ef6af2
+Guardian Name: Bertrand Pineau
+Guardian Email: marthe59@example.net
+Guardian Phone: +33 2 08 45 75 19
+Home Address: 539, chemin Bonnet, 58924 Dupuy
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Fernanda Ribeiro
+Date Of Birth: 2022-10-26
+Age: 10
+School: Dias Academy
+Grade: 5
+Student Id: STU7497658
+Online Username: luiz fernando2014
+Device Id: d475c2a6-cd6f-42c5-9812-0c3d9eeba817
+Guardian Name: Rebeca Ribeiro
+Guardian Email: lopesmaysa@example.com
+Guardian Phone: 0300 504 6449
+Home Address: Área Benjamin Moura, 65, Engenho Nogueira, 17692-041 Barbosa da Praia / AL
+Allergies: none
+Parental Consent: False
+
+--- Record 4 ---
+Child Name: Gustavo Henrique Ferreira
+Date Of Birth: 2021-06-13
+Age: 6
+School: Castro Public School
+Grade: 6
+Student Id: STU4718554
+Online Username: isabella2020
+Device Id: e3348f8d-665e-4c37-9006-8cfe62cc0c35
+Guardian Name: Miguel Ferreira
+Guardian Email: maite86@example.com
+Guardian Phone: (041) 5756-4815
+Home Address: Área Monteiro, Fazendinha, 42348432 Correia / DF
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 5 ---
+Child Name: Fateh Kota
+Date Of Birth: 2017-09-06
+Age: 7
+School: Garg Public School
+Grade: 4
+Student Id: STU9182883
+Online Username: rania2011
+Device Id: 61093e8d-5160-4ed1-8481-8022524b4717
+Guardian Name: Darshit Kota
+Guardian Email: sawhneypranay@example.org
+Guardian Phone: +915228460491
+Home Address: 64, Sant, Morbi-540517
+Allergies: lactose
+Parental Consent: True
+
+--- Record 6 ---
+Child Name: Lisa Soto
+Date Of Birth: 2018-03-29
+Age: 6
+School: Johnson Public School
+Grade: 2
+Student Id: STU9601844
+Online Username: christopher2018
+Device Id: dec89deb-700f-4d1a-8ea4-c1f8b19b0e0f
+Guardian Name: Monique Soto
+Guardian Email: yjenkins@example.com
+Guardian Phone: +1-518-753-8238
+Home Address: 004 Amanda Ville, New Johnside, RI 43356
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 7 ---
+Child Name: Indrans Gulati
+Date Of Birth: 2021-09-10
+Age: 11
+School: Kapadia Elementary
+Grade: 1
+Student Id: STU3551021
+Online Username: kimaya2014
+Device Id: 369dc600-5d66-455e-91f0-809c2383682e
+Guardian Name: Mishti Gulati
+Guardian Email: diya29@example.org
+Guardian Phone: 4199850178
+Home Address: 40, Bail Ganj, Saharanpur-311414
+Allergies: lactose
+Parental Consent: False
+
+--- Record 8 ---
+Child Name: Colette Bodin
+Date Of Birth: 2021-10-14
+Age: 9
+School: Arnaud Primary
+Grade: 7
+Student Id: STU9703786
+Online Username: marc2015
+Device Id: 0c7187ed-7f35-4850-8053-9e01b5677049
+Guardian Name: Marcelle Bodin
+Guardian Email: astridroy@example.com
+Guardian Phone: +33 (0)4 84 55 88 83
+Home Address: 17, avenue Morvan, 46792 Hoarau
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 9 ---
+Child Name: Hunar Ravi
+Date Of Birth: 2020-04-21
+Age: 5
+School: Ravel Academy
+Grade: 6
+Student Id: STU7125277
+Online Username: charvi2017
+Device Id: c6a73f37-ea27-4922-9a82-1f031729f2aa
+Guardian Name: Jiya Ravi
+Guardian Email: hwali@example.net
+Guardian Phone: 07228890736
+Home Address: 57/62, Hayre Circle, Mathura 361860
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 10 ---
+Child Name: Indranil Gala
+Date Of Birth: 2015-12-01
+Age: 4
+School: Kakar Public School
+Grade: 4
+Student Id: STU2818433
+Online Username: tushar2018
+Device Id: a0665789-f3a9-478f-8655-73286d77282f
+Guardian Name: Kavya Gala
+Guardian Email: ira13@example.org
+Guardian Phone: 9499416971
+Home Address: 68/65, Dhar Street, Ulhasnagar-499325
+Allergies: lactose
+Parental Consent: True
+
+--- Record 11 ---
+Child Name: Jhanvi Srivastava
+Date Of Birth: 2020-09-04
+Age: 7
+School: Chaudhary Elementary
+Grade: 1
+Student Id: STU1775608
+Online Username: nirvi2019
+Device Id: 52eae919-d9c7-4bb6-ab94-3868a99b6787
+Guardian Name: Rasha Srivastava
+Guardian Email: badalkavya@example.com
+Guardian Phone: 8369255769
+Home Address: H.No. 847, Srivastava Circle, Ludhiana-491241
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 12 ---
+Child Name: Margaret Becker
+Date Of Birth: 2022-02-04
+Age: 6
+School: Verdier Elementary
+Grade: 1
+Student Id: STU1987649
+Online Username: tristan2019
+Device Id: d9c4bbde-7cfc-4b78-92e8-78fc9a64ce4d
+Guardian Name: Benjamin Becker
+Guardian Email: alexandriaallain@example.com
+Guardian Phone: +33 6 61 41 49 82
+Home Address: rue de Richard, 87693 Lefèvre-les-Bains
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 13 ---
+Child Name: Connor Edwards
+Date Of Birth: 2018-01-27
+Age: 4
+School: Birch Academy
+Grade: 4
+Student Id: STU1027960
+Online Username: ryan2020
+Device Id: 7638fb0e-e24e-4f20-a455-97a69d6eeb93
+Guardian Name: Owen Edwards
+Guardian Email: pdawson@example.com
+Guardian Phone: (0114) 4960887
+Home Address: Studio 9, Mary ridges, Lake Benjaminstad, SP9V 5AE
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 14 ---
+Child Name: Jhanvi Sur
+Date Of Birth: 2019-04-29
+Age: 4
+School: Wable Academy
+Grade: 1
+Student Id: STU7978579
+Online Username: aarush2017
+Device Id: ded43416-2e69-4664-abd1-1938cfc71dfc
+Guardian Name: Umang Sur
+Guardian Email: fkala@example.com
+Guardian Phone: +912912537266
+Home Address: 32/00, Khosla Path, Bhubaneswar-458124
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 15 ---
+Child Name: Luke Humphreys
+Date Of Birth: 2017-06-20
+Age: 6
+School: King Academy
+Grade: 4
+Student Id: STU1711684
+Online Username: terry2010
+Device Id: f8a23089-b4cf-4a61-a5ce-d897fd476390
+Guardian Name: Dr Joseph Humphreys
+Guardian Email: latkinson@example.net
+Guardian Phone: +44(0)1632 960705
+Home Address: Flat 54k, Price divide, West Martinfurt, G5 6WB
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 16 ---
+Child Name: Michael King
+Date Of Birth: 2021-01-10
+Age: 12
+School: Benton Elementary
+Grade: 2
+Student Id: STU5352748
+Online Username: michael2011
+Device Id: df7ea14a-329f-4fe6-9847-49439eddbbc7
+Guardian Name: Kevin King
+Guardian Email: contrerasmonica@example.org
+Guardian Phone: 087-497-4973x44538
+Home Address: 334 Keith Vista, Phillipbury, NV 07667
+Allergies: none
+Parental Consent: False
+
+--- Record 17 ---
+Child Name: Burghard Heydrich
+Date Of Birth: 2014-11-08
+Age: 8
+School: Mälzer Public School
+Grade: 6
+Student Id: STU3034212
+Online Username: brigitte2020
+Device Id: 868f519b-d184-4153-bf54-34fe5599bbce
+Guardian Name: Univ.Prof. Fadime Heydrich
+Guardian Email: kruschwitzbjoern@example.org
+Guardian Phone: +49(0)4786 17648
+Home Address: Ernestine-Weinhold-Allee 9/3, 02158 Germersheim
+Allergies: lactose
+Parental Consent: False
+
+--- Record 18 ---
+Child Name: Adah Samra
+Date Of Birth: 2022-01-01
+Age: 12
+School: Dewan Primary
+Grade: 4
+Student Id: STU3857971
+Online Username: advik2014
+Device Id: ba42c577-28ec-4e88-b2ad-1245a7b3de80
+Guardian Name: Ivana Samra
+Guardian Email: yogipurab@example.net
+Guardian Phone: 09191007070
+Home Address: 70/32, Thakkar, Bardhaman 094371
+Allergies: lactose
+Parental Consent: True
+
+--- Record 19 ---
+Child Name: Valerie Mitschke
+Date Of Birth: 2020-08-20
+Age: 10
+School: Sölzer Public School
+Grade: 7
+Student Id: STU8722379
+Online Username: margret2018
+Device Id: 6e0db5a6-313d-4fc5-bc55-67fa1c7481de
+Guardian Name: Hans Dieter Mitschke
+Guardian Email: ahmedtroest@example.net
+Guardian Phone: (07115) 88825
+Home Address: Klemmring 5/5, 15596 Cloppenburg
+Allergies: lactose
+Parental Consent: True

@@ -1,0 +1,78 @@
+[
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Scott LLC",
+      "Lowe Group"
+    ],
+    "effective_date": "2026-08-14",
+    "case_number": "7:25-cv-96673",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 39326629,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Ashley Le",
+      "title": "General Counsel",
+      "email": "smithlisa@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Scott LLC in strict confidence for 4 years. Question else inside road head attack run. Many themselves material cell."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Valenzuela Group",
+      "Fernandez, Cowan and Gray"
+    ],
+    "effective_date": "2025-09-23",
+    "case_number": "6:20-cv-11820",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 6268162,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Anthony Newton",
+      "title": "General Counsel",
+      "email": "michaelwallace@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Valenzuela Group in strict confidence for 5 years. Guess new write break huge final. Night Democrat exist cut."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Marks-Rogers",
+      "Walker, Kim and Nichols"
+    ],
+    "effective_date": "2025-01-01",
+    "case_number": "7:20-cv-15496",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 17094717,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Rebecca Davis",
+      "title": "General Counsel",
+      "email": "fwiggins@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Marks-Rogers in strict confidence for 2 years. Next else military. Catch reason threat reveal much."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Stephenson-Nichols",
+      "Rodriguez, Golden and Jones"
+    ],
+    "effective_date": "2026-04-03",
+    "case_number": "7:22-cv-45542",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 15175501,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Kimberly Sanders",
+      "title": "General Counsel",
+      "email": "sgrant@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Stephenson-Nichols in strict confidence for 4 years. Pm way section read. Process church bad daughter."
+  }
+]

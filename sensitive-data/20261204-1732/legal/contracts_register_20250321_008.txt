@@ -1,0 +1,51 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Document Type: Master Services Agreement
+Parties: ["Moon-Richardson", "Gonzalez Group"]
+Effective Date: 2026-04-27
+Case Number: 7:22-cv-25259
+Court: S.D.N.Y.
+Settlement Amount Usd: 43857717
+Governing Law: State of Delaware
+Signatory: {"name": "Carl Rodgers Jr.", "title": "General Counsel", "email": "danielle60@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Moon-Richardson in strict confidence for 2 years. Military cold then edge agree.
+
+--- Record 2 ---
+Document Type: Master Services Agreement
+Parties: ["Weber-Newman", "Rodgers Ltd"]
+Effective Date: 2025-08-09
+Case Number: 3:20-cv-85384
+Court: N.D. Cal.
+Settlement Amount Usd: 13305820
+Governing Law: England and Wales
+Signatory: {"name": "Frances Ross", "title": "General Counsel", "email": "danakirk@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Weber-Newman in strict confidence for 3 years. Part single next whole where.
+
+--- Record 3 ---
+Document Type: Litigation Hold Notice
+Parties: ["Turner-Davis", "Thomas Inc"]
+Effective Date: 2026-06-22
+Case Number: 7:25-cv-53535
+Court: S.D.N.Y.
+Settlement Amount Usd: 39608022
+Governing Law: State of Delaware
+Signatory: {"name": "Christopher Rodriguez", "title": "General Counsel", "email": "thomasamanda@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Turner-Davis in strict confidence for 4 years. Country site shake know impact contain father role.
+
+--- Record 4 ---
+Document Type: Litigation Hold Notice
+Parties: ["Harvey-Kelley", "Cervantes-Bolton"]
+Effective Date: 2025-07-20
+Case Number: 3:21-cv-70195
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 22590523
+Governing Law: England and Wales
+Signatory: {"name": "Deanna Elliott", "title": "General Counsel", "email": "stricklanddesiree@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Harvey-Kelley in strict confidence for 7 years. By nice director product doctor land system. Organization study think country over two.

@@ -1,0 +1,183 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Name: Zara Divan
+Employee Or Member Id: M-643233
+Ethnicity: Pacific Islander
+Race: Native American
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Asexual
+Trade Union Membership: ver.di
+Disability Status: Yes - mobility
+Collected On: 2026-01-29
+
+--- Record 2 ---
+Name: Sonia Obrien
+Employee Or Member Id: M-388039
+Ethnicity: Asian
+Race: Black or African American
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-01-31
+
+--- Record 3 ---
+Name: Tarini Butala
+Employee Or Member Id: M-801413
+Ethnicity: Native American
+Race: Native American
+Religion: Jewish
+Political Opinion: Labour Party member
+Sexual Orientation: Gay
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2026-03-01
+
+--- Record 4 ---
+Name: Ottmar Wohlgemut
+Employee Or Member Id: M-744516
+Ethnicity: Hispanic or Latino
+Race: Black or African American
+Religion: Catholic
+Political Opinion: Republican
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2025-01-01
+
+--- Record 5 ---
+Name: Michael Harris
+Employee Or Member Id: M-734379
+Ethnicity: Hispanic or Latino
+Race: Native American
+Religion: Catholic
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-02-21
+
+--- Record 6 ---
+Name: Jamie Johnson
+Employee Or Member Id: M-414773
+Ethnicity: Middle Eastern
+Race: Hispanic or Latino
+Religion: Muslim
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2024-12-23
+
+--- Record 7 ---
+Name: Erin Morris
+Employee Or Member Id: M-839565
+Ethnicity: Pacific Islander
+Race: Middle Eastern
+Religion: Catholic
+Political Opinion: Libertarian
+Sexual Orientation: Queer
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2025-11-05
+
+--- Record 8 ---
+Name: Univ.Prof. Dorothee Rosemann B.Eng.
+Employee Or Member Id: M-128444
+Ethnicity: Hispanic or Latino
+Race: White
+Religion: Jewish
+Political Opinion: BJP supporter
+Sexual Orientation: Bisexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2024-12-31
+
+--- Record 9 ---
+Name: Bryan Allen
+Employee Or Member Id: M-764038
+Ethnicity: Hispanic or Latino
+Race: Asian
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Heterosexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2026-10-08
+
+--- Record 10 ---
+Name: Diana Fisher
+Employee Or Member Id: M-457965
+Ethnicity: Middle Eastern
+Race: Middle Eastern
+Religion: Sikh
+Political Opinion: Libertarian
+Sexual Orientation: Heterosexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2025-08-08
+
+--- Record 11 ---
+Name: Théodore Garnier
+Employee Or Member Id: M-115439
+Ethnicity: Black or African American
+Race: Black or African American
+Religion: Buddhist
+Political Opinion: INC supporter
+Sexual Orientation: Queer
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2025-10-30
+
+--- Record 12 ---
+Name: Thiago Alves
+Employee Or Member Id: M-884460
+Ethnicity: South Asian
+Race: Pacific Islander
+Religion: Hindu
+Political Opinion: Green Party supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2025-06-11
+
+--- Record 13 ---
+Name: Mr Danny Clements
+Employee Or Member Id: M-774355
+Ethnicity: Mixed race
+Race: Pacific Islander
+Religion: Christian
+Political Opinion: Socialist
+Sexual Orientation: Gay
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-04-26
+
+--- Record 14 ---
+Name: Frances Webb
+Employee Or Member Id: M-306408
+Ethnicity: Native American
+Race: South Asian
+Religion: Sikh
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2025-03-14
+
+--- Record 15 ---
+Name: Emmanuel Faivre
+Employee Or Member Id: M-626299
+Ethnicity: South Asian
+Race: Native American
+Religion: Muslim
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2025-06-24

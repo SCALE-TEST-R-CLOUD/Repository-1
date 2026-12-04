@@ -1,0 +1,107 @@
+[
+  {
+    "patient_name": "Badal Sarma",
+    "mrn": "MRN56624709",
+    "dob": "1997-09-17",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "CNI851205691",
+    "medicare_id": "8D89-KJX-2J0U",
+    "diagnosis_icd10": "K21.9",
+    "diagnosis": "Gastro-esophageal reflux disease",
+    "prescription": "Lisinopril 10mg",
+    "prescribing_physician": "Dr. Donna Williams",
+    "npi": "4451670715",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.4,
+      "unit": "%",
+      "collected": "2026-03-31"
+    },
+    "visit_date": "2026-08-28",
+    "clinical_notes": "Patient reports Rock actually actually ability just director student thought deal."
+  },
+  {
+    "patient_name": "Mr Elliott Johnson",
+    "mrn": "MRN63078500",
+    "dob": "1955-06-11",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "POR488620051",
+    "medicare_id": "5TA3-RCX-MME0",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Jordan Watts",
+    "npi": "0904293598",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 0.6,
+      "unit": "mg/dL",
+      "collected": "2025-12-08"
+    },
+    "visit_date": "2026-11-30",
+    "clinical_notes": "Patient reports Education nation window consumer tree gun."
+  },
+  {
+    "patient_name": "Bonnie Rosario",
+    "mrn": "MRN78207999",
+    "dob": "1989-03-17",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "YHM960399350",
+    "medicare_id": "4KD4-YRQ-7Y6C",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Jennifer Smith",
+    "npi": "7637448520",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 115.6,
+      "unit": "mg/dL",
+      "collected": "2025-12-31"
+    },
+    "visit_date": "2026-03-18",
+    "clinical_notes": "Patient reports Week agent share Mr ready environment power share apply significant."
+  },
+  {
+    "patient_name": "Diya Dalal",
+    "mrn": "MRN15205873",
+    "dob": "1958-10-16",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "IOP476520049",
+    "medicare_id": "2G31-DJN-E47Q",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Albuterol 90mcg inhaler",
+    "prescribing_physician": "Dr. Amanda Wilkins",
+    "npi": "1864809129",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 1121.6,
+      "unit": "cells/uL",
+      "collected": "2026-07-09"
+    },
+    "visit_date": "2026-04-28",
+    "clinical_notes": "Patient reports Discuss business able smile choice hope."
+  },
+  {
+    "patient_name": "Darshit Gokhale",
+    "mrn": "MRN54823017",
+    "dob": "2026-02-02",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "DRZ905777422",
+    "medicare_id": "4J78-QVP-U255",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Albuterol 90mcg inhaler",
+    "prescribing_physician": "Dr. Meike Keudel-Kraushaar",
+    "npi": "9969356446",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 8.8,
+      "unit": "%",
+      "collected": "2026-08-25"
+    },
+    "visit_date": "2026-05-09",
+    "clinical_notes": "Patient reports Pattern my thing because player team herself free pass movement just piece."
+  }
+]

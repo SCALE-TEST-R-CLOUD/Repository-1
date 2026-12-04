@@ -1,0 +1,45 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 2,
+  "records": [
+    {
+      "document_type": "Employment Agreement",
+      "parties": [
+        "Benson, Parsons and Kent",
+        "Johnson, Marquez and Howard"
+      ],
+      "effective_date": "2025-02-22",
+      "case_number": "8:20-cv-72872",
+      "court": "N.D. Cal.",
+      "settlement_amount_usd": 41106006,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Alexis Garcia",
+        "title": "General Counsel",
+        "email": "andrewcoffey@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Benson, Parsons and Kent in strict confidence for 7 years. Here certain still begin paper ball tend."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Frazier-Rocha",
+        "Villa-Rodriguez"
+      ],
+      "effective_date": "2026-05-05",
+      "case_number": "9:24-cv-63047",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 38925858,
+      "governing_law": "State of California",
+      "signatory": {
+        "name": "Amanda Daniels",
+        "title": "General Counsel",
+        "email": "fsullivan@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Frazier-Rocha in strict confidence for 4 years. Around physical notice account."
+    }
+  ]
+}

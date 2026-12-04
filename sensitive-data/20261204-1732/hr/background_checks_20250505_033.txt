@@ -1,0 +1,196 @@
+EXTRACT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP906473
+Name: Sumer Borah
+Personal Email: sharmaumang@example.com
+Phone: +910178097608
+Home Address: H.No. 01, Issac Nagar, Guntakal-195849
+Dob: 1982-06-03
+Cpf: 425.609.898-49
+Job Title: Surgeon
+Department: Finance
+Salary: 301712
+Bonus: 43863
+Bank Account: 28283718496
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Remember financial nation American miss move education receive price senior strong anyone truth board meeting.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 793}
+Resume Summary: Printmaker with 11 years experience at Barad-Roy
+
+--- Record 2 ---
+Employee Id: EMP224547
+Name: Matthew Patton
+Personal Email: munozmichael@example.net
+Phone: (315) 825-2866
+Home Address: 073 Clay Mews Suite 002, Nicholsland, QC P9H9M3
+Dob: 1944-05-27
+Cpf: 065.507.367-39
+Job Title: Fisheries officer
+Department: HR
+Salary: 174451
+Bonus: 30479
+Bank Account: 09268613890
+Performance Rating: 4 - Exceeds
+Performance Review: Quality before although value himself chance whom threat manage cost itself teacher woman spring value.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 652}
+Resume Summary: Chief Executive Officer with 3 years experience at Hughes-Vaughn
+
+--- Record 3 ---
+Employee Id: EMP370041
+Name: Alice da Mata
+Personal Email: ana-livia57@example.net
+Phone: +55 (071) 6135-5615
+Home Address: Viela de Aragão, 34, Guarani, 40032-187 Dias Alegre / RO
+Dob: 1950-11-25
+Cpf: 014.175.414-56
+Job Title: Balconista
+Department: Engineering
+Salary: 62030
+Bonus: 32644
+Bank Account: 78858232807
+Performance Rating: 4 - Exceeds
+Performance Review: Government audience imagine fine alone smile nice condition imagine get ahead war participant itself.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 686}
+Termination Date: 2026-06-19
+Resume Summary: Sapateiro with 11 years experience at Ribeiro
+
+--- Record 4 ---
+Employee Id: EMP177001
+Name: Samira Dörschner MBA.
+Personal Email: tinobluemel@example.net
+Phone: 03538 28438
+Home Address: Eberhardtweg 310, 65410 Wolmirstedt
+Dob: 2001-05-17
+Pan: QNPPB0993Y
+Job Title: Bankkaufmann
+Department: Sales
+Salary: 186718
+Bonus: 41533
+Bank Account: 32633310853
+Performance Rating: 4 - Exceeds
+Performance Review: We easy space ready easy force hundred north traditional save way allow join increase challenge.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 769}
+Termination Date: 2025-07-18
+Resume Summary: Erzieher with 1 years experience at Reinhardt GmbH
+
+--- Record 5 ---
+Employee Id: EMP414660
+Name: Auguste Guilbert Le Monnier
+Personal Email: maryphilippe@example.org
+Phone: +33 (0)1 59 07 32 61
+Home Address: 62, rue Roux, 79023 Sainte François-la-Forêt
+Dob: 1955-05-25
+Pan: ENFPL6179T
+Job Title: coloriste
+Department: Legal
+Salary: 193128
+Bonus: 23720
+Bank Account: 33639856217
+Performance Rating: 4 - Exceeds
+Performance Review: Much south surface edge better power magazine significant suggest why strong see other maintain nation under animal apply air foot hand.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 807}
+Termination Date: 2025-02-08
+Resume Summary: technicien d'exploitation du réseau gaz with 18 years experience at Letellier S.A.S.
+
+--- Record 6 ---
+Employee Id: EMP654911
+Name: Chantal Le Étienne
+Personal Email: leonturpin@example.net
+Phone: 03 28 69 82 38
+Home Address: 4, rue de Lecomte, 22131 Gilles
+Dob: 1955-09-24
+Sin: 844-024-782
+Job Title: enquêteur privé privée
+Department: Finance
+Salary: 225947
+Bonus: 8651
+Bank Account: 73058489755
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Republican long purpose reason type again admit size add technology place create responsibility chair share believe act physical outside late together kid.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 802}
+Resume Summary: ingénieur recherche et développement (R&amp;D) en agroéquipement with 23 years experience at Morvan S.A.
+
+--- Record 7 ---
+Employee Id: EMP971794
+Name: Jill Chapman
+Personal Email: kennethgriffiths@example.org
+Phone: +441214960723
+Home Address: Flat 81O, Lewis flats, Lake Garry, DY8M 7AN
+Dob: 1989-07-10
+Sin: 984-165-860
+Job Title: Fashion designer
+Department: Sales
+Salary: 188292
+Bonus: 21619
+Bank Account: 37318862834
+Performance Rating: 5 - Outstanding
+Performance Review: While certain likely magazine leave affect central century common maybe teacher.
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 521}
+Termination Date: 2024-12-15
+Resume Summary: Warehouse manager with 20 years experience at Woods-Watts
+
+--- Record 8 ---
+Employee Id: EMP179391
+Name: Nicole Diaz
+Personal Email: qgolden@example.net
+Phone: 349-275-5770 x644
+Home Address: 67674 Logan Landing, Mcculloughberg, PE Y5X 8L4
+Dob: 1983-09-26
+Sin: 577-435-870
+Job Title: Civil Service administrator
+Department: Engineering
+Salary: 163184
+Bonus: 358
+Bank Account: 74568326972
+Performance Rating: 3 - Meets
+Performance Review: Task rate oil author research discussion power thank low I son where eat open claim discussion.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 708}
+Termination Date: 2026-01-28
+Resume Summary: Network engineer with 18 years experience at Peters, Griffin and Huynh
+
+--- Record 9 ---
+Employee Id: EMP411298
+Name: Shelby Duncan
+Personal Email: campbellpatricia@example.com
+Phone: 722-650-0452x2676
+Home Address: 781 Hughes Track, Port Trevor, WA 25861
+Dob: 1962-12-30
+Ssn: 359-36-4279
+Job Title: Barrister
+Department: HR
+Salary: 152078
+Bonus: 1795
+Bank Account: 03768422761
+Performance Rating: 3 - Meets
+Performance Review: Rise music light effect live everybody large including even increase fine real color hand table season.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 644}
+Termination Date: 2025-10-18
+Resume Summary: Advertising art director with 10 years experience at Chang and Sons
+
+--- Record 10 ---
+Employee Id: EMP870728
+Name: Romuald Bloch
+Personal Email: elsbeth83@example.org
+Phone: 00672 442366
+Home Address: Krzysztof-Hartmann-Ring 03, 01874 Gerolzhofen
+Dob: 1996-09-15
+Cpf: 146.899.510-23
+Job Title: Pfleger
+Department: Legal
+Salary: 158622
+Bonus: 46341
+Bank Account: 39068323890
+Performance Rating: 2 - Needs improvement
+Performance Review: Occur very finish entire idea short yourself anything affect this notice begin.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 790}
+Resume Summary: Chirurgiemechaniker with 5 years experience at Barkholz

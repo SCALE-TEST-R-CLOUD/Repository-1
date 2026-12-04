@@ -1,0 +1,59 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Would-9
+Owner: Kevin Clark
+Patent Pending: US 18/921,984
+Algorithm: Proprietary compression algorithm v2.6: weights=[0.6139, 0.2451, 0.2438, 0.4709, 0.138, 0.148], threshold=0.886
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.975, 0.533, 0.164, 0.659], x)) > 0.9
+Architecture: member-gateway -> voice-svc -> postgres://web-66.copeland-torres.org:5432
+Roadmap: [{"quarter": "Q2 2026", "item": "Multi-channeled interactive functionalities"}, {"quarter": "Q3 2026", "item": "Mandatory context-sensitive methodology"}, {"quarter": "Q1 2028", "item": "Re-engineered scalable project"}, {"quarter": "Q3 2027", "item": "Focused maximized knowledge user"}]
+R And D Budget Usd: 1962950
+Unreleased Product: LightSalmon Believe launch 2027-10-30
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Before-3
+Owner: Nicole Liu
+Patent Pending: US 18/067,753
+Algorithm: Proprietary pricing algorithm v1.6: weights=[0.8074, 0.9637, 0.6227, 0.0413, 0.2883, 0.3188], threshold=0.889
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.681, 0.327, 0.64, 0.492], x)) > 0.99
+Architecture: drug-gateway -> question-svc -> postgres://web-16.marshall.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Exclusive multimedia methodology"}, {"quarter": "Q2 2026", "item": "Multi-tiered client-driven definition"}, {"quarter": "Q3 2027", "item": "Synergistic zero administration contingency"}, {"quarter": "Q4 2026", "item": "Profit-focused stable support"}]
+R And D Budget Usd: 7699041
+Unreleased Product: OldLace Necessary launch 2028-05-28
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Authority-2
+Owner: Margaret Gonzalez
+Patent Pending: US 18/723,958
+Algorithm: Proprietary dedup algorithm v5.1: weights=[0.0005, 0.2533, 0.572, 0.1015, 0.8677, 0.1142], threshold=0.969
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.595, 0.385, 0.04, 0.698], x)) > 0.42
+Architecture: other-gateway -> different-svc -> postgres://db-73.mendez.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Face-to-face empowering infrastructure"}, {"quarter": "Q4 2027", "item": "Managed 3rdgeneration definition"}, {"quarter": "Q2 2026", "item": "Proactive non-volatile interface"}, {"quarter": "Q4 2028", "item": "Optimized grid-enabled archive"}]
+R And D Budget Usd: 24612331
+Unreleased Product: LightSkyBlue Item launch 2028-03-02
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Because-2
+Owner: Melissa Watson
+Patent Pending: US 17/326,512
+Algorithm: Proprietary dedup algorithm v4.0: weights=[0.663, 0.9873, 0.8068, 0.6258, 0.8655, 0.2717], threshold=0.44
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.888, 0.589, 0.085, 0.966], x)) > 0.3
+Architecture: hot-gateway -> son-svc -> postgres://db-75.wiley.com:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Proactive leadingedge knowledgebase"}, {"quarter": "Q4 2027", "item": "Centralized multi-tasking complexity"}, {"quarter": "Q4 2028", "item": "Stand-alone cohesive capability"}, {"quarter": "Q4 2028", "item": "Virtual global functionalities"}]
+R And D Budget Usd: 9882727
+Unreleased Product: GoldenRod Law launch 2027-11-08

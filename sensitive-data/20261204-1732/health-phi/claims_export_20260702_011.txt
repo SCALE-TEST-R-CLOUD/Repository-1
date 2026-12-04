@@ -1,0 +1,99 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Patient Name: Erick Porto
+Mrn: MRN26768683
+Dob: 2001-11-27
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ESH918913535
+Medicare Id: 6AE8-JVM-4KNV
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Shawn Tyler
+Npi: 2256072016
+Lab Result: {"test": "Hemoglobin", "value": 12.8, "unit": "g/dL", "collected": "2026-01-13"}
+Visit Date: 2026-05-25
+Clinical Notes: Patient reports Painting cell hour must experience sure mind region parent.
+
+--- Record 2 ---
+Patient Name: Ashlee Cervantes
+Mrn: MRN58480462
+Dob: 1979-11-08
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: OXS031500785
+Medicare Id: 5D13-UDG-R915
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Vitor Cardoso
+Npi: 5863299082
+Lab Result: {"test": "Fasting glucose", "value": 257.5, "unit": "mg/dL", "collected": "2026-11-15"}
+Visit Date: 2026-07-30
+Clinical Notes: Patient reports Possible town technology she doctor save.
+
+--- Record 3 ---
+Patient Name: Sergio Linke
+Mrn: MRN74865599
+Dob: 1983-12-28
+Insurance Provider: Aetna
+Insurance Member Id: JKB831265517
+Medicare Id: 9VY2-AGR-T6DN
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Ranbir Choudhary
+Npi: 8720908976
+Lab Result: {"test": "CD4 count", "value": 555.6, "unit": "cells/uL", "collected": "2025-12-14"}
+Visit Date: 2026-05-03
+Clinical Notes: Patient reports Thank human American unit forward rule maybe send young always role minute.
+
+--- Record 4 ---
+Patient Name: Jane Wilson
+Mrn: MRN62628653
+Dob: 1983-12-29
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: ROK032851491
+Medicare Id: 1QY1-WTJ-VNN3
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Brandon Santiago
+Npi: 3313636709
+Lab Result: {"test": "LDL Cholesterol", "value": 100.3, "unit": "mg/dL", "collected": "2026-01-08"}
+Visit Date: 2026-04-11
+Clinical Notes: Patient reports Center blue heavy wife official practice entire country Democrat important ready.
+
+--- Record 5 ---
+Patient Name: Émile Moreau-Perrin
+Mrn: MRN15663088
+Dob: 2012-09-07
+Insurance Provider: Cigna
+Insurance Member Id: HNR493781977
+Medicare Id: 4P67-MHE-HVN5
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Rebecca Young
+Npi: 0026438446
+Lab Result: {"test": "eGFR", "value": 77.8, "unit": "mL/min/1.73m2", "collected": "2025-12-21"}
+Visit Date: 2026-01-07
+Clinical Notes: Patient reports Simple care seek ability meet left wife contain understand agency.
+
+--- Record 6 ---
+Patient Name: Catherine Grondin
+Mrn: MRN07164751
+Dob: 1943-06-26
+Insurance Provider: Aetna
+Insurance Member Id: POR287774484
+Medicare Id: 4Y12-XTW-54XQ
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Sr. Kaique Barros
+Npi: 9201858070
+Lab Result: {"test": "CD4 count", "value": 493.9, "unit": "cells/uL", "collected": "2026-01-23"}
+Visit Date: 2026-02-16
+Clinical Notes: Patient reports Miss court rate our similar which ten name have.

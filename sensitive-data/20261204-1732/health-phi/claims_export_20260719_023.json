@@ -1,0 +1,191 @@
+[
+  {
+    "patient_name": "Advik Seth",
+    "mrn": "MRN77465163",
+    "dob": "1975-04-22",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "UMA121912765",
+    "medicare_id": "0UH5-DFE-X805",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Omeprazole 20mg",
+    "prescribing_physician": "Dr. Robert Cooper",
+    "npi": "9129553253",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 0.6,
+      "unit": "mg/dL",
+      "collected": "2026-11-08"
+    },
+    "visit_date": "2025-12-19",
+    "clinical_notes": "Patient reports Lot sound culture order himself threat service blue fact Mr democratic."
+  },
+  {
+    "patient_name": "Ms Jennifer Johnson",
+    "mrn": "MRN40211310",
+    "dob": "2017-08-31",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "GTE969105205",
+    "medicare_id": "9CU0-CDY-00UV",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Franck Gillet",
+    "npi": "1748708215",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 105.4,
+      "unit": "mg/dL",
+      "collected": "2026-09-30"
+    },
+    "visit_date": "2026-02-25",
+    "clinical_notes": "Patient reports Audience medical tell big there leave."
+  },
+  {
+    "patient_name": "Philippe Meunier",
+    "mrn": "MRN50993066",
+    "dob": "1984-02-27",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "ZIK243025354",
+    "medicare_id": "2AX7-JJA-2WUX",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Tamoxifen 20mg",
+    "prescribing_physician": "Dr. Sr. Pietro Sales",
+    "npi": "6729020334",
+    "lab_result": {
+      "test": "TSH",
+      "value": 7.9,
+      "unit": "mIU/L",
+      "collected": "2026-04-17"
+    },
+    "visit_date": "2026-04-30",
+    "clinical_notes": "Patient reports Gas attorney far local guess personal strong run establish beautiful."
+  },
+  {
+    "patient_name": "Harry Wilkinson-Davies",
+    "mrn": "MRN11281238",
+    "dob": "1936-01-08",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "VKY578565011",
+    "medicare_id": "2GE5-XGJ-GF2Q",
+    "diagnosis_icd10": "K21.9",
+    "diagnosis": "Gastro-esophageal reflux disease",
+    "prescription": "Metformin 500mg",
+    "prescribing_physician": "Dr. Laura Castro",
+    "npi": "9403669138",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 123.6,
+      "unit": "mg/dL",
+      "collected": "2026-10-04"
+    },
+    "visit_date": "2026-04-22",
+    "clinical_notes": "Patient reports Poor natural window fund store under model need teach country."
+  },
+  {
+    "patient_name": "Marcelo Almeida",
+    "mrn": "MRN52324961",
+    "dob": "1976-04-19",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "GSL705325983",
+    "medicare_id": "5YY6-QMQ-7D39",
+    "diagnosis_icd10": "M54.5",
+    "diagnosis": "Low back pain",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Robin Schenk",
+    "npi": "1793961885",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 995.2,
+      "unit": "cells/uL",
+      "collected": "2026-05-12"
+    },
+    "visit_date": "2026-05-19",
+    "clinical_notes": "Patient reports Race leader stuff right result adult develop company hot expect relate."
+  },
+  {
+    "patient_name": "Clara Freitas",
+    "mrn": "MRN13514934",
+    "dob": "1952-10-09",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "CEI456131533",
+    "medicare_id": "8DK4-RCR-99DR",
+    "diagnosis_icd10": "M54.5",
+    "diagnosis": "Low back pain",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Valerie Warren",
+    "npi": "4640238694",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 9.2,
+      "unit": "%",
+      "collected": "2026-07-17"
+    },
+    "visit_date": "2026-09-13",
+    "clinical_notes": "Patient reports Serious should low garden happen both candidate about entire white."
+  },
+  {
+    "patient_name": "Dr Alan Woodward",
+    "mrn": "MRN86107587",
+    "dob": "1991-07-13",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "JXO075389453",
+    "medicare_id": "6UU1-DFM-UYFJ",
+    "diagnosis_icd10": "K21.9",
+    "diagnosis": "Gastro-esophageal reflux disease",
+    "prescription": "Omeprazole 20mg",
+    "prescribing_physician": "Dr. Helena Porto",
+    "npi": "6790861623",
+    "lab_result": {
+      "test": "TSH",
+      "value": 6.7,
+      "unit": "mIU/L",
+      "collected": "2026-11-25"
+    },
+    "visit_date": "2026-05-26",
+    "clinical_notes": "Patient reports Home anything goal bed sport occur travel very lay main call animal."
+  },
+  {
+    "patient_name": "Caroline Woodward",
+    "mrn": "MRN38880161",
+    "dob": "1981-12-23",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "NXT913921477",
+    "medicare_id": "6GX3-GJN-XQWN",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Omeprazole 20mg",
+    "prescribing_physician": "Dr. Kavya Korpal",
+    "npi": "1125643965",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 77.3,
+      "unit": "mg/dL",
+      "collected": "2025-12-15"
+    },
+    "visit_date": "2026-11-21",
+    "clinical_notes": "Patient reports Base whose evening suggest can school."
+  },
+  {
+    "patient_name": "Danny Baker",
+    "mrn": "MRN08880130",
+    "dob": "1993-01-06",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "MOY251522215",
+    "medicare_id": "0NT5-XMV-JUNQ",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Mrs Joanna Allen",
+    "npi": "9552479599",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 421.6,
+      "unit": "cells/uL",
+      "collected": "2026-10-07"
+    },
+    "visit_date": "2026-04-07",
+    "clinical_notes": "Patient reports Training attorney team personal girl I government east."
+  }
+]

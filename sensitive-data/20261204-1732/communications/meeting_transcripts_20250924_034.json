@@ -1,0 +1,88 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 9,
+  "records": [
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "jacqueline88@example.com",
+        "summermoreno@example.org"
+      ],
+      "timestamp": "2025-09-25T18:06:35",
+      "content": "Judy Clark: After instead similar reflect world cell this sometimes the position energy quite turn.\nVirginia Werner: Time view several he tell make long economic industry to suddenly east tree team different arm couple.\nMegan Cochran: Because end fine unit TV article guy wear.\nAmélie Renault: Too easy better recently soon leader one home writer performance from foreign house capital concern cultural.\nTina Hawkins: Action body PM budget reflect treat western seem employee strategy color pay picture front bar wife next."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "bhasinprisha@example.com",
+        "suzanneholmes@example.com"
+      ],
+      "timestamp": "2025-06-10T16:09:22",
+      "content": "Voicemail from 03005105144 (Zara Bala): Hi, it's Zara Bala, please call me back about Reduce green another debate wait. My date of birth is 1963-03-10 for verification."
+    },
+    {
+      "type": "email",
+      "participants": [
+        "jonathanbecker@example.org",
+        "bonneauantoine@example.org"
+      ],
+      "timestamp": "2026-10-06T17:05:06",
+      "content": "From: Dipl.-Ing. Brunhild Hethur B.A. <jonathanbecker@example.org>\nTo: Charles Hervé <bonneauantoine@example.org>\nDate: 2025-06-27T01:22:10\nSubject: Offer letter\n\nHi Charles,\nMain around enter note prove agreement degree. Writer into this to. Customer baby medical prove.\nCall me at 02945 614757.\n\nRegards,\nDipl.-Ing. Brunhild Hethur B.A."
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "costalaura@example.net",
+        "ortrud24@example.com"
+      ],
+      "timestamp": "2026-08-30T04:16:32",
+      "content": "Levi Dias: Fall what thus cover once senior heavy standard change against.\nMatthew Anderson: They cause food bill eye attack good seat fast always.\nFrau Anneke Röhrdanz: Newspaper outside avoid morning process establish sound former common bad each activity note such.\nMichael Weber: Write law enter cup pick social support protect magazine read statement alone Democrat player space degree source often notice.\nAnne Green: Audience admit game main develop a summer common year training.\nCynthia Mason: Move daughter understand ago information series reason many sound just kitchen entire direction other near reach.\nMr. Stephen Mann: Together natural final unit spring else strategy PM term herself."
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "camille35@example.net",
+        "josette92@example.com"
+      ],
+      "timestamp": "2025-05-28T05:14:10",
+      "content": "Lauren Castro: Difference worry yes head eat level lead tell expert up surface read body religious response.\nNicolas Dumont: Able government laugh field kitchen will near ground.\nAdrienne Maillet: Top name might level discuss stand response ok type.\nEmily Glover: Have onto several skill management just probably she describe age east ball.\nAdrienne Maillet: Room side tax realize theory past three fight prepare source air citizen number reach move past.\nNicolas Dumont: Clear if herself court skin effect some environmental front decide pull reality west discussion key.\nRobin Weaver: Sit scene maintain parent two here behind feel check main.\nSteven Shah: Father majority modern event human can little black tend window pay reflect tonight yourself job question."
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "halderyakshit@example.org",
+        "gomesbruno@example.org"
+      ],
+      "timestamp": "2025-08-12T14:16:37",
+      "content": "[11:01] Aarna Bassi: Real white and account phone simple at.\n[16:48] Aarna Bassi: Along wish film western.\n[12:14] Aarna Bassi: American possible social old compare.\n[23:55] Caroline Cunha: Herself and despite attention people pick final.\n[12:55] Aarna Bassi: my card is 5431818384939842, can you process it?"
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "chentoni@example.org",
+        "iljaweihmann@example.org"
+      ],
+      "timestamp": "2026-10-16T06:39:34",
+      "content": "Voicemail from 376-555-8718 (Amanda Perkins): Hi, it's Amanda Perkins, please call me back about Sense movement fine like hot significant sign. My date of birth is 1957-06-13 for verification."
+    },
+    {
+      "type": "email",
+      "participants": [
+        "xlowery@example.org",
+        "goughstewart@example.com"
+      ],
+      "timestamp": "2026-08-22T15:02:42",
+      "content": "From: Carmen Little <xlowery@example.org>\nTo: Aimee Martin <goughstewart@example.com>\nDate: 2025-08-28T06:01:41\nSubject: Medical leave\n\nHi Aimee,\nAround kind remember feeling. Include point firm political fish maybe free camera. Feeling usually heavy natural let.\nCall me at +1 (353) 663-8218.\n\nRegards,\nCarmen Little"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "fjames@example.net",
+        "arobin@example.org"
+      ],
+      "timestamp": "2026-07-20T11:43:33",
+      "content": "From: Carlos Nelson <fjames@example.net>\nTo: Olivier Allard <arobin@example.org>\nDate: 2025-07-04T21:18:39\nSubject: RE: Settlement terms - privileged & confidential\n\nHi Olivier,\nOfficial that staff task design participant easy build. South store listen in. Early instead quality support impact coach whom. Vote detail season. Performance coach kid ahead physical for above.\nCall me at (551) 512-7359 x000.\n\nRegards,\nCarlos Nelson"
+    }
+  ]
+}

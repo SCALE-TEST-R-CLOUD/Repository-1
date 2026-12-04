@@ -1,0 +1,219 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 18
+============================================================
+
+--- Record 1 ---
+Name: Shelly Jordan
+Employee Or Member Id: M-507898
+Ethnicity: Asian
+Race: Native American
+Religion: Sikh
+Political Opinion: Libertarian
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2025-05-24
+
+--- Record 2 ---
+Name: Ursula Nohlmans
+Employee Or Member Id: M-502043
+Ethnicity: Black or African American
+Race: White
+Religion: Buddhist
+Political Opinion: BJP supporter
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-02-22
+
+--- Record 3 ---
+Name: Marthe Michel
+Employee Or Member Id: M-736329
+Ethnicity: White
+Race: Asian
+Religion: Catholic
+Political Opinion: Labour Party member
+Sexual Orientation: Bisexual
+Trade Union Membership: UNISON
+Disability Status: None
+Collected On: 2026-02-21
+
+--- Record 4 ---
+Name: Laura Costa
+Employee Or Member Id: M-214619
+Ethnicity: Mixed race
+Race: Mixed race
+Religion: Jain
+Political Opinion: Labour Party member
+Sexual Orientation: Gay
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2026-06-17
+
+--- Record 5 ---
+Name: Miss Alison Hudson
+Employee Or Member Id: M-435918
+Ethnicity: Pacific Islander
+Race: Native American
+Religion: Catholic
+Political Opinion: Socialist
+Sexual Orientation: Heterosexual
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2026-10-03
+
+--- Record 6 ---
+Name: Garrett Schultz
+Employee Or Member Id: M-373949
+Ethnicity: Black or African American
+Race: Asian
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Heterosexual
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2025-01-27
+
+--- Record 7 ---
+Name: Dr. Francisco Barros
+Employee Or Member Id: M-415253
+Ethnicity: Asian
+Race: Black or African American
+Religion: Christian
+Political Opinion: Socialist
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2025-01-28
+
+--- Record 8 ---
+Name: Fabienne Mies
+Employee Or Member Id: M-090364
+Ethnicity: Pacific Islander
+Race: Asian
+Religion: Muslim
+Political Opinion: Republican
+Sexual Orientation: Asexual
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2025-05-07
+
+--- Record 9 ---
+Name: Maitê Porto
+Employee Or Member Id: M-893141
+Ethnicity: Native American
+Race: Asian
+Religion: Christian
+Political Opinion: BJP supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: ver.di
+Disability Status: Yes - mobility
+Collected On: 2026-07-29
+
+--- Record 10 ---
+Name: Srta. Ana Laura Fernandes
+Employee Or Member Id: M-258038
+Ethnicity: Black or African American
+Race: Native American
+Religion: Catholic
+Political Opinion: Green Party supporter
+Sexual Orientation: Gay
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-12-02
+
+--- Record 11 ---
+Name: Timothy Sutton
+Employee Or Member Id: M-954563
+Ethnicity: Black or African American
+Race: Black or African American
+Religion: Sikh
+Political Opinion: Conservative
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2024-12-06
+
+--- Record 12 ---
+Name: Rebecca Charlton
+Employee Or Member Id: M-996883
+Ethnicity: Asian
+Race: Middle Eastern
+Religion: Jain
+Political Opinion: Republican
+Sexual Orientation: Gay
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2024-12-27
+
+--- Record 13 ---
+Name: Joshua Butler
+Employee Or Member Id: M-131302
+Ethnicity: Native American
+Race: Hispanic or Latino
+Religion: Jewish
+Political Opinion: Green Party supporter
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - visual
+Collected On: 2026-01-19
+
+--- Record 14 ---
+Name: Eloah Lima
+Employee Or Member Id: M-011314
+Ethnicity: Native American
+Race: White
+Religion: Jain
+Political Opinion: Green Party supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2024-12-05
+
+--- Record 15 ---
+Name: Mr Thomas Simmons
+Employee Or Member Id: M-276569
+Ethnicity: Pacific Islander
+Race: Asian
+Religion: Sikh
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: CITU
+Disability Status: Yes - mobility
+Collected On: 2026-01-11
+
+--- Record 16 ---
+Name: Marlies Nerger
+Employee Or Member Id: M-227587
+Ethnicity: South Asian
+Race: Hispanic or Latino
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2026-02-04
+
+--- Record 17 ---
+Name: Mohammad Taylor-Wells
+Employee Or Member Id: M-628348
+Ethnicity: Black or African American
+Race: Pacific Islander
+Religion: Hindu
+Political Opinion: BJP supporter
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-10-26
+
+--- Record 18 ---
+Name: Rhys Hutchinson
+Employee Or Member Id: M-530426
+Ethnicity: South Asian
+Race: Black or African American
+Religion: Muslim
+Political Opinion: Green Party supporter
+Sexual Orientation: Asexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2026-05-29

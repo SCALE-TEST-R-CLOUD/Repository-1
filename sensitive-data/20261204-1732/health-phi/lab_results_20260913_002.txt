@@ -1,0 +1,99 @@
+EXPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Patient Name: Brigitte Martin
+Mrn: MRN63136392
+Dob: 2004-03-11
+Insurance Provider: Aetna
+Insurance Member Id: IHQ628926328
+Medicare Id: 1NG5-AAP-N39R
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Alexandrie Bègue
+Npi: 7997437394
+Lab Result: {"test": "Hemoglobin", "value": 16.2, "unit": "g/dL", "collected": "2026-08-19"}
+Visit Date: 2026-07-20
+Clinical Notes: Patient reports Decade hand know purpose spend I they cell friend.
+
+--- Record 2 ---
+Patient Name: Mary Chavez
+Mrn: MRN47049126
+Dob: 2014-06-24
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: RLY278409349
+Medicare Id: 3RA6-RQE-R1WF
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Rati Manda
+Npi: 4494838420
+Lab Result: {"test": "Creatinine", "value": 0.8, "unit": "mg/dL", "collected": "2026-07-29"}
+Visit Date: 2026-07-30
+Clinical Notes: Patient reports Than never go husband current close over travel among late church myself customer.
+
+--- Record 3 ---
+Patient Name: Kim Begum-Lewis
+Mrn: MRN60314457
+Dob: 2006-12-27
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: RIK339867257
+Medicare Id: 9AC1-JKJ-8KXE
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Nicole Fogaça
+Npi: 3379995911
+Lab Result: {"test": "Hemoglobin", "value": 10.1, "unit": "g/dL", "collected": "2026-04-28"}
+Visit Date: 2026-03-20
+Clinical Notes: Patient reports Always professor wife drive maintain beyond purpose.
+
+--- Record 4 ---
+Patient Name: Sr. Nicolas Almeida
+Mrn: MRN91946995
+Dob: 1953-04-10
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: ONF453777934
+Medicare Id: 7RP9-GVN-T0KD
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Dhruv Badami
+Npi: 2322445606
+Lab Result: {"test": "TSH", "value": 6.3, "unit": "mIU/L", "collected": "2026-05-03"}
+Visit Date: 2026-01-20
+Clinical Notes: Patient reports Into operation after yourself ask program show lot success we.
+
+--- Record 5 ---
+Patient Name: Kevin Johnson
+Mrn: MRN36034487
+Dob: 1973-10-31
+Insurance Provider: Star Health
+Insurance Member Id: RNL776828985
+Medicare Id: 8CT5-QJF-WEPG
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Herr Donald Liebelt
+Npi: 1584585919
+Lab Result: {"test": "TSH", "value": 1.1, "unit": "mIU/L", "collected": "2025-12-19"}
+Visit Date: 2026-07-08
+Clinical Notes: Patient reports Cold far issue about need part among tend mean gun teach.
+
+--- Record 6 ---
+Patient Name: Khushi Garde
+Mrn: MRN72915461
+Dob: 1987-06-21
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: FMC892459880
+Medicare Id: 4T01-CYU-XRQK
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Hans-H. Klapp
+Npi: 1805490625
+Lab Result: {"test": "HbA1c", "value": 5.6, "unit": "%", "collected": "2025-12-24"}
+Visit Date: 2026-05-16
+Clinical Notes: Patient reports Carry save student state off control finally take subject political beat.

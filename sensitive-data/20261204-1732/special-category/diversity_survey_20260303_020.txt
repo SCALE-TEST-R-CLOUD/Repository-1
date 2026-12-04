@@ -1,0 +1,111 @@
+REPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 9
+============================================================
+
+--- Record 1 ---
+Name: George Pruitt
+Employee Or Member Id: M-194060
+Ethnicity: Hispanic or Latino
+Race: South Asian
+Religion: Atheist
+Political Opinion: Independent
+Sexual Orientation: Gay
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2026-03-14
+
+--- Record 2 ---
+Name: Sandra Frost-Evans
+Employee Or Member Id: M-005884
+Ethnicity: Asian
+Race: Asian
+Religion: Jain
+Political Opinion: Independent
+Sexual Orientation: Heterosexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2026-02-18
+
+--- Record 3 ---
+Name: Nicola Smith-Green
+Employee Or Member Id: M-510127
+Ethnicity: Hispanic or Latino
+Race: Middle Eastern
+Religion: Sikh
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: UNISON
+Disability Status: Yes - visual
+Collected On: 2025-07-24
+
+--- Record 4 ---
+Name: Catherine Renaud
+Employee Or Member Id: M-642460
+Ethnicity: Hispanic or Latino
+Race: Black or African American
+Religion: Muslim
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-09-27
+
+--- Record 5 ---
+Name: Emmanuel de la Loiseau
+Employee Or Member Id: M-065248
+Ethnicity: South Asian
+Race: Pacific Islander
+Religion: Christian
+Political Opinion: BJP supporter
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2026-02-19
+
+--- Record 6 ---
+Name: Evelyn Cardoso
+Employee Or Member Id: M-176336
+Ethnicity: Black or African American
+Race: White
+Religion: Catholic
+Political Opinion: Green Party supporter
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-09-24
+
+--- Record 7 ---
+Name: Carolyn Arnold-Pearson
+Employee Or Member Id: M-220886
+Ethnicity: Hispanic or Latino
+Race: Middle Eastern
+Religion: Atheist
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2026-11-24
+
+--- Record 8 ---
+Name: René Gautier-Normand
+Employee Or Member Id: M-803243
+Ethnicity: White
+Race: Hispanic or Latino
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Queer
+Trade Union Membership: Unite the Union
+Disability Status: None
+Collected On: 2025-10-01
+
+--- Record 9 ---
+Name: Courtney Fisher
+Employee Or Member Id: M-008602
+Ethnicity: Native American
+Race: Pacific Islander
+Religion: Jewish
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2026-05-20

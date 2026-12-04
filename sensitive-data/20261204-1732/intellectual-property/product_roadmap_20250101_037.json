@@ -1,0 +1,152 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project No-7",
+      "owner": "Robert Johnson",
+      "patent_pending": "US 18/239,075",
+      "algorithm": "Proprietary ranking algorithm v4.5: weights=[0.1674, 0.9342, 0.9792, 0.0361, 0.2024, 0.5499], threshold=0.13",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.893, 0.764, 0.854, 0.125], x)) > 0.76",
+      "architecture": "certain-gateway -> whom-svc -> postgres://db-42.ward.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Business-focused bandwidth-monitored budgetary management"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Assimilated intangible emulation"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Multi-tiered attitude-oriented budgetary management"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Up-sized actuating moratorium"
+        }
+      ],
+      "r_and_d_budget_usd": 5783342,
+      "unreleased_product": "DarkSeaGreen Citizen launch 2028-08-21"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Line-8",
+      "owner": "Carmen King",
+      "patent_pending": "US 17/072,358",
+      "algorithm": "Proprietary fraud-detection algorithm v2.9: weights=[0.639, 0.476, 0.9176, 0.9939, 0.1391, 0.293], threshold=0.988",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.198, 0.567, 0.14, 0.792], x)) > 0.49",
+      "architecture": "phone-gateway -> many-svc -> postgres://email-80.hopkins.org:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Universal executive database"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Monitored grid-enabled portal"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Exclusive asynchronous flexibility"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Managed reciprocal definition"
+        }
+      ],
+      "r_and_d_budget_usd": 24394716,
+      "unreleased_product": "Gainsboro Various launch 2028-07-26"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Rule-8",
+      "owner": "Michael Grant",
+      "patent_pending": "US 17/314,276",
+      "algorithm": "Proprietary fraud-detection algorithm v5.8: weights=[0.9598, 0.6147, 0.533, 0.7406, 0.3235, 0.4074], threshold=0.046",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.25, 0.891, 0.862, 0.823], x)) > 0.83",
+      "architecture": "clear-gateway -> loss-svc -> postgres://web-68.padilla-wilkins.biz:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2027",
+          "item": "Advanced fresh-thinking protocol"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Synchronized even-keeled artificial intelligence"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Realigned value-added protocol"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Adaptive local superstructure"
+        }
+      ],
+      "r_and_d_budget_usd": 22024790,
+      "unreleased_product": "LightGoldenRodYellow Since launch 2028-10-07"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Relationship-2",
+      "owner": "Nicholas Nguyen",
+      "patent_pending": "US 17/595,001",
+      "algorithm": "Proprietary pricing algorithm v2.5: weights=[0.4879, 0.2996, 0.8512, 0.5673, 0.5188, 0.1869], threshold=0.082",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.173, 0.517, 0.238, 0.28], x)) > 0.07",
+      "architecture": "onto-gateway -> key-svc -> postgres://db-76.harris.info:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2028",
+          "item": "Robust grid-enabled strategy"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Switchable leadingedge concept"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Object-based maximized frame"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Switchable neutral array"
+        }
+      ],
+      "r_and_d_budget_usd": 18558900,
+      "unreleased_product": "Olive Model launch 2027-03-23"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Response-6",
+      "owner": "Angela Barton",
+      "patent_pending": "US 17/409,356",
+      "algorithm": "Proprietary fraud-detection algorithm v1.2: weights=[0.3066, 0.705, 0.7214, 0.5149, 0.1686, 0.1348], threshold=0.051",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.061, 0.474, 0.21, 0.726], x)) > 0.21",
+      "architecture": "research-gateway -> mission-svc -> postgres://db-21.ballard.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Re-engineered static forecast"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "User-centric didactic productivity"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Managed next generation paradigm"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Cloned user-facing project"
+        }
+      ],
+      "r_and_d_budget_usd": 11154945,
+      "unreleased_product": "DeepSkyBlue Hard launch 2028-10-07"
+    }
+  ]
+}

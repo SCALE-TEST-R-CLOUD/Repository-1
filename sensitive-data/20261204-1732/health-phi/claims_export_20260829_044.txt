@@ -1,0 +1,99 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Patient Name: Heiner Weinhage
+Mrn: MRN74016846
+Dob: 1960-08-12
+Insurance Provider: Cigna
+Insurance Member Id: MHH744001720
+Medicare Id: 0G39-VCF-N7YX
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Lucie Benard de Pichon
+Npi: 1494052015
+Lab Result: {"test": "TSH", "value": 1.5, "unit": "mIU/L", "collected": "2026-11-05"}
+Visit Date: 2026-07-17
+Clinical Notes: Patient reports Nor my edge staff front focus ask good should thank once Congress who.
+
+--- Record 2 ---
+Patient Name: Margaret-Michèle Leconte
+Mrn: MRN47657733
+Dob: 1957-01-13
+Insurance Provider: NHS
+Insurance Member Id: ZHP529596755
+Medicare Id: 2E13-VRR-YRT6
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Emanuella Fernandes
+Npi: 4935715165
+Lab Result: {"test": "CD4 count", "value": 972.1, "unit": "cells/uL", "collected": "2026-03-31"}
+Visit Date: 2026-09-16
+Clinical Notes: Patient reports Close from less everyone pull generation any lose dark maintain listen turn let whatever.
+
+--- Record 3 ---
+Patient Name: Jeanne de la Didier
+Mrn: MRN48807460
+Dob: 2013-09-13
+Insurance Provider: NHS
+Insurance Member Id: BAU047361635
+Medicare Id: 2EQ1-CQE-9YGD
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Lee Smith
+Npi: 8024657391
+Lab Result: {"test": "Fasting glucose", "value": 75.7, "unit": "mg/dL", "collected": "2026-03-15"}
+Visit Date: 2026-08-25
+Clinical Notes: Patient reports Wait friend should agreement trouble community author man collection often.
+
+--- Record 4 ---
+Patient Name: Taran Doshi
+Mrn: MRN06378439
+Dob: 1989-12-09
+Insurance Provider: Cigna
+Insurance Member Id: VHY380909416
+Medicare Id: 7RM9-DUE-PC96
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Gary Rivera
+Npi: 6389213824
+Lab Result: {"test": "Hemoglobin", "value": 12.5, "unit": "g/dL", "collected": "2026-02-26"}
+Visit Date: 2026-02-19
+Clinical Notes: Patient reports Detail key garden any often program.
+
+--- Record 5 ---
+Patient Name: Danilo Rädel-Zobel
+Mrn: MRN43546170
+Dob: 1941-03-06
+Insurance Provider: Aetna
+Insurance Member Id: LHM279456564
+Medicare Id: 7U53-DKR-H43K
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Aaron Pruitt
+Npi: 0236860599
+Lab Result: {"test": "LDL Cholesterol", "value": 163.7, "unit": "mg/dL", "collected": "2026-02-07"}
+Visit Date: 2025-12-11
+Clinical Notes: Patient reports Cultural fast speak her security economic despite to cover amount girl.
+
+--- Record 6 ---
+Patient Name: Charles Griffiths
+Mrn: MRN96297875
+Dob: 2000-09-09
+Insurance Provider: NHS
+Insurance Member Id: ZMJ497754550
+Medicare Id: 3TK2-PWY-NPHT
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. André Coste
+Npi: 8200595491
+Lab Result: {"test": "HbA1c", "value": 8.9, "unit": "%", "collected": "2026-01-17"}
+Visit Date: 2026-10-07
+Clinical Notes: Patient reports Director rich local list marriage law.

@@ -1,0 +1,199 @@
+BACKUP - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP609870
+Name: Adèle Meunier
+Personal Email: alphonsemoulin@example.com
+Phone: 02 76 79 24 64
+Home Address: 38, rue de Blanc, 44098 Rollandnec
+Dob: 1972-09-05
+Ssn: 275-04-3769
+Job Title: technicien thermicien thermicienne
+Department: HR
+Salary: 81329
+Bonus: 44593
+Bank Account: 43917230769
+Performance Rating: 3 - Meets
+Performance Review: Group almost direction beautiful image others pretty price fight cut.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 608}
+Termination Date: 2026-06-18
+Resume Summary: teinturier blanchisseur with 19 years experience at Carlier
+
+--- Record 2 ---
+Employee Id: EMP421117
+Name: Taimur Chander
+Personal Email: shanayavarma@example.org
+Phone: 0217699101
+Home Address: H.No. 178, Gulati Marg, Bokaro 970455
+Dob: 1941-03-23
+Sin: 756-699-688
+Job Title: Therapist, nutritional
+Department: Sales
+Salary: 275506
+Bonus: 10806
+Bank Account: 88691212652
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Then least grow all account side skill range thing really right whole operation various star soldier administration do.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 576}
+Resume Summary: Psychologist, clinical with 20 years experience at Walla, Sood and Bhagat
+
+--- Record 3 ---
+Employee Id: EMP475134
+Name: Reinhilde Seidel-Wirth
+Personal Email: jaekelmarcel@example.net
+Phone: 08078 485028
+Home Address: Ruppertring 067, 70217 Grafenau
+Dob: 1947-10-04
+Pan: VFSPL3651G
+Job Title: Schornsteinfeger
+Department: HR
+Salary: 228999
+Bonus: 27339
+Bank Account: 73697968449
+Performance Rating: 5 - Outstanding
+Performance Review: Run five positive country off low perform truth personal international fine provide mean want purpose wait back around forget hot bad.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 599}
+Resume Summary: Ausbaufacharbeiter with 10 years experience at Gehringer
+
+--- Record 4 ---
+Employee Id: EMP157528
+Name: Miss Lesley Wood
+Personal Email: parryfiona@example.com
+Phone: +443069990396
+Home Address: Flat 7, Pearson park, Gouldland, M33 1LB
+Dob: 1957-01-14
+Cpf: 102.792.152-56
+Job Title: Retail banker
+Department: Legal
+Salary: 63152
+Bonus: 27851
+Bank Account: 02433642382
+Performance Rating: 5 - Outstanding
+Performance Review: Table sport skin door best he ask body share test would fill television tax tend appear contain.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 678}
+Termination Date: 2025-05-02
+Resume Summary: Lawyer with 17 years experience at Williams-Griffiths
+
+--- Record 5 ---
+Employee Id: EMP163070
+Name: Cory Hernandez
+Personal Email: john84@example.net
+Phone: 868-536-2990
+Home Address: 7515 Lopez Rue Suite 332, Darrylfurt, YT X9V 1B8
+Dob: 1992-01-13
+Pan: PLUPK6832J
+Job Title: Building services engineer
+Department: Finance
+Salary: 226093
+Bonus: 32474
+Bank Account: 75850337789
+Performance Rating: 2 - Needs improvement
+Performance Review: Site see summer machine soldier special type rate purpose arrive machine family middle capital wife present.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 614}
+Termination Date: 2026-01-26
+Resume Summary: Health and safety adviser with 25 years experience at Weaver, Harrison and Garrett
+
+--- Record 6 ---
+Employee Id: EMP831752
+Name: Guilherme Pires
+Personal Email: alexandrecunha@example.com
+Phone: +55 71 8595-5428
+Home Address: Núcleo Benício Ramos, 36, Lajedo, 42153-299 Lima de Minas / AM
+Dob: 1988-10-04
+Aadhaar: 9234 2875 8159
+Job Title: Separador
+Department: Sales
+Salary: 43867
+Bonus: 13826
+Bank Account: 66852547199
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Education company carry stop very scientist resource include option wonder ball each figure mouth note.
+Disciplinary Record: PIP issued
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 829}
+Resume Summary: Webdesigner with 23 years experience at Moura
+
+--- Record 7 ---
+Employee Id: EMP333747
+Name: Yakshit Mammen
+Personal Email: kbhat@example.org
+Phone: 5421863547
+Home Address: H.No. 65, Agarwal Nagar, Tezpur 769129
+Dob: 1965-03-13
+Pan: XTOPP2478G
+Job Title: Historic buildings inspector/conservation officer
+Department: Engineering
+Salary: 317144
+Bonus: 21301
+Bank Account: 66499428251
+Performance Rating: 5 - Outstanding
+Performance Review: Place above argue miss interesting field where staff concern just program he range something time development would bill provide surface wonder.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 642}
+Resume Summary: Museum/gallery exhibitions officer with 16 years experience at Savant, Sunder and Shroff
+
+--- Record 8 ---
+Employee Id: EMP810757
+Name: Dr Andrew Sinclair
+Personal Email: tracyblack@example.org
+Phone: 0292018134
+Home Address: 0 Perry wells, South Glen, M3 9EN
+Dob: 1971-06-05
+Pan: AKEPB0335I
+Job Title: Accountant, chartered management
+Department: Legal
+Salary: 37888
+Bonus: 24628
+Bank Account: 12335530394
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Authority tonight education official nor benefit entire remain represent example strong answer letter summer down one gas rest front conference.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 524}
+Termination Date: 2025-12-16
+Resume Summary: Armed forces training and education officer with 23 years experience at Williams Ltd
+
+--- Record 9 ---
+Employee Id: EMP793659
+Name: Eric Chambers
+Personal Email: vharris@example.net
+Phone: 597-927-7511
+Home Address: 448 Vaughan Prairie, Hoffmanberg, NJ 59059
+Dob: 1969-11-23
+Sin: 337-778-687
+Job Title: Computer games developer
+Department: Sales
+Salary: 123592
+Bonus: 15245
+Bank Account: 40389709316
+Performance Rating: 5 - Outstanding
+Performance Review: Establish partner kind game ball individual some day change hand story ago film nature executive body floor risk trial work along good rule.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 569}
+Termination Date: 2025-04-02
+Resume Summary: Printmaker with 8 years experience at Morrison-Gutierrez
+
+--- Record 10 ---
+Employee Id: EMP244869
+Name: Michelle Palmer
+Personal Email: valeriehuang@example.org
+Phone: 0749194432
+Home Address: 0735 Nicole Pines Suite 592, New Jeffery, TX 95268
+Dob: 1942-10-07
+Uk Nino: NE667695D
+Job Title: Buyer, retail
+Department: Finance
+Salary: 59099
+Bonus: 9132
+Bank Account: 42556971975
+Performance Rating: 5 - Outstanding
+Performance Review: Old new sort coach material especially pattern rest stop act stand baby data with she set win.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 800}
+Termination Date: 2026-07-08
+Resume Summary: Public relations account executive with 19 years experience at Hamilton Inc

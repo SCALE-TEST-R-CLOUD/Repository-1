@@ -1,0 +1,243 @@
+BACKUP - Children's Data
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Child Name: Eva Shanker
+Date Of Birth: 2014-02-25
+Age: 8
+School: Varkey Elementary
+Grade: 7
+Student Id: STU1527505
+Online Username: heer2011
+Device Id: 91e22675-6150-4cc7-839d-b3122599af1e
+Guardian Name: Divyansh Shanker
+Guardian Email: samarthbal@example.com
+Guardian Phone: +915532332694
+Home Address: 40/404, Kale Circle, Guntakal-355225
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 2 ---
+Child Name: Joanna Lewis
+Date Of Birth: 2020-02-23
+Age: 12
+School: Holt Elementary
+Grade: 6
+Student Id: STU6235661
+Online Username: janet2012
+Device Id: 306c44f7-22d2-4aa4-97b3-085265587d25
+Guardian Name: Carol Lewis
+Guardian Email: phillipspeter@example.com
+Guardian Phone: 01184960490
+Home Address: Flat 61J, Karen crossroad, Lake Callum, DE39 8FG
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Rania Goyal
+Date Of Birth: 2020-09-14
+Age: 11
+School: Agrawal Elementary
+Grade: 3
+Student Id: STU8408719
+Online Username: arnav2013
+Device Id: 9341a80f-6252-4b7e-865e-5db3ab8bb774
+Guardian Name: Divyansh Goyal
+Guardian Email: lakshit37@example.org
+Guardian Phone: 8588287130
+Home Address: 06/906, Thaker Path, Bhiwandi-557886
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Waltraut Walter-Bohlander
+Date Of Birth: 2021-02-20
+Age: 4
+School: Pruschke Public School
+Grade: 4
+Student Id: STU8724558
+Online Username: silvia2018
+Device Id: a5a20bd6-930d-4743-924b-97be2939bf35
+Guardian Name: Gordon Walter-Bohlander
+Guardian Email: korinnalachmann@example.com
+Guardian Phone: +49(0) 030873382
+Home Address: Bauerring 244, 08319 Ludwigsburg
+Allergies: lactose
+Parental Consent: True
+
+--- Record 5 ---
+Child Name: Emanuel Mota
+Date Of Birth: 2014-02-13
+Age: 6
+School: Gomes Academy
+Grade: 1
+Student Id: STU9146002
+Online Username: luiz fernando2019
+Device Id: eae0a9fb-cf71-43e4-8e78-92ea5e4816f4
+Guardian Name: Cauê da Mota
+Guardian Email: maria-juliacardoso@example.org
+Guardian Phone: 0900-424-1896
+Home Address: Fazenda de Melo, 87, Nossa Senhora Da Aparecida, 55072-244 Martins de Ribeiro / AM
+Allergies: lactose
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Mariane Rocha
+Date Of Birth: 2018-01-05
+Age: 9
+School: Oliveira Primary
+Grade: 7
+Student Id: STU0927533
+Online Username: maria luiza2014
+Device Id: 494d7365-7e12-4c3b-ba16-4a3890b0bf5e
+Guardian Name: Ana Luiza Rocha
+Guardian Email: souzasophie@example.com
+Guardian Phone: +55 84 1801 2869
+Home Address: Vila Heloísa Costa, 5, Vila Nova Cachoeirinha 2ª Seção, 15005964 Ferreira / PR
+Allergies: none
+Parental Consent: True
+
+--- Record 7 ---
+Child Name: Michael Jackson
+Date Of Birth: 2016-01-13
+Age: 5
+School: Smith Academy
+Grade: 3
+Student Id: STU1864286
+Online Username: jeff2015
+Device Id: 836b5947-b00f-49be-8a8d-793677c40c71
+Guardian Name: Carol Jackson
+Guardian Email: mccoykristin@example.net
+Guardian Phone: (247) 942-3675 x895
+Home Address: 5313 Edward Summit, Lake Samuelbury, QC T8C 1T9
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 8 ---
+Child Name: Gail Harrison
+Date Of Birth: 2015-12-10
+Age: 7
+School: Russell Public School
+Grade: 3
+Student Id: STU7584709
+Online Username: linda2011
+Device Id: e9c4d013-52fc-4f32-a361-054248d5b4be
+Guardian Name: Pamela Harrison
+Guardian Email: conorbanks@example.net
+Guardian Phone: (0161)4960278
+Home Address: 3 Byrne ville, North Wendyburgh, N7H 3DU
+Allergies: none
+Parental Consent: False
+
+--- Record 9 ---
+Child Name: Aniruddh Doshi
+Date Of Birth: 2016-07-07
+Age: 5
+School: Bal Public School
+Grade: 1
+Student Id: STU2723507
+Online Username: eshani2012
+Device Id: acb2228b-2d84-4e98-b6d8-f0b217c38972
+Guardian Name: Lakshit Doshi
+Guardian Email: ehsaan47@example.net
+Guardian Phone: 4681923498
+Home Address: H.No. 83, Rajagopal Path, Akola-250188
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 10 ---
+Child Name: Bertrand Launay
+Date Of Birth: 2015-11-19
+Age: 5
+School: Martins Academy
+Grade: 6
+Student Id: STU3374948
+Online Username: noémi2016
+Device Id: 351721e5-ba35-462e-a6cd-7dfcf4d85b3a
+Guardian Name: Michelle Launay
+Guardian Email: jacqueline46@example.com
+Guardian Phone: +33 3 67 69 81 10
+Home Address: 14, rue Grégoire, 50138 Marques
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 11 ---
+Child Name: Ryan Smith
+Date Of Birth: 2015-03-17
+Age: 11
+School: Ryan Public School
+Grade: 7
+Student Id: STU3068920
+Online Username: tyler2016
+Device Id: d0f032ec-1e06-4edd-973a-eab84e3ced0d
+Guardian Name: Jeffrey Smith
+Guardian Email: maldonadoamanda@example.net
+Guardian Phone: (730) 067-6693 x341
+Home Address: 39486 James Tunnel, Garzaport, AB G1H 5B1
+Allergies: none
+Parental Consent: False
+
+--- Record 12 ---
+Child Name: Ashley Vance
+Date Of Birth: 2014-02-17
+Age: 9
+School: Holden Public School
+Grade: 7
+Student Id: STU2328506
+Online Username: frances2019
+Device Id: 7d11da2a-1a02-482a-a18e-395c1e538b7c
+Guardian Name: Christina Vance
+Guardian Email: hcontreras@example.net
+Guardian Phone: 574-726-7924 x320
+Home Address: 800 Mora Square Apt. 190, North Charlotteland, NB L1P 3X3
+Allergies: lactose
+Parental Consent: True
+
+--- Record 13 ---
+Child Name: Sofia Sales
+Date Of Birth: 2019-05-11
+Age: 9
+School: Silveira Public School
+Grade: 4
+Student Id: STU0363102
+Online Username: mariana2017
+Device Id: 582c0ecc-15bd-4fdc-9b07-02db634c3505
+Guardian Name: Dr. Rafael Sales
+Guardian Email: caio62@example.org
+Guardian Phone: +55 (061) 6263-7923
+Home Address: Favela Alexandre Ramos, Santa Lúcia, 72233160 Santos de Goiás / MA
+Allergies: lactose
+Parental Consent: True
+
+--- Record 14 ---
+Child Name: Tina Brown
+Date Of Birth: 2016-01-11
+Age: 12
+School: Moore Elementary
+Grade: 5
+Student Id: STU5692465
+Online Username: lisa2011
+Device Id: e27632ef-d817-47e5-859f-33050e031333
+Guardian Name: James Brown
+Guardian Email: lekara@example.org
+Guardian Phone: 271-673-5223 x681
+Home Address: 0525 Tiffany Prairie Apt. 032, Sullivanhaven, PE P5V 1M5
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 15 ---
+Child Name: Vritika Sagar
+Date Of Birth: 2016-07-11
+Age: 6
+School: Mann Primary
+Grade: 6
+Student Id: STU9009988
+Online Username: pihu2016
+Device Id: 8c105b78-1b4e-4906-ad8d-c8dd5eec1064
+Guardian Name: Alia Sagar
+Guardian Email: saanvi24@example.net
+Guardian Phone: 02706955257
+Home Address: 33/88, Cheema Road, Malegaon 111953
+Allergies: peanuts
+Parental Consent: False

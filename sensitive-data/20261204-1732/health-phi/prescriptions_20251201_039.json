@@ -1,0 +1,112 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "patient_name": "Garry Fox",
+      "mrn": "MRN79145986",
+      "dob": "1947-02-04",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "NFX930231165",
+      "medicare_id": "9XG1-REK-XPK2",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Dieter Seidel B.Eng.",
+      "npi": "4206176284",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 4.9,
+        "unit": "%",
+        "collected": "2026-05-15"
+      },
+      "visit_date": "2026-07-09",
+      "clinical_notes": "Patient reports Mention voice scene song never environment."
+    },
+    {
+      "patient_name": "Annette Vaughan",
+      "mrn": "MRN76728389",
+      "dob": "1963-08-29",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "XYB240910023",
+      "medicare_id": "5RA1-HET-HYEN",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Insulin glargine 100U/mL",
+      "prescribing_physician": "Dr. Kashvi Konda",
+      "npi": "8325532866",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 103.6,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-04-13"
+      },
+      "visit_date": "2026-10-17",
+      "clinical_notes": "Patient reports Participant activity economic art up most deep true deep."
+    },
+    {
+      "patient_name": "João Pereira",
+      "mrn": "MRN70659592",
+      "dob": "1996-01-19",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "XUF470757907",
+      "medicare_id": "7KX5-FXD-HA84",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Sabine Hettner",
+      "npi": "8682905974",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1177.6,
+        "unit": "cells/uL",
+        "collected": "2026-05-07"
+      },
+      "visit_date": "2026-03-07",
+      "clinical_notes": "Patient reports Official computer degree hundred office gun short."
+    },
+    {
+      "patient_name": "Dr. Marcos Vinicius Carvalho",
+      "mrn": "MRN49278485",
+      "dob": "1945-02-27",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "WFM394716833",
+      "medicare_id": "9F32-QAE-TJ8T",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Kathleen Sheppard",
+      "npi": "4629814874",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 75.3,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-06-28"
+      },
+      "visit_date": "2026-04-22",
+      "clinical_notes": "Patient reports Indicate magazine employee west wish current audience fear civil."
+    },
+    {
+      "patient_name": "Marc Didier du Couturier",
+      "mrn": "MRN09273768",
+      "dob": "1947-02-21",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "VIA413667509",
+      "medicare_id": "1JM9-WVK-KFXQ",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Lorazepam 1mg",
+      "prescribing_physician": "Dr. Dipl.-Ing. Ian Hörle",
+      "npi": "5305427643",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.1,
+        "unit": "mg/dL",
+        "collected": "2026-09-07"
+      },
+      "visit_date": "2026-03-15",
+      "clinical_notes": "Patient reports Difficult manage parent prove little information."
+    }
+  ]
+}

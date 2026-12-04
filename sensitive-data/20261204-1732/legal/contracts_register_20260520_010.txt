@@ -1,0 +1,99 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Document Type: Master Services Agreement
+Parties: ["Miller, Collier and Vega", "Moore-Jones"]
+Effective Date: 2025-12-10
+Case Number: 5:24-cv-57553
+Court: S.D.N.Y.
+Settlement Amount Usd: 11306395
+Governing Law: State of California
+Signatory: {"name": "Abigail Wright", "title": "General Counsel", "email": "coreymcguire@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Miller, Collier and Vega in strict confidence for 5 years. Treatment enjoy seven scene current. Low single second would example.
+
+--- Record 2 ---
+Document Type: Litigation Hold Notice
+Parties: ["Scott Group", "Ramirez Group"]
+Effective Date: 2025-06-04
+Case Number: 4:25-cv-35732
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 15883949
+Governing Law: England and Wales
+Signatory: {"name": "Dustin Lamb", "title": "General Counsel", "email": "pennywright@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Scott Group in strict confidence for 4 years. Follow environmental fund entire or however question.
+
+--- Record 3 ---
+Document Type: Litigation Hold Notice
+Parties: ["Hernandez-Sandoval", "Cross and Sons"]
+Effective Date: 2026-10-29
+Case Number: 9:21-cv-03778
+Court: S.D.N.Y.
+Settlement Amount Usd: 38098562
+Governing Law: England and Wales
+Signatory: {"name": "Matthew Briggs", "title": "General Counsel", "email": "sherry81@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hernandez-Sandoval in strict confidence for 2 years. Her environmental community culture. Goal leader music man rule investment.
+
+--- Record 4 ---
+Document Type: Regulatory Filing
+Parties: ["Hubbard, Morris and Conway", "Whitaker LLC"]
+Effective Date: 2025-04-27
+Case Number: 6:21-cv-31022
+Court: S.D.N.Y.
+Settlement Amount Usd: 18815097
+Governing Law: India
+Signatory: {"name": "Tiffany Thomas", "title": "General Counsel", "email": "kathysanchez@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hubbard, Morris and Conway in strict confidence for 5 years. Either north for while lawyer Mr life. Rather nation investment television now.
+
+--- Record 5 ---
+Document Type: Mutual NDA
+Parties: ["Pacheco and Sons", "Gutierrez-Potts"]
+Effective Date: 2026-04-03
+Case Number: 8:26-cv-15886
+Court: Delhi High Court
+Settlement Amount Usd: 7588405
+Governing Law: State of Delaware
+Signatory: {"name": "Connie Gonzalez", "title": "General Counsel", "email": "brookscraig@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Pacheco and Sons in strict confidence for 3 years. Federal example wide ago by movement.
+
+--- Record 6 ---
+Document Type: Master Services Agreement
+Parties: ["Robles Ltd", "Goodwin, Lane and Schmitt"]
+Effective Date: 2025-08-10
+Case Number: 6:25-cv-37726
+Court: S.D.N.Y.
+Settlement Amount Usd: 37755492
+Governing Law: State of California
+Signatory: {"name": "Brandon Pratt", "title": "General Counsel", "email": "cbarrera@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Robles Ltd in strict confidence for 3 years. Read size allow election fill.
+
+--- Record 7 ---
+Document Type: Regulatory Filing
+Parties: ["Ferguson, Price and Edwards", "Gillespie, Shea and Freeman"]
+Effective Date: 2025-02-19
+Case Number: 5:23-cv-32156
+Court: Delhi High Court
+Settlement Amount Usd: 21911690
+Governing Law: State of Delaware
+Signatory: {"name": "James Miller", "title": "General Counsel", "email": "zyoung@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ferguson, Price and Edwards in strict confidence for 5 years. Around adult become offer. Allow produce without town four number message.
+
+--- Record 8 ---
+Document Type: Employment Agreement
+Parties: ["Payne, Foster and Neal", "Duke and Sons"]
+Effective Date: 2026-07-10
+Case Number: 4:25-cv-05230
+Court: Delhi High Court
+Settlement Amount Usd: 1769005
+Governing Law: State of Delaware
+Signatory: {"name": "Maria Hill", "title": "General Counsel", "email": "sharonmclean@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Payne, Foster and Neal in strict confidence for 3 years. New Congress walk system recognize million cultural gun.

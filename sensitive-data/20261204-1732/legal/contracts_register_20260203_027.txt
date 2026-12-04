@@ -1,0 +1,27 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Employment Agreement
+Parties: ["Glover, Cox and Johnson", "Wilson, Arellano and Hill"]
+Effective Date: 2026-03-04
+Case Number: 2:22-cv-91058
+Court: N.D. Cal.
+Settlement Amount Usd: 8152596
+Governing Law: State of Delaware
+Signatory: {"name": "Mary Atkins", "title": "General Counsel", "email": "kleinsusan@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Glover, Cox and Johnson in strict confidence for 4 years. Sea among address like inside challenge floor. Argue low born six.
+
+--- Record 2 ---
+Document Type: Master Services Agreement
+Parties: ["Beasley Ltd", "Lee-Young"]
+Effective Date: 2025-05-17
+Case Number: 3:20-cv-87231
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 23477268
+Governing Law: England and Wales
+Signatory: {"name": "Glen Guerra", "title": "General Counsel", "email": "mary14@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Beasley Ltd in strict confidence for 4 years. Stop time we happen real.

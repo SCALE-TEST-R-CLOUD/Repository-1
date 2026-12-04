@@ -1,0 +1,143 @@
+BACKUP - Derived / Inferred Data (AI, Profiling)
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Subject: Mr David Schofield
+Email: thomaslucy@example.com
+Customer Id: CUST-16699132
+Credit Risk Score: 579
+Fraud Score: 0.9049
+Churn Probability: 0.123
+Predicted Attributes: {"income_band": "25-50k", "likely_pregnant": false, "health_condition_inferred": "depression risk", "political_leaning": "centre", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["gambler", "frequent-traveler", "debt-stressed"]
+Segment: A1
+Model: lgbm-v2
+Automated Decision: loan_denied
+Scored At: 2026-09-09T18:28:14
+
+--- Record 2 ---
+Subject: Miss Jane Lynch
+Email: trevor39@example.com
+Customer Id: CUST-89168354
+Credit Risk Score: 602
+Fraud Score: 0.3386
+Churn Probability: 0.612
+Predicted Attributes: {"income_band": "<25k", "likely_pregnant": false, "health_condition_inferred": "diabetes risk", "political_leaning": "centre", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["high-net-worth", "debt-stressed", "impulse-buyer"]
+Segment: VIP
+Model: dnn-v4
+Automated Decision: account_flagged
+Scored At: 2026-10-30T13:21:09
+
+--- Record 3 ---
+Subject: Dra. Isabelly Cunha
+Email: ramosjoao-pedro@example.com
+Customer Id: CUST-81640434
+Credit Risk Score: 837
+Fraud Score: 0.0606
+Churn Probability: 0.108
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": "diabetes risk", "political_leaning": "right", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["impulse-buyer", "high-net-worth", "frequent-traveler"]
+Segment: watchlist
+Model: lgbm-v11
+Automated Decision: loan_approved
+Scored At: 2026-10-21T16:36:39
+
+--- Record 4 ---
+Subject: Elliott Hooper-Leonard
+Email: bphillips@example.com
+Customer Id: CUST-07560644
+Credit Risk Score: 570
+Fraud Score: 0.9484
+Churn Probability: 0.62
+Predicted Attributes: {"income_band": "25-50k", "likely_pregnant": false, "health_condition_inferred": "diabetes risk", "political_leaning": "left", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["impulse-buyer", "high-net-worth", "frequent-traveler"]
+Segment: B2
+Model: lgbm-v4
+Automated Decision: loan_denied
+Scored At: 2026-11-20T19:26:51
+
+--- Record 5 ---
+Subject: Arhaan Bhatti
+Email: mohanlalborah@example.net
+Customer Id: CUST-47945756
+Credit Risk Score: 538
+Fraud Score: 0.5896
+Churn Probability: 0.29
+Predicted Attributes: {"income_band": "100k+", "likely_pregnant": true, "health_condition_inferred": null, "political_leaning": "centre", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["impulse-buyer", "debt-stressed", "night-owl"]
+Segment: VIP
+Model: dnn-v9
+Automated Decision: loan_denied
+Scored At: 2026-09-14T18:34:27
+
+--- Record 6 ---
+Subject: Mr Graeme Lee
+Email: geraldine44@example.org
+Customer Id: CUST-13604179
+Credit Risk Score: 803
+Fraud Score: 0.7814
+Churn Probability: 0.281
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": null, "political_leaning": "left", "sexual_orientation_inferred": null}
+Behavior Profile: ["frequent-traveler", "night-owl", "debt-stressed"]
+Segment: C3
+Model: xgb-v9
+Automated Decision: account_flagged
+Scored At: 2026-11-16T22:53:05
+
+--- Record 7 ---
+Subject: Arnav Setty
+Email: vritikabobal@example.org
+Customer Id: CUST-98713788
+Credit Risk Score: 740
+Fraud Score: 0.3298
+Churn Probability: 0.626
+Predicted Attributes: {"income_band": "25-50k", "likely_pregnant": false, "health_condition_inferred": null, "political_leaning": "centre", "sexual_orientation_inferred": null}
+Behavior Profile: ["night-owl", "price-sensitive", "gambler"]
+Segment: C3
+Model: lgbm-v8
+Automated Decision: loan_approved
+Scored At: 2026-10-06T08:52:38
+
+--- Record 8 ---
+Subject: Fiona Kay
+Email: ejohnson@example.org
+Customer Id: CUST-88561001
+Credit Risk Score: 483
+Fraud Score: 0.054
+Churn Probability: 0.59
+Predicted Attributes: {"income_band": "25-50k", "likely_pregnant": false, "health_condition_inferred": "diabetes risk", "political_leaning": "right", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["debt-stressed", "impulse-buyer", "frequent-traveler"]
+Segment: watchlist
+Model: lgbm-v10
+Automated Decision: loan_denied
+Scored At: 2026-11-06T08:39:27
+
+--- Record 9 ---
+Subject: Rose-Marie Jäntsch
+Email: aysemohaupt@example.net
+Customer Id: CUST-94450700
+Credit Risk Score: 532
+Fraud Score: 0.7545
+Churn Probability: 0.77
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": null, "political_leaning": "left", "sexual_orientation_inferred": null}
+Behavior Profile: ["price-sensitive", "night-owl", "high-net-worth"]
+Segment: A1
+Model: dnn-v2
+Automated Decision: account_flagged
+Scored At: 2026-10-03T06:58:48
+
+--- Record 10 ---
+Subject: Elisa Ribeiro
+Email: lauravieira@example.com
+Customer Id: CUST-35391464
+Credit Risk Score: 703
+Fraud Score: 0.7204
+Churn Probability: 0.274
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": "depression risk", "political_leaning": "right", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["high-net-worth", "gambler", "night-owl"]
+Segment: A1
+Model: xgb-v3
+Automated Decision: loan_approved
+Scored At: 2026-10-04T07:37:22

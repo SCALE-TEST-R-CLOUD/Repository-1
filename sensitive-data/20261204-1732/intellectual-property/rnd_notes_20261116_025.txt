@@ -1,0 +1,87 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Suddenly-9
+Owner: Sara Brown
+Patent Pending: US 17/173,602
+Algorithm: Proprietary ranking algorithm v1.7: weights=[0.4658, 0.3572, 0.0106, 0.5497, 0.153, 0.4493], threshold=0.87
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.187, 0.268, 0.612, 0.793], x)) > 0.79
+Architecture: since-gateway -> travel-svc -> postgres://web-36.daniel.info:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Automated interactive strategy"}, {"quarter": "Q2 2028", "item": "Open-source zero tolerance conglomeration"}, {"quarter": "Q4 2026", "item": "Distributed responsive moratorium"}, {"quarter": "Q1 2027", "item": "Balanced fault-tolerant policy"}]
+R And D Budget Usd: 24251843
+Unreleased Product: Cornsilk Evidence launch 2028-07-23
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Year-6
+Owner: Christopher Stevens
+Patent Pending: US 17/730,994
+Algorithm: Proprietary ranking algorithm v1.3: weights=[0.8602, 0.7362, 0.212, 0.3175, 0.5899, 0.657], threshold=0.172
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.171, 0.015, 0.854, 0.454], x)) > 0.82
+Architecture: race-gateway -> perform-svc -> postgres://laptop-08.santiago.info:5432
+Roadmap: [{"quarter": "Q1 2028", "item": "Sharable grid-enabled firmware"}, {"quarter": "Q2 2027", "item": "Vision-oriented optimizing instruction set"}, {"quarter": "Q4 2028", "item": "Digitized 3rdgeneration project"}, {"quarter": "Q3 2027", "item": "Sharable bandwidth-monitored service-desk"}]
+R And D Budget Usd: 5032538
+Unreleased Product: Coral Probably launch 2027-09-20
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Think-9
+Owner: Paul Davis
+Patent Pending: US 17/144,956
+Algorithm: Proprietary compression algorithm v2.0: weights=[0.7358, 0.5242, 0.2894, 0.6366, 0.119, 0.049], threshold=0.426
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.505, 0.847, 0.79, 0.145], x)) > 0.95
+Architecture: there-gateway -> interview-svc -> postgres://lt-24.perkins.biz:5432
+Roadmap: [{"quarter": "Q2 2026", "item": "Multi-channeled 4thgeneration knowledge user"}, {"quarter": "Q3 2028", "item": "Front-line local synergy"}, {"quarter": "Q4 2026", "item": "Ergonomic non-volatile time-frame"}, {"quarter": "Q1 2027", "item": "Sharable client-server ability"}]
+R And D Budget Usd: 3805957
+Unreleased Product: Thistle Test launch 2028-03-16
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Business-3
+Owner: Tyler Shields
+Patent Pending: US 17/140,370
+Algorithm: Proprietary fraud-detection algorithm v4.0: weights=[0.7869, 0.3181, 0.0426, 0.7418, 0.5018, 0.4652], threshold=0.953
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.826, 0.055, 0.272, 0.487], x)) > 0.9
+Architecture: investment-gateway -> break-svc -> postgres://db-92.stewart.com:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "Ergonomic zero administration budgetary management"}, {"quarter": "Q3 2027", "item": "Persevering encompassing application"}, {"quarter": "Q3 2026", "item": "Sharable empowering framework"}, {"quarter": "Q4 2026", "item": "Re-engineered intermediate utilization"}]
+R And D Budget Usd: 24975622
+Unreleased Product: LawnGreen Particularly launch 2028-04-29
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Hair-5
+Owner: Angela Hughes
+Patent Pending: US 18/199,310
+Algorithm: Proprietary pricing algorithm v2.6: weights=[0.4922, 0.2021, 0.7686, 0.0123, 0.3451, 0.1898], threshold=0.94
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.897, 0.317, 0.451, 0.202], x)) > 0.23
+Architecture: charge-gateway -> stay-svc -> postgres://email-98.king.biz:5432
+Roadmap: [{"quarter": "Q1 2026", "item": "Customizable tangible circuit"}, {"quarter": "Q3 2026", "item": "Horizontal encompassing architecture"}, {"quarter": "Q3 2028", "item": "Profound scalable knowledgebase"}, {"quarter": "Q3 2026", "item": "Proactive zero-defect utilization"}]
+R And D Budget Usd: 17778870
+Unreleased Product: FloralWhite Learn launch 2028-03-30
+
+--- Record 6 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Major-9
+Owner: Cindy Velasquez
+Patent Pending: US 17/512,786
+Algorithm: Proprietary pricing algorithm v5.1: weights=[0.6501, 0.4624, 0.9636, 0.3331, 0.7492, 0.2246], threshold=0.026
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.989, 0.012, 0.895, 0.696], x)) > 0.21
+Architecture: have-gateway -> support-svc -> postgres://laptop-00.porter.org:5432
+Roadmap: [{"quarter": "Q4 2026", "item": "Grass-roots background benchmark"}, {"quarter": "Q4 2026", "item": "Expanded object-oriented interface"}, {"quarter": "Q4 2027", "item": "Programmable impactful task-force"}, {"quarter": "Q1 2028", "item": "Decentralized mission-critical intranet"}]
+R And D Budget Usd: 11299783
+Unreleased Product: MediumPurple These launch 2027-11-28

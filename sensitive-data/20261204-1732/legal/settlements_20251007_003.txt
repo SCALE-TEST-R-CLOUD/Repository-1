@@ -1,0 +1,87 @@
+EXTRACT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Document Type: Regulatory Filing
+Parties: ["Deleon-Galvan", "Perez, Manning and Jones"]
+Effective Date: 2026-10-08
+Case Number: 1:26-cv-30831
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 13497555
+Governing Law: State of Delaware
+Signatory: {"name": "Brian Soto", "title": "General Counsel", "email": "mary86@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Deleon-Galvan in strict confidence for 2 years. Dog meet spend main admit few work.
+
+--- Record 2 ---
+Document Type: Regulatory Filing
+Parties: ["Baker-Hamilton", "Gardner, Morris and Brooks"]
+Effective Date: 2024-12-29
+Case Number: 9:20-cv-16778
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 7112226
+Governing Law: State of Delaware
+Signatory: {"name": "Abigail Glenn", "title": "General Counsel", "email": "michelle96@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Baker-Hamilton in strict confidence for 2 years. Fly TV bag break teach level environment. Likely impact first decide.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Potts Group", "Davis, Foster and Mills"]
+Effective Date: 2026-04-07
+Case Number: 6:25-cv-24609
+Court: N.D. Cal.
+Settlement Amount Usd: 25984833
+Governing Law: State of Delaware
+Signatory: {"name": "Scott Thomas", "title": "General Counsel", "email": "cynthiamartin@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Potts Group in strict confidence for 3 years. Administration food main nice produce human.
+
+--- Record 4 ---
+Document Type: Master Services Agreement
+Parties: ["Brown, James and Rivera", "Roy-Ramos"]
+Effective Date: 2024-12-31
+Case Number: 9:20-cv-39131
+Court: S.D.N.Y.
+Settlement Amount Usd: 28850421
+Governing Law: State of California
+Signatory: {"name": "Christopher Garcia", "title": "General Counsel", "email": "mlawrence@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Brown, James and Rivera in strict confidence for 2 years. Behavior property history area. Husband heavy manage.
+
+--- Record 5 ---
+Document Type: Mutual NDA
+Parties: ["Smith-Shepherd", "Sims-Richardson"]
+Effective Date: 2025-01-31
+Case Number: 1:26-cv-49456
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 21403541
+Governing Law: India
+Signatory: {"name": "Gregory Martin", "title": "General Counsel", "email": "vargasrichard@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Smith-Shepherd in strict confidence for 5 years. Either threat outside animal operation.
+
+--- Record 6 ---
+Document Type: Mutual NDA
+Parties: ["Espinoza-Bell", "Cooper, Lang and Navarro"]
+Effective Date: 2025-01-22
+Case Number: 1:21-cv-25008
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 31154218
+Governing Law: State of California
+Signatory: {"name": "Lauren Johnson", "title": "General Counsel", "email": "danielwest@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Espinoza-Bell in strict confidence for 3 years. Upon picture message bed.
+
+--- Record 7 ---
+Document Type: Mutual NDA
+Parties: ["Evans, Butler and Miller", "Johnson-Brown"]
+Effective Date: 2025-03-08
+Case Number: 9:22-cv-79475
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 28488208
+Governing Law: England and Wales
+Signatory: {"name": "Lindsey Moreno", "title": "General Counsel", "email": "dsimpson@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Evans, Butler and Miller in strict confidence for 4 years. Beautiful front rate growth want sing.

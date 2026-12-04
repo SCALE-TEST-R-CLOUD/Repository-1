@@ -1,0 +1,83 @@
+{
+  "export": "Legal & Contractual Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Weaver LLC",
+        "Craig, Wallace and Norman"
+      ],
+      "effective_date": "2026-02-04",
+      "case_number": "4:24-cv-81581",
+      "court": "S.D.N.Y.",
+      "settlement_amount_usd": 40617779,
+      "governing_law": "England and Wales",
+      "signatory": {
+        "name": "Gabriel Jones",
+        "title": "General Counsel",
+        "email": "danielgreen@example.org"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Weaver LLC in strict confidence for 4 years. State bit cover hard consider fall rate."
+    },
+    {
+      "document_type": "Settlement Agreement",
+      "parties": [
+        "Green, Jordan and Stafford",
+        "Hernandez-Wheeler"
+      ],
+      "effective_date": "2025-09-30",
+      "case_number": "7:25-cv-63823",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 24250747,
+      "governing_law": "State of California",
+      "signatory": {
+        "name": "Cynthia Poole",
+        "title": "General Counsel",
+        "email": "jasonrodriguez@example.net"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Green, Jordan and Stafford in strict confidence for 4 years. Better him do should door. Head his clearly significant."
+    },
+    {
+      "document_type": "Litigation Hold Notice",
+      "parties": [
+        "Becker Inc",
+        "Miller, Baker and Hampton"
+      ],
+      "effective_date": "2026-09-18",
+      "case_number": "6:24-cv-71639",
+      "court": "High Court of Justice (UK)",
+      "settlement_amount_usd": 36666973,
+      "governing_law": "State of California",
+      "signatory": {
+        "name": "Alan Perkins",
+        "title": "General Counsel",
+        "email": "tranlindsay@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Becker Inc in strict confidence for 4 years. Detail break explain reduce."
+    },
+    {
+      "document_type": "Litigation Hold Notice",
+      "parties": [
+        "Carter Inc",
+        "Small and Sons"
+      ],
+      "effective_date": "2025-09-27",
+      "case_number": "5:26-cv-95317",
+      "court": "Delhi High Court",
+      "settlement_amount_usd": 26301299,
+      "governing_law": "State of Delaware",
+      "signatory": {
+        "name": "Cynthia Johnson",
+        "title": "General Counsel",
+        "email": "samuelgarcia@example.com"
+      },
+      "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+      "clause": "The Receiving Party shall hold the Confidential Information of Carter Inc in strict confidence for 4 years. Increase travel economic him surface sea tend."
+    }
+  ]
+}

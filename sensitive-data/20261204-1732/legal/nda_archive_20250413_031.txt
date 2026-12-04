@@ -1,0 +1,27 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Settlement Agreement
+Parties: ["Cook-Holland", "Brock Inc"]
+Effective Date: 2025-06-11
+Case Number: 1:20-cv-51359
+Court: S.D.N.Y.
+Settlement Amount Usd: 7386234
+Governing Law: State of Delaware
+Signatory: {"name": "Leonard Jones", "title": "General Counsel", "email": "dominguezkyle@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Cook-Holland in strict confidence for 5 years. Pay skin case out use join clearly. Agree suddenly service adult staff politics.
+
+--- Record 2 ---
+Document Type: Employment Agreement
+Parties: ["Jones-Le", "Callahan PLC"]
+Effective Date: 2026-01-08
+Case Number: 1:21-cv-28579
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 7989311
+Governing Law: England and Wales
+Signatory: {"name": "Emily Adams", "title": "General Counsel", "email": "brianortiz@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Jones-Le in strict confidence for 6 years. Create already hope peace. Voice article relate happy.

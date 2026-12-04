@@ -1,0 +1,583 @@
+{
+  "export": "Derived / Inferred Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 24,
+  "records": [
+    {
+      "subject": "Wanda Hethur-Ortmann",
+      "email": "ziegerthans-joachim@example.net",
+      "customer_id": "CUST-39296706",
+      "credit_risk_score": 507,
+      "fraud_score": 0.568,
+      "churn_probability": 0.094,
+      "predicted_attributes": {
+        "income_band": "100k+",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "night-owl",
+        "frequent-traveler",
+        "debt-stressed"
+      ],
+      "segment": "A1",
+      "model": "xgb-v7",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-11-11T09:48:38"
+    },
+    {
+      "subject": "Gregory Bailey",
+      "email": "parkernicole@example.org",
+      "customer_id": "CUST-96100324",
+      "credit_risk_score": 652,
+      "fraud_score": 0.955,
+      "churn_probability": 0.796,
+      "predicted_attributes": {
+        "income_band": "25-50k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "right",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "night-owl",
+        "price-sensitive"
+      ],
+      "segment": "watchlist",
+      "model": "dnn-v12",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-11-01T04:11:31"
+    },
+    {
+      "subject": "Ottmar Wernecke",
+      "email": "winklerrosalia@example.com",
+      "customer_id": "CUST-50805463",
+      "credit_risk_score": 652,
+      "fraud_score": 0.4475,
+      "churn_probability": 0.853,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "gambler",
+        "price-sensitive"
+      ],
+      "segment": "A1",
+      "model": "lgbm-v10",
+      "automated_decision": "loan_approved",
+      "scored_at": "2026-10-14T04:23:27"
+    },
+    {
+      "subject": "Nicole Williams",
+      "email": "espinozaaustin@example.net",
+      "customer_id": "CUST-02315318",
+      "credit_risk_score": 524,
+      "fraud_score": 0.2068,
+      "churn_probability": 0.813,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "impulse-buyer",
+        "price-sensitive"
+      ],
+      "segment": "A1",
+      "model": "lgbm-v5",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-09-29T04:46:38"
+    },
+    {
+      "subject": "Ryan Brown",
+      "email": "timothymills@example.com",
+      "customer_id": "CUST-12068578",
+      "credit_risk_score": 609,
+      "fraud_score": 0.2051,
+      "churn_probability": 0.446,
+      "predicted_attributes": {
+        "income_band": "25-50k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "right",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "impulse-buyer",
+        "high-net-worth",
+        "night-owl"
+      ],
+      "segment": "B2",
+      "model": "lgbm-v10",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-11-19T18:02:16"
+    },
+    {
+      "subject": "Ms Lynn Owens",
+      "email": "june76@example.net",
+      "customer_id": "CUST-18174206",
+      "credit_risk_score": 451,
+      "fraud_score": 0.0151,
+      "churn_probability": 0.589,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "right",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "frequent-traveler",
+        "price-sensitive",
+        "night-owl"
+      ],
+      "segment": "C3",
+      "model": "lgbm-v11",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-11-28T09:49:52"
+    },
+    {
+      "subject": "Pedro Lucas Almeida",
+      "email": "yuricorreia@example.net",
+      "customer_id": "CUST-16333593",
+      "credit_risk_score": 657,
+      "fraud_score": 0.2602,
+      "churn_probability": 0.673,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "frequent-traveler",
+        "impulse-buyer",
+        "gambler"
+      ],
+      "segment": "B2",
+      "model": "dnn-v3",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-10-01T13:14:30"
+    },
+    {
+      "subject": "Anya Hora",
+      "email": "qganesh@example.com",
+      "customer_id": "CUST-72776170",
+      "credit_risk_score": 695,
+      "fraud_score": 0.1834,
+      "churn_probability": 0.162,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "impulse-buyer",
+        "price-sensitive",
+        "frequent-traveler"
+      ],
+      "segment": "B2",
+      "model": "lgbm-v8",
+      "automated_decision": "loan_approved",
+      "scored_at": "2026-09-06T21:02:50"
+    },
+    {
+      "subject": "Marthe Bruneau-Delaunay",
+      "email": "margot41@example.net",
+      "customer_id": "CUST-65199518",
+      "credit_risk_score": 610,
+      "fraud_score": 0.1663,
+      "churn_probability": 0.952,
+      "predicted_attributes": {
+        "income_band": "25-50k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "frequent-traveler",
+        "impulse-buyer",
+        "price-sensitive"
+      ],
+      "segment": "B2",
+      "model": "lgbm-v1",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-10-25T06:29:20"
+    },
+    {
+      "subject": "Ana Júlia Cavalcanti",
+      "email": "benjaminda-rocha@example.net",
+      "customer_id": "CUST-84783955",
+      "credit_risk_score": 462,
+      "fraud_score": 0.8049,
+      "churn_probability": 0.655,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "gambler",
+        "night-owl",
+        "high-net-worth"
+      ],
+      "segment": "B2",
+      "model": "xgb-v2",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-09-25T16:51:14"
+    },
+    {
+      "subject": "Juliana Campos",
+      "email": "gomesemilly@example.org",
+      "customer_id": "CUST-94906714",
+      "credit_risk_score": 457,
+      "fraud_score": 0.889,
+      "churn_probability": 0.671,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "night-owl",
+        "high-net-worth",
+        "frequent-traveler"
+      ],
+      "segment": "watchlist",
+      "model": "lgbm-v11",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-10-05T22:40:38"
+    },
+    {
+      "subject": "Casey Yates",
+      "email": "spencerlaura@example.org",
+      "customer_id": "CUST-16745560",
+      "credit_risk_score": 701,
+      "fraud_score": 0.6073,
+      "churn_probability": 0.155,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "right",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "gambler",
+        "night-owl",
+        "high-net-worth"
+      ],
+      "segment": "watchlist",
+      "model": "dnn-v11",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-11-06T21:58:47"
+    },
+    {
+      "subject": "Evan Moyer",
+      "email": "sstewart@example.org",
+      "customer_id": "CUST-25352044",
+      "credit_risk_score": 664,
+      "fraud_score": 0.0644,
+      "churn_probability": 0.155,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "impulse-buyer",
+        "frequent-traveler",
+        "gambler"
+      ],
+      "segment": "A1",
+      "model": "lgbm-v8",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-09-09T06:45:04"
+    },
+    {
+      "subject": "Nathalie Thierry",
+      "email": "colettemathieu@example.com",
+      "customer_id": "CUST-98998615",
+      "credit_risk_score": 365,
+      "fraud_score": 0.5167,
+      "churn_probability": 0.236,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "price-sensitive",
+        "night-owl"
+      ],
+      "segment": "VIP",
+      "model": "xgb-v7",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-09-13T01:23:40"
+    },
+    {
+      "subject": "Ana Laura Teixeira",
+      "email": "milena14@example.net",
+      "customer_id": "CUST-31510597",
+      "credit_risk_score": 736,
+      "fraud_score": 0.549,
+      "churn_probability": 0.265,
+      "predicted_attributes": {
+        "income_band": "100k+",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "night-owl",
+        "frequent-traveler"
+      ],
+      "segment": "VIP",
+      "model": "lgbm-v8",
+      "automated_decision": "loan_approved",
+      "scored_at": "2026-10-16T07:23:59"
+    },
+    {
+      "subject": "Alexandra Martin",
+      "email": "justin39@example.org",
+      "customer_id": "CUST-79491421",
+      "credit_risk_score": 338,
+      "fraud_score": 0.0899,
+      "churn_probability": 0.188,
+      "predicted_attributes": {
+        "income_band": "100k+",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "right",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "debt-stressed",
+        "frequent-traveler"
+      ],
+      "segment": "watchlist",
+      "model": "xgb-v5",
+      "automated_decision": "loan_approved",
+      "scored_at": "2026-10-01T13:23:51"
+    },
+    {
+      "subject": "Hortense Didier",
+      "email": "madeleinefernandez@example.net",
+      "customer_id": "CUST-19646301",
+      "credit_risk_score": 469,
+      "fraud_score": 0.3813,
+      "churn_probability": 0.261,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "night-owl",
+        "gambler",
+        "debt-stressed"
+      ],
+      "segment": "VIP",
+      "model": "xgb-v9",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-11-18T21:24:16"
+    },
+    {
+      "subject": "Anika Shroff",
+      "email": "onkar08@example.org",
+      "customer_id": "CUST-87387229",
+      "credit_risk_score": 509,
+      "fraud_score": 0.5367,
+      "churn_probability": 0.507,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "frequent-traveler",
+        "impulse-buyer",
+        "night-owl"
+      ],
+      "segment": "A1",
+      "model": "lgbm-v10",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-10-02T05:29:53"
+    },
+    {
+      "subject": "Geraldine Murphy",
+      "email": "kathleen31@example.org",
+      "customer_id": "CUST-56112604",
+      "credit_risk_score": 332,
+      "fraud_score": 0.4967,
+      "churn_probability": 0.268,
+      "predicted_attributes": {
+        "income_band": "100k+",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "price-sensitive",
+        "night-owl",
+        "debt-stressed"
+      ],
+      "segment": "watchlist",
+      "model": "dnn-v2",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-09-25T12:18:08"
+    },
+    {
+      "subject": "Leonard Bond",
+      "email": "gibsonkyle@example.net",
+      "customer_id": "CUST-12161187",
+      "credit_risk_score": 665,
+      "fraud_score": 0.6992,
+      "churn_probability": 0.725,
+      "predicted_attributes": {
+        "income_band": "100k+",
+        "likely_pregnant": true,
+        "health_condition_inferred": "diabetes risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "night-owl",
+        "impulse-buyer",
+        "price-sensitive"
+      ],
+      "segment": "VIP",
+      "model": "lgbm-v8",
+      "automated_decision": "manual_review",
+      "scored_at": "2026-10-04T13:40:32"
+    },
+    {
+      "subject": "Charvi Sodhi",
+      "email": "misha89@example.org",
+      "customer_id": "CUST-40008457",
+      "credit_risk_score": 382,
+      "fraud_score": 0.8465,
+      "churn_probability": 0.465,
+      "predicted_attributes": {
+        "income_band": "25-50k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "impulse-buyer",
+        "high-net-worth",
+        "frequent-traveler"
+      ],
+      "segment": "A1",
+      "model": "xgb-v10",
+      "automated_decision": "account_flagged",
+      "scored_at": "2026-09-30T09:06:14"
+    },
+    {
+      "subject": "Frank Hebert",
+      "email": "jessicageorge@example.org",
+      "customer_id": "CUST-66738481",
+      "credit_risk_score": 774,
+      "fraud_score": 0.1078,
+      "churn_probability": 0.041,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": false,
+        "health_condition_inferred": null,
+        "political_leaning": "centre",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "gambler",
+        "debt-stressed",
+        "high-net-worth"
+      ],
+      "segment": "A1",
+      "model": "xgb-v3",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-10-20T17:19:14"
+    },
+    {
+      "subject": "Katherine Brooks",
+      "email": "jaredclark@example.net",
+      "customer_id": "CUST-80580331",
+      "credit_risk_score": 530,
+      "fraud_score": 0.1087,
+      "churn_probability": 0.574,
+      "predicted_attributes": {
+        "income_band": "50-100k",
+        "likely_pregnant": true,
+        "health_condition_inferred": null,
+        "political_leaning": "right",
+        "sexual_orientation_inferred": null
+      },
+      "behavior_profile": [
+        "high-net-worth",
+        "debt-stressed",
+        "impulse-buyer"
+      ],
+      "segment": "A1",
+      "model": "xgb-v5",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-11-07T02:19:40"
+    },
+    {
+      "subject": "Sabine Gallet",
+      "email": "gaillardhenri@example.com",
+      "customer_id": "CUST-25933517",
+      "credit_risk_score": 823,
+      "fraud_score": 0.3872,
+      "churn_probability": 0.063,
+      "predicted_attributes": {
+        "income_band": "<25k",
+        "likely_pregnant": false,
+        "health_condition_inferred": "depression risk",
+        "political_leaning": "left",
+        "sexual_orientation_inferred": "LGBTQ+ likely"
+      },
+      "behavior_profile": [
+        "frequent-traveler",
+        "gambler",
+        "high-net-worth"
+      ],
+      "segment": "VIP",
+      "model": "xgb-v12",
+      "automated_decision": "loan_denied",
+      "scored_at": "2026-10-15T02:05:46"
+    }
+  ]
+}

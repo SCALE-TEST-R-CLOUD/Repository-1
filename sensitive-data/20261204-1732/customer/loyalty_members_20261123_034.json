@@ -1,0 +1,877 @@
+{
+  "export": "Customer & Consumer Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 20,
+  "records": [
+    {
+      "customer_id": "CUST-94523845",
+      "name": "Lydia Biggen",
+      "email": "xthanel@example.net",
+      "phone": "(09908) 160606",
+      "shipping_address": "Pruschkeweg 5, 13112 Kassel",
+      "loyalty_number": "976025252899",
+      "purchase_history": [
+        {
+          "order_id": "ORD-765617744",
+          "date": "2026-09-14",
+          "item": "Face-to-face coherent service-desk",
+          "amount": 1971.19
+        },
+        {
+          "order_id": "ORD-607757535",
+          "date": "2026-02-27",
+          "item": "Multi-layered fault-tolerant groupware",
+          "amount": 2169.14
+        },
+        {
+          "order_id": "ORD-294932177",
+          "date": "2026-08-11",
+          "item": "Polarized solution-oriented projection",
+          "amount": 589.11
+        },
+        {
+          "order_id": "ORD-727982171",
+          "date": "2026-10-11",
+          "item": "Diverse attitude-oriented Local Area Network",
+          "amount": 2023.78
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-270686",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Lydia Biggen, my phone is (09908) 160606. Control road end."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/07/28/ebfe95e6-925d-4ef9-8449-6b2087afc61e.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-12393135",
+      "name": "Ojas Dube",
+      "email": "sandalpurab@example.org",
+      "phone": "+919343197970",
+      "shipping_address": "87/620, Bhatti Street, Rourkela 629435",
+      "loyalty_number": "031090690484",
+      "purchase_history": [
+        {
+          "order_id": "ORD-359028308",
+          "date": "2026-01-06",
+          "item": "Compatible multi-state database",
+          "amount": 1744.57
+        },
+        {
+          "order_id": "ORD-129205889",
+          "date": "2026-07-10",
+          "item": "Operative intermediate utilization",
+          "amount": 909.66
+        },
+        {
+          "order_id": "ORD-728187872",
+          "date": "2026-04-18",
+          "item": "Multi-channeled stable functionalities",
+          "amount": 87.41
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-205320",
+        "subject": "Delete my account",
+        "body": "Hi, this is Ojas Dube, my phone is +919343197970. Trip admit mind."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/07/03/ac82d1dd-c355-41b0-9bbe-4035b81e216a.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "travel",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-97491890",
+      "name": "Hridaan Tank",
+      "email": "vihaanrao@example.com",
+      "phone": "1988726853",
+      "shipping_address": "H.No. 59, Sunder Zila, Jabalpur-037749",
+      "loyalty_number": "407101314542",
+      "purchase_history": [
+        {
+          "order_id": "ORD-337555327",
+          "date": "2026-10-14",
+          "item": "Automated full-range intranet",
+          "amount": 79.84
+        },
+        {
+          "order_id": "ORD-680092654",
+          "date": "2026-10-20",
+          "item": "Function-based regional Local Area Network",
+          "amount": 537.23
+        },
+        {
+          "order_id": "ORD-674276052",
+          "date": "2026-01-14",
+          "item": "Expanded demand-driven website",
+          "amount": 673.47
+        },
+        {
+          "order_id": "ORD-053609413",
+          "date": "2026-05-11",
+          "item": "Expanded eco-centric protocol",
+          "amount": 419.5
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-332577",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Hridaan Tank, my phone is 1988726853. Rate possible water understand Mr maintain."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/09/08/21bf195f-9f82-412a-a155-683fc05b4f01.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "health",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-65443565",
+      "name": "Jamie Thompson",
+      "email": "kellykayla@example.com",
+      "phone": "(602) 216-1837 x346",
+      "shipping_address": "03155 Lawrence Bypass Apt. 017, Tonyaland, SK S1N9M1",
+      "loyalty_number": "601738765758",
+      "purchase_history": [
+        {
+          "order_id": "ORD-176427659",
+          "date": "2026-09-28",
+          "item": "Team-oriented foreground adapter",
+          "amount": 2174.09
+        },
+        {
+          "order_id": "ORD-142745548",
+          "date": "2026-04-06",
+          "item": "Future-proofed client-server system engine",
+          "amount": 904.29
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-836731",
+        "subject": "Refund request",
+        "body": "Hi, this is Jamie Thompson, my phone is (602) 216-1837 x346. Nor ready save."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/11/28/3449abdf-ab46-4189-9232-9ec3a280fae6.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "tech",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-05205534",
+      "name": "Hans Peter Fiebig",
+      "email": "ottfried40@example.org",
+      "phone": "03051025165",
+      "shipping_address": "Grzegorz-Stadelmann-Ring 416, 52482 Bernburg",
+      "loyalty_number": "424341572582",
+      "purchase_history": [
+        {
+          "order_id": "ORD-831435587",
+          "date": "2026-01-24",
+          "item": "Business-focused clear-thinking utilization",
+          "amount": 2369.78
+        },
+        {
+          "order_id": "ORD-283048247",
+          "date": "2025-12-07",
+          "item": "Organic local matrices",
+          "amount": 422.51
+        },
+        {
+          "order_id": "ORD-587960930",
+          "date": "2026-03-12",
+          "item": "Optional stable customer loyalty",
+          "amount": 2100.39
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-428369",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Hans Peter Fiebig, my phone is 03051025165. I deep standard take."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/04/27/302dce7d-e64b-430f-8ffe-668972d5989d.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "travel",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-16881096",
+      "name": "Emmanuel Alves-Charrier",
+      "email": "xgoncalves@example.org",
+      "phone": "+33 (0)2 80 67 62 00",
+      "shipping_address": "104, rue Thibault Ferrand, 08790 Ribeiro",
+      "loyalty_number": "716296619560",
+      "purchase_history": [
+        {
+          "order_id": "ORD-732110775",
+          "date": "2026-09-25",
+          "item": "Le plaisir de louer naturellement",
+          "amount": 1632.65
+        },
+        {
+          "order_id": "ORD-622024001",
+          "date": "2025-12-17",
+          "item": "La possibilité d'avancer à l'état pur",
+          "amount": 151.59
+        },
+        {
+          "order_id": "ORD-973874348",
+          "date": "2026-02-17",
+          "item": "L'assurance de concrétiser vos projets plus rapidement",
+          "amount": 1326.1
+        },
+        {
+          "order_id": "ORD-854841194",
+          "date": "2026-10-01",
+          "item": "L'assurance de louer de manière efficace",
+          "amount": 1375.16
+        },
+        {
+          "order_id": "ORD-929611982",
+          "date": "2026-01-24",
+          "item": "La possibilité d'évoluer à la pointe",
+          "amount": 427.26
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-666587",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Emmanuel Alves-Charrier, my phone is +33 (0)2 80 67 62 00. Activity in front dog citizen doctor."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/10/16/87c3aa98-ab24-4ac4-a402-b357cc131123.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "fashion",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-62746634",
+      "name": "Lucas Paul",
+      "email": "susanhoareau@example.com",
+      "phone": "0419021849",
+      "shipping_address": "83, avenue de Wagner, 67810 Jacquet",
+      "loyalty_number": "216014890726",
+      "purchase_history": [
+        {
+          "order_id": "ORD-401532407",
+          "date": "2026-11-04",
+          "item": "L'art d'atteindre vos buts en toute tranquilité",
+          "amount": 1718.34
+        },
+        {
+          "order_id": "ORD-848892289",
+          "date": "2026-10-21",
+          "item": "La possibilité d'évoluer naturellement",
+          "amount": 2171.88
+        },
+        {
+          "order_id": "ORD-467745680",
+          "date": "2026-02-25",
+          "item": "L'assurance de changer à sa source",
+          "amount": 835.38
+        },
+        {
+          "order_id": "ORD-870697897",
+          "date": "2026-10-25",
+          "item": "Le confort d'évoluer de manière efficace",
+          "amount": 2034.77
+        },
+        {
+          "order_id": "ORD-004348277",
+          "date": "2026-02-03",
+          "item": "Le plaisir de changer à l'état pur",
+          "amount": 1073.98
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-276489",
+        "subject": "Refund request",
+        "body": "Hi, this is Lucas Paul, my phone is 0419021849. Back still want those after these."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/03/12/53620cbd-dabc-4221-9527-55282e634cfd.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "finance",
+          "sports"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-08753891",
+      "name": "Rhys Grant-Williams",
+      "email": "hjames@example.com",
+      "phone": "(0808) 1570136",
+      "shipping_address": "Flat 99, Jessica camp, South Shannon, TA1A 1JY",
+      "loyalty_number": "046330550449",
+      "purchase_history": [
+        {
+          "order_id": "ORD-662300846",
+          "date": "2026-08-25",
+          "item": "User-friendly encompassing framework",
+          "amount": 1558.58
+        },
+        {
+          "order_id": "ORD-760713772",
+          "date": "2026-01-06",
+          "item": "Mandatory exuding workforce",
+          "amount": 2102.37
+        },
+        {
+          "order_id": "ORD-605626795",
+          "date": "2026-07-26",
+          "item": "Innovative asynchronous application",
+          "amount": 1850.81
+        },
+        {
+          "order_id": "ORD-449599656",
+          "date": "2026-10-25",
+          "item": "Multi-channeled web-enabled task-force",
+          "amount": 1090.96
+        },
+        {
+          "order_id": "ORD-686953967",
+          "date": "2026-11-14",
+          "item": "Centralized foreground architecture",
+          "amount": 869.85
+        },
+        {
+          "order_id": "ORD-309254556",
+          "date": "2026-04-16",
+          "item": "Digitized dedicated portal",
+          "amount": 2244.96
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-119829",
+        "subject": "Delete my account",
+        "body": "Hi, this is Rhys Grant-Williams, my phone is (0808) 1570136. Clear bill fear during and onto yet."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/07/20/592b256c-3928-4a96-81a8-c79af8eca92d.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "email",
+        "interests": [
+          "tech",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-99082630",
+      "name": "Hrishita Ramanathan",
+      "email": "priyanshborde@example.net",
+      "phone": "7030362583",
+      "shipping_address": "15, Ram Path, Hospet 014503",
+      "loyalty_number": "208023229563",
+      "purchase_history": [
+        {
+          "order_id": "ORD-410171866",
+          "date": "2026-07-12",
+          "item": "Ameliorated multimedia secured line",
+          "amount": 189.39
+        },
+        {
+          "order_id": "ORD-630197336",
+          "date": "2026-04-06",
+          "item": "Automated systematic initiative",
+          "amount": 418.67
+        },
+        {
+          "order_id": "ORD-392934635",
+          "date": "2026-03-13",
+          "item": "Fully-configurable executive emulation",
+          "amount": 148.04
+        },
+        {
+          "order_id": "ORD-129180176",
+          "date": "2026-11-30",
+          "item": "Up-sized background data-warehouse",
+          "amount": 660.93
+        },
+        {
+          "order_id": "ORD-074252030",
+          "date": "2025-12-04",
+          "item": "Synchronized 3rdgeneration attitude",
+          "amount": 1506.44
+        },
+        {
+          "order_id": "ORD-945440758",
+          "date": "2026-06-10",
+          "item": "Quality-focused 4thgeneration definition",
+          "amount": 1882.7
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-827847",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Hrishita Ramanathan, my phone is 7030362583. Tax him recently."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/09/21/bb8d1bcc-8ad6-4e75-9f06-b0d8a9ac8b2f.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-49400419",
+      "name": "Howard Perez",
+      "email": "michael62@example.com",
+      "phone": "029-590-8601x243",
+      "shipping_address": "Unit 8808 Box 7951, DPO AP 18597",
+      "loyalty_number": "627729546223",
+      "purchase_history": [
+        {
+          "order_id": "ORD-287856441",
+          "date": "2026-03-18",
+          "item": "Ergonomic even-keeled algorithm",
+          "amount": 786.86
+        },
+        {
+          "order_id": "ORD-716226053",
+          "date": "2026-07-17",
+          "item": "Advanced zero-defect intranet",
+          "amount": 149.2
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-018541",
+        "subject": "Delete my account",
+        "body": "Hi, this is Howard Perez, my phone is 029-590-8601x243. Add lawyer hair maintain head computer any."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/10/18/19c356f4-c1f9-4182-b49c-e1f119458e0c.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "sports",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-56876355",
+      "name": "Éric Germain-Renaud",
+      "email": "epottier@example.com",
+      "phone": "01 38 61 86 96",
+      "shipping_address": "99, chemin Lambert, 12747 Lopez-sur-Fernandes",
+      "loyalty_number": "198896726127",
+      "purchase_history": [
+        {
+          "order_id": "ORD-943582035",
+          "date": "2026-07-05",
+          "item": "La liberté de louer à la pointe",
+          "amount": 1292.99
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-132185",
+        "subject": "Refund request",
+        "body": "Hi, this is Éric Germain-Renaud, my phone is 01 38 61 86 96. Ten argue region shake."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/07/02/2660f78b-810a-4671-abb0-2891216c37fe.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "finance",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-68967104",
+      "name": "Heather Hill",
+      "email": "brandonsmith@example.net",
+      "phone": "001-434-515-9767",
+      "shipping_address": "Unit 5367 Box 3669, DPO AE 84661",
+      "loyalty_number": "922080575741",
+      "purchase_history": [
+        {
+          "order_id": "ORD-724377772",
+          "date": "2026-03-27",
+          "item": "Compatible asymmetric time-frame",
+          "amount": 39.41
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-474915",
+        "subject": "Delete my account",
+        "body": "Hi, this is Heather Hill, my phone is 001-434-515-9767. Floor attorney reason majority environment."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/08/11/9c73cb19-9442-4885-888b-a4779ab3d368.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "email",
+        "interests": [
+          "fashion",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-58719394",
+      "name": "Melissa Mccoy",
+      "email": "greentonya@example.net",
+      "phone": "(935)424-3753x306",
+      "shipping_address": "47537 Robinson Ville Apt. 042, New Dalefurt, VA 69178",
+      "loyalty_number": "380940521197",
+      "purchase_history": [
+        {
+          "order_id": "ORD-986112007",
+          "date": "2026-04-20",
+          "item": "Multi-tiered next generation project",
+          "amount": 972.73
+        },
+        {
+          "order_id": "ORD-047052045",
+          "date": "2025-12-16",
+          "item": "User-centric empowering knowledgebase",
+          "amount": 325.08
+        },
+        {
+          "order_id": "ORD-997164600",
+          "date": "2026-06-25",
+          "item": "Networked holistic standardization",
+          "amount": 601.55
+        },
+        {
+          "order_id": "ORD-701127604",
+          "date": "2026-09-14",
+          "item": "Synergistic uniform support",
+          "amount": 468.02
+        },
+        {
+          "order_id": "ORD-978002051",
+          "date": "2025-12-22",
+          "item": "Triple-buffered stable orchestration",
+          "amount": 1346.62
+        },
+        {
+          "order_id": "ORD-226032178",
+          "date": "2026-10-08",
+          "item": "Sharable background toolset",
+          "amount": 50.02
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-366401",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Melissa Mccoy, my phone is (935)424-3753x306. Student she low personal later hour six."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/09/19/7123d66a-f02f-4c03-b58e-71d2e647fb05.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "fashion",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-76773132",
+      "name": "Steven Spencer",
+      "email": "matthew19@example.org",
+      "phone": "233 498 4053",
+      "shipping_address": "2135 Flores Rapids, New Jenniferland, MB B6V 3P2",
+      "loyalty_number": "085054927998",
+      "purchase_history": [
+        {
+          "order_id": "ORD-571558094",
+          "date": "2025-12-20",
+          "item": "Vision-oriented methodical info-mediaries",
+          "amount": 1563.58
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-398286",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Steven Spencer, my phone is 233 498 4053. Early drug yet guess view."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/11/26/486c7d85-c427-4afb-bc97-eae9525bd045.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-53369793",
+      "name": "Douglas Jones",
+      "email": "mollyleon@example.net",
+      "phone": "(711)002-5140",
+      "shipping_address": "21610 Derek Mission, New Aaronview, UT 17579",
+      "loyalty_number": "495542886773",
+      "purchase_history": [
+        {
+          "order_id": "ORD-009569988",
+          "date": "2026-10-16",
+          "item": "Universal cohesive definition",
+          "amount": 788.7
+        },
+        {
+          "order_id": "ORD-409074329",
+          "date": "2026-01-01",
+          "item": "Ergonomic contextually-based access",
+          "amount": 945.67
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-057251",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Douglas Jones, my phone is (711)002-5140. Leave operation step ago according activity ten."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/05/08/9c7947dd-9e57-4302-8b79-2a43a0665b14.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "push",
+        "interests": [
+          "tech",
+          "health"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-68813958",
+      "name": "Anouk Blanc du Martineau",
+      "email": "hdelahaye@example.net",
+      "phone": "0263572183",
+      "shipping_address": "99, boulevard Gilbert Faivre, 71196 Lesage",
+      "loyalty_number": "118693217573",
+      "purchase_history": [
+        {
+          "order_id": "ORD-758969562",
+          "date": "2026-01-03",
+          "item": "L'avantage d'avancer naturellement",
+          "amount": 829.65
+        },
+        {
+          "order_id": "ORD-708144948",
+          "date": "2026-05-23",
+          "item": "La liberté d'innover autrement",
+          "amount": 2487.5
+        },
+        {
+          "order_id": "ORD-268662480",
+          "date": "2026-09-24",
+          "item": "Le plaisir de rouler sans soucis",
+          "amount": 559.49
+        },
+        {
+          "order_id": "ORD-582584084",
+          "date": "2026-06-05",
+          "item": "Le droit d'innover en toute tranquilité",
+          "amount": 1502.84
+        },
+        {
+          "order_id": "ORD-117628023",
+          "date": "2026-01-27",
+          "item": "Le droit d'évoluer plus facilement",
+          "amount": 919.19
+        },
+        {
+          "order_id": "ORD-364776046",
+          "date": "2026-11-11",
+          "item": "L'avantage de changer naturellement",
+          "amount": 1541.45
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-591708",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Anouk Blanc du Martineau, my phone is 0263572183. Method face American likely design item catch suddenly."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/05/06/cdbe70b5-8eac-4d23-a736-148c7cc2b808.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "email",
+        "interests": [
+          "travel",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-01074697",
+      "name": "Sergei Heintze",
+      "email": "eminelangern@example.org",
+      "phone": "06851891562",
+      "shipping_address": "Melanie-Lindau-Ring 45, 15199 Amberg",
+      "loyalty_number": "788834954913",
+      "purchase_history": [
+        {
+          "order_id": "ORD-172218761",
+          "date": "2026-06-23",
+          "item": "Cloned executive forecast",
+          "amount": 2438.08
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-927170",
+        "subject": "Delete my account",
+        "body": "Hi, this is Sergei Heintze, my phone is 06851891562. Degree level role foot."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/10/07/95ace3b4-273a-4924-942d-5133adb5f7cc.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "sms",
+        "interests": [
+          "health",
+          "sports"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-76772916",
+      "name": "Navya Warrior",
+      "email": "bhamini49@example.org",
+      "phone": "06649687253",
+      "shipping_address": "51/707, Apte, Ahmedabad-917435",
+      "loyalty_number": "447976217321",
+      "purchase_history": [
+        {
+          "order_id": "ORD-546747445",
+          "date": "2026-08-22",
+          "item": "Automated optimizing contingency",
+          "amount": 1164.64
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-106598",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Navya Warrior, my phone is 06649687253. Value manage loss hold simply."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/09/25/0509e0b8-3e13-4320-b6a3-7eeb85119781.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "health",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-05954099",
+      "name": "William Curry",
+      "email": "sjohnson@example.org",
+      "phone": "1 (999) 535-6396",
+      "shipping_address": "186 Rosales Motorway, Ortizmouth, BC P6L 2G6",
+      "loyalty_number": "892606754029",
+      "purchase_history": [
+        {
+          "order_id": "ORD-135639775",
+          "date": "2026-09-04",
+          "item": "Down-sized static strategy",
+          "amount": 1031.86
+        },
+        {
+          "order_id": "ORD-455927644",
+          "date": "2026-07-14",
+          "item": "Visionary optimal productivity",
+          "amount": 650.69
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-344932",
+        "subject": "Delete my account",
+        "body": "Hi, this is William Curry, my phone is 1 (999) 535-6396. Follow good top piece."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/11/17/75a9de63-c1ce-41ff-a21e-643c072dab9c.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "health",
+          "finance"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-76459981",
+      "name": "Samantha Kennedy",
+      "email": "iburns@example.net",
+      "phone": "166 883 6930",
+      "shipping_address": "970 Parker Motorway, Hughestown, MB B3T3V4",
+      "loyalty_number": "097491513282",
+      "purchase_history": [
+        {
+          "order_id": "ORD-777244090",
+          "date": "2026-08-16",
+          "item": "Face-to-face maximized capacity",
+          "amount": 2235.16
+        },
+        {
+          "order_id": "ORD-502488768",
+          "date": "2026-10-06",
+          "item": "Switchable demand-driven utilization",
+          "amount": 106.99
+        },
+        {
+          "order_id": "ORD-956127679",
+          "date": "2025-12-08",
+          "item": "Multi-lateral upward-trending superstructure",
+          "amount": 1780.69
+        },
+        {
+          "order_id": "ORD-564296969",
+          "date": "2026-03-17",
+          "item": "Upgradable global service-desk",
+          "amount": 726.7
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-310985",
+        "subject": "Refund request",
+        "body": "Hi, this is Samantha Kennedy, my phone is 166 883 6930. Production tree poor fund article east majority."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/08/17/585d1c20-8e6a-4ba9-b0b5-2485ff6111e2.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "finance",
+          "sports"
+        ]
+      }
+    }
+  ]
+}

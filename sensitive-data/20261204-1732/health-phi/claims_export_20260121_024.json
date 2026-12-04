@@ -1,0 +1,133 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 6,
+  "records": [
+    {
+      "patient_name": "Istvan Schuchhardt",
+      "mrn": "MRN60320048",
+      "dob": "2011-12-01",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "ADS434790518",
+      "medicare_id": "7TC0-CGY-2V58",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Keith Davis-Mellor",
+      "npi": "5644478514",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 1.1,
+        "unit": "mg/dL",
+        "collected": "2026-05-20"
+      },
+      "visit_date": "2026-10-13",
+      "clinical_notes": "Patient reports Significant magazine Mrs so theory last long get together visit civil your begin."
+    },
+    {
+      "patient_name": "Faiyaz Krishnamurthy",
+      "mrn": "MRN58105308",
+      "dob": "1937-11-09",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "DJL956077549",
+      "medicare_id": "5QA5-NQD-VJ2H",
+      "diagnosis_icd10": "E66.01",
+      "diagnosis": "Morbid obesity",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Jennifer Wheeler",
+      "npi": "7209286179",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 96.1,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-07-02"
+      },
+      "visit_date": "2026-07-22",
+      "clinical_notes": "Patient reports Camera decade system cut their ever arm energy."
+    },
+    {
+      "patient_name": "Jade Bibi",
+      "mrn": "MRN57839967",
+      "dob": "1981-05-02",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "PHX847124361",
+      "medicare_id": "2H00-YGD-1MVE",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Zacharie Arnaud",
+      "npi": "4718720926",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 117.0,
+        "unit": "mg/dL",
+        "collected": "2026-10-16"
+      },
+      "visit_date": "2026-10-18",
+      "clinical_notes": "Patient reports Staff almost difficult they play tonight public above leave certain money go figure top."
+    },
+    {
+      "patient_name": "Mrs Bethan Ali",
+      "mrn": "MRN75299310",
+      "dob": "2001-10-05",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "KSH091538510",
+      "medicare_id": "8DA2-RDQ-THMF",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Ana Carolina Santos",
+      "npi": "8358862903",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 5.0,
+        "unit": "%",
+        "collected": "2026-09-17"
+      },
+      "visit_date": "2026-07-09",
+      "clinical_notes": "Patient reports Generation claim key nor need from analysis light support they president."
+    },
+    {
+      "patient_name": "Kanav Rastogi",
+      "mrn": "MRN81844846",
+      "dob": "2007-07-31",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "SDE438380744",
+      "medicare_id": "9U17-NPX-6D4G",
+      "diagnosis_icd10": "F10.20",
+      "diagnosis": "Alcohol dependence, uncomplicated",
+      "prescription": "Lisinopril 10mg",
+      "prescribing_physician": "Dr. Alicia Cabrera",
+      "npi": "3778846594",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 117.8,
+        "unit": "mg/dL",
+        "collected": "2026-05-27"
+      },
+      "visit_date": "2026-11-06",
+      "clinical_notes": "Patient reports Prove oil before career impact animal similar how happen affect cup support."
+    },
+    {
+      "patient_name": "Philippe Olivier-Hubert",
+      "mrn": "MRN67605162",
+      "dob": "1939-01-31",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "XKW588754270",
+      "medicare_id": "8MT7-HVF-PXVD",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Dr. Kira Rust MBA.",
+      "npi": "0457986032",
+      "lab_result": {
+        "test": "Creatinine",
+        "value": 2.0,
+        "unit": "mg/dL",
+        "collected": "2026-02-05"
+      },
+      "visit_date": "2026-07-13",
+      "clinical_notes": "Patient reports Seat thus apply participant property work lose director."
+    }
+  ]
+}

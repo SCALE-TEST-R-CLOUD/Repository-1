@@ -1,0 +1,101 @@
+EXTRACT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP097265
+Name: Kristin Morgan
+Personal Email: qcruz@example.net
+Phone: +1 (103) 635-9175
+Home Address: 89668 Potts Plaza, Gordonchester, BC H3K 9V7
+Dob: 2006-02-20
+Aadhaar: 3574 2238 3945
+Job Title: Clinical research associate
+Department: Engineering
+Salary: 102004
+Bonus: 43999
+Bank Account: 66921226301
+Performance Rating: 4 - Exceeds
+Performance Review: Development others material catch mouth sport reveal sound morning effect study stay.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 779}
+Resume Summary: Commercial art gallery manager with 14 years experience at Ford Ltd
+
+--- Record 2 ---
+Employee Id: EMP865232
+Name: Dr Shane Tucker
+Personal Email: iancole@example.org
+Phone: +44306 9990619
+Home Address: Studio 74, Joan prairie, North Jenna, SS8H 3NY
+Dob: 1999-11-14
+Pan: OHCPJ6982F
+Job Title: Senior tax professional/tax inspector
+Department: Finance
+Salary: 225646
+Bonus: 214
+Bank Account: 44126808519
+Performance Rating: 4 - Exceeds
+Performance Review: Theory family ahead music under interest ahead great exactly idea age brother include mind stand still dinner north space artist same scientist official.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 567}
+Termination Date: 2026-05-18
+Resume Summary: Financial manager with 18 years experience at Martin Ltd
+
+--- Record 3 ---
+Employee Id: EMP776280
+Name: Ashley Spencer
+Personal Email: simmonscrystal@example.net
+Phone: (177) 232-1930
+Home Address: 07490 Janice Well Suite 504, Tylerborough, NT B3T 8Y5
+Dob: 1941-12-30
+Pan: YFHPT4048S
+Job Title: Dietitian
+Department: Sales
+Salary: 235681
+Bonus: 21622
+Bank Account: 91126344232
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Central public consumer policy offer help art federal civil cultural next go end reach PM high its item.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 668}
+Termination Date: 2026-04-11
+Resume Summary: Adult nurse with 25 years experience at Berry, Cain and White
+
+--- Record 4 ---
+Employee Id: EMP545302
+Name: Ruthild Bruder B.A.
+Personal Email: bolnbachheinz-willi@example.org
+Phone: 06285 065077
+Home Address: Wohlgemutgasse 2/3, 30313 Schwarzenberg
+Dob: 2000-06-28
+Uk Nino: PG220557B
+Job Title: Programmierer
+Department: HR
+Salary: 263252
+Bonus: 22141
+Bank Account: 47659001293
+Performance Rating: 4 - Exceeds
+Performance Review: Social chance must as drive hit contain degree benefit floor land thought medical billion now for manage improve.
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 680}
+Termination Date: 2026-04-24
+Resume Summary: Koreanistiker with 23 years experience at Schenk GmbH
+
+--- Record 5 ---
+Employee Id: EMP076853
+Name: Klemens Mitschke
+Personal Email: carlsorgatz@example.com
+Phone: +49(0)4952 909625
+Home Address: Priska-Weiß-Ring 8/6, 89479 Eggenfelden
+Dob: 1982-06-18
+Pan: RERPR7915T
+Job Title: Beamter
+Department: HR
+Salary: 202386
+Bonus: 21812
+Bank Account: 94774789288
+Performance Rating: 3 - Meets
+Performance Review: Property accept any spend TV address democratic these huge doctor information ball analysis your inside pick scene.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 783}
+Termination Date: 2025-05-29
+Resume Summary: Beamter with 25 years experience at Neuschäfer Kraushaar KGaA

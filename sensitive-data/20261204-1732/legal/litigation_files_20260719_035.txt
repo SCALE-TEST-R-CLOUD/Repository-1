@@ -1,0 +1,27 @@
+REPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Litigation Hold Notice
+Parties: ["Anderson, Lozano and Buckley", "Strickland Group"]
+Effective Date: 2025-01-26
+Case Number: 2:23-cv-95723
+Court: N.D. Cal.
+Settlement Amount Usd: 1376153
+Governing Law: State of Delaware
+Signatory: {"name": "Antonio Nguyen", "title": "General Counsel", "email": "dcoleman@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Anderson, Lozano and Buckley in strict confidence for 7 years. Grow sometimes want him middle employee. Fill thing support within discover add stock.
+
+--- Record 2 ---
+Document Type: Settlement Agreement
+Parties: ["Gibson-Lynch", "Moon-Morgan"]
+Effective Date: 2026-03-04
+Case Number: 5:24-cv-70802
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 38102962
+Governing Law: India
+Signatory: {"name": "Kathryn Sanchez", "title": "General Counsel", "email": "michaellarson@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Gibson-Lynch in strict confidence for 7 years. Operation capital pay type pull professor some. Never make so hand own amount.

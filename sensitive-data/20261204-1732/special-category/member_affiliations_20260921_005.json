@@ -1,0 +1,115 @@
+{
+  "export": "Special Category / Sensitive Personal Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 9,
+  "records": [
+    {
+      "name": "Luiz Henrique Moraes",
+      "employee_or_member_id": "M-767238",
+      "ethnicity": "Native American",
+      "race": "Mixed race",
+      "religion": "Muslim",
+      "political_opinion": "Libertarian",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-11-23"
+    },
+    {
+      "name": "David Hartman",
+      "employee_or_member_id": "M-667166",
+      "ethnicity": "Asian",
+      "race": "Hispanic or Latino",
+      "religion": "Muslim",
+      "political_opinion": "Conservative",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "None",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-04-16"
+    },
+    {
+      "name": "Francis Gotthard",
+      "employee_or_member_id": "M-445908",
+      "ethnicity": "Pacific Islander",
+      "race": "Black or African American",
+      "religion": "Catholic",
+      "political_opinion": "BJP supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "None",
+      "collected_on": "2025-12-22"
+    },
+    {
+      "name": "Ana Júlia Costela",
+      "employee_or_member_id": "M-943836",
+      "ethnicity": "Mixed race",
+      "race": "South Asian",
+      "religion": "Catholic",
+      "political_opinion": "Labour Party member",
+      "sexual_orientation": "Bisexual",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2026-09-07"
+    },
+    {
+      "name": "Dylan Bryan",
+      "employee_or_member_id": "M-138552",
+      "ethnicity": "South Asian",
+      "race": "Mixed race",
+      "religion": "Jewish",
+      "political_opinion": "INC supporter",
+      "sexual_orientation": "Heterosexual",
+      "trade_union_membership": "ver.di",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-05-26"
+    },
+    {
+      "name": "Advik Bains",
+      "employee_or_member_id": "M-711972",
+      "ethnicity": "Mixed race",
+      "race": "Asian",
+      "religion": "Sikh",
+      "political_opinion": "Socialist",
+      "sexual_orientation": "Asexual",
+      "trade_union_membership": "None",
+      "disability_status": "None",
+      "collected_on": "2025-09-28"
+    },
+    {
+      "name": "Margot Mathieu",
+      "employee_or_member_id": "M-936656",
+      "ethnicity": "Pacific Islander",
+      "race": "Black or African American",
+      "religion": "Hindu",
+      "political_opinion": "Libertarian",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "Teamsters Local 705",
+      "disability_status": "Yes - mobility",
+      "collected_on": "2026-05-18"
+    },
+    {
+      "name": "Samantha Faulkner",
+      "employee_or_member_id": "M-585033",
+      "ethnicity": "Black or African American",
+      "race": "Hispanic or Latino",
+      "religion": "Muslim",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Gay",
+      "trade_union_membership": "CITU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-04-08"
+    },
+    {
+      "name": "Rémy Carlier",
+      "employee_or_member_id": "M-730656",
+      "ethnicity": "Asian",
+      "race": "Black or African American",
+      "religion": "Hindu",
+      "political_opinion": "Green Party supporter",
+      "sexual_orientation": "Queer",
+      "trade_union_membership": "SEIU",
+      "disability_status": "Yes - visual",
+      "collected_on": "2025-07-12"
+    }
+  ]
+}

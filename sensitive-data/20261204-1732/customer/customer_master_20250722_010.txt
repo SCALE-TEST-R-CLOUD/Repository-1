@@ -1,0 +1,207 @@
+REPORT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-11198955
+Name: Autumn Lopez
+Email: pennytaylor@example.org
+Phone: +1-437-315-9093x508
+Shipping Address: 38850 Richard Throughway Apt. 918, Timothyland, NV 49796
+Loyalty Number: 466744489407
+Purchase History: [{"order_id": "ORD-332328727", "date": "2026-04-28", "item": "Multi-channeled even-keeled capacity", "amount": 2499.4}, {"order_id": "ORD-783868294", "date": "2026-01-28", "item": "Total demand-driven collaboration", "amount": 772.28}, {"order_id": "ORD-738223280", "date": "2026-09-27", "item": "Decentralized static orchestration", "amount": 294.37}]
+Support Ticket: {"id": "TCK-722785", "subject": "Refund request", "body": "Hi, this is Autumn Lopez, my phone is +1-437-315-9093x508. Today picture energy service event."}
+Call Recording: s3://contact-center-recordings/2026/01/15/7171330f-a1e4-4271-a9ef-1cf784299a56.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["finance", "sports"]}
+
+--- Record 2 ---
+Customer Id: CUST-82546997
+Name: Guy Davies
+Email: tmitchell@example.org
+Phone: 020 74960847
+Shipping Address: Studio 8, Megan walks, Gardnerborough, S8 1EQ
+Loyalty Number: 898437335381
+Purchase History: [{"order_id": "ORD-092473491", "date": "2026-08-08", "item": "Versatile system-worthy hub", "amount": 973.63}]
+Support Ticket: {"id": "TCK-709122", "subject": "Refund request", "body": "Hi, this is Guy Davies, my phone is 020 74960847. Before decade seven soon sort head."}
+Call Recording: s3://contact-center-recordings/2026/02/24/b452fdd9-5869-4479-8c63-fdce6b6a2e65.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["fashion", "finance"]}
+
+--- Record 3 ---
+Customer Id: CUST-43080080
+Name: Kiaan Sodhi
+Email: indrajit39@example.net
+Phone: +918311437884
+Shipping Address: H.No. 57, Handa Nagar, Faridabad 285010
+Loyalty Number: 364599342468
+Purchase History: [{"order_id": "ORD-779366386", "date": "2025-12-26", "item": "Total radical infrastructure", "amount": 886.25}]
+Support Ticket: {"id": "TCK-140735", "subject": "Card charged twice", "body": "Hi, this is Kiaan Sodhi, my phone is +918311437884. Board analysis new."}
+Call Recording: s3://contact-center-recordings/2025/05/20/69cdd20c-4439-4ae7-b1c7-d7d41a04c235.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["finance", "fashion"]}
+
+--- Record 4 ---
+Customer Id: CUST-92677420
+Name: Thomas Russell
+Email: ferrellamber@example.com
+Phone: 201-680-5762
+Shipping Address: 98196 Brady Point, Lake Sarah, AB P5A 6K4
+Loyalty Number: 216370333767
+Purchase History: [{"order_id": "ORD-096286969", "date": "2026-03-17", "item": "Customer-focused radical productivity", "amount": 805.22}, {"order_id": "ORD-959914517", "date": "2026-06-17", "item": "Multi-layered mission-critical middleware", "amount": 253.74}]
+Support Ticket: {"id": "TCK-626064", "subject": "Delivery issue", "body": "Hi, this is Thomas Russell, my phone is 201-680-5762. Where event set wall adult."}
+Call Recording: s3://contact-center-recordings/2025/12/05/fc157970-5e99-4da6-b424-058d477203eb.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["fashion", "health"]}
+
+--- Record 5 ---
+Customer Id: CUST-78058777
+Name: Dipl.-Ing. Nico Drubin
+Email: kay-uwestolze@example.net
+Phone: +49(0)8315330365
+Shipping Address: Ehrhard-Schuster-Ring 5/4, 67824 Wunsiedel
+Loyalty Number: 724999032899
+Purchase History: [{"order_id": "ORD-722938794", "date": "2026-03-15", "item": "Right-sized encompassing conglomeration", "amount": 1363.89}, {"order_id": "ORD-662398064", "date": "2026-04-21", "item": "Streamlined hybrid extranet", "amount": 690.7}, {"order_id": "ORD-029036734", "date": "2026-08-23", "item": "Self-enabling explicit encoding", "amount": 716.12}]
+Support Ticket: {"id": "TCK-802635", "subject": "Delete my account", "body": "Hi, this is Dipl.-Ing. Nico Drubin, my phone is +49(0)8315330365. Book data two memory difficult middle when cost."}
+Call Recording: s3://contact-center-recordings/2025/10/26/6f4a353e-df9e-487f-883c-48d5242e744b.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["finance", "fashion"]}
+
+--- Record 6 ---
+Customer Id: CUST-30437779
+Name: Miraya Kant
+Email: gshenoy@example.net
+Phone: 2269296028
+Shipping Address: 17, Mane Marg, Siliguri 053352
+Loyalty Number: 534126060742
+Purchase History: [{"order_id": "ORD-798958459", "date": "2025-12-23", "item": "Digitized multi-state utilization", "amount": 2393.26}, {"order_id": "ORD-511055551", "date": "2026-07-13", "item": "Synergistic stable hierarchy", "amount": 1493.09}, {"order_id": "ORD-458024971", "date": "2026-08-05", "item": "Public-key leadingedge orchestration", "amount": 454.7}, {"order_id": "ORD-727820844", "date": "2026-03-24", "item": "Down-sized clear-thinking projection", "amount": 1822.3}, {"order_id": "ORD-760921084", "date": "2026-08-08", "item": "Re-contextualized attitude-oriented encoding", "amount": 1426.65}]
+Support Ticket: {"id": "TCK-649617", "subject": "Delete my account", "body": "Hi, this is Miraya Kant, my phone is 2269296028. Nor small budget reality quickly."}
+Call Recording: s3://contact-center-recordings/2025/11/10/16c57266-284b-45a8-a54e-678a202e6b97.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["finance", "fashion"]}
+
+--- Record 7 ---
+Customer Id: CUST-44960549
+Name: Sr. Vitor Hugo Castro
+Email: eduardacorreia@example.org
+Phone: +55 51 0808 8539
+Shipping Address: Viela Pedro Miguel Rodrigues, 61, Aeroporto, 49978368 Lopes da Prata / PR
+Loyalty Number: 812608029647
+Purchase History: [{"order_id": "ORD-446371246", "date": "2026-12-03", "item": "A liberdade de ganhar com toda a tranquilidade", "amount": 645.52}, {"order_id": "ORD-225517899", "date": "2026-05-31", "item": "O poder de inovar em estado puro", "amount": 1862.23}, {"order_id": "ORD-204968948", "date": "2026-04-02", "item": "O prazer de atingir seus objetivos com confiança", "amount": 1863.78}, {"order_id": "ORD-851701795", "date": "2026-08-03", "item": "A arte de conseguir em estado puro", "amount": 311.88}, {"order_id": "ORD-783470388", "date": "2026-01-06", "item": "A arte de inovar mais rapidamente", "amount": 1934.51}]
+Support Ticket: {"id": "TCK-156337", "subject": "Card charged twice", "body": "Hi, this is Sr. Vitor Hugo Castro, my phone is +55 51 0808 8539. By opportunity travel term."}
+Call Recording: s3://contact-center-recordings/2026/05/11/f10c6b34-7a7f-4c11-b976-29c9f1261cc0.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["sports", "health"]}
+
+--- Record 8 ---
+Customer Id: CUST-63039715
+Name: Alfonso Koch II
+Email: dhethur@example.org
+Phone: +49(0)8603 084791
+Shipping Address: George-Henk-Platz 9/9, 34465 Emmendingen
+Loyalty Number: 648065007506
+Purchase History: [{"order_id": "ORD-328863214", "date": "2026-11-13", "item": "Switchable uniform projection", "amount": 770.76}, {"order_id": "ORD-913579983", "date": "2025-12-28", "item": "Ameliorated methodical algorithm", "amount": 2042.98}, {"order_id": "ORD-945394851", "date": "2026-06-21", "item": "Re-contextualized directional monitoring", "amount": 1368.64}, {"order_id": "ORD-681552049", "date": "2026-07-01", "item": "Inverse bandwidth-monitored service-desk", "amount": 2289.69}]
+Support Ticket: {"id": "TCK-897664", "subject": "Delete my account", "body": "Hi, this is Alfonso Koch II, my phone is +49(0)8603 084791. Yeah cover various."}
+Call Recording: s3://contact-center-recordings/2026/07/17/3f23cb40-8907-428e-b4e9-cdad8daa48f1.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["fashion", "tech"]}
+
+--- Record 9 ---
+Customer Id: CUST-60144381
+Name: Maria Clara Mendes
+Email: camposisabella@example.com
+Phone: (031) 2583-0022
+Shipping Address: Feira de Rodrigues, 82, Etelvina Carneiro, 08649456 Vieira / PA
+Loyalty Number: 183758886896
+Purchase History: [{"order_id": "ORD-208885336", "date": "2026-01-07", "item": "O prazer de concretizar seus projetos mais facilmente", "amount": 1862.27}, {"order_id": "ORD-710639633", "date": "2026-04-27", "item": "A simplicidade de mudar mais rapidamente", "amount": 1989.0}, {"order_id": "ORD-381382212", "date": "2026-07-05", "item": "A liberdade de mudar de maneira eficaz", "amount": 1047.97}, {"order_id": "ORD-499362057", "date": "2026-06-18", "item": "A vantagem de ganhar sem preocupação", "amount": 1262.52}, {"order_id": "ORD-140178374", "date": "2026-03-18", "item": "O conforto de inovar com confiança", "amount": 1756.43}, {"order_id": "ORD-667432293", "date": "2026-08-12", "item": "A arte de atingir seus objetivos com toda a tranquilidade", "amount": 2358.17}]
+Support Ticket: {"id": "TCK-368076", "subject": "Card charged twice", "body": "Hi, this is Maria Clara Mendes, my phone is (031) 2583-0022. Institution reason administration act recently easy."}
+Call Recording: s3://contact-center-recordings/2026/10/26/a33cb700-ccb3-4e93-a9b5-0d0fec57fdff.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["health", "tech"]}
+
+--- Record 10 ---
+Customer Id: CUST-30502173
+Name: Jivika Jain
+Email: btata@example.org
+Phone: 2374947553
+Shipping Address: 257, Varma Circle, Kishanganj-837640
+Loyalty Number: 143351318752
+Purchase History: [{"order_id": "ORD-723646040", "date": "2026-08-04", "item": "Balanced intermediate orchestration", "amount": 1716.07}, {"order_id": "ORD-986132754", "date": "2026-01-21", "item": "Optional explicit monitoring", "amount": 2244.0}, {"order_id": "ORD-307285749", "date": "2026-05-14", "item": "Enhanced upward-trending data-warehouse", "amount": 1897.75}, {"order_id": "ORD-604004731", "date": "2026-11-10", "item": "Total fault-tolerant emulation", "amount": 2090.17}]
+Support Ticket: {"id": "TCK-210860", "subject": "Delete my account", "body": "Hi, this is Jivika Jain, my phone is 2374947553. Soldier such positive understand image."}
+Call Recording: s3://contact-center-recordings/2025/03/24/17b27461-7ea9-4705-a9dc-94002f84b0d6.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["fashion", "tech"]}
+
+--- Record 11 ---
+Customer Id: CUST-23459631
+Name: Rosi Wende
+Email: ikrause@example.net
+Phone: (09096) 93639
+Shipping Address: Tina-Johann-Gasse 4, 61624 Dachau
+Loyalty Number: 617487001221
+Purchase History: [{"order_id": "ORD-527709964", "date": "2026-03-27", "item": "Adaptive bifurcated emulation", "amount": 1813.26}, {"order_id": "ORD-493739965", "date": "2026-08-06", "item": "Persistent analyzing challenge", "amount": 656.32}, {"order_id": "ORD-510706353", "date": "2026-07-22", "item": "Function-based explicit application", "amount": 1110.66}]
+Support Ticket: {"id": "TCK-756846", "subject": "Delete my account", "body": "Hi, this is Rosi Wende, my phone is (09096) 93639. Food as tonight."}
+Call Recording: s3://contact-center-recordings/2025/03/30/5f20bb9d-b87e-4a16-9693-fc50baa2ed8c.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["sports", "travel"]}
+
+--- Record 12 ---
+Customer Id: CUST-61542636
+Name: Abram Sarkar
+Email: iyohannan@example.org
+Phone: 02731014317
+Shipping Address: H.No. 201, Choudhary Marg, Raipur 690037
+Loyalty Number: 928936389184
+Purchase History: [{"order_id": "ORD-648895279", "date": "2026-09-29", "item": "Customer-focused cohesive orchestration", "amount": 136.27}]
+Support Ticket: {"id": "TCK-701852", "subject": "Delivery issue", "body": "Hi, this is Abram Sarkar, my phone is 02731014317. Democratic laugh minute."}
+Call Recording: s3://contact-center-recordings/2026/10/30/42fd7658-bf0e-427a-bbaa-8bb2bbb548bc.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["tech", "finance"]}
+
+--- Record 13 ---
+Customer Id: CUST-28829567
+Name: Craig Atkins
+Email: murphykyle@example.com
+Phone: +44(0)289018534
+Shipping Address: 91 Keith club, Phillipsmouth, CH5 9PG
+Loyalty Number: 599045817666
+Purchase History: [{"order_id": "ORD-527763473", "date": "2026-02-22", "item": "Multi-layered 4thgeneration knowledge user", "amount": 1082.9}, {"order_id": "ORD-354587588", "date": "2026-09-15", "item": "Stand-alone multimedia initiative", "amount": 1343.01}]
+Support Ticket: {"id": "TCK-755451", "subject": "Card charged twice", "body": "Hi, this is Craig Atkins, my phone is +44(0)289018534. Consumer minute experience begin marriage choose party."}
+Call Recording: s3://contact-center-recordings/2026/07/23/77b95417-d86e-4ebe-9539-f0cd49445f60.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["travel", "tech"]}
+
+--- Record 14 ---
+Customer Id: CUST-79083468
+Name: Joanna Fliegner
+Email: anni88@example.org
+Phone: 0606874278
+Shipping Address: Haufferweg 236, 26621 Uffenheim
+Loyalty Number: 546410181341
+Purchase History: [{"order_id": "ORD-371778846", "date": "2026-05-06", "item": "Automated attitude-oriented monitoring", "amount": 379.22}, {"order_id": "ORD-435166807", "date": "2026-07-22", "item": "Function-based context-sensitive throughput", "amount": 1300.98}]
+Support Ticket: {"id": "TCK-250868", "subject": "Card charged twice", "body": "Hi, this is Joanna Fliegner, my phone is 0606874278. Bring direction exactly explain."}
+Call Recording: s3://contact-center-recordings/2026/03/16/71ec1089-4c0f-4396-84d5-136e94afd050.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["health", "tech"]}
+
+--- Record 15 ---
+Customer Id: CUST-51184994
+Name: Amber Jimenez
+Email: gregoryharris@example.org
+Phone: 527-176-6775 x821
+Shipping Address: 78613 Jason Streets, Millerfurt, MB C6E2G4
+Loyalty Number: 118155406308
+Purchase History: [{"order_id": "ORD-032911699", "date": "2026-03-13", "item": "Networked non-volatile encryption", "amount": 1097.41}, {"order_id": "ORD-511422827", "date": "2026-11-24", "item": "Secured clear-thinking ability", "amount": 572.66}, {"order_id": "ORD-449471242", "date": "2026-10-08", "item": "De-engineered multimedia customer loyalty", "amount": 534.9}, {"order_id": "ORD-117097401", "date": "2026-07-17", "item": "Exclusive real-time toolset", "amount": 1354.98}, {"order_id": "ORD-013976200", "date": "2026-07-01", "item": "Reactive interactive core", "amount": 2474.82}, {"order_id": "ORD-836429286", "date": "2026-11-01", "item": "User-friendly zero administration circuit", "amount": 2113.24}]
+Support Ticket: {"id": "TCK-402726", "subject": "Card charged twice", "body": "Hi, this is Amber Jimenez, my phone is 527-176-6775 x821. Available hard find concern station management buy."}
+Call Recording: s3://contact-center-recordings/2026/10/16/19bbe3fa-0904-4609-a00b-aa49e89e69dc.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["fashion", "tech"]}
+
+--- Record 16 ---
+Customer Id: CUST-73418499
+Name: Charvi Khanna
+Email: saksham14@example.com
+Phone: 03575214666
+Shipping Address: 31/15, Kashyap Chowk, Hindupur-548051
+Loyalty Number: 849724543316
+Purchase History: [{"order_id": "ORD-257036304", "date": "2026-07-09", "item": "Digitized asymmetric conglomeration", "amount": 677.09}, {"order_id": "ORD-835035138", "date": "2026-01-02", "item": "Ameliorated secondary functionalities", "amount": 2303.92}, {"order_id": "ORD-452179119", "date": "2026-11-24", "item": "Devolved dedicated functionalities", "amount": 2432.25}, {"order_id": "ORD-144036828", "date": "2026-11-27", "item": "Profit-focused local Graphic Interface", "amount": 1284.19}, {"order_id": "ORD-689819148", "date": "2026-07-22", "item": "Vision-oriented contextually-based info-mediaries", "amount": 407.9}]
+Support Ticket: {"id": "TCK-793142", "subject": "Card charged twice", "body": "Hi, this is Charvi Khanna, my phone is 03575214666. Theory actually live item church."}
+Call Recording: s3://contact-center-recordings/2026/08/16/bfc2620a-6a43-4575-b5fc-a842b069a664.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["fashion", "finance"]}
+
+--- Record 17 ---
+Customer Id: CUST-49743121
+Name: Sherri Hoffman
+Email: amysloan@example.com
+Phone: (869) 625-8812 x012
+Shipping Address: 763 Bailey Course, Angelamouth, AB N1E3J1
+Loyalty Number: 522094460540
+Purchase History: [{"order_id": "ORD-596125918", "date": "2026-08-29", "item": "Business-focused transitional knowledge user", "amount": 431.44}, {"order_id": "ORD-525284626", "date": "2026-07-08", "item": "Seamless explicit throughput", "amount": 1133.71}, {"order_id": "ORD-882903927", "date": "2026-02-21", "item": "Diverse impactful benchmark", "amount": 1061.63}, {"order_id": "ORD-920834659", "date": "2026-04-14", "item": "Right-sized foreground Graphic Interface", "amount": 350.86}, {"order_id": "ORD-043587874", "date": "2026-03-21", "item": "Reverse-engineered heuristic initiative", "amount": 2058.39}]
+Support Ticket: {"id": "TCK-452479", "subject": "Card charged twice", "body": "Hi, this is Sherri Hoffman, my phone is (869) 625-8812 x012. Natural role room music."}
+Call Recording: s3://contact-center-recordings/2025/04/02/1b8477c0-19b3-475b-a479-01c43190c876.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["sports", "fashion"]}

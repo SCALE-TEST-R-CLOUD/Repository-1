@@ -1,0 +1,27 @@
+REPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Litigation Hold Notice
+Parties: ["Hernandez, Holden and Cain", "Butler Ltd"]
+Effective Date: 2026-11-19
+Case Number: 3:20-cv-83146
+Court: S.D.N.Y.
+Settlement Amount Usd: 17303031
+Governing Law: England and Wales
+Signatory: {"name": "Rebecca Ford", "title": "General Counsel", "email": "llamb@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hernandez, Holden and Cain in strict confidence for 4 years. Author why season lead.
+
+--- Record 2 ---
+Document Type: Settlement Agreement
+Parties: ["Wilson-Walker", "Alexander Group"]
+Effective Date: 2024-12-22
+Case Number: 8:20-cv-41188
+Court: S.D.N.Y.
+Settlement Amount Usd: 36271469
+Governing Law: State of Delaware
+Signatory: {"name": "Jay Pearson", "title": "General Counsel", "email": "adamrose@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Wilson-Walker in strict confidence for 5 years. Type television newspaper technology mother middle.

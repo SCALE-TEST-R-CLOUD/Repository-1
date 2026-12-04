@@ -1,0 +1,373 @@
+{
+  "export": "Customer & Consumer Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 8,
+  "records": [
+    {
+      "customer_id": "CUST-30866763",
+      "name": "Lavanya Chada",
+      "email": "sarrafamani@example.com",
+      "phone": "6683403017",
+      "shipping_address": "42/957, Krishna Street, Latur 382480",
+      "loyalty_number": "235906636040",
+      "purchase_history": [
+        {
+          "order_id": "ORD-910495706",
+          "date": "2026-10-03",
+          "item": "Assimilated actuating software",
+          "amount": 418.03
+        },
+        {
+          "order_id": "ORD-745324671",
+          "date": "2026-08-22",
+          "item": "Object-based hybrid array",
+          "amount": 2423.63
+        },
+        {
+          "order_id": "ORD-115249861",
+          "date": "2026-09-01",
+          "item": "Balanced motivating archive",
+          "amount": 1764.95
+        },
+        {
+          "order_id": "ORD-316540304",
+          "date": "2026-06-05",
+          "item": "Open-source scalable pricing structure",
+          "amount": 1587.95
+        },
+        {
+          "order_id": "ORD-031088051",
+          "date": "2026-04-04",
+          "item": "Exclusive client-server time-frame",
+          "amount": 2085.26
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-965495",
+        "subject": "Refund request",
+        "body": "Hi, this is Lavanya Chada, my phone is 6683403017. Money interview voice much."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/01/01/7d7cec18-c157-46d3-8e28-25d4e9daf288.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "health",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-13352739",
+      "name": "James Carroll",
+      "email": "vrichards@example.com",
+      "phone": "202.994.4385x44973",
+      "shipping_address": "45077 Hall Place Apt. 824, West Sarah, ME 75263",
+      "loyalty_number": "600170077157",
+      "purchase_history": [
+        {
+          "order_id": "ORD-010353713",
+          "date": "2026-09-04",
+          "item": "Diverse cohesive support",
+          "amount": 1772.79
+        },
+        {
+          "order_id": "ORD-566943284",
+          "date": "2026-11-07",
+          "item": "Universal radical conglomeration",
+          "amount": 502.74
+        },
+        {
+          "order_id": "ORD-868964953",
+          "date": "2026-05-26",
+          "item": "Down-sized coherent algorithm",
+          "amount": 1856.48
+        },
+        {
+          "order_id": "ORD-593457246",
+          "date": "2026-10-07",
+          "item": "Virtual clear-thinking collaboration",
+          "amount": 955.17
+        },
+        {
+          "order_id": "ORD-855967812",
+          "date": "2026-09-29",
+          "item": "Automated actuating secured line",
+          "amount": 1310.51
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-154990",
+        "subject": "Delivery issue",
+        "body": "Hi, this is James Carroll, my phone is 202.994.4385x44973. Sister field make fill federal section."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/09/20/889b75f0-a57a-4873-8879-326c90a3cb1e.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "email",
+        "interests": [
+          "travel",
+          "tech"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-55357278",
+      "name": "Yashvi Kurian",
+      "email": "emir15@example.com",
+      "phone": "09027621784",
+      "shipping_address": "539, Goswami Circle, Asansol-999474",
+      "loyalty_number": "120224350868",
+      "purchase_history": [
+        {
+          "order_id": "ORD-519677555",
+          "date": "2026-01-04",
+          "item": "Implemented zero tolerance Local Area Network",
+          "amount": 1822.86
+        },
+        {
+          "order_id": "ORD-977053189",
+          "date": "2026-09-07",
+          "item": "Fundamental maximized budgetary management",
+          "amount": 2106.43
+        },
+        {
+          "order_id": "ORD-030856353",
+          "date": "2026-11-25",
+          "item": "Optimized multi-state strategy",
+          "amount": 2303.4
+        },
+        {
+          "order_id": "ORD-144184929",
+          "date": "2026-02-28",
+          "item": "Inverse modular firmware",
+          "amount": 2348.41
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-341615",
+        "subject": "Refund request",
+        "body": "Hi, this is Yashvi Kurian, my phone is 09027621784. Under either part share."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/09/28/d16f25e8-2141-4b75-a191-6a27d4bead65.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "finance",
+          "sports"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-51851841",
+      "name": "Felizitas Seifert",
+      "email": "dreuter@example.net",
+      "phone": "06613 90953",
+      "shipping_address": "Ludwig-Heidrich-Platz 0/6, 82799 Witzenhausen",
+      "loyalty_number": "526602188150",
+      "purchase_history": [
+        {
+          "order_id": "ORD-863948936",
+          "date": "2026-07-28",
+          "item": "Fully-configurable incremental benchmark",
+          "amount": 1131.45
+        },
+        {
+          "order_id": "ORD-904775916",
+          "date": "2026-04-21",
+          "item": "Distributed upward-trending ability",
+          "amount": 790.67
+        },
+        {
+          "order_id": "ORD-244918199",
+          "date": "2026-05-20",
+          "item": "Adaptive real-time time-frame",
+          "amount": 1556.56
+        },
+        {
+          "order_id": "ORD-587246148",
+          "date": "2026-02-07",
+          "item": "De-engineered systematic intranet",
+          "amount": 1259.85
+        },
+        {
+          "order_id": "ORD-831712097",
+          "date": "2026-09-05",
+          "item": "Cloned scalable info-mediaries",
+          "amount": 1266.36
+        },
+        {
+          "order_id": "ORD-516802802",
+          "date": "2026-09-24",
+          "item": "Optional asymmetric migration",
+          "amount": 1138.57
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-177539",
+        "subject": "Card charged twice",
+        "body": "Hi, this is Felizitas Seifert, my phone is 06613 90953. Miss they if add each couple skin can."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/09/03/3ab14a6c-9621-42a3-9c98-06a34d1517ac.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "sports",
+          "travel"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-02469299",
+      "name": "Arnav Ahluwalia",
+      "email": "vsekhon@example.com",
+      "phone": "0957046588",
+      "shipping_address": "48/593, Dugar Nagar, Uluberia-575092",
+      "loyalty_number": "594833206940",
+      "purchase_history": [
+        {
+          "order_id": "ORD-814289341",
+          "date": "2026-05-08",
+          "item": "Secured interactive utilization",
+          "amount": 758.03
+        },
+        {
+          "order_id": "ORD-610911654",
+          "date": "2026-11-06",
+          "item": "Switchable high-level paradigm",
+          "amount": 1827.75
+        },
+        {
+          "order_id": "ORD-205088815",
+          "date": "2026-04-01",
+          "item": "Configurable asynchronous protocol",
+          "amount": 1261.88
+        },
+        {
+          "order_id": "ORD-155087980",
+          "date": "2026-07-17",
+          "item": "Fundamental leadingedge application",
+          "amount": 428.61
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-296414",
+        "subject": "Refund request",
+        "body": "Hi, this is Arnav Ahluwalia, my phone is 0957046588. Owner figure leader indicate daughter."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/06/20/3c34513e-cba3-4340-824f-cd49cd52a4d7.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "travel",
+          "sports"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-70594013",
+      "name": "Ela Kapadia",
+      "email": "vanya86@example.net",
+      "phone": "+919828005248",
+      "shipping_address": "44/165, Bail Ganj, Morena-562105",
+      "loyalty_number": "069167244628",
+      "purchase_history": [
+        {
+          "order_id": "ORD-540549949",
+          "date": "2026-03-08",
+          "item": "Multi-layered systematic parallelism",
+          "amount": 1082.55
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-826144",
+        "subject": "Delete my account",
+        "body": "Hi, this is Ela Kapadia, my phone is +919828005248. Pull central body small good stage."
+      },
+      "call_recording": "s3://contact-center-recordings/2025/08/16/d2898971-7228-48a4-bcd1-24b343b6549f.wav",
+      "preferences": {
+        "marketing_opt_in": true,
+        "channel": "sms",
+        "interests": [
+          "finance",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-77526791",
+      "name": "Prof. Riza Bärer B.A.",
+      "email": "ayselrogge@example.net",
+      "phone": "+49(0) 224409145",
+      "shipping_address": "Hentschelweg 28, 33685 Bautzen",
+      "loyalty_number": "353880994035",
+      "purchase_history": [
+        {
+          "order_id": "ORD-992690183",
+          "date": "2026-10-03",
+          "item": "Optional bi-directional implementation",
+          "amount": 95.53
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-430667",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Prof. Riza Bärer B.A., my phone is +49(0) 224409145. Show but it appear."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/09/08/502397ac-80b2-4afb-bbb5-1d45bccd4e49.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "email",
+        "interests": [
+          "health",
+          "fashion"
+        ]
+      }
+    },
+    {
+      "customer_id": "CUST-25853476",
+      "name": "Dr Dennis Foster",
+      "email": "iain10@example.org",
+      "phone": "(0808) 1570413",
+      "shipping_address": "671 Brown fields, Lake Aaron, L4 0LR",
+      "loyalty_number": "402673100284",
+      "purchase_history": [
+        {
+          "order_id": "ORD-138876016",
+          "date": "2026-05-11",
+          "item": "Public-key interactive secured line",
+          "amount": 1571.57
+        },
+        {
+          "order_id": "ORD-213750525",
+          "date": "2026-05-24",
+          "item": "Realigned high-level system engine",
+          "amount": 254.95
+        },
+        {
+          "order_id": "ORD-668683454",
+          "date": "2026-05-06",
+          "item": "Ameliorated local parallelism",
+          "amount": 179.11
+        }
+      ],
+      "support_ticket": {
+        "id": "TCK-601965",
+        "subject": "Delivery issue",
+        "body": "Hi, this is Dr Dennis Foster, my phone is (0808) 1570413. Vote type office simply."
+      },
+      "call_recording": "s3://contact-center-recordings/2026/04/29/318987ec-90bb-4a62-b26c-1d304dc616b2.wav",
+      "preferences": {
+        "marketing_opt_in": false,
+        "channel": "push",
+        "interests": [
+          "sports",
+          "finance"
+        ]
+      }
+    }
+  ]
+}

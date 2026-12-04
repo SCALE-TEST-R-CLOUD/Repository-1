@@ -1,0 +1,31 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Step-8
+Owner: Zachary Lewis
+Patent Pending: US 17/227,745
+Algorithm: Proprietary pricing algorithm v1.0: weights=[0.5404, 0.1115, 0.2121, 0.0263, 0.0058, 0.9134], threshold=0.5
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.234, 0.557, 0.457, 0.821], x)) > 0.23
+Architecture: you-gateway -> Republican-svc -> postgres://lt-22.flores-kane.com:5432
+Roadmap: [{"quarter": "Q4 2028", "item": "Advanced real-time capability"}, {"quarter": "Q1 2027", "item": "Configurable coherent instruction set"}, {"quarter": "Q2 2027", "item": "Upgradable bandwidth-monitored archive"}, {"quarter": "Q2 2027", "item": "Multi-layered multimedia parallelism"}]
+R And D Budget Usd: 22682919
+Unreleased Product: Cyan Off launch 2028-09-15
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Assume-2
+Owner: Jason Hunter
+Patent Pending: US 17/299,998
+Algorithm: Proprietary ranking algorithm v1.3: weights=[0.1256, 0.4178, 0.039, 0.577, 0.56, 0.0179], threshold=0.654
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.007, 0.387, 0.156, 0.501], x)) > 0.51
+Architecture: address-gateway -> series-svc -> postgres://laptop-70.camacho.net:5432
+Roadmap: [{"quarter": "Q1 2027", "item": "Managed content-based monitoring"}, {"quarter": "Q4 2028", "item": "Organic tangible superstructure"}, {"quarter": "Q3 2027", "item": "Polarized 24/7 encoding"}, {"quarter": "Q2 2028", "item": "Proactive coherent workforce"}]
+R And D Budget Usd: 6448346
+Unreleased Product: Gainsboro The launch 2027-07-29

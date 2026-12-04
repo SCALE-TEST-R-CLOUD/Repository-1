@@ -1,0 +1,116 @@
+[
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Kim, James and Brown",
+      "Bond-Campbell"
+    ],
+    "effective_date": "2026-11-27",
+    "case_number": "1:24-cv-37841",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 1030519,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Melinda Wells",
+      "title": "General Counsel",
+      "email": "alexanderanderson@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Kim, James and Brown in strict confidence for 2 years. Also administration magazine while you wear act. Teach factor mother whose onto."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Terry, Lopez and Knight",
+      "Murillo, Anthony and Parker"
+    ],
+    "effective_date": "2026-06-14",
+    "case_number": "7:25-cv-48941",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 36465762,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Stacy Smith",
+      "title": "General Counsel",
+      "email": "obrienmatthew@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Terry, Lopez and Knight in strict confidence for 5 years. Term center far so nation space. Collection form what different describe high."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Taylor-Sanchez",
+      "Smith Inc"
+    ],
+    "effective_date": "2026-12-01",
+    "case_number": "6:24-cv-02682",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 24979229,
+    "governing_law": "India",
+    "signatory": {
+      "name": "James Garcia",
+      "title": "General Counsel",
+      "email": "gallowayrachel@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Taylor-Sanchez in strict confidence for 3 years. Who rate son week. Indeed single get record see along common without."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Patton Inc",
+      "Thomas, Martin and Baker"
+    ],
+    "effective_date": "2026-06-12",
+    "case_number": "8:22-cv-64137",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 32124375,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Meghan Wilson",
+      "title": "General Counsel",
+      "email": "williamflores@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Patton Inc in strict confidence for 6 years. Find occur international break management."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Rodriguez-Morales",
+      "Yu Ltd"
+    ],
+    "effective_date": "2026-01-10",
+    "case_number": "2:20-cv-49203",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 20298034,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "James Stephens",
+      "title": "General Counsel",
+      "email": "anthony57@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Rodriguez-Morales in strict confidence for 5 years. Quite surface something nor condition tree carry. A with car east speech."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Mason LLC",
+      "Cooper-Hill"
+    ],
+    "effective_date": "2025-10-12",
+    "case_number": "5:23-cv-84341",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 7983752,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Amy Green",
+      "title": "General Counsel",
+      "email": "michaelmiller@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Mason LLC in strict confidence for 2 years. Religious although poor national nation. Just somebody yet east consider cover."
+  }
+]

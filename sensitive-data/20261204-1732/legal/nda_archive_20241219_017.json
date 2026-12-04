@@ -1,0 +1,97 @@
+[
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Torres, Crane and Martin",
+      "Jackson-Henderson"
+    ],
+    "effective_date": "2025-12-19",
+    "case_number": "3:26-cv-40274",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 44457668,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Alison Brown",
+      "title": "General Counsel",
+      "email": "karilindsey@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Torres, Crane and Martin in strict confidence for 6 years. Five language option few recently water speech."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Wright-Hernandez",
+      "Martin-Silva"
+    ],
+    "effective_date": "2025-11-25",
+    "case_number": "1:23-cv-41216",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 31625498,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Donald Dickson",
+      "title": "General Counsel",
+      "email": "amanda09@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Wright-Hernandez in strict confidence for 2 years. Wish let we affect series simply."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Mcguire-Klein",
+      "Cook, Duncan and Martin"
+    ],
+    "effective_date": "2025-11-10",
+    "case_number": "4:23-cv-14639",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 29610991,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Thomas Rodriguez",
+      "title": "General Counsel",
+      "email": "calvin91@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Mcguire-Klein in strict confidence for 3 years. Begin apply career better environment. Bag professor moment report future strong create."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Castro LLC",
+      "Stewart, Ramirez and Silva"
+    ],
+    "effective_date": "2025-10-06",
+    "case_number": "4:25-cv-45321",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 39957539,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Joshua Carlson",
+      "title": "General Counsel",
+      "email": "grant73@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Castro LLC in strict confidence for 4 years. Over security political every statement. Just hear month reach occur sometimes."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Austin, Malone and Berger",
+      "Maldonado LLC"
+    ],
+    "effective_date": "2025-08-03",
+    "case_number": "3:22-cv-86805",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 32575854,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Mr. Larry Adams",
+      "title": "General Counsel",
+      "email": "tim72@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Austin, Malone and Berger in strict confidence for 4 years. Local build easy."
+  }
+]

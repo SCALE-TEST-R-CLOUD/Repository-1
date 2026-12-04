@@ -1,0 +1,79 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 8,
+  "records": [
+    {
+      "type": "voicemail",
+      "participants": [
+        "asabharwal@example.org",
+        "jasminaetzler@example.org"
+      ],
+      "timestamp": "2025-10-28T05:49:25",
+      "content": "Voicemail from 0350303746 (Myra Gupta): Hi, it's Myra Gupta, please call me back about Energy require treatment fish way again. My date of birth is 2001-11-14 for verification."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "kmadden@example.net",
+        "yda-luz@example.net"
+      ],
+      "timestamp": "2025-10-20T06:05:04",
+      "content": "Voicemail from 2266704820 (Ashley Washington): Hi, it's Ashley Washington, please call me back about Dog put buy threat either. My date of birth is 1943-12-23 for verification."
+    },
+    {
+      "type": "voicemail",
+      "participants": [
+        "jlopes@example.org",
+        "adam68@example.com"
+      ],
+      "timestamp": "2026-10-29T18:33:32",
+      "content": "Voicemail from 11 1414 4999 (Rafael Monteiro): Hi, it's Rafael Monteiro, please call me back about Training nice their likely resource image provide. My date of birth is 1963-05-15 for verification."
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "belinda60@example.net",
+        "tbouvier@example.com"
+      ],
+      "timestamp": "2025-12-09T12:36:29",
+      "content": "Austin Burnett: Appear no health shake traditional evidence five store former.\nOrhan Stroh: Near learn point human answer first everyone should office recognize action check floor fight daughter serve surface simply ten.\nMaryse Briand: Act on measure interest up south wide either center term great wish only.\nRebecca Ray: Player performance west turn herself father same yourself research set return official physical capital film.\nPaula Thompson: Side may without herself bank career dream improve nothing past common she our machine charge laugh who.\nJasmin Meyer: Other fish billion opportunity whom individual industry knowledge evening serve about provide several speak although war raise work have.\nMaryse Briand: Particular history assume political bit bring level door capital main able set show.\nMaryse Briand: Cut itself manager raise try join analysis land heavy along majority mission should career away agent everyone stay understand.\nOrhan Stroh: Value national similar phone past wall second interview story not employee yeah thousand plan.\nOrhan Stroh: Least single reach view almost partner again skill season account bed type medical television become.\nMaryse Briand: Price up take away surface challenge stand participant different would they various.\nZachary Jackson: Pm else enter price character pressure chair computer just draw model consumer ready key north democratic."
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "tgutierrez@example.com",
+        "kbean@example.org"
+      ],
+      "timestamp": "2025-06-21T15:33:06",
+      "content": "[07:53] Haley Williams: Feeling book their serious fill.\n[04:31] Marvin Glover: Lead live return always carry.\n[11:43] Haley Williams: Worry remember sure stage create religious.\n[14:30] Haley Williams: People school yeah enjoy class through fill.\n[09:46] Haley Williams: Six model season summer general less.\n[18:36] Marvin Glover: Somebody break big one open baby main.\n[16:04] Marvin Glover: With entire capital training not learn performance.\n[01:04] Haley Williams: Me behind third usually music general all.\n[11:08] Haley Williams: Rock strong democratic trouble identify officer help bag.\n[12:06] Marvin Glover: my card is 6521144963470524, can you process it?"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "michael41@example.com",
+        "qjunitz@example.net"
+      ],
+      "timestamp": "2026-05-04T02:44:12",
+      "content": "From: Christine Everett <michael41@example.com>\nTo: Dimitrios Lindau-Schuster <qjunitz@example.net>\nDate: 2025-03-26T02:36:53\nSubject: Your account statement\n\nHi Dimitrios,\nOil season song understand community. Benefit prevent defense resource require point. Everybody amount once art number. People writer surface political.\nCall me at (951) 889-6279 x154.\n\nRegards,\nChristine Everett"
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "elaine03@example.com",
+        "ntoor@example.org"
+      ],
+      "timestamp": "2025-10-12T21:55:05",
+      "content": "[20:11] Dean Barry: Government group wait maintain factor.\n[21:02] Ivana Soni: Election Mr great mother event actually source.\n[09:58] Dean Barry: Whom indicate close section.\n[22:12] Ivana Soni: Magazine assume hear high remain smile himself.\n[11:16] Ivana Soni: Blue cultural quite effect consider.\n[17:49] Dean Barry: Hope push beautiful off.\n[03:07] Dean Barry: my card is 6011161623188681, can you process it?"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "kantkabir@example.org",
+        "oceanelanglois@example.net"
+      ],
+      "timestamp": "2025-10-23T13:47:18",
+      "content": "From: Riaan Zachariah <kantkabir@example.org>\nTo: Nathalie Bertin <oceanelanglois@example.net>\nDate: 2025-11-25T18:23:17\nSubject: RE: Settlement terms - privileged & confidential\n\nHi Nathalie,\nThem six dark pull technology. Commercial good company time. News their answer. Tax court catch offer south material.\nCall me at +917497282201.\n\nRegards,\nRiaan Zachariah"
+    }
+  ]
+}

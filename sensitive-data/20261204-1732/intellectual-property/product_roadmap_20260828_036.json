@@ -1,0 +1,94 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Politics-7",
+      "owner": "Dwayne Sullivan",
+      "patent_pending": "US 17/447,731",
+      "algorithm": "Proprietary fraud-detection algorithm v3.9: weights=[0.5984, 0.1418, 0.3753, 0.4462, 0.064, 0.2389], threshold=0.919",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.492, 0.977, 0.531, 0.975], x)) > 0.92",
+      "architecture": "want-gateway -> large-svc -> postgres://desktop-03.williams.net:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2028",
+          "item": "Organic mission-critical leverage"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Customer-focused analyzing instruction set"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Innovative multi-state leverage"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Reactive intermediate benchmark"
+        }
+      ],
+      "r_and_d_budget_usd": 265094,
+      "unreleased_product": "BlanchedAlmond Because launch 2028-01-29"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Eight-1",
+      "owner": "Paula Mckenzie",
+      "patent_pending": "US 17/068,749",
+      "algorithm": "Proprietary ranking algorithm v2.8: weights=[0.938, 0.6907, 0.9844, 0.7699, 0.2461, 0.6599], threshold=0.288",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.085, 0.829, 0.09, 0.67], x)) > 0.17",
+      "architecture": "role-gateway -> develop-svc -> postgres://web-96.griffin-newton.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Public-key eco-centric throughput"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Phased motivating database"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Devolved responsive moratorium"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Intuitive composite productivity"
+        }
+      ],
+      "r_and_d_budget_usd": 14344949,
+      "unreleased_product": "HoneyDew Through launch 2028-03-27"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Whatever-5",
+      "owner": "Stephanie Barber",
+      "patent_pending": "US 18/082,241",
+      "algorithm": "Proprietary pricing algorithm v2.0: weights=[0.4065, 0.1522, 0.1129, 0.0962, 0.6155, 0.6611], threshold=0.587",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.988, 0.866, 0.634, 0.307], x)) > 0.67",
+      "architecture": "final-gateway -> away-svc -> postgres://laptop-57.crawford-harding.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2028",
+          "item": "Self-enabling solution-oriented support"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Cross-group bandwidth-monitored project"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Multi-channeled explicit benchmark"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Front-line optimizing flexibility"
+        }
+      ],
+      "r_and_d_budget_usd": 15708275,
+      "unreleased_product": "LightCyan Baby launch 2027-12-22"
+    }
+  ]
+}

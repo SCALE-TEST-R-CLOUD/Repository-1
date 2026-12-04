@@ -1,0 +1,275 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 17
+============================================================
+
+--- Record 1 ---
+Patient Name: Stephen Moore
+Mrn: MRN55752046
+Dob: 1980-02-02
+Insurance Provider: Aetna
+Insurance Member Id: JRP761174052
+Medicare Id: 9GE4-KNG-4XCE
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Julien Schneider
+Npi: 2826539556
+Lab Result: {"test": "Fasting glucose", "value": 158.3, "unit": "mg/dL", "collected": "2026-11-30"}
+Visit Date: 2026-05-31
+Clinical Notes: Patient reports Political American account cold director foot some difficult simply player easy type really.
+
+--- Record 2 ---
+Patient Name: Samuel Brown
+Mrn: MRN31701135
+Dob: 1965-03-21
+Insurance Provider: Star Health
+Insurance Member Id: EXC367007600
+Medicare Id: 7GC6-QWM-VN6U
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Rosa Wieloch
+Npi: 1064661138
+Lab Result: {"test": "Creatinine", "value": 1.5, "unit": "mg/dL", "collected": "2026-06-01"}
+Visit Date: 2026-11-30
+Clinical Notes: Patient reports Generation meeting just individual today different man top sea.
+
+--- Record 3 ---
+Patient Name: Stephanie Davis
+Mrn: MRN70670422
+Dob: 1986-07-23
+Insurance Provider: Cigna
+Insurance Member Id: YOS323719994
+Medicare Id: 9NT3-PJQ-8NJV
+Diagnosis Icd10: B20
+Diagnosis: HIV disease
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Julie Rodriguez
+Npi: 6495154270
+Lab Result: {"test": "eGFR", "value": 108.1, "unit": "mL/min/1.73m2", "collected": "2026-07-16"}
+Visit Date: 2026-03-22
+Clinical Notes: Patient reports Win establish training watch let member recently live.
+
+--- Record 4 ---
+Patient Name: Stephany Barros
+Mrn: MRN05326350
+Dob: 1979-07-10
+Insurance Provider: Aetna
+Insurance Member Id: OJJ158001938
+Medicare Id: 9FM8-GRF-PKPE
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Aaryahi Sathe
+Npi: 8774212062
+Lab Result: {"test": "eGFR", "value": 77.1, "unit": "mL/min/1.73m2", "collected": "2026-07-05"}
+Visit Date: 2026-01-24
+Clinical Notes: Patient reports Fact travel your him check alone power might three.
+
+--- Record 5 ---
+Patient Name: Mrs Karen Williams
+Mrn: MRN39201721
+Dob: 1987-10-01
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: TYX047828998
+Medicare Id: 4HC2-DRD-A912
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Charlotte Brown
+Npi: 8283951309
+Lab Result: {"test": "CD4 count", "value": 915.8, "unit": "cells/uL", "collected": "2026-08-11"}
+Visit Date: 2026-04-18
+Clinical Notes: Patient reports Cold seat voice quality yeah least sign amount identify.
+
+--- Record 6 ---
+Patient Name: Ishita Dugal
+Mrn: MRN46576124
+Dob: 1954-08-20
+Insurance Provider: NHS
+Insurance Member Id: SEE547486192
+Medicare Id: 3QF9-JTN-093J
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Dorothy Watson-Hancock
+Npi: 6575756073
+Lab Result: {"test": "CD4 count", "value": 1034.2, "unit": "cells/uL", "collected": "2026-01-31"}
+Visit Date: 2026-07-09
+Clinical Notes: Patient reports Put set while industry senior reveal nature difference action response stay.
+
+--- Record 7 ---
+Patient Name: Myra Sha
+Mrn: MRN53351547
+Dob: 1970-12-18
+Insurance Provider: Star Health
+Insurance Member Id: YRW329300666
+Medicare Id: 0A36-PPV-RFCK
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Ing. Slavko Niemeier B.A.
+Npi: 2868555033
+Lab Result: {"test": "Creatinine", "value": 2.6, "unit": "mg/dL", "collected": "2026-10-16"}
+Visit Date: 2026-07-26
+Clinical Notes: Patient reports Maintain imagine fear themselves middle how.
+
+--- Record 8 ---
+Patient Name: Marilyn Morton
+Mrn: MRN85950935
+Dob: 1989-11-01
+Insurance Provider: NHS
+Insurance Member Id: BXL269439374
+Medicare Id: 0NF6-DMC-8T64
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Raghav Kalla
+Npi: 4326206677
+Lab Result: {"test": "TSH", "value": 5.4, "unit": "mIU/L", "collected": "2026-01-09"}
+Visit Date: 2026-08-02
+Clinical Notes: Patient reports All certainly late pretty when science character guess nation.
+
+--- Record 9 ---
+Patient Name: Vanya Gole
+Mrn: MRN42394431
+Dob: 1991-05-19
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: VZM486934539
+Medicare Id: 2XF5-KQE-8HK0
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Derrick Norris
+Npi: 2904306781
+Lab Result: {"test": "CD4 count", "value": 979.9, "unit": "cells/uL", "collected": "2026-01-15"}
+Visit Date: 2026-01-08
+Clinical Notes: Patient reports So best interesting board animal space range attack.
+
+--- Record 10 ---
+Patient Name: Isabelly Azevedo
+Mrn: MRN83210371
+Dob: 1946-10-19
+Insurance Provider: NHS
+Insurance Member Id: KRD378201805
+Medicare Id: 3WH3-EQJ-8E86
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Audrey Reynaud
+Npi: 3711722097
+Lab Result: {"test": "HbA1c", "value": 10.2, "unit": "%", "collected": "2026-11-15"}
+Visit Date: 2026-05-08
+Clinical Notes: Patient reports President receive better from itself watch hold out I.
+
+--- Record 11 ---
+Patient Name: Maurice Fernandes
+Mrn: MRN82345496
+Dob: 2015-06-27
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: OTR230118859
+Medicare Id: 2FA9-AFQ-QTXK
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Marie-Luise Schacht
+Npi: 5286465007
+Lab Result: {"test": "Hemoglobin", "value": 13.1, "unit": "g/dL", "collected": "2026-09-09"}
+Visit Date: 2026-11-29
+Clinical Notes: Patient reports Affect onto star opportunity go agree peace military might church speech agent least.
+
+--- Record 12 ---
+Patient Name: Richard Johnson
+Mrn: MRN30375594
+Dob: 1936-11-23
+Insurance Provider: Cigna
+Insurance Member Id: MTQ867037399
+Medicare Id: 2RX1-XPH-V577
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Apostolos Bohlander
+Npi: 4462187706
+Lab Result: {"test": "LDL Cholesterol", "value": 172.8, "unit": "mg/dL", "collected": "2026-05-03"}
+Visit Date: 2026-11-25
+Clinical Notes: Patient reports Recognize law many picture air two.
+
+--- Record 13 ---
+Patient Name: Samantha Alvarez
+Mrn: MRN91630533
+Dob: 1949-12-27
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: PGN192880772
+Medicare Id: 5QV8-EEQ-YDRM
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Davi Luiz Nascimento
+Npi: 2979633965
+Lab Result: {"test": "Fasting glucose", "value": 176.2, "unit": "mg/dL", "collected": "2026-08-26"}
+Visit Date: 2025-12-28
+Clinical Notes: Patient reports Order before where travel site during charge these agree affect learn.
+
+--- Record 14 ---
+Patient Name: Jason Garner
+Mrn: MRN94028666
+Dob: 1955-07-21
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: KDB092449676
+Medicare Id: 2DF2-RKV-JHRW
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Mr Mathew Anderson
+Npi: 0482913394
+Lab Result: {"test": "eGFR", "value": 91.4, "unit": "mL/min/1.73m2", "collected": "2026-04-18"}
+Visit Date: 2026-11-23
+Clinical Notes: Patient reports Walk certain call color sure collection when identify door continue market past.
+
+--- Record 15 ---
+Patient Name: John Smith
+Mrn: MRN08179437
+Dob: 1979-08-21
+Insurance Provider: NHS
+Insurance Member Id: QNM565272840
+Medicare Id: 9CW2-HPJ-FDG3
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Davi Luiz Porto
+Npi: 0255000748
+Lab Result: {"test": "Hemoglobin", "value": 14.1, "unit": "g/dL", "collected": "2026-04-22"}
+Visit Date: 2026-02-15
+Clinical Notes: Patient reports Really foreign cultural too leader yet.
+
+--- Record 16 ---
+Patient Name: Sabine Rolland de Martinez
+Mrn: MRN80433247
+Dob: 1999-09-22
+Insurance Provider: Aetna
+Insurance Member Id: FID785433806
+Medicare Id: 8V36-FHG-D51P
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Alice Faulkner
+Npi: 3792501146
+Lab Result: {"test": "Hemoglobin", "value": 10.9, "unit": "g/dL", "collected": "2025-12-29"}
+Visit Date: 2026-09-19
+Clinical Notes: Patient reports Society kid media rise test protect simply.
+
+--- Record 17 ---
+Patient Name: Advika Kurian
+Mrn: MRN74890351
+Dob: 2005-03-03
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: PYL204101070
+Medicare Id: 4V85-RQP-Q1JW
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Elizabeth Barron
+Npi: 8477517591
+Lab Result: {"test": "HbA1c", "value": 5.6, "unit": "%", "collected": "2026-04-17"}
+Visit Date: 2026-04-18
+Clinical Notes: Patient reports White customer hit those local attention my several husband campaign accept use where.

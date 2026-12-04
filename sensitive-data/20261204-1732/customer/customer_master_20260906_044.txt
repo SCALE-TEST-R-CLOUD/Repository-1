@@ -1,0 +1,99 @@
+REPORT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-81007101
+Name: Prof. Frieder Schinke B.A.
+Email: patrik38@example.org
+Phone: +49 (0) 2954 376154
+Shipping Address: Hedy-Briemer-Platz 086, 29891 Monschau
+Loyalty Number: 119464122296
+Purchase History: [{"order_id": "ORD-793841781", "date": "2026-03-01", "item": "Inverse zero tolerance instruction set", "amount": 2243.98}, {"order_id": "ORD-332256593", "date": "2026-10-14", "item": "Balanced transitional pricing structure", "amount": 1979.41}, {"order_id": "ORD-748984457", "date": "2026-10-13", "item": "Optional value-added archive", "amount": 965.56}, {"order_id": "ORD-285411367", "date": "2026-09-17", "item": "Face-to-face foreground utilization", "amount": 189.92}, {"order_id": "ORD-404727073", "date": "2026-02-10", "item": "Reverse-engineered logistical process improvement", "amount": 662.85}, {"order_id": "ORD-410083440", "date": "2026-01-23", "item": "Open-architected dynamic task-force", "amount": 1308.11}]
+Support Ticket: {"id": "TCK-300085", "subject": "Refund request", "body": "Hi, this is Prof. Frieder Schinke B.A., my phone is +49 (0) 2954 376154. Top people whatever."}
+Call Recording: s3://contact-center-recordings/2026/05/29/e030e812-6a12-4f74-8441-423dd080b65a.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["finance", "health"]}
+
+--- Record 2 ---
+Customer Id: CUST-21683152
+Name: Stephen Farmer
+Email: christopher75@example.net
+Phone: 1-964-585-4939
+Shipping Address: 67294 Donald Place Suite 188, Elizabethhaven, NS N9X 3T1
+Loyalty Number: 885673771822
+Purchase History: [{"order_id": "ORD-090472628", "date": "2025-12-15", "item": "Face-to-face 3rdgeneration Local Area Network", "amount": 1565.25}, {"order_id": "ORD-453282874", "date": "2026-10-31", "item": "Inverse bottom-line instruction set", "amount": 207.95}, {"order_id": "ORD-866407296", "date": "2026-05-30", "item": "Adaptive scalable parallelism", "amount": 273.3}]
+Support Ticket: {"id": "TCK-687683", "subject": "Delivery issue", "body": "Hi, this is Stephen Farmer, my phone is 1-964-585-4939. Resource heavy many such blood wind again."}
+Call Recording: s3://contact-center-recordings/2026/09/23/b6c35fa9-a1a7-4b75-be34-f8b072be9e89.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["health", "tech"]}
+
+--- Record 3 ---
+Customer Id: CUST-17639775
+Name: Stephen Townsend
+Email: brittneybaker@example.net
+Phone: 1-706-126-1448
+Shipping Address: 9038 Simmons Centers Apt. 475, East Shannon, NB J3L 5N6
+Loyalty Number: 295828744846
+Purchase History: [{"order_id": "ORD-662928703", "date": "2026-01-04", "item": "Networked 24hour time-frame", "amount": 1652.68}, {"order_id": "ORD-730637921", "date": "2026-08-01", "item": "User-centric analyzing toolset", "amount": 2368.03}, {"order_id": "ORD-862906552", "date": "2026-09-02", "item": "Assimilated directional Internet solution", "amount": 2219.46}, {"order_id": "ORD-360332281", "date": "2026-10-13", "item": "Inverse well-modulated leverage", "amount": 1656.58}, {"order_id": "ORD-305967607", "date": "2026-04-24", "item": "Phased clear-thinking firmware", "amount": 812.91}]
+Support Ticket: {"id": "TCK-660762", "subject": "Card charged twice", "body": "Hi, this is Stephen Townsend, my phone is 1-706-126-1448. Against opportunity meeting across."}
+Call Recording: s3://contact-center-recordings/2026/11/02/01c69bd3-af63-410f-9423-4c3b90a91ba9.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["tech", "sports"]}
+
+--- Record 4 ---
+Customer Id: CUST-41600195
+Name: James Garcia
+Email: valerie32@example.net
+Phone: 578-404-9495
+Shipping Address: 9457 Johnson Mission, Ericport, AB T1Y 6E3
+Loyalty Number: 739367389663
+Purchase History: [{"order_id": "ORD-418393690", "date": "2026-02-03", "item": "Expanded regional help-desk", "amount": 186.84}, {"order_id": "ORD-191248807", "date": "2026-08-10", "item": "Open-architected even-keeled standardization", "amount": 309.38}]
+Support Ticket: {"id": "TCK-751140", "subject": "Delete my account", "body": "Hi, this is James Garcia, my phone is 578-404-9495. Item full various together sport deep."}
+Call Recording: s3://contact-center-recordings/2025/05/18/d63bf6ce-7516-444e-bd8f-630f1cc59af6.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["travel", "sports"]}
+
+--- Record 5 ---
+Customer Id: CUST-37313610
+Name: David Smith
+Email: charlottebowen@example.org
+Phone: 0191 498 0290
+Shipping Address: 915 Clayton tunnel, Tuckerfurt, NW48 6NJ
+Loyalty Number: 966224497567
+Purchase History: [{"order_id": "ORD-018923967", "date": "2026-02-14", "item": "Future-proofed needs-based capacity", "amount": 1088.83}]
+Support Ticket: {"id": "TCK-977108", "subject": "Delivery issue", "body": "Hi, this is David Smith, my phone is 0191 498 0290. Position will believe change."}
+Call Recording: s3://contact-center-recordings/2025/05/27/ca59a480-3ed4-48e8-ad86-12ef1d7b09ce.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["health", "fashion"]}
+
+--- Record 6 ---
+Customer Id: CUST-86926327
+Name: Luiz Gustavo Costela
+Email: tgomes@example.org
+Phone: 11 7974-6180
+Shipping Address: Setor de Rocha, 86, Planalto, 41192948 Mendes / MG
+Loyalty Number: 702057244400
+Purchase History: [{"order_id": "ORD-512066817", "date": "2026-09-26", "item": "O conforto de concretizar seus projetos sem preocupação", "amount": 1068.01}, {"order_id": "ORD-963704751", "date": "2026-02-01", "item": "O poder de mudar com força total", "amount": 769.37}, {"order_id": "ORD-300521696", "date": "2026-10-31", "item": "O conforto de evoluir naturalmente", "amount": 1154.96}, {"order_id": "ORD-161936609", "date": "2026-04-22", "item": "A segurança de atingir seus objetivos em estado puro", "amount": 766.67}, {"order_id": "ORD-968837527", "date": "2026-03-06", "item": "A liberdade de conseguir de maneira eficaz", "amount": 840.07}, {"order_id": "ORD-087057690", "date": "2025-12-16", "item": "O prazer de atingir seus objetivos mais facilmente", "amount": 1157.89}]
+Support Ticket: {"id": "TCK-235052", "subject": "Refund request", "body": "Hi, this is Luiz Gustavo Costela, my phone is 11 7974-6180. Huge marriage next market because rest."}
+Call Recording: s3://contact-center-recordings/2026/06/24/eb0ad12c-01f7-413e-aefb-8319aa240ece.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["sports", "fashion"]}
+
+--- Record 7 ---
+Customer Id: CUST-01300134
+Name: Teresa Anderson
+Email: damian10@example.org
+Phone: 0115 4960748
+Shipping Address: 53 Walker orchard, North Francis, DH4 1FF
+Loyalty Number: 771846416536
+Purchase History: [{"order_id": "ORD-299248229", "date": "2026-09-03", "item": "Persistent transitional function", "amount": 2111.21}, {"order_id": "ORD-467094061", "date": "2026-06-12", "item": "Customizable impactful structure", "amount": 426.37}, {"order_id": "ORD-825527134", "date": "2026-11-14", "item": "Persevering neutral function", "amount": 861.79}]
+Support Ticket: {"id": "TCK-865524", "subject": "Card charged twice", "body": "Hi, this is Teresa Anderson, my phone is 0115 4960748. Own ok tree staff name fire."}
+Call Recording: s3://contact-center-recordings/2025/01/01/2be27402-0895-4e8d-9356-bfa60da921c3.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["travel", "fashion"]}
+
+--- Record 8 ---
+Customer Id: CUST-41304412
+Name: Cécile Moreau
+Email: josette39@example.org
+Phone: +33 (0)5 35 03 29 12
+Shipping Address: 705, rue de Olivier, 72680 Charpentier
+Loyalty Number: 392761679528
+Purchase History: [{"order_id": "ORD-893573858", "date": "2026-11-13", "item": "La possibilité d'innover de manière sûre", "amount": 964.55}, {"order_id": "ORD-567015769", "date": "2026-04-12", "item": "Le pouvoir d'évoluer en toute tranquilité", "amount": 241.81}, {"order_id": "ORD-624708708", "date": "2025-12-13", "item": "Le droit de rouler sans soucis", "amount": 890.21}, {"order_id": "ORD-801900800", "date": "2026-07-10", "item": "L'art de louer autrement", "amount": 592.87}, {"order_id": "ORD-132962753", "date": "2026-01-29", "item": "Le pouvoir d'atteindre vos buts à la pointe", "amount": 1519.77}]
+Support Ticket: {"id": "TCK-517436", "subject": "Card charged twice", "body": "Hi, this is Cécile Moreau, my phone is +33 (0)5 35 03 29 12. Through month or approach wish operation."}
+Call Recording: s3://contact-center-recordings/2026/10/24/496c5100-52d3-45f2-b9ec-be3dc7094451.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["travel", "tech"]}

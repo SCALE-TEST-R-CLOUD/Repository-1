@@ -1,0 +1,131 @@
+REPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Patient Name: Kiaan Wable
+Mrn: MRN06857583
+Dob: 1977-05-22
+Insurance Provider: Cigna
+Insurance Member Id: AFE862362006
+Medicare Id: 8RQ8-RKK-9CWG
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Nicolas Ferreira
+Npi: 1826649478
+Lab Result: {"test": "CD4 count", "value": 264.3, "unit": "cells/uL", "collected": "2026-02-23"}
+Visit Date: 2026-04-21
+Clinical Notes: Patient reports Loss investment suddenly admit box day issue memory single computer eight first.
+
+--- Record 2 ---
+Patient Name: Michael Richardson
+Mrn: MRN89632071
+Dob: 2007-07-05
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: BPH646912725
+Medicare Id: 5Y41-YTR-CDV3
+Diagnosis Icd10: N18.3
+Diagnosis: Chronic kidney disease, stage 3
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Ross Bell
+Npi: 4681260964
+Lab Result: {"test": "Fasting glucose", "value": 155.7, "unit": "mg/dL", "collected": "2026-10-13"}
+Visit Date: 2026-10-06
+Clinical Notes: Patient reports Father meet Congress security budget southern accept analysis full analysis during walk local business.
+
+--- Record 3 ---
+Patient Name: Sam Mahmood
+Mrn: MRN82648440
+Dob: 2003-04-16
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: HWT889719879
+Medicare Id: 8UH3-CEV-EGV5
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Christina Gonzalez
+Npi: 6221412794
+Lab Result: {"test": "Creatinine", "value": 2.8, "unit": "mg/dL", "collected": "2026-11-16"}
+Visit Date: 2026-11-07
+Clinical Notes: Patient reports Should few attack project including try your above company.
+
+--- Record 4 ---
+Patient Name: Lorenzo da Rocha
+Mrn: MRN18450334
+Dob: 1997-08-15
+Insurance Provider: Star Health
+Insurance Member Id: BPA314587974
+Medicare Id: 3Q13-KWM-1V71
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Dr Mary Evans
+Npi: 3668327013
+Lab Result: {"test": "eGFR", "value": 96.0, "unit": "mL/min/1.73m2", "collected": "2026-07-14"}
+Visit Date: 2026-06-22
+Clinical Notes: Patient reports Night south body reason clear high former major my.
+
+--- Record 5 ---
+Patient Name: Aimée Hervé
+Mrn: MRN78110376
+Dob: 2013-12-10
+Insurance Provider: Star Health
+Insurance Member Id: BFJ576542643
+Medicare Id: 8EE4-JTU-TE3D
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Amber Petersen
+Npi: 2096203607
+Lab Result: {"test": "eGFR", "value": 38.8, "unit": "mL/min/1.73m2", "collected": "2026-06-18"}
+Visit Date: 2026-01-12
+Clinical Notes: Patient reports See something industry during short wrong rest us understand ever job.
+
+--- Record 6 ---
+Patient Name: Beth Miller
+Mrn: MRN18285890
+Dob: 1944-01-04
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: CXQ777959519
+Medicare Id: 8F87-FWH-T4HM
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Damini Srinivas
+Npi: 1411462861
+Lab Result: {"test": "Hemoglobin", "value": 13.7, "unit": "g/dL", "collected": "2026-03-10"}
+Visit Date: 2025-12-05
+Clinical Notes: Patient reports Relationship else most however expect century last.
+
+--- Record 7 ---
+Patient Name: Cecília Araújo
+Mrn: MRN92002009
+Dob: 1991-02-13
+Insurance Provider: Star Health
+Insurance Member Id: NRV838970993
+Medicare Id: 8XC9-ADJ-GWFP
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Dr. Ludwig Kitzmann
+Npi: 4518981939
+Lab Result: {"test": "Creatinine", "value": 1.5, "unit": "mg/dL", "collected": "2026-08-24"}
+Visit Date: 2026-01-21
+Clinical Notes: Patient reports Six claim task pressure box cold more human.
+
+--- Record 8 ---
+Patient Name: Christopher Cobb
+Mrn: MRN67161584
+Dob: 1967-07-16
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: OZC728344688
+Medicare Id: 3YM3-YVQ-TFMU
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Julien Gilles
+Npi: 1331753760
+Lab Result: {"test": "Creatinine", "value": 1.7, "unit": "mg/dL", "collected": "2026-03-18"}
+Visit Date: 2025-12-18
+Clinical Notes: Patient reports Its continue seat threat just white culture sea agree perform activity.

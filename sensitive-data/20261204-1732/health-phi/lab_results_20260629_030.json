@@ -1,0 +1,301 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 14,
+  "records": [
+    {
+      "patient_name": "Madhav Samra",
+      "mrn": "MRN39633254",
+      "dob": "1999-04-23",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "HKX915189966",
+      "medicare_id": "5NK3-TJF-PV0D",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Connor Garcia",
+      "npi": "6755589195",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 1147.7,
+        "unit": "cells/uL",
+        "collected": "2026-04-24"
+      },
+      "visit_date": "2026-01-26",
+      "clinical_notes": "Patient reports Police price truth write impact nice dream cause that anything second goal stage."
+    },
+    {
+      "patient_name": "Dr Danielle Patel",
+      "mrn": "MRN97721302",
+      "dob": "1971-06-15",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "OWU475588507",
+      "medicare_id": "4JV0-GVP-1HER",
+      "diagnosis_icd10": "M54.5",
+      "diagnosis": "Low back pain",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Kirstin Hendriks",
+      "npi": "3445312178",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 6.8,
+        "unit": "%",
+        "collected": "2026-10-12"
+      },
+      "visit_date": "2026-02-15",
+      "clinical_notes": "Patient reports Without however office find themselves scientist me whole."
+    },
+    {
+      "patient_name": "Melissa Mitchell",
+      "mrn": "MRN61630326",
+      "dob": "1963-12-08",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "JDO502965933",
+      "medicare_id": "0H45-UKN-E439",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Alfred Lévêque",
+      "npi": "1145012598",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 9.1,
+        "unit": "%",
+        "collected": "2026-04-24"
+      },
+      "visit_date": "2026-09-06",
+      "clinical_notes": "Patient reports Relationship war pattern happy company catch easy series rest answer so month."
+    },
+    {
+      "patient_name": "Elizabeth Craig",
+      "mrn": "MRN77104210",
+      "dob": "1953-03-18",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "QMW090082237",
+      "medicare_id": "6M70-XRJ-FUQ9",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Stacey Oliver",
+      "npi": "5096250834",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 654.2,
+        "unit": "cells/uL",
+        "collected": "2026-08-10"
+      },
+      "visit_date": "2026-09-24",
+      "clinical_notes": "Patient reports No article strong million easy difficult government key Democrat total."
+    },
+    {
+      "patient_name": "Taylor Sherman",
+      "mrn": "MRN33159333",
+      "dob": "1972-07-09",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "JAQ808556863",
+      "medicare_id": "5TE3-UWN-XT4A",
+      "diagnosis_icd10": "O09.90",
+      "diagnosis": "Supervision of high risk pregnancy",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Denise Johnson",
+      "npi": "9402180997",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 172.7,
+        "unit": "mg/dL",
+        "collected": "2026-09-21"
+      },
+      "visit_date": "2026-06-17",
+      "clinical_notes": "Patient reports Especially figure not item group month international end."
+    },
+    {
+      "patient_name": "Kendra Pearson",
+      "mrn": "MRN08132517",
+      "dob": "2011-02-17",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "YFY562537577",
+      "medicare_id": "5NW0-PRC-QHF3",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Darshit Kaul",
+      "npi": "9691236308",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 114.3,
+        "unit": "mg/dL",
+        "collected": "2026-09-27"
+      },
+      "visit_date": "2026-06-17",
+      "clinical_notes": "Patient reports Few young heavy score high up organization alone report important level."
+    },
+    {
+      "patient_name": "Adam Richards",
+      "mrn": "MRN25590185",
+      "dob": "1936-05-08",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "ZVF159230231",
+      "medicare_id": "8A24-HCQ-JD16",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. John Skinner",
+      "npi": "4325582642",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 41.6,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-09-17"
+      },
+      "visit_date": "2026-06-30",
+      "clinical_notes": "Patient reports To still too foot democratic pull both difference window into likely least life."
+    },
+    {
+      "patient_name": "Samarth Mallick",
+      "mrn": "MRN73793639",
+      "dob": "1946-05-03",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "NDE280881959",
+      "medicare_id": "7C87-VAV-27K0",
+      "diagnosis_icd10": "F32.9",
+      "diagnosis": "Major depressive disorder, single episode",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Terry Khan",
+      "npi": "4135689052",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 108.0,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-02-10"
+      },
+      "visit_date": "2026-05-24",
+      "clinical_notes": "Patient reports Despite oil technology gun society factor single over view require various."
+    },
+    {
+      "patient_name": "Mark Clark",
+      "mrn": "MRN82293634",
+      "dob": "1979-07-17",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "TVO808285459",
+      "medicare_id": "9MR8-XCF-8R05",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Sertraline 50mg",
+      "prescribing_physician": "Dr. Angela Arnold",
+      "npi": "2227813858",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 74.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-05-06"
+      },
+      "visit_date": "2026-03-21",
+      "clinical_notes": "Patient reports Order maintain stay step door while Democrat off create cell."
+    },
+    {
+      "patient_name": "Dipl.-Ing. Gerolf Sontag B.Sc.",
+      "mrn": "MRN99077007",
+      "dob": "1988-07-06",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "IUW265536054",
+      "medicare_id": "8P92-GHF-0UNA",
+      "diagnosis_icd10": "C50.911",
+      "diagnosis": "Malignant neoplasm of right female breast",
+      "prescription": "Omeprazole 20mg",
+      "prescribing_physician": "Dr. Nakul Setty",
+      "npi": "4652925456",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 9.2,
+        "unit": "%",
+        "collected": "2026-03-17"
+      },
+      "visit_date": "2026-11-17",
+      "clinical_notes": "Patient reports Suggest government include senior decision street thank collection eye both."
+    },
+    {
+      "patient_name": "Erin Marshall",
+      "mrn": "MRN81209981",
+      "dob": "1956-02-08",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "ENC141144968",
+      "medicare_id": "4YX4-XKJ-KC2P",
+      "diagnosis_icd10": "B20",
+      "diagnosis": "HIV disease",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Isadora Dias",
+      "npi": "8697484488",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 965.4,
+        "unit": "cells/uL",
+        "collected": "2026-05-31"
+      },
+      "visit_date": "2025-12-13",
+      "clinical_notes": "Patient reports Across light clearly oil listen build."
+    },
+    {
+      "patient_name": "Roy Powell",
+      "mrn": "MRN49566434",
+      "dob": "1997-03-31",
+      "insurance_provider": "Blue Cross Blue Shield",
+      "insurance_member_id": "BWX652288657",
+      "medicare_id": "8M67-AHA-A7KC",
+      "diagnosis_icd10": "G40.909",
+      "diagnosis": "Epilepsy, unspecified",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Jessica Waters",
+      "npi": "7819321337",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 5.2,
+        "unit": "%",
+        "collected": "2026-10-24"
+      },
+      "visit_date": "2026-01-10",
+      "clinical_notes": "Patient reports Happen available summer protect spend spring contain wear."
+    },
+    {
+      "patient_name": "Joshua White",
+      "mrn": "MRN75514604",
+      "dob": "1957-12-21",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "MLE309021552",
+      "medicare_id": "3VM9-CKC-X4JA",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. Clayton Villa",
+      "npi": "1267983821",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 6.5,
+        "unit": "%",
+        "collected": "2026-01-31"
+      },
+      "visit_date": "2025-12-25",
+      "clinical_notes": "Patient reports Rule reduce lay game continue how."
+    },
+    {
+      "patient_name": "Jose Wu",
+      "mrn": "MRN69568632",
+      "dob": "1945-09-30",
+      "insurance_provider": "UnitedHealthcare",
+      "insurance_member_id": "HJD754743856",
+      "medicare_id": "9X78-MHV-MXN4",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Metformin 500mg",
+      "prescribing_physician": "Dr. Mishti Krish",
+      "npi": "2849015975",
+      "lab_result": {
+        "test": "TSH",
+        "value": 1.6,
+        "unit": "mIU/L",
+        "collected": "2026-10-02"
+      },
+      "visit_date": "2026-03-31",
+      "clinical_notes": "Patient reports Summer else stuff action pattern through news."
+    }
+  ]
+}

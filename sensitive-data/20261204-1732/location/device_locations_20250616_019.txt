@@ -1,0 +1,43 @@
+EXPORT - Location & Tracking Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+User: Roger Jacob
+User Id: 77bf9cb9-40c7-48dc-8ece-13ed7f091708
+Device Id: IMEI 929499807475215
+Advertising Id: eb026dfd-79e0-4bb3-8ce3-66ca0f66b4e3
+Home City: Radevormwald
+Country: DE
+Home Location: {"lat": 51.203826, "lng": 7.35741}
+Location History: [{"ts": "2026-11-23T13:08:24", "lat": 51.203826, "lng": 7.35741, "accuracy_m": 23}, {"ts": "2026-11-23T13:13:24", "lat": 51.20551, "lng": 7.357535, "accuracy_m": 21}, {"ts": "2026-11-23T13:18:24", "lat": 51.203719, "lng": 7.357027, "accuracy_m": 18}, {"ts": "2026-11-23T13:23:24", "lat": 51.204668, "lng": 7.358212, "accuracy_m": 13}, {"ts": "2026-11-23T13:28:24", "lat": 51.205838, "lng": 7.359648, "accuracy_m": 28}]
+
+--- Record 2 ---
+User: Nitya Sachdeva
+User Id: 85cd7a06-fb2c-4480-b9f4-c3bfab86c062
+Device Id: IMEI 544972233801166
+Advertising Id: bdada690-1b27-407f-884a-9674bac28a5c
+Home City: Rudolstadt
+Country: DE
+Home Location: {"lat": 50.720995, "lng": 11.341767}
+Location History: [{"ts": "2026-11-10T03:29:29", "lat": 50.720995, "lng": 11.341767, "accuracy_m": 21}, {"ts": "2026-11-10T03:34:29", "lat": 50.721815, "lng": 11.342005, "accuracy_m": 24}, {"ts": "2026-11-10T03:39:29", "lat": 50.724513, "lng": 11.339349, "accuracy_m": 29}, {"ts": "2026-11-10T03:44:29", "lat": 50.723141, "lng": 11.340474, "accuracy_m": 18}, {"ts": "2026-11-10T03:49:29", "lat": 50.723956, "lng": 11.338913, "accuracy_m": 16}, {"ts": "2026-11-10T03:54:29", "lat": 50.723934, "lng": 11.337851, "accuracy_m": 40}, {"ts": "2026-11-10T03:59:29", "lat": 50.726266, "lng": 11.339055, "accuracy_m": 14}, {"ts": "2026-11-10T04:04:29", "lat": 50.72494, "lng": 11.338913, "accuracy_m": 8}, {"ts": "2026-11-10T04:09:29", "lat": 50.725174, "lng": 11.337139, "accuracy_m": 24}, {"ts": "2026-11-10T04:14:29", "lat": 50.724843, "lng": 11.339899, "accuracy_m": 3}, {"ts": "2026-11-10T04:19:29", "lat": 50.726242, "lng": 11.339665, "accuracy_m": 26}, {"ts": "2026-11-10T04:24:29", "lat": 50.726135, "lng": 11.340449, "accuracy_m": 33}, {"ts": "2026-11-10T04:29:29", "lat": 50.72402, "lng": 11.33998, "accuracy_m": 3}, {"ts": "2026-11-10T04:34:29", "lat": 50.726576, "lng": 11.340717, "accuracy_m": 5}, {"ts": "2026-11-10T04:39:29", "lat": 50.72721, "lng": 11.340295, "accuracy_m": 9}, {"ts": "2026-11-10T04:44:29", "lat": 50.729106, "lng": 11.343084, "accuracy_m": 10}, {"ts": "2026-11-10T04:49:29", "lat": 50.729942, "lng": 11.3448, "accuracy_m": 32}, {"ts": "2026-11-10T04:54:29", "lat": 50.729946, "lng": 11.344372, "accuracy_m": 25}, {"ts": "2026-11-10T04:59:29", "lat": 50.731029, "lng": 11.342059, "accuracy_m": 8}, {"ts": "2026-11-10T05:04:29", "lat": 50.732826, "lng": 11.344117, "accuracy_m": 39}, {"ts": "2026-11-10T05:09:29", "lat": 50.734134, "lng": 11.346375, "accuracy_m": 30}]
+
+--- Record 3 ---
+User: Dr Bernard Allen
+User Id: 64029ca7-5e35-4efe-acf1-0ccc33cb18a4
+Device Id: IMEI 581149527275723
+Advertising Id: de234995-12d4-40a4-9a42-b4e6212c085e
+Home City: Korschenbroich
+Country: DE
+Home Location: {"lat": 51.190153, "lng": 6.516511}
+Location History: [{"ts": "2026-11-06T03:01:58", "lat": 51.190153, "lng": 6.516511, "accuracy_m": 35}, {"ts": "2026-11-06T03:06:58", "lat": 51.189259, "lng": 6.515134, "accuracy_m": 28}, {"ts": "2026-11-06T03:11:58", "lat": 51.189806, "lng": 6.517855, "accuracy_m": 21}, {"ts": "2026-11-06T03:16:58", "lat": 51.187317, "lng": 6.518426, "accuracy_m": 17}, {"ts": "2026-11-06T03:21:58", "lat": 51.184548, "lng": 6.521021, "accuracy_m": 34}, {"ts": "2026-11-06T03:26:58", "lat": 51.186522, "lng": 6.519707, "accuracy_m": 35}, {"ts": "2026-11-06T03:31:58", "lat": 51.187866, "lng": 6.519146, "accuracy_m": 4}, {"ts": "2026-11-06T03:36:58", "lat": 51.186737, "lng": 6.516566, "accuracy_m": 37}, {"ts": "2026-11-06T03:41:58", "lat": 51.187087, "lng": 6.517962, "accuracy_m": 16}, {"ts": "2026-11-06T03:46:58", "lat": 51.184286, "lng": 6.51605, "accuracy_m": 26}, {"ts": "2026-11-06T03:51:58", "lat": 51.182624, "lng": 6.514538, "accuracy_m": 40}, {"ts": "2026-11-06T03:56:58", "lat": 51.180456, "lng": 6.516034, "accuracy_m": 14}, {"ts": "2026-11-06T04:01:58", "lat": 51.18211, "lng": 6.515185, "accuracy_m": 24}, {"ts": "2026-11-06T04:06:58", "lat": 51.179577, "lng": 6.517695, "accuracy_m": 15}]
+
+--- Record 4 ---
+User: Théodore Legendre
+User Id: 440ee050-1e20-4d9c-a0d7-76d553c9170d
+Device Id: IMEI 971581821867168
+Advertising Id: 0559700d-f3cd-44d3-8538-d9caaa372f1f
+Home City: Pointe-Claire
+Country: CA
+Home Location: {"lat": 45.44978, "lng": -73.816508}
+Location History: [{"ts": "2026-11-06T03:40:27", "lat": 45.44978, "lng": -73.816508, "accuracy_m": 15}, {"ts": "2026-11-06T03:45:27", "lat": 45.450496, "lng": -73.816238, "accuracy_m": 39}, {"ts": "2026-11-06T03:50:27", "lat": 45.452497, "lng": -73.818948, "accuracy_m": 24}, {"ts": "2026-11-06T03:55:27", "lat": 45.45259, "lng": -73.821776, "accuracy_m": 40}, {"ts": "2026-11-06T04:00:27", "lat": 45.451444, "lng": -73.823856, "accuracy_m": 34}, {"ts": "2026-11-06T04:05:27", "lat": 45.452299, "lng": -73.823056, "accuracy_m": 36}, {"ts": "2026-11-06T04:10:27", "lat": 45.450988, "lng": -73.821006, "accuracy_m": 35}, {"ts": "2026-11-06T04:15:27", "lat": 45.448844, "lng": -73.819343, "accuracy_m": 26}]

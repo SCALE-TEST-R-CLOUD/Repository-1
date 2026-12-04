@@ -1,0 +1,135 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Name: James Anderson
+Employee Or Member Id: M-268847
+Ethnicity: Middle Eastern
+Race: White
+Religion: Muslim
+Political Opinion: Democrat
+Sexual Orientation: Bisexual
+Trade Union Membership: SEIU
+Disability Status: Yes - mobility
+Collected On: 2025-11-13
+
+--- Record 2 ---
+Name: Juliette Breton
+Employee Or Member Id: M-806181
+Ethnicity: Black or African American
+Race: Hispanic or Latino
+Religion: Christian
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2026-08-28
+
+--- Record 3 ---
+Name: Lauren Cole
+Employee Or Member Id: M-839113
+Ethnicity: South Asian
+Race: Middle Eastern
+Religion: Hindu
+Political Opinion: Green Party supporter
+Sexual Orientation: Lesbian
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2025-06-11
+
+--- Record 4 ---
+Name: Gabrielle Lévy
+Employee Or Member Id: M-187557
+Ethnicity: White
+Race: Native American
+Religion: Catholic
+Political Opinion: Labour Party member
+Sexual Orientation: Lesbian
+Trade Union Membership: CITU
+Disability Status: Yes - visual
+Collected On: 2026-07-16
+
+--- Record 5 ---
+Name: Cauã Fernandes
+Employee Or Member Id: M-204216
+Ethnicity: Asian
+Race: Asian
+Religion: Atheist
+Political Opinion: Libertarian
+Sexual Orientation: Asexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-08-24
+
+--- Record 6 ---
+Name: Mikhail Bähr-Junk
+Employee Or Member Id: M-967985
+Ethnicity: Hispanic or Latino
+Race: White
+Religion: Atheist
+Political Opinion: Green Party supporter
+Sexual Orientation: Queer
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-07-16
+
+--- Record 7 ---
+Name: Rudolph Kusch
+Employee Or Member Id: M-538630
+Ethnicity: South Asian
+Race: Black or African American
+Religion: Hindu
+Political Opinion: Libertarian
+Sexual Orientation: Bisexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2026-09-07
+
+--- Record 8 ---
+Name: Darren Birch
+Employee Or Member Id: M-529303
+Ethnicity: South Asian
+Race: White
+Religion: Sikh
+Political Opinion: Green Party supporter
+Sexual Orientation: Queer
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2026-05-16
+
+--- Record 9 ---
+Name: Kevin Aragão
+Employee Or Member Id: M-709356
+Ethnicity: Middle Eastern
+Race: Asian
+Religion: Christian
+Political Opinion: Conservative
+Sexual Orientation: Queer
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2026-01-26
+
+--- Record 10 ---
+Name: Danielle-Christine Dufour
+Employee Or Member Id: M-866466
+Ethnicity: Black or African American
+Race: White
+Religion: Jewish
+Political Opinion: Independent
+Sexual Orientation: Lesbian
+Trade Union Membership: Teamsters Local 705
+Disability Status: None
+Collected On: 2026-05-14
+
+--- Record 11 ---
+Name: William Murphy
+Employee Or Member Id: M-946876
+Ethnicity: Mixed race
+Race: Mixed race
+Religion: Sikh
+Political Opinion: Independent
+Sexual Orientation: Asexual
+Trade Union Membership: Teamsters Local 705
+Disability Status: Yes - mobility
+Collected On: 2026-01-25

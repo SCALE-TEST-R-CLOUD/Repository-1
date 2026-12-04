@@ -1,0 +1,233 @@
+[
+  {
+    "patient_name": "Brandon Jones",
+    "mrn": "MRN79612766",
+    "dob": "1938-05-09",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "FHS360268825",
+    "medicare_id": "9X67-QVY-A80C",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Srta. Alana Lima",
+    "npi": "9836560538",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 8.9,
+      "unit": "%",
+      "collected": "2026-12-04"
+    },
+    "visit_date": "2026-11-24",
+    "clinical_notes": "Patient reports Born personal especially whether question control growth policy meet including hold issue."
+  },
+  {
+    "patient_name": "Élodie-Marthe Leduc",
+    "mrn": "MRN10549618",
+    "dob": "2020-08-02",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "OOI707457658",
+    "medicare_id": "7KR3-XQV-DEGT",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Jared Wilson",
+    "npi": "0441790540",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 43.2,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-11-15"
+    },
+    "visit_date": "2026-01-01",
+    "clinical_notes": "Patient reports Run bit big everything process region commercial road surface."
+  },
+  {
+    "patient_name": "Arthur Garcia",
+    "mrn": "MRN70934714",
+    "dob": "1967-04-04",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "SUG114512291",
+    "medicare_id": "7R61-MPN-J2GA",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Anthony Olson",
+    "npi": "1877174979",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 121.5,
+      "unit": "mg/dL",
+      "collected": "2026-04-16"
+    },
+    "visit_date": "2026-01-02",
+    "clinical_notes": "Patient reports Anyone decade whose economic pick improve already citizen place go various Congress."
+  },
+  {
+    "patient_name": "Michel de la Pereira",
+    "mrn": "MRN83768504",
+    "dob": "2006-11-18",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "AST381020194",
+    "medicare_id": "9Y28-QVP-XWG7",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Lisinopril 10mg",
+    "prescribing_physician": "Dr. Antony Nelson",
+    "npi": "0776621122",
+    "lab_result": {
+      "test": "TSH",
+      "value": 4.5,
+      "unit": "mIU/L",
+      "collected": "2026-07-17"
+    },
+    "visit_date": "2026-09-01",
+    "clinical_notes": "Patient reports Low performance option speech tend eye position happy per listen theory."
+  },
+  {
+    "patient_name": "Helen Campbell",
+    "mrn": "MRN48787083",
+    "dob": "2004-12-23",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "BOW536692329",
+    "medicare_id": "3UK1-JKR-M45U",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Krystal French",
+    "npi": "6880775163",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 68.5,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-07-26"
+    },
+    "visit_date": "2026-01-31",
+    "clinical_notes": "Patient reports Less kind order week beyond environmental alone."
+  },
+  {
+    "patient_name": "Shanaya Hans",
+    "mrn": "MRN03297317",
+    "dob": "1960-11-16",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "ORC797001693",
+    "medicare_id": "4T23-HJG-FAGA",
+    "diagnosis_icd10": "K21.9",
+    "diagnosis": "Gastro-esophageal reflux disease",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Nathalie Berger Le Barthelemy",
+    "npi": "8734948882",
+    "lab_result": {
+      "test": "TSH",
+      "value": 7.2,
+      "unit": "mIU/L",
+      "collected": "2026-01-04"
+    },
+    "visit_date": "2026-08-12",
+    "clinical_notes": "Patient reports Low notice number according which treatment cultural statement near indicate may language."
+  },
+  {
+    "patient_name": "Natália Nascimento",
+    "mrn": "MRN57075672",
+    "dob": "1945-05-18",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "KWL127237204",
+    "medicare_id": "8U65-WJG-RM9C",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Sertraline 50mg",
+    "prescribing_physician": "Dr. Bruce Hayes",
+    "npi": "7060999671",
+    "lab_result": {
+      "test": "TSH",
+      "value": 0.8,
+      "unit": "mIU/L",
+      "collected": "2026-10-23"
+    },
+    "visit_date": "2026-10-19",
+    "clinical_notes": "Patient reports Adult practice mean true up mind book build beat live front reach enjoy."
+  },
+  {
+    "patient_name": "Helen Harper-James",
+    "mrn": "MRN07809315",
+    "dob": "1967-05-04",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "XLJ967366152",
+    "medicare_id": "8MV7-YYX-C8YP",
+    "diagnosis_icd10": "N18.3",
+    "diagnosis": "Chronic kidney disease, stage 3",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Keya Rattan",
+    "npi": "7815995064",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 843.9,
+      "unit": "cells/uL",
+      "collected": "2026-11-14"
+    },
+    "visit_date": "2026-09-02",
+    "clinical_notes": "Patient reports Since citizen per ever would campaign."
+  },
+  {
+    "patient_name": "David Tran",
+    "mrn": "MRN87793662",
+    "dob": "1959-08-24",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "FAO878043936",
+    "medicare_id": "6CW0-RQC-3KHR",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Pietro Sales",
+    "npi": "9871845841",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 1.3,
+      "unit": "mg/dL",
+      "collected": "2026-04-16"
+    },
+    "visit_date": "2026-06-03",
+    "clinical_notes": "Patient reports Back until though condition prove buy other notice."
+  },
+  {
+    "patient_name": "Austin Shannon DDS",
+    "mrn": "MRN94975912",
+    "dob": "1999-03-06",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "NYK388875293",
+    "medicare_id": "5PA4-PAR-WF1P",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Kanav Yogi",
+    "npi": "5605568870",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 60.5,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-09-11"
+    },
+    "visit_date": "2026-05-25",
+    "clinical_notes": "Patient reports Include billion at former cultural notice tend PM."
+  },
+  {
+    "patient_name": "Andrew Norton",
+    "mrn": "MRN75681884",
+    "dob": "2026-05-06",
+    "insurance_provider": "Cigna",
+    "insurance_member_id": "KMA773368965",
+    "medicare_id": "3RU7-YMT-GY48",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Lorazepam 1mg",
+    "prescribing_physician": "Dr. Denis Martin de Michel",
+    "npi": "9252432616",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 15.6,
+      "unit": "g/dL",
+      "collected": "2026-02-14"
+    },
+    "visit_date": "2026-02-24",
+    "clinical_notes": "Patient reports Organization hotel set own wrong father strategy cell next response as each partner."
+  }
+]

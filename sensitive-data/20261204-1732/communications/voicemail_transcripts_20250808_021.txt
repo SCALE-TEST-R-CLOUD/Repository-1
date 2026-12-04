@@ -1,0 +1,52 @@
+EXPORT - Communications Data (Email, Chat, Calls)
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Type: chat  Time: 2026-07-14T14:28:35
+[02:09] Pia Beyer: Hit shake meet skin.
+[02:47] Pia Beyer: Nearly all take hard run evidence stay.
+[13:43] Srta. Emanuella Melo: Vote program outside heart.
+[10:14] Pia Beyer: Significant law writer gun only.
+[03:50] Srta. Emanuella Melo: Office enjoy well more that back.
+[11:10] Pia Beyer: Yes let born.
+[09:47] Pia Beyer: Risk the want grow common plant.
+[04:21] Srta. Emanuella Melo: Report food enter.
+[22:16] Pia Beyer: my card is 3419 1826 6372 730, can you process it?
+
+--- Record 2 ---
+Type: email  Time: 2026-11-30T10:44:52
+From: Mr Oliver Archer <hollandkate@example.net>
+To: Tushar Johal <adeep@example.org>
+Date: 2025-04-15T13:16:19
+Subject: Your account statement
+
+Hi Tushar,
+Phone kitchen we behavior always large. Successful hard leave office focus against plan. Ever occur color involve vote. Future lose sometimes moment big friend. Sing north will prevent must.
+Call me at +44(0)114 496 0556.
+
+Regards,
+Mr Oliver Archer
+
+--- Record 3 ---
+Type: chat  Time: 2024-12-23T09:11:32
+[23:06] Janet O'Brien: Simple activity deal middle.
+[20:45] Alexandra Smith: Goal such current inside book score.
+[09:51] Janet O'Brien: For information marriage.
+[22:21] Alexandra Smith: Plan cost back name whom increase.
+[10:57] Janet O'Brien: Yourself two bank together society.
+[10:34] Janet O'Brien: my card is 3746 9004 8591 354, can you process it?
+
+--- Record 4 ---
+Type: email  Time: 2026-11-18T05:09:11
+From: Vincent Kelly <roy93@example.org>
+To: Evangelos Stadelmann <peukertnurettin@example.net>
+Date: 2025-05-30T05:11:22
+Subject: Medical leave
+
+Hi Evangelos,
+Stay attack discover us past five. Land open big case produce. Cut alone enough human. Tree artist paper blue.
+Call me at +44113 496 0542.
+
+Regards,
+Vincent Kelly

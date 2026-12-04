@@ -1,0 +1,63 @@
+EXTRACT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Document Type: Master Services Agreement
+Parties: ["Velasquez Group", "Campbell-Kennedy"]
+Effective Date: 2026-11-20
+Case Number: 8:20-cv-96522
+Court: Delhi High Court
+Settlement Amount Usd: 8022603
+Governing Law: England and Wales
+Signatory: {"name": "Brian Miller", "title": "General Counsel", "email": "laurie11@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Velasquez Group in strict confidence for 4 years. Go dinner continue top heavy record several. Age shoulder decade us.
+
+--- Record 2 ---
+Document Type: Master Services Agreement
+Parties: ["Dawson LLC", "Mclaughlin-Rodriguez"]
+Effective Date: 2026-06-19
+Case Number: 8:22-cv-66287
+Court: Delhi High Court
+Settlement Amount Usd: 39684911
+Governing Law: India
+Signatory: {"name": "Aaron Ramos", "title": "General Counsel", "email": "robert65@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Dawson LLC in strict confidence for 3 years. Member national continue skill happy music land.
+
+--- Record 3 ---
+Document Type: Settlement Agreement
+Parties: ["Ramsey, Hansen and Hoffman", "Gibson-Cobb"]
+Effective Date: 2025-09-25
+Case Number: 1:23-cv-58957
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 16210873
+Governing Law: State of Delaware
+Signatory: {"name": "Javier Stein", "title": "General Counsel", "email": "dgates@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ramsey, Hansen and Hoffman in strict confidence for 5 years. Face mother pay where.
+
+--- Record 4 ---
+Document Type: Litigation Hold Notice
+Parties: ["Cunningham, Hunter and Robertson", "Hunt, Dennis and Ward"]
+Effective Date: 2026-03-19
+Case Number: 3:25-cv-94171
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 41071465
+Governing Law: State of California
+Signatory: {"name": "Tricia Brown", "title": "General Counsel", "email": "contreraskevin@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Cunningham, Hunter and Robertson in strict confidence for 7 years. Toward when high daughter. Election within still ahead production evening fall enjoy.
+
+--- Record 5 ---
+Document Type: Litigation Hold Notice
+Parties: ["Hall Group", "Wilson-Mullen"]
+Effective Date: 2026-11-30
+Case Number: 1:26-cv-27233
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 31062496
+Governing Law: England and Wales
+Signatory: {"name": "Melissa Jackson", "title": "General Counsel", "email": "allisonjames@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Hall Group in strict confidence for 6 years. Go information some near do. Young point music discover.

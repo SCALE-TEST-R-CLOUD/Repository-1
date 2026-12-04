@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Liliane Meyer",
+    "employee_or_member_id": "M-239022",
+    "ethnicity": "Middle Eastern",
+    "race": "Pacific Islander",
+    "religion": "Jewish",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "UNISON",
+    "disability_status": "None",
+    "collected_on": "2026-06-06"
+  },
+  {
+    "name": "Vaibhav Handa",
+    "employee_or_member_id": "M-008394",
+    "ethnicity": "Native American",
+    "race": "Black or African American",
+    "religion": "Catholic",
+    "political_opinion": "Green Party supporter",
+    "sexual_orientation": "Lesbian",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-08-17"
+  },
+  {
+    "name": "Maria Eduarda Silva",
+    "employee_or_member_id": "M-225340",
+    "ethnicity": "Asian",
+    "race": "Black or African American",
+    "religion": "Catholic",
+    "political_opinion": "Independent",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "Teamsters Local 705",
+    "disability_status": "None",
+    "collected_on": "2026-09-05"
+  },
+  {
+    "name": "Miss Melissa Blake",
+    "employee_or_member_id": "M-034278",
+    "ethnicity": "Black or African American",
+    "race": "Black or African American",
+    "religion": "Jain",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "CITU",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-11-24"
+  },
+  {
+    "name": "Maria Monteiro",
+    "employee_or_member_id": "M-854317",
+    "ethnicity": "Native American",
+    "race": "Native American",
+    "religion": "Sikh",
+    "political_opinion": "Green Party supporter",
+    "sexual_orientation": "Lesbian",
+    "trade_union_membership": "None",
+    "disability_status": "Yes - mobility",
+    "collected_on": "2025-07-19"
+  },
+  {
+    "name": "Clarice Souza",
+    "employee_or_member_id": "M-396665",
+    "ethnicity": "Middle Eastern",
+    "race": "Asian",
+    "religion": "Muslim",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Heterosexual",
+    "trade_union_membership": "ver.di",
+    "disability_status": "None",
+    "collected_on": "2026-05-14"
+  },
+  {
+    "name": "Thibaut Delahaye",
+    "employee_or_member_id": "M-524901",
+    "ethnicity": "Black or African American",
+    "race": "White",
+    "religion": "Buddhist",
+    "political_opinion": "INC supporter",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "None",
+    "disability_status": "None",
+    "collected_on": "2025-06-06"
+  },
+  {
+    "name": "Lucas Vidal",
+    "employee_or_member_id": "M-302202",
+    "ethnicity": "Black or African American",
+    "race": "South Asian",
+    "religion": "Hindu",
+    "political_opinion": "Green Party supporter",
+    "sexual_orientation": "Gay",
+    "trade_union_membership": "CITU",
+    "disability_status": "Yes - visual",
+    "collected_on": "2026-01-15"
+  }
+]

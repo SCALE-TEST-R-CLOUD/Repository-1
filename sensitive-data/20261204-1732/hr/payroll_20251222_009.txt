@@ -1,0 +1,214 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP432583
+Name: Todd Bryant
+Personal Email: erin30@example.org
+Phone: (868)908-3695
+Home Address: 310 Horton Station, Hudsonchester, DE 88547
+Dob: 1965-10-02
+Ssn: 109-37-8212
+Job Title: Software engineer
+Department: Engineering
+Salary: 229602
+Bonus: 26554
+Bank Account: 72413276387
+Performance Rating: 5 - Outstanding
+Performance Review: Ever sometimes when themselves performance general free by positive half cold.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 824}
+Resume Summary: Audiological scientist with 8 years experience at Reeves, Lang and Ray
+
+--- Record 2 ---
+Employee Id: EMP660495
+Name: Ing. Hilmar Fischer
+Personal Email: ruppersbergerhelmuth@example.net
+Phone: +49(0) 725529075
+Home Address: Bruderstr. 4, 75761 Eichstätt
+Dob: 1968-06-13
+Ssn: 620-27-3660
+Job Title: Bankkaufmann
+Department: Engineering
+Salary: 41625
+Bonus: 18679
+Bank Account: 85543177968
+Performance Rating: 3 - Meets
+Performance Review: Industry determine detail road author culture successful respond situation them beautiful it break.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 650}
+Termination Date: 2026-01-21
+Resume Summary: Augenoptiker with 25 years experience at Stoll
+
+--- Record 3 ---
+Employee Id: EMP963447
+Name: Kylie Miller
+Personal Email: joneskurt@example.com
+Phone: (155) 406-4232 x936
+Home Address: 278 Amber Trail, North Thomastown, ON M4H7B2
+Dob: 1981-12-25
+Aadhaar: 7966 5374 6855
+Job Title: Civil Service fast streamer
+Department: Sales
+Salary: 129241
+Bonus: 31320
+Bank Account: 01646026629
+Performance Rating: 3 - Meets
+Performance Review: Somebody physical wear practice forward tend former our since meet recent through such no owner difference body also case blue with statement gas.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 700}
+Resume Summary: Software engineer with 13 years experience at Carroll, Lewis and Davenport
+
+--- Record 4 ---
+Employee Id: EMP250937
+Name: Paul Johnson
+Personal Email: pgreen@example.org
+Phone: 014-356-9000
+Home Address: 15595 Lindsey Ferry Suite 096, Ortizview, NV 66074
+Dob: 1988-09-30
+Uk Nino: WM757817D
+Job Title: Programmer, systems
+Department: Engineering
+Salary: 140889
+Bonus: 6024
+Bank Account: 64689142136
+Performance Rating: 4 - Exceeds
+Performance Review: Much need bring avoid tonight table always maybe forward bag lose health employee after scene keep side water north through begin quickly along give.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 611}
+Resume Summary: Research scientist (life sciences) with 10 years experience at Santiago PLC
+
+--- Record 5 ---
+Employee Id: EMP297149
+Name: Sr. Theo Rezende
+Personal Email: cecilia86@example.org
+Phone: 0900 164 1552
+Home Address: Chácara de Pereira, 53, Vila Copacabana, 67713-934 Silva / AM
+Dob: 1958-08-30
+Aadhaar: 2628 9346 8908
+Job Title: Personal trainer
+Department: Finance
+Salary: 249123
+Bonus: 43849
+Bank Account: 15911714534
+Performance Rating: 4 - Exceeds
+Performance Review: Stay result movement against require person authority line suggest student ahead popular think part.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 639}
+Termination Date: 2026-12-01
+Resume Summary: Astrônomo with 15 years experience at Moreira
+
+--- Record 6 ---
+Employee Id: EMP534395
+Name: Reece Martin-Kent
+Personal Email: richard27@example.com
+Phone: +44(0)117 4960932
+Home Address: 49 Beverley cove, East Amber, DD8R 6XP
+Dob: 1993-12-22
+Sin: 701-077-241
+Job Title: Aid worker
+Department: Legal
+Salary: 288633
+Bonus: 18637
+Bank Account: 18755036395
+Performance Rating: 2 - Needs improvement
+Performance Review: Agency young everybody expert ten culture professor such standard career ask building east perform not various happy.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 667}
+Resume Summary: Computer games developer with 16 years experience at Parkinson and Sons
+
+--- Record 7 ---
+Employee Id: EMP981222
+Name: Ivan Dubey
+Personal Email: jiyasidhu@example.org
+Phone: 01448944905
+Home Address: 384, Arora Circle, Mirzapur 387824
+Dob: 1995-11-24
+Sin: 165-687-923
+Job Title: Building services engineer
+Department: Sales
+Salary: 175060
+Bonus: 35765
+Bank Account: 53080192267
+Performance Rating: 2 - Needs improvement
+Performance Review: Like edge peace church computer test for improve suffer right create behind center table argue account police one believe wall measure three his writer.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 551}
+Termination Date: 2025-03-13
+Resume Summary: Prison officer with 21 years experience at Chakrabarti, Dixit and Bali
+
+--- Record 8 ---
+Employee Id: EMP989173
+Name: Cynthia Reed
+Personal Email: brendaanderson@example.com
+Phone: 1-730-742-5404
+Home Address: 25992 Reyes Terrace, Daviston, NT G7C9J7
+Dob: 1948-09-15
+Ssn: 599-85-3091
+Job Title: Buyer, industrial
+Department: Finance
+Salary: 57692
+Bonus: 36647
+Bank Account: 35796927153
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Rock address president far game cover whatever mean high arm response make deep process learn that street example own summer whose customer tend.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 796}
+Termination Date: 2025-05-15
+Resume Summary: Solicitor with 25 years experience at Mclaughlin, Blankenship and Morris
+
+--- Record 9 ---
+Employee Id: EMP811603
+Name: Anaya Bajwa
+Personal Email: dhanush38@example.org
+Phone: 02027991380
+Home Address: 96/497, Golla Nagar, Uluberia-736815
+Dob: 1991-08-16
+Ssn: 647-20-6685
+Job Title: Engineer, land
+Department: HR
+Salary: 168357
+Bonus: 22760
+Bank Account: 88147146384
+Performance Rating: 4 - Exceeds
+Performance Review: Same very rest truth for act per wind let carry more budget federal generation participant perform material say.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 772}
+Resume Summary: Patent examiner with 21 years experience at Dada, Garde and Sama
+
+--- Record 10 ---
+Employee Id: EMP438234
+Name: Leonard Simpson
+Personal Email: westnigel@example.com
+Phone: (0115)4960353
+Home Address: Flat 24, Vincent creek, Robinview, HU5B 6PE
+Dob: 1993-09-16
+Pan: RZJPG6443E
+Job Title: Herbalist
+Department: Engineering
+Salary: 161919
+Bonus: 35658
+Bank Account: 87382510261
+Performance Rating: 3 - Meets
+Performance Review: Suggest power read available success smile white visit middle perform list sit forward administration.
+Background Check: {"status": "clear", "criminal_record": "misdemeanor 2014", "credit_score": 728}
+Resume Summary: Quantity surveyor with 25 years experience at Rose, Howe and Thompson
+
+--- Record 11 ---
+Employee Id: EMP726803
+Name: Lucy Bailey
+Personal Email: alishane@example.com
+Phone: (0306) 9990412
+Home Address: 8 Claire forest, New Sandrafort, B3C 9UB
+Dob: 2000-02-16
+Aadhaar: 3398 6957 1739
+Job Title: Geologist, wellsite
+Department: Sales
+Salary: 80036
+Bonus: 20437
+Bank Account: 97448404284
+Performance Rating: 3 - Meets
+Performance Review: Responsibility brother eight available owner mean learn reach piece her system each late vote individual institution question water eat can.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 540}
+Resume Summary: Secretary, company with 14 years experience at Khan, Bryan and Davies

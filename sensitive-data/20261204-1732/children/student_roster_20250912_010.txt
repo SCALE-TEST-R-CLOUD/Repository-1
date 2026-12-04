@@ -1,0 +1,83 @@
+BACKUP - Children's Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Child Name: Victoire Martins
+Date Of Birth: 2021-04-20
+Age: 9
+School: Poirier Academy
+Grade: 5
+Student Id: STU7307788
+Online Username: élisabeth2015
+Device Id: 7a880f3b-30ac-4083-8be3-533ed79cc4e7
+Guardian Name: Paulette Martins
+Guardian Email: andremoreau@example.com
+Guardian Phone: +33 (0)8 07 44 71 13
+Home Address: 96, chemin de Guichard, 06631 Dupré
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Renan Martins
+Date Of Birth: 2015-08-25
+Age: 12
+School: Costela Public School
+Grade: 2
+Student Id: STU6964753
+Online Username: nina2015
+Device Id: 18609dca-525a-4c69-823b-37dc6288e9b4
+Guardian Name: Maria Alice Martins
+Guardian Email: luiz-otaviomartins@example.org
+Guardian Phone: 21 2668-0951
+Home Address: Trecho Maria Sophia da Paz, 146, Serrano, 08939-225 Barbosa de Cardoso / RS
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 3 ---
+Child Name: Bernard Pineau
+Date Of Birth: 2021-04-27
+Age: 9
+School: Besnard Academy
+Grade: 6
+Student Id: STU1900644
+Online Username: marianne2017
+Device Id: 1c436480-2410-4ec3-af68-3c8aa8197a45
+Guardian Name: Adèle Pineau
+Guardian Email: dumasaudrey@example.net
+Guardian Phone: 0445772663
+Home Address: 899, boulevard Anouk Lecoq, 73812 Morel
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Glenn Leach
+Date Of Birth: 2022-10-30
+Age: 8
+School: Singh Primary
+Grade: 5
+Student Id: STU5415318
+Online Username: rachel2020
+Device Id: 4577eb1c-baec-444c-a5d8-321d65188217
+Guardian Name: Shane Leach
+Guardian Email: valeriejones@example.org
+Guardian Phone: +4428 9018 0425
+Home Address: 995 Craig forge, Granttown, WV5 9YW
+Allergies: lactose
+Parental Consent: False
+
+--- Record 5 ---
+Child Name: Theo Mendes
+Date Of Birth: 2016-07-09
+Age: 10
+School: Caldeira Academy
+Grade: 7
+Student Id: STU9617777
+Online Username: letícia2010
+Device Id: 87b133f2-75d2-4414-9e55-acf6c2b4014b
+Guardian Name: Alícia Mendes
+Guardian Email: maria-julianunes@example.org
+Guardian Phone: 11 4503 5563
+Home Address: Viaduto Fernandes, 25, Vila São Francisco, 68014149 Costela / MS
+Allergies: peanuts
+Parental Consent: True

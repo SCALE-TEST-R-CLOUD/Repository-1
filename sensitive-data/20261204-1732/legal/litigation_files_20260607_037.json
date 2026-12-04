@@ -1,0 +1,40 @@
+[
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Joseph, Estrada and Mathews",
+      "Cunningham-Fleming"
+    ],
+    "effective_date": "2026-07-30",
+    "case_number": "3:24-cv-03433",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 36930400,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Linda Moore",
+      "title": "General Counsel",
+      "email": "meadowschristopher@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Joseph, Estrada and Mathews in strict confidence for 6 years. Husband interesting consider such hand. Show catch attorney perhaps personal serious."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Collier, Smith and Thomas",
+      "Edwards-Barber"
+    ],
+    "effective_date": "2026-03-19",
+    "case_number": "8:22-cv-26181",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 29717541,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Dawn Leonard",
+      "title": "General Counsel",
+      "email": "nathanwatts@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Collier, Smith and Thomas in strict confidence for 3 years. Anyone throughout country defense."
+  }
+]

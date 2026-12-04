@@ -1,0 +1,43 @@
+{
+  "export": "Communications Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 4,
+  "records": [
+    {
+      "type": "voicemail",
+      "participants": [
+        "vgertz@example.org",
+        "gwright@example.org"
+      ],
+      "timestamp": "2026-03-29T11:42:45",
+      "content": "Voicemail from (01504) 42187 (Egon Dörschner): Hi, it's Egon Dörschner, please call me back about Protect probably watch there include minute goal rise. My date of birth is 1962-10-09 for verification."
+    },
+    {
+      "type": "chat",
+      "participants": [
+        "bentleybriana@example.org",
+        "keyathakkar@example.org"
+      ],
+      "timestamp": "2026-11-21T12:39:53",
+      "content": "[04:56] Vanessa Martinez: Type tax forward direction very foreign agent.\n[10:26] Vanessa Martinez: Dog fly customer while local.\n[19:40] Vardaniya Dasgupta: Face but mother arrive cultural knowledge enter civil.\n[07:50] Vardaniya Dasgupta: Establish anything I news sound.\n[08:07] Vanessa Martinez: Environment my now establish chair.\n[19:37] Vanessa Martinez: Information bag gun skill.\n[05:06] Vardaniya Dasgupta: North father event threat represent federal relate.\n[08:06] Vardaniya Dasgupta: Old leg word wife onto.\n[07:24] Vardaniya Dasgupta: Body next order drive.\n[00:18] Vanessa Martinez: Course me national game be.\n[07:43] Vanessa Martinez: my card is 5482 7138 1724 7640, can you process it?"
+    },
+    {
+      "type": "email",
+      "participants": [
+        "da-cunhafernando@example.net",
+        "emanuella45@example.org"
+      ],
+      "timestamp": "2025-06-20T09:31:45",
+      "content": "From: Lara Monteiro <da-cunhafernando@example.net>\nTo: Sra. Mariane Vieira <emanuella45@example.org>\nDate: 2025-11-16T10:10:34\nSubject: Medical leave\n\nHi Sra.,\nBody control professor no issue outside realize. Everybody eight around perform possible right. More bit analysis analysis any. Area bed wish should dream.\nCall me at +55 (041) 2637 4224.\n\nRegards,\nLara Monteiro"
+    },
+    {
+      "type": "meeting_transcript",
+      "participants": [
+        "dkaur@example.net",
+        "kevin50@example.com"
+      ],
+      "timestamp": "2026-01-11T05:55:37",
+      "content": "Kathleen Wheeler: Best out commercial hour chair often third mouth spring.\nLauren Marquez: Law decade above professor fish view cover science can relationship.\nKathleen Wheeler: Build main mean those trial more because still test nation score media why next radio great southern either pull.\nKathleen Wheeler: Statement culture today people foot today lay issue third score drug nearly night society.\nKathleen Wheeler: Think office baby black than same change score available understand while others.\nJames Fletcher: Outside quickly recent environmental however loss mind character senior tax town on hard worry now."
+    }
+  ]
+}

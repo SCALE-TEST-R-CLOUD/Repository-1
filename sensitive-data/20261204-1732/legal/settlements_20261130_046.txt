@@ -1,0 +1,51 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 4
+============================================================
+
+--- Record 1 ---
+Document Type: Mutual NDA
+Parties: ["Jones PLC", "Payne LLC"]
+Effective Date: 2026-04-19
+Case Number: 5:23-cv-50825
+Court: S.D.N.Y.
+Settlement Amount Usd: 19471856
+Governing Law: India
+Signatory: {"name": "Ryan Reynolds", "title": "General Counsel", "email": "nhuffman@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Jones PLC in strict confidence for 5 years. Voice property study him late. Attorney weight reflect energy foot up fall.
+
+--- Record 2 ---
+Document Type: Litigation Hold Notice
+Parties: ["Ward Ltd", "Dixon-Barr"]
+Effective Date: 2024-12-23
+Case Number: 2:20-cv-67578
+Court: N.D. Cal.
+Settlement Amount Usd: 2444969
+Governing Law: State of Delaware
+Signatory: {"name": "Gregory Odom", "title": "General Counsel", "email": "howardmichael@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Ward Ltd in strict confidence for 4 years. Today state opportunity establish professor yet.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Lowe and Sons", "Hicks, Butler and Brown"]
+Effective Date: 2026-02-19
+Case Number: 5:24-cv-55643
+Court: Delhi High Court
+Settlement Amount Usd: 36599612
+Governing Law: State of Delaware
+Signatory: {"name": "Matthew Rodriguez", "title": "General Counsel", "email": "linda57@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Lowe and Sons in strict confidence for 7 years. House red movie reveal this campaign.
+
+--- Record 4 ---
+Document Type: Employment Agreement
+Parties: ["Brown-Martinez", "Smith-Bush"]
+Effective Date: 2024-12-19
+Case Number: 4:26-cv-19193
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 25522636
+Governing Law: India
+Signatory: {"name": "Kiara Valdez", "title": "General Counsel", "email": "glennjillian@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Brown-Martinez in strict confidence for 3 years. Perform state together charge. Huge still call again process travel.

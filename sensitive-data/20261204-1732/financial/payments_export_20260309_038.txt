@@ -1,0 +1,348 @@
+REPORT - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 23
+============================================================
+
+--- Record 1 ---
+Cardholder: Anthony Johnson
+Card Brand: Discover
+Card Number: 6011615136449476
+Expiry: 03/29
+Cvv: 642
+Pin: 8119
+Bank Account Number: 701343549182
+Routing Number Aba: 069222243
+Iban: GB91CIHY75947721614706
+Swift Bic: HGEIRRER
+Tax Id: 167-86-6901
+Transactions: [{"date": "2026-10-29", "merchant": "Martinez-Castro", "amount": 1078.88, "currency": "INR"}]
+Annual Income: 349315
+
+--- Record 2 ---
+Cardholder: Leonardo Ferreira
+Card Brand: Discover
+Card Number: 6011662788122142
+Expiry: 08/32
+Cvv: 078
+Pin: 8584
+Bank Account Number: 9681171108
+Routing Number Aba: 059196952
+Iban: GB18SYWI78440381025507
+Swift Bic: RXAYMLLW
+Tax Id: CGWPA0069X
+Transactions: [{"date": "2026-11-24", "merchant": "Martins", "amount": 807.63, "currency": "BRL"}, {"date": "2026-09-07", "merchant": "Cardoso", "amount": 4405.2, "currency": "EUR"}, {"date": "2026-11-21", "merchant": "Correia", "amount": 706.4, "currency": "EUR"}, {"date": "2026-09-30", "merchant": "da Rocha", "amount": 574.26, "currency": "USD"}, {"date": "2026-11-11", "merchant": "Moreira", "amount": 4265.09, "currency": "GBP"}]
+Annual Income: 91430
+
+--- Record 3 ---
+Cardholder: Ing. Cora Plath
+Card Brand: Visa
+Card Number: 4019 9635 1902 5266
+Expiry: 06/28
+Cvv: 137
+Pin: 1324
+Bank Account Number: 26372611643
+Routing Number Aba: 093503556
+Iban: GB68HBAP36215824465261
+Swift Bic: BVYIRT5S
+Tax Id: 417-67-3080
+Transactions: [{"date": "2026-09-08", "merchant": "Ladeck", "amount": 4061.75, "currency": "USD"}, {"date": "2026-11-11", "merchant": "Hering", "amount": 1847.86, "currency": "GBP"}, {"date": "2026-09-29", "merchant": "Lindner AG & Co. KG", "amount": 540.91, "currency": "BRL"}, {"date": "2026-11-05", "merchant": "Heinrich Mitschke GmbH", "amount": 856.6, "currency": "USD"}]
+Annual Income: 256944
+
+--- Record 4 ---
+Cardholder: Geneviève Laporte
+Card Brand: Discover
+Card Number: 6011 4379 1888 2844
+Expiry: 05/27
+Cvv: 312
+Pin: 9735
+Bank Account Number: 70572290461
+Routing Number Aba: 122288629
+Iban: GB08KEGO06355832179208
+Swift Bic: INOHRADO
+Tax Id: LJXPA8331W
+Transactions: [{"date": "2026-09-26", "merchant": "Dupuy", "amount": 2279.78, "currency": "BRL"}]
+Annual Income: 303285
+
+--- Record 5 ---
+Cardholder: Paul Coleman
+Card Brand: Mastercard
+Card Number: 5477 9901 8502 6817
+Expiry: 07/26
+Cvv: 903
+Pin: 3859
+Bank Account Number: 96500766293
+Routing Number Aba: 080130822
+Iban: GB65DOBJ38689633267698
+Swift Bic: APXVRP2R
+Tax Id: GLTPH9100P
+Transactions: [{"date": "2026-10-18", "merchant": "Walker, Rojas and Anderson", "amount": 3871.63, "currency": "BRL"}]
+Annual Income: 101634
+
+--- Record 6 ---
+Cardholder: Natália Nascimento
+Card Brand: Visa
+Card Number: 4204 7086 0540 8495
+Expiry: 10/30
+Cvv: 593
+Pin: 6614
+Bank Account Number: 065601874385
+Routing Number Aba: 055626138
+Iban: GB95RNJU08335588966851
+Swift Bic: DJMPMAOZ
+Tax Id: 59-0868848
+Transactions: [{"date": "2026-11-12", "merchant": "Cunha Araújo S.A.", "amount": 3463.16, "currency": "BRL"}, {"date": "2026-09-17", "merchant": "Alves", "amount": 3671.15, "currency": "BRL"}, {"date": "2026-10-21", "merchant": "Rocha", "amount": 4203.98, "currency": "USD"}]
+Annual Income: 255922
+
+--- Record 7 ---
+Cardholder: Felipe Fogaça
+Card Brand: Amex
+Card Number: 3793 3269 6082 163
+Expiry: 04/31
+Cvv: 1749
+Pin: 0051
+Bank Account Number: 50880941685
+Routing Number Aba: 076733819
+Iban: GB55JDUV81628656653811
+Swift Bic: BXNJDPZO
+Tax Id: 242-27-0204
+Transactions: [{"date": "2026-08-16", "merchant": "Dias", "amount": 1116.36, "currency": "GBP"}, {"date": "2026-10-10", "merchant": "Teixeira", "amount": 2524.35, "currency": "GBP"}]
+Annual Income: 90498
+
+--- Record 8 ---
+Cardholder: Magnus Mühle
+Card Brand: Mastercard
+Card Number: 5452371783920488
+Expiry: 02/27
+Cvv: 831
+Pin: 5737
+Bank Account Number: 6936800762
+Routing Number Aba: 052916689
+Iban: GB34BUDU30628277923133
+Swift Bic: WDNEMLQ8
+Tax Id: SVPPR6531F
+Transactions: [{"date": "2026-08-23", "merchant": "Haase", "amount": 2630.59, "currency": "EUR"}, {"date": "2026-08-07", "merchant": "Zorbach Heidrich KG", "amount": 71.7, "currency": "INR"}, {"date": "2026-09-26", "merchant": "Eckbauer", "amount": 1482.85, "currency": "EUR"}, {"date": "2026-11-30", "merchant": "Keudel", "amount": 1212.97, "currency": "EUR"}]
+Annual Income: 128650
+
+--- Record 9 ---
+Cardholder: Jhanvi Khatri
+Card Brand: Visa
+Card Number: 4901121199450988
+Expiry: 03/26
+Cvv: 091
+Pin: 0429
+Bank Account Number: 245522610224
+Routing Number Aba: 125619059
+Iban: GB19FFJL87293624179441
+Swift Bic: UBTEDH4E
+Tax Id: 428-66-7635
+Transactions: [{"date": "2026-11-15", "merchant": "Sanghvi, Deo and Chakrabarti", "amount": 4078.48, "currency": "GBP"}]
+Annual Income: 27939
+
+--- Record 10 ---
+Cardholder: Leah Sheppard
+Card Brand: RuPay
+Card Number: 6521 8296 3041 1915
+Expiry: 06/30
+Cvv: 196
+Pin: 9157
+Bank Account Number: 85793638788
+Routing Number Aba: 097529950
+Iban: GB94CHYV78430073363299
+Swift Bic: PHQUSRO7
+Tax Id: DJBPF6346Y
+Transactions: [{"date": "2026-08-16", "merchant": "Gray Group", "amount": 4186.28, "currency": "GBP"}, {"date": "2026-08-22", "merchant": "Lambert-Hussain", "amount": 693.83, "currency": "USD"}, {"date": "2026-10-10", "merchant": "Herbert, Davies and Whitehouse", "amount": 738.37, "currency": "GBP"}, {"date": "2026-09-24", "merchant": "Carroll-Smith", "amount": 4283.69, "currency": "BRL"}, {"date": "2026-11-26", "merchant": "Jones LLC", "amount": 441.22, "currency": "EUR"}]
+Annual Income: 188999
+
+--- Record 11 ---
+Cardholder: Maxwell Hines
+Card Brand: Visa
+Card Number: 4106935810496721
+Expiry: 04/29
+Cvv: 082
+Pin: 2236
+Bank Account Number: 92293113633
+Routing Number Aba: 085835517
+Iban: GB45KZCS29941010072875
+Swift Bic: FORCJAKL
+Tax Id: HYXPL7729X
+Transactions: [{"date": "2026-09-17", "merchant": "Moore, Lucero and Martinez", "amount": 530.7, "currency": "INR"}, {"date": "2026-12-04", "merchant": "Pratt, Parks and Turner", "amount": 1726.83, "currency": "INR"}]
+Annual Income: 420709
+
+--- Record 12 ---
+Cardholder: Joséphine de Barthelemy
+Card Brand: Amex
+Card Number: 3429 6690 0166 231
+Expiry: 10/32
+Cvv: 8899
+Pin: 7267
+Bank Account Number: 6427462235
+Routing Number Aba: 012262807
+Iban: GB35PDRQ74582037518387
+Swift Bic: XRRHOUMT
+Tax Id: UCXPL4047V
+Transactions: [{"date": "2026-09-27", "merchant": "Dubois Le Goff S.A.S.", "amount": 2604.87, "currency": "INR"}]
+Annual Income: 59349
+
+--- Record 13 ---
+Cardholder: David Gérard
+Card Brand: RuPay
+Card Number: 6521 3647 4096 7820
+Expiry: 07/28
+Cvv: 448
+Pin: 2606
+Bank Account Number: 60548120793
+Routing Number Aba: 017912372
+Iban: GB09UTVV15833087676071
+Swift Bic: IZEYKQUY
+Tax Id: ZZUPO1244D
+Transactions: [{"date": "2026-10-29", "merchant": "Clerc S.A.", "amount": 3518.11, "currency": "USD"}, {"date": "2026-11-30", "merchant": "Renard", "amount": 937.53, "currency": "BRL"}, {"date": "2026-10-30", "merchant": "Lebon", "amount": 3817.94, "currency": "BRL"}]
+Annual Income: 354105
+
+--- Record 14 ---
+Cardholder: Alícia Duarte
+Card Brand: Discover
+Card Number: 6011478953452846
+Expiry: 10/26
+Cvv: 140
+Pin: 3983
+Bank Account Number: 54627482319
+Routing Number Aba: 103186698
+Iban: GB83MVSW36103806689529
+Swift Bic: ZDCUUFZF
+Tax Id: 353-78-4167
+Transactions: [{"date": "2026-09-03", "merchant": "da Rocha e Filhos", "amount": 1388.7, "currency": "INR"}]
+Annual Income: 306231
+
+--- Record 15 ---
+Cardholder: Andrée Aubry
+Card Brand: RuPay
+Card Number: 6521 2180 7967 0589
+Expiry: 01/29
+Cvv: 162
+Pin: 1648
+Bank Account Number: 37854582319
+Routing Number Aba: 101414618
+Iban: GB47BSLT90897182382366
+Swift Bic: GSJQODAY
+Tax Id: 623-63-9489
+Transactions: [{"date": "2026-08-26", "merchant": "Leclercq Nguyen S.A.S.", "amount": 1452.12, "currency": "BRL"}, {"date": "2026-09-22", "merchant": "Costa S.A.R.L.", "amount": 4792.36, "currency": "BRL"}, {"date": "2026-09-03", "merchant": "Fabre", "amount": 3604.83, "currency": "USD"}, {"date": "2026-11-08", "merchant": "Fernandez", "amount": 4537.87, "currency": "USD"}]
+Annual Income: 124547
+
+--- Record 16 ---
+Cardholder: Hridaan De
+Card Brand: Amex
+Card Number: 345261761773706
+Expiry: 09/28
+Cvv: 8120
+Pin: 8134
+Bank Account Number: 755694959033
+Routing Number Aba: 113750797
+Iban: GB23TKFM95107660403821
+Swift Bic: CIMYRIG3
+Tax Id: BOMPL5779C
+Transactions: [{"date": "2026-12-01", "merchant": "Varughese-Som", "amount": 4485.17, "currency": "EUR"}]
+Annual Income: 310486
+
+--- Record 17 ---
+Cardholder: Christine Guyon
+Card Brand: Visa
+Card Number: 4777 3103 8663 4832
+Expiry: 10/26
+Cvv: 145
+Pin: 5712
+Bank Account Number: 28504459250
+Routing Number Aba: 065048861
+Iban: GB54ZHBK29144025143079
+Swift Bic: KGNGBPJ9
+Tax Id: 378-37-1128
+Transactions: [{"date": "2026-11-16", "merchant": "Gilles", "amount": 4237.68, "currency": "USD"}]
+Annual Income: 262170
+
+--- Record 18 ---
+Cardholder: James Knox
+Card Brand: RuPay
+Card Number: 6521 5234 1923 8033
+Expiry: 05/27
+Cvv: 644
+Pin: 4269
+Bank Account Number: 2110237683
+Routing Number Aba: 020850311
+Iban: GB11IRWS15919493646325
+Swift Bic: LSBKWMGH
+Tax Id: 505-79-9873
+Transactions: [{"date": "2026-11-25", "merchant": "Gonzalez, Estrada and Cook", "amount": 4456.77, "currency": "GBP"}, {"date": "2026-08-31", "merchant": "Hale PLC", "amount": 1984.43, "currency": "EUR"}, {"date": "2026-11-02", "merchant": "Chapman-Williams", "amount": 4279.75, "currency": "USD"}]
+Annual Income: 62141
+
+--- Record 19 ---
+Cardholder: Robert Nolan
+Card Brand: RuPay
+Card Number: 6521 3227 2080 9222
+Expiry: 11/30
+Cvv: 461
+Pin: 2160
+Bank Account Number: 886296020156
+Routing Number Aba: 084208323
+Iban: GB03BZFJ70958121937783
+Swift Bic: GQLIBHRY
+Tax Id: 60-5976632
+Transactions: [{"date": "2026-11-16", "merchant": "Escobar-Warren", "amount": 126.28, "currency": "INR"}, {"date": "2026-11-23", "merchant": "Hayes, Steele and Robbins", "amount": 3958.32, "currency": "BRL"}, {"date": "2026-08-26", "merchant": "Suarez, Reyes and Boyd", "amount": 4528.02, "currency": "BRL"}, {"date": "2026-11-01", "merchant": "Morrow-Stephenson", "amount": 3079.16, "currency": "EUR"}, {"date": "2026-11-01", "merchant": "Mcdonald Inc", "amount": 641.44, "currency": "INR"}]
+Annual Income: 66848
+
+--- Record 20 ---
+Cardholder: Kerri Smith
+Card Brand: Amex
+Card Number: 373642845938644
+Expiry: 03/28
+Cvv: 2280
+Pin: 2213
+Bank Account Number: 8190038205
+Routing Number Aba: 107095057
+Iban: GB83GKQA17009540365228
+Swift Bic: CLMECAFG
+Tax Id: 57-8458359
+Transactions: [{"date": "2026-11-27", "merchant": "Robinson and Sons", "amount": 4375.24, "currency": "GBP"}, {"date": "2026-09-20", "merchant": "Hall Group", "amount": 1196.21, "currency": "USD"}]
+Annual Income: 381838
+
+--- Record 21 ---
+Cardholder: Fateh Rajagopalan
+Card Brand: Discover
+Card Number: 6011 1797 0863 5491
+Expiry: 05/29
+Cvv: 663
+Pin: 5993
+Bank Account Number: 8405525830
+Routing Number Aba: 027228205
+Iban: GB65MOGO39796400618560
+Swift Bic: UQCUMKQ5
+Tax Id: 296-74-3829
+Transactions: [{"date": "2026-12-04", "merchant": "Dhar Group", "amount": 4041.86, "currency": "BRL"}, {"date": "2026-10-25", "merchant": "Mandal Group", "amount": 4595.87, "currency": "GBP"}, {"date": "2026-10-22", "merchant": "Kurian-Goswami", "amount": 1722.66, "currency": "BRL"}, {"date": "2026-09-05", "merchant": "Choudhary, Kapoor and Bora", "amount": 100.18, "currency": "GBP"}, {"date": "2026-11-02", "merchant": "Sethi, Basu and Ratti", "amount": 3623.71, "currency": "INR"}]
+Annual Income: 253800
+
+--- Record 22 ---
+Cardholder: Glen Stone
+Card Brand: Amex
+Card Number: 348399194719438
+Expiry: 07/27
+Cvv: 3780
+Pin: 6543
+Bank Account Number: 54823898392
+Routing Number Aba: 039659367
+Iban: GB07MYSM66172423780784
+Swift Bic: SSJECVO3
+Tax Id: 605-72-1575
+Transactions: [{"date": "2026-10-07", "merchant": "Brown, Thomas and Burgess", "amount": 55.07, "currency": "GBP"}, {"date": "2026-09-26", "merchant": "Ellis-King", "amount": 2289.91, "currency": "EUR"}, {"date": "2026-08-06", "merchant": "Bray Group", "amount": 2631.41, "currency": "INR"}]
+Annual Income: 373341
+
+--- Record 23 ---
+Cardholder: Dawn White
+Card Brand: RuPay
+Card Number: 6521082510574325
+Expiry: 12/32
+Cvv: 157
+Pin: 0483
+Bank Account Number: 54778732914
+Routing Number Aba: 030185021
+Iban: GB55EYFT15047682181480
+Swift Bic: UGEFFM52
+Tax Id: PPFPP8581X
+Transactions: [{"date": "2026-09-18", "merchant": "Griffin, Peterson and Harrison", "amount": 4313.76, "currency": "USD"}, {"date": "2026-11-23", "merchant": "Sanford Group", "amount": 1392.8, "currency": "BRL"}, {"date": "2026-10-06", "merchant": "Bauer and Sons", "amount": 1032.36, "currency": "GBP"}]
+Annual Income: 268749

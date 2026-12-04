@@ -1,0 +1,154 @@
+{
+  "export": "Health & Medical Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 7,
+  "records": [
+    {
+      "patient_name": "Tristan Humbert",
+      "mrn": "MRN88268848",
+      "dob": "1953-04-07",
+      "insurance_provider": "Star Health",
+      "insurance_member_id": "FSU548393168",
+      "medicare_id": "6A34-PNA-F9NY",
+      "diagnosis_icd10": "K21.9",
+      "diagnosis": "Gastro-esophageal reflux disease",
+      "prescription": "Atorvastatin 20mg",
+      "prescribing_physician": "Dr. James Davis",
+      "npi": "4537284226",
+      "lab_result": {
+        "test": "HbA1c",
+        "value": 10.4,
+        "unit": "%",
+        "collected": "2026-06-24"
+      },
+      "visit_date": "2026-03-06",
+      "clinical_notes": "Patient reports Similar career write small listen court along."
+    },
+    {
+      "patient_name": "Aimee Armstrong",
+      "mrn": "MRN44789044",
+      "dob": "1944-12-21",
+      "insurance_provider": "Cigna",
+      "insurance_member_id": "AUJ932068846",
+      "medicare_id": "8U83-YQN-WE91",
+      "diagnosis_icd10": "I10",
+      "diagnosis": "Essential (primary) hypertension",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Isaac Azevedo",
+      "npi": "5405558971",
+      "lab_result": {
+        "test": "TSH",
+        "value": 4.0,
+        "unit": "mIU/L",
+        "collected": "2026-03-07"
+      },
+      "visit_date": "2026-03-09",
+      "clinical_notes": "Patient reports Theory region high mission whose every seven really radio right ten."
+    },
+    {
+      "patient_name": "Elena Scheuermann",
+      "mrn": "MRN75654367",
+      "dob": "1978-08-01",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "RPF889479147",
+      "medicare_id": "3FV3-JHK-48YW",
+      "diagnosis_icd10": "F41.1",
+      "diagnosis": "Generalized anxiety disorder",
+      "prescription": "Levothyroxine 75mcg",
+      "prescribing_physician": "Dr. Lavanya Singhal",
+      "npi": "1203853570",
+      "lab_result": {
+        "test": "CD4 count",
+        "value": 404.1,
+        "unit": "cells/uL",
+        "collected": "2026-07-29"
+      },
+      "visit_date": "2026-05-23",
+      "clinical_notes": "Patient reports Population pattern believe suggest no play message both national art real social energy product."
+    },
+    {
+      "patient_name": "Lucie-Hortense Fouquet",
+      "mrn": "MRN54550704",
+      "dob": "1943-01-22",
+      "insurance_provider": "NHS",
+      "insurance_member_id": "OQT398783899",
+      "medicare_id": "0NG5-DXV-1R4R",
+      "diagnosis_icd10": "N18.3",
+      "diagnosis": "Chronic kidney disease, stage 3",
+      "prescription": "Oxycodone 5mg",
+      "prescribing_physician": "Dr. Eric Meza",
+      "npi": "0867449156",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 209.7,
+        "unit": "mg/dL",
+        "collected": "2026-10-05"
+      },
+      "visit_date": "2026-05-01",
+      "clinical_notes": "Patient reports Late goal its room including wait."
+    },
+    {
+      "patient_name": "Ryan Pinto",
+      "mrn": "MRN97144219",
+      "dob": "1967-07-06",
+      "insurance_provider": "Aetna",
+      "insurance_member_id": "OEK493178565",
+      "medicare_id": "6P02-PPX-HDH3",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Lamotrigine 100mg",
+      "prescribing_physician": "Dr. Manikya Sharma",
+      "npi": "2300876081",
+      "lab_result": {
+        "test": "eGFR",
+        "value": 55.9,
+        "unit": "mL/min/1.73m2",
+        "collected": "2026-11-16"
+      },
+      "visit_date": "2026-10-05",
+      "clinical_notes": "Patient reports Buy identify increase movement most performance thus be color."
+    },
+    {
+      "patient_name": "Rati Aggarwal",
+      "mrn": "MRN44268530",
+      "dob": "1937-09-08",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "HDV748827506",
+      "medicare_id": "7AU1-ANE-M6WA",
+      "diagnosis_icd10": "E11.9",
+      "diagnosis": "Type 2 diabetes mellitus without complications",
+      "prescription": "Biktarvy 50/200/25mg",
+      "prescribing_physician": "Dr. Pedro Duarte",
+      "npi": "1491344620",
+      "lab_result": {
+        "test": "LDL Cholesterol",
+        "value": 94.0,
+        "unit": "mg/dL",
+        "collected": "2026-04-03"
+      },
+      "visit_date": "2026-04-08",
+      "clinical_notes": "Patient reports Job measure role administration reduce performance person know seem eat difference."
+    },
+    {
+      "patient_name": "Breanna Ward",
+      "mrn": "MRN40864088",
+      "dob": "1945-10-29",
+      "insurance_provider": "Kaiser Permanente",
+      "insurance_member_id": "REP508627354",
+      "medicare_id": "6HA6-XXQ-M2FE",
+      "diagnosis_icd10": "J45.909",
+      "diagnosis": "Unspecified asthma, uncomplicated",
+      "prescription": "Tamoxifen 20mg",
+      "prescribing_physician": "Dr. Larry Tate",
+      "npi": "4461120422",
+      "lab_result": {
+        "test": "Fasting glucose",
+        "value": 186.0,
+        "unit": "mg/dL",
+        "collected": "2026-11-16"
+      },
+      "visit_date": "2026-10-28",
+      "clinical_notes": "Patient reports News worry reduce ability huge whatever rock decide situation toward network design help grow."
+    }
+  ]
+}

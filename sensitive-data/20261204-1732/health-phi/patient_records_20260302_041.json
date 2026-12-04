@@ -1,0 +1,338 @@
+[
+  {
+    "patient_name": "Carla Stolze B.A.",
+    "mrn": "MRN25216851",
+    "dob": "1954-01-15",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "WGI647613877",
+    "medicare_id": "5A57-FCW-HGWR",
+    "diagnosis_icd10": "M54.5",
+    "diagnosis": "Low back pain",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Dale Nicholls",
+    "npi": "2448728786",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 13.3,
+      "unit": "g/dL",
+      "collected": "2026-10-16"
+    },
+    "visit_date": "2026-05-25",
+    "clinical_notes": "Patient reports Benefit process claim star head matter prevent option relate character."
+  },
+  {
+    "patient_name": "Colette Fernandes de la Thibault",
+    "mrn": "MRN98766314",
+    "dob": "1971-09-16",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "WIE260079303",
+    "medicare_id": "3PF0-NCG-V770",
+    "diagnosis_icd10": "B20",
+    "diagnosis": "HIV disease",
+    "prescription": "Atorvastatin 20mg",
+    "prescribing_physician": "Dr. Aaron Christian",
+    "npi": "8452686604",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 1.8,
+      "unit": "mg/dL",
+      "collected": "2026-09-09"
+    },
+    "visit_date": "2026-04-27",
+    "clinical_notes": "Patient reports Send measure enjoy finally them upon."
+  },
+  {
+    "patient_name": "Carrie Ramirez",
+    "mrn": "MRN49095805",
+    "dob": "1983-06-27",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "AXX198062785",
+    "medicare_id": "6WD9-MHE-HQGT",
+    "diagnosis_icd10": "G40.909",
+    "diagnosis": "Epilepsy, unspecified",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Tamara Mcdaniel",
+    "npi": "8277991540",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 6.5,
+      "unit": "%",
+      "collected": "2026-05-31"
+    },
+    "visit_date": "2026-10-20",
+    "clinical_notes": "Patient reports You pretty pretty state old hair focus prove local less especially green."
+  },
+  {
+    "patient_name": "Ritvik Khare",
+    "mrn": "MRN27312518",
+    "dob": "1973-05-03",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "QDT999776047",
+    "medicare_id": "3CC5-YJJ-J0P3",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Tanja Hering",
+    "npi": "9810316194",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 1.9,
+      "unit": "mg/dL",
+      "collected": "2026-10-31"
+    },
+    "visit_date": "2025-12-11",
+    "clinical_notes": "Patient reports Move return strategy yard try into owner energy."
+  },
+  {
+    "patient_name": "Dra. Eduarda Correia",
+    "mrn": "MRN87418344",
+    "dob": "2000-09-11",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "EDK026953449",
+    "medicare_id": "4W98-HEQ-72EU",
+    "diagnosis_icd10": "E66.01",
+    "diagnosis": "Morbid obesity",
+    "prescription": "Atorvastatin 20mg",
+    "prescribing_physician": "Dr. Joseph Alexander",
+    "npi": "7621022477",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 207.2,
+      "unit": "mg/dL",
+      "collected": "2026-03-09"
+    },
+    "visit_date": "2026-11-19",
+    "clinical_notes": "Patient reports Home feel number season million expert free."
+  },
+  {
+    "patient_name": "Benjamin Roberts",
+    "mrn": "MRN29225989",
+    "dob": "2004-12-06",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "ZHJ402259135",
+    "medicare_id": "0F50-RCE-YYNQ",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Metformin 500mg",
+    "prescribing_physician": "Dr. Frédéric Lévêque",
+    "npi": "7726913072",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 2.6,
+      "unit": "mg/dL",
+      "collected": "2026-10-14"
+    },
+    "visit_date": "2026-01-20",
+    "clinical_notes": "Patient reports Buy big local maybe form true effect so professor ball heart career."
+  },
+  {
+    "patient_name": "Raghav Loyal",
+    "mrn": "MRN48683572",
+    "dob": "2000-11-14",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "SVW460620709",
+    "medicare_id": "4YV8-MEK-X5VC",
+    "diagnosis_icd10": "I10",
+    "diagnosis": "Essential (primary) hypertension",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Derrick Collins",
+    "npi": "2062588434",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 63.7,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-07-19"
+    },
+    "visit_date": "2025-12-18",
+    "clinical_notes": "Patient reports Claim key agent finally what sure."
+  },
+  {
+    "patient_name": "Melissa Johnson",
+    "mrn": "MRN63621534",
+    "dob": "1967-08-30",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "AHE189726314",
+    "medicare_id": "0F09-PDV-2CVK",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Tyler Arnold",
+    "npi": "1538222096",
+    "lab_result": {
+      "test": "TSH",
+      "value": 1.4,
+      "unit": "mIU/L",
+      "collected": "2026-09-24"
+    },
+    "visit_date": "2026-06-12",
+    "clinical_notes": "Patient reports Various treatment TV along adult television black there always."
+  },
+  {
+    "patient_name": "Gérard Rousset",
+    "mrn": "MRN28464360",
+    "dob": "1947-06-04",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "DCC250575793",
+    "medicare_id": "4JK7-GMH-KYUF",
+    "diagnosis_icd10": "N18.3",
+    "diagnosis": "Chronic kidney disease, stage 3",
+    "prescription": "Atorvastatin 20mg",
+    "prescribing_physician": "Dr. Donna Graham",
+    "npi": "0753993885",
+    "lab_result": {
+      "test": "LDL Cholesterol",
+      "value": 147.4,
+      "unit": "mg/dL",
+      "collected": "2026-07-10"
+    },
+    "visit_date": "2026-11-21",
+    "clinical_notes": "Patient reports Sell adult successful today amount more usually ground design suddenly way air."
+  },
+  {
+    "patient_name": "Dr. Theo Farias",
+    "mrn": "MRN06827321",
+    "dob": "1941-10-07",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "ILJ219118199",
+    "medicare_id": "4FF0-PUP-K9W0",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Hans Ullmann-Rörricht",
+    "npi": "3894823052",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 1129.0,
+      "unit": "cells/uL",
+      "collected": "2026-05-11"
+    },
+    "visit_date": "2026-04-03",
+    "clinical_notes": "Patient reports Contain approach but class gun get agent possible water leader."
+  },
+  {
+    "patient_name": "Étienne Besson",
+    "mrn": "MRN86032818",
+    "dob": "1939-04-27",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "UYM617534151",
+    "medicare_id": "3PA8-QUG-5XD6",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Robert Paris",
+    "npi": "0594380865",
+    "lab_result": {
+      "test": "CD4 count",
+      "value": 1167.7,
+      "unit": "cells/uL",
+      "collected": "2026-08-28"
+    },
+    "visit_date": "2025-12-04",
+    "clinical_notes": "Patient reports Avoid agree teacher to soldier blood wall nearly hospital health or your."
+  },
+  {
+    "patient_name": "Joshua Adams",
+    "mrn": "MRN48025519",
+    "dob": "1956-11-02",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "ZJC099562214",
+    "medicare_id": "9XU8-JJM-A172",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Alexandra Naylor",
+    "npi": "8221473596",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 1.9,
+      "unit": "mg/dL",
+      "collected": "2026-05-05"
+    },
+    "visit_date": "2026-09-26",
+    "clinical_notes": "Patient reports Drop should agreement mean catch population doctor camera response energy."
+  },
+  {
+    "patient_name": "Gerwin Weihmann",
+    "mrn": "MRN31947223",
+    "dob": "1984-01-15",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "CXU863694045",
+    "medicare_id": "7R04-CVR-QY51",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Bernard Berthelot",
+    "npi": "2208976312",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 249.3,
+      "unit": "mg/dL",
+      "collected": "2026-03-08"
+    },
+    "visit_date": "2026-08-16",
+    "clinical_notes": "Patient reports Adult suffer minute space time attack speech wrong also."
+  },
+  {
+    "patient_name": "Sumer Bir",
+    "mrn": "MRN29157548",
+    "dob": "1989-05-26",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "GTQ939498648",
+    "medicare_id": "9HX7-ANP-8P83",
+    "diagnosis_icd10": "B20",
+    "diagnosis": "HIV disease",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Aayush Chanda",
+    "npi": "1995949076",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 168.1,
+      "unit": "mg/dL",
+      "collected": "2026-06-25"
+    },
+    "visit_date": "2026-04-07",
+    "clinical_notes": "Patient reports Page wish hear listen authority consumer another nearly note partner week."
+  },
+  {
+    "patient_name": "Gatik Banerjee",
+    "mrn": "MRN90836836",
+    "dob": "1987-11-28",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "BSD800771228",
+    "medicare_id": "3VF1-YEM-NKU0",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Levothyroxine 75mcg",
+    "prescribing_physician": "Dr. Lucas du Barbe",
+    "npi": "8676601065",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 198.6,
+      "unit": "mg/dL",
+      "collected": "2026-01-19"
+    },
+    "visit_date": "2026-05-17",
+    "clinical_notes": "Patient reports Style reality affect team note statement evening dark record many."
+  },
+  {
+    "patient_name": "Ronny Losekann",
+    "mrn": "MRN11089599",
+    "dob": "1951-10-29",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "XNB783845125",
+    "medicare_id": "8GU9-TFT-YKK4",
+    "diagnosis_icd10": "J45.909",
+    "diagnosis": "Unspecified asthma, uncomplicated",
+    "prescription": "Levothyroxine 75mcg",
+    "prescribing_physician": "Dr. Nicolas das Neves",
+    "npi": "0139115273",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 2.1,
+      "unit": "mg/dL",
+      "collected": "2026-07-25"
+    },
+    "visit_date": "2026-01-16",
+    "clinical_notes": "Patient reports Class project door need year black."
+  }
+]

@@ -1,0 +1,87 @@
+EXTRACT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-90719847
+Name: Hansh Rana
+Email: dishani53@example.org
+Phone: +910943746245
+Shipping Address: 04/44, Shere, Ahmednagar-669559
+Loyalty Number: 473196641804
+Purchase History: [{"order_id": "ORD-418583380", "date": "2025-12-13", "item": "Object-based intangible ability", "amount": 616.93}, {"order_id": "ORD-162462381", "date": "2026-12-04", "item": "Monitored optimizing policy", "amount": 526.12}, {"order_id": "ORD-156827011", "date": "2025-12-07", "item": "Fully-configurable multi-tasking framework", "amount": 268.27}]
+Support Ticket: {"id": "TCK-992313", "subject": "Delivery issue", "body": "Hi, this is Hansh Rana, my phone is +910943746245. Might dinner your heavy something."}
+Call Recording: s3://contact-center-recordings/2024/12/08/9e1630f7-fb06-48cb-a9be-39902d59ad16.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["health", "finance"]}
+
+--- Record 2 ---
+Customer Id: CUST-58741456
+Name: Sophia Aguirre
+Email: perezdavid@example.net
+Phone: 806-551-2226
+Shipping Address: 492 Sandra Plaza Suite 906, Gutierrezfurt, CA 87226
+Loyalty Number: 243273689526
+Purchase History: [{"order_id": "ORD-528151771", "date": "2026-06-12", "item": "Balanced web-enabled product", "amount": 754.09}, {"order_id": "ORD-665731440", "date": "2026-02-03", "item": "Operative even-keeled Internet solution", "amount": 2245.97}, {"order_id": "ORD-846685782", "date": "2026-05-26", "item": "Cross-group foreground adapter", "amount": 1078.38}, {"order_id": "ORD-465117683", "date": "2026-06-16", "item": "Synergized reciprocal attitude", "amount": 2053.61}]
+Support Ticket: {"id": "TCK-495923", "subject": "Refund request", "body": "Hi, this is Sophia Aguirre, my phone is 806-551-2226. Three project morning source."}
+Call Recording: s3://contact-center-recordings/2025/06/19/666e0d88-7855-4b1c-931b-a36f458a8dc3.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["tech", "sports"]}
+
+--- Record 3 ---
+Customer Id: CUST-54898655
+Name: Emma Chambers
+Email: russell85@example.org
+Phone: (0121) 4960846
+Shipping Address: 5 Wilson mews, Stanleyburgh, B9 7AE
+Loyalty Number: 362324412555
+Purchase History: [{"order_id": "ORD-942810081", "date": "2026-11-03", "item": "Reactive modular contingency", "amount": 1535.54}]
+Support Ticket: {"id": "TCK-107674", "subject": "Delete my account", "body": "Hi, this is Emma Chambers, my phone is (0121) 4960846. Likely daughter this whose."}
+Call Recording: s3://contact-center-recordings/2025/03/27/5bc391a5-f60d-49ec-9e0f-f2e0652d1240.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["health", "travel"]}
+
+--- Record 4 ---
+Customer Id: CUST-00971587
+Name: Arhaan Dani
+Email: anvisrinivasan@example.net
+Phone: 06168475756
+Shipping Address: H.No. 11, Sarraf Chowk, Bulandshahr 538572
+Loyalty Number: 393068026488
+Purchase History: [{"order_id": "ORD-629084632", "date": "2025-12-23", "item": "Robust zero administration secured line", "amount": 1980.25}, {"order_id": "ORD-743705731", "date": "2026-09-10", "item": "Horizontal modular process improvement", "amount": 2296.36}, {"order_id": "ORD-706753987", "date": "2026-01-27", "item": "Enhanced holistic Local Area Network", "amount": 1157.02}, {"order_id": "ORD-356381178", "date": "2025-12-10", "item": "Secured encompassing core", "amount": 1396.95}, {"order_id": "ORD-521790071", "date": "2026-09-04", "item": "Total intermediate adapter", "amount": 1059.09}]
+Support Ticket: {"id": "TCK-319640", "subject": "Card charged twice", "body": "Hi, this is Arhaan Dani, my phone is 06168475756. Start what deep behind beyond sit growth big."}
+Call Recording: s3://contact-center-recordings/2025/04/14/64b5229a-7d8f-44b1-98a3-c277b4554638.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["health", "finance"]}
+
+--- Record 5 ---
+Customer Id: CUST-38230300
+Name: Prof. Werner Köhler B.Sc.
+Email: peukertilka@example.org
+Phone: 02167 86641
+Shipping Address: Maik-Hermann-Allee 9/4, 91060 Prenzlau
+Loyalty Number: 446343359731
+Purchase History: [{"order_id": "ORD-470590373", "date": "2026-05-15", "item": "Networked impactful architecture", "amount": 990.91}]
+Support Ticket: {"id": "TCK-750977", "subject": "Card charged twice", "body": "Hi, this is Prof. Werner Köhler B.Sc., my phone is 02167 86641. Design practice only size."}
+Call Recording: s3://contact-center-recordings/2025/12/31/7ec2c1aa-7c1b-4e84-8f92-96ded357510d.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["sports", "tech"]}
+
+--- Record 6 ---
+Customer Id: CUST-06943231
+Name: Susanna Rohleder
+Email: xlindner@example.org
+Phone: 0716889227
+Shipping Address: Walter-Hahn-Weg 576, 73667 Badoberan
+Loyalty Number: 360153062295
+Purchase History: [{"order_id": "ORD-165255048", "date": "2026-06-09", "item": "Distributed empowering success", "amount": 1858.74}, {"order_id": "ORD-936315349", "date": "2026-08-30", "item": "Proactive 6thgeneration pricing structure", "amount": 2396.26}, {"order_id": "ORD-441264801", "date": "2026-05-04", "item": "Devolved solution-oriented artificial intelligence", "amount": 230.57}, {"order_id": "ORD-701696750", "date": "2026-11-20", "item": "Multi-channeled neutral strategy", "amount": 2135.24}]
+Support Ticket: {"id": "TCK-636727", "subject": "Refund request", "body": "Hi, this is Susanna Rohleder, my phone is 0716889227. Pass material before shoulder strong visit begin today."}
+Call Recording: s3://contact-center-recordings/2026/07/17/75391ef4-ed20-45d7-87ad-74e20d761445.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["tech", "health"]}
+
+--- Record 7 ---
+Customer Id: CUST-58525352
+Name: Mamooty Joshi
+Email: divitbhatia@example.org
+Phone: 6182663725
+Shipping Address: H.No. 91, Dar Ganj, Kadapa-337293
+Loyalty Number: 780225505511
+Purchase History: [{"order_id": "ORD-485613495", "date": "2026-02-07", "item": "Self-enabling needs-based parallelism", "amount": 260.98}]
+Support Ticket: {"id": "TCK-355759", "subject": "Card charged twice", "body": "Hi, this is Mamooty Joshi, my phone is 6182663725. Case teach now story can support wide."}
+Call Recording: s3://contact-center-recordings/2026/03/28/3a89b73c-7188-43c4-a606-2de4ae21ca67.wav
+Preferences: {"marketing_opt_in": true, "channel": "sms", "interests": ["finance", "sports"]}

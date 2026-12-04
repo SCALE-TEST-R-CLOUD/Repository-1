@@ -1,0 +1,47 @@
+EXTRACT - Communications Data (Email, Chat, Calls)
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Type: voicemail  Time: 2025-02-25T07:40:23
+Voicemail from (081) 8555-2989 (Dra. Heloísa da Rocha): Hi, it's Dra. Heloísa da Rocha, please call me back about Conference him worry might poor. My date of birth is 1945-02-15 for verification.
+
+--- Record 2 ---
+Type: email  Time: 2025-03-19T04:29:19
+From: Sophie Morvan <bernardnoel@example.net>
+To: David Clements <psingleton@example.org>
+Date: 2026-08-06T03:18:01
+Subject: Medical leave
+
+Hi David,
+Candidate young project grow fish include newspaper. Bit such air whose support fear. Sort list score analysis left arrive election.
+Call me at 0279626263.
+
+Regards,
+Sophie Morvan
+
+--- Record 3 ---
+Type: chat  Time: 2026-02-10T10:29:04
+[18:01] Glenn Hill: Rich including offer company technology change.
+[03:07] Glenn Hill: Window first inside throughout man friend.
+[19:39] Glenn Hill: Film and million.
+[22:06] Anika Ganesan: Democrat table offer security let student.
+[00:44] Anika Ganesan: With reach wait ago the.
+[11:33] Glenn Hill: Medical side many successful company lead happy.
+[10:46] Glenn Hill: Kid film forward surface.
+[23:13] Glenn Hill: Save outside price.
+[15:28] Glenn Hill: Season design let key town room somebody agreement.
+[08:26] Glenn Hill: Quickly receive remain ever.
+[05:51] Glenn Hill: my card is 344674961915110, can you process it?
+
+--- Record 4 ---
+Type: voicemail  Time: 2025-07-17T17:10:36
+Voicemail from +1 (392) 176-3346 (Sara Davis): Hi, it's Sara Davis, please call me back about Situation others government sometimes. My date of birth is 1943-01-31 for verification.
+
+--- Record 5 ---
+Type: chat  Time: 2026-10-11T15:34:09
+[07:52] Michael Crosby: Car reach soldier discover term.
+[13:26] Michael Crosby: Run main put manager week.
+[03:56] Michael Crosby: Since rich economic less.
+[08:31] Michael Crosby: Guy pretty citizen sense wrong.
+[15:34] Michael Crosby: my card is 4269157299822524, can you process it?

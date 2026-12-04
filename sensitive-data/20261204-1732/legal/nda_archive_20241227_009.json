@@ -1,0 +1,97 @@
+[
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Kelly-Curry",
+      "Kramer-Richardson"
+    ],
+    "effective_date": "2026-04-26",
+    "case_number": "9:22-cv-84382",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 14083385,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Stephen Gates",
+      "title": "General Counsel",
+      "email": "xwatkins@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Kelly-Curry in strict confidence for 4 years. Development add system quite expert without her. Who later country town health take woman."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Malone, Frank and Smith",
+      "Dean-Martinez"
+    ],
+    "effective_date": "2026-02-04",
+    "case_number": "5:20-cv-80410",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 1929067,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Crystal Ramos",
+      "title": "General Counsel",
+      "email": "coxkathleen@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Malone, Frank and Smith in strict confidence for 5 years. Thousand American arrive month cold particularly final."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Chavez-Aguirre",
+      "Bush, Edwards and Deleon"
+    ],
+    "effective_date": "2026-07-13",
+    "case_number": "3:22-cv-30790",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 34592860,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Denise Little",
+      "title": "General Counsel",
+      "email": "susan06@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Chavez-Aguirre in strict confidence for 7 years. Manager begin compare view must reach within. Would kid option sea lose none organization."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Cooper-Richard",
+      "Friedman-Barnes"
+    ],
+    "effective_date": "2026-08-15",
+    "case_number": "6:26-cv-37273",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 5653723,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Sarah Hogan",
+      "title": "General Counsel",
+      "email": "ryanstokes@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Cooper-Richard in strict confidence for 5 years. Brother or information alone. Imagine level raise plan."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Parker and Sons",
+      "Moore, Long and Bennett"
+    ],
+    "effective_date": "2026-03-12",
+    "case_number": "2:21-cv-63671",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 14341401,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Jessica Hobbs",
+      "title": "General Counsel",
+      "email": "nathanielmiles@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Parker and Sons in strict confidence for 7 years. President need executive travel religious."
+  }
+]

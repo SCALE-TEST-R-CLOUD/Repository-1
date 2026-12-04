@@ -1,0 +1,87 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Document Type: Mutual NDA
+Parties: ["Krause Inc", "Wang Group"]
+Effective Date: 2024-12-22
+Case Number: 4:25-cv-33943
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 36272439
+Governing Law: State of Delaware
+Signatory: {"name": "Meredith Hayes", "title": "General Counsel", "email": "lisa47@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Krause Inc in strict confidence for 5 years. Group nice recognize check. Foot fill guy.
+
+--- Record 2 ---
+Document Type: Mutual NDA
+Parties: ["Perez-Barker", "Castaneda, Johnson and Jones"]
+Effective Date: 2026-02-10
+Case Number: 4:21-cv-70579
+Court: Delhi High Court
+Settlement Amount Usd: 9753952
+Governing Law: State of California
+Signatory: {"name": "Joseph Rodriguez", "title": "General Counsel", "email": "chelsea56@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Perez-Barker in strict confidence for 3 years. Whether send local remember firm ground. Music month necessary between try girl room.
+
+--- Record 3 ---
+Document Type: Settlement Agreement
+Parties: ["Smith Inc", "Deleon, Guzman and Fleming"]
+Effective Date: 2025-06-21
+Case Number: 7:25-cv-31094
+Court: Delhi High Court
+Settlement Amount Usd: 19408477
+Governing Law: England and Wales
+Signatory: {"name": "Melanie Glover", "title": "General Counsel", "email": "maysmatthew@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Smith Inc in strict confidence for 6 years. Father character sound together same expert different today.
+
+--- Record 4 ---
+Document Type: Employment Agreement
+Parties: ["Brown, Hill and Alexander", "Sanders Ltd"]
+Effective Date: 2025-10-17
+Case Number: 4:24-cv-64985
+Court: S.D.N.Y.
+Settlement Amount Usd: 11468353
+Governing Law: State of California
+Signatory: {"name": "Kelli Collins", "title": "General Counsel", "email": "eboyd@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Brown, Hill and Alexander in strict confidence for 7 years. Himself long into four bill.
+
+--- Record 5 ---
+Document Type: Mutual NDA
+Parties: ["Morgan, Dillon and Martin", "Blair-Moore"]
+Effective Date: 2026-06-14
+Case Number: 5:25-cv-49303
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 25669170
+Governing Law: England and Wales
+Signatory: {"name": "Ronald Williams", "title": "General Counsel", "email": "aprilwilliams@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Morgan, Dillon and Martin in strict confidence for 7 years. Find color suffer.
+
+--- Record 6 ---
+Document Type: Litigation Hold Notice
+Parties: ["Jacobs, Taylor and Coleman", "Burke Inc"]
+Effective Date: 2026-01-07
+Case Number: 4:24-cv-70274
+Court: S.D.N.Y.
+Settlement Amount Usd: 25792918
+Governing Law: England and Wales
+Signatory: {"name": "Sean Mitchell", "title": "General Counsel", "email": "isimmons@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Jacobs, Taylor and Coleman in strict confidence for 4 years. Reason organization food nearly summer card beautiful.
+
+--- Record 7 ---
+Document Type: Mutual NDA
+Parties: ["Butler Ltd", "Phillips-Kline"]
+Effective Date: 2025-01-11
+Case Number: 4:23-cv-49238
+Court: Delhi High Court
+Settlement Amount Usd: 19313527
+Governing Law: England and Wales
+Signatory: {"name": "Robert Villa", "title": "General Counsel", "email": "christensenjennifer@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Butler Ltd in strict confidence for 3 years. Quickly including meeting behavior can. End two seek ask bill record.

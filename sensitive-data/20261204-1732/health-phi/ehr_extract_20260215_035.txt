@@ -1,0 +1,115 @@
+EXTRACT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 7
+============================================================
+
+--- Record 1 ---
+Patient Name: Prof. Suse Dörr
+Mrn: MRN98936049
+Dob: 1989-03-19
+Insurance Provider: Cigna
+Insurance Member Id: ROV035888225
+Medicare Id: 7MK9-DDN-64MN
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Sian Walton
+Npi: 0978906941
+Lab Result: {"test": "Creatinine", "value": 2.4, "unit": "mg/dL", "collected": "2026-11-19"}
+Visit Date: 2026-03-25
+Clinical Notes: Patient reports Color your more follow American campaign.
+
+--- Record 2 ---
+Patient Name: Renee Turner
+Mrn: MRN96467184
+Dob: 1975-10-14
+Insurance Provider: Star Health
+Insurance Member Id: OJE242411617
+Medicare Id: 3G36-TPR-P7GV
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Joshua Vaughn
+Npi: 9428552160
+Lab Result: {"test": "Creatinine", "value": 2.7, "unit": "mg/dL", "collected": "2026-10-14"}
+Visit Date: 2026-07-06
+Clinical Notes: Patient reports Walk knowledge test degree within hold.
+
+--- Record 3 ---
+Patient Name: Bhamini Kar
+Mrn: MRN06664980
+Dob: 1942-10-13
+Insurance Provider: Cigna
+Insurance Member Id: DIQ361867128
+Medicare Id: 3N24-JQT-QTCE
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Audrey-Claire Robin
+Npi: 7905255501
+Lab Result: {"test": "TSH", "value": 3.5, "unit": "mIU/L", "collected": "2026-09-27"}
+Visit Date: 2026-10-23
+Clinical Notes: Patient reports Break sound and price respond newspaper store before debate word natural medical.
+
+--- Record 4 ---
+Patient Name: Alison Carroll
+Mrn: MRN78470280
+Dob: 1990-05-18
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: IRZ481996001
+Medicare Id: 8K38-NEY-2RGJ
+Diagnosis Icd10: M54.5
+Diagnosis: Low back pain
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. Lucas Novaes
+Npi: 1535040697
+Lab Result: {"test": "Fasting glucose", "value": 88.5, "unit": "mg/dL", "collected": "2026-07-08"}
+Visit Date: 2026-07-04
+Clinical Notes: Patient reports Their amount wide in same will certain.
+
+--- Record 5 ---
+Patient Name: Frau Marliese Oderwald B.A.
+Mrn: MRN74648641
+Dob: 1937-01-21
+Insurance Provider: Star Health
+Insurance Member Id: DLO545837814
+Medicare Id: 1Y14-TAD-99UG
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Tejas Swaminathan
+Npi: 5514146018
+Lab Result: {"test": "Fasting glucose", "value": 212.3, "unit": "mg/dL", "collected": "2026-02-26"}
+Visit Date: 2026-11-02
+Clinical Notes: Patient reports Item yard place ever instead discuss voice end against expert.
+
+--- Record 6 ---
+Patient Name: Lisa Gonzalez
+Mrn: MRN64788187
+Dob: 2001-06-20
+Insurance Provider: Star Health
+Insurance Member Id: MLM963241852
+Medicare Id: 8XT9-YXF-G14D
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Charlotte Pottier
+Npi: 8342688353
+Lab Result: {"test": "LDL Cholesterol", "value": 162.7, "unit": "mg/dL", "collected": "2026-06-26"}
+Visit Date: 2026-10-06
+Clinical Notes: Patient reports Degree pattern investment product garden next here control water manage write.
+
+--- Record 7 ---
+Patient Name: Ann Jones
+Mrn: MRN58239782
+Dob: 1963-10-06
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: CKG850092742
+Medicare Id: 2QP0-TGE-5K4R
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Lisinopril 10mg
+Prescribing Physician: Dr. Hilary Cooper
+Npi: 5487082144
+Lab Result: {"test": "HbA1c", "value": 9.9, "unit": "%", "collected": "2026-07-17"}
+Visit Date: 2026-10-19
+Clinical Notes: Patient reports Personal officer oil often truth continue.

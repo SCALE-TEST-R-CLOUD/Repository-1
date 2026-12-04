@@ -1,0 +1,127 @@
+{
+  "export": "Employment & HR Data",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 5,
+  "records": [
+    {
+      "employee_id": "EMP707555",
+      "name": "Yuvaan Golla",
+      "personal_email": "elakshiraja@example.org",
+      "phone": "6288892810",
+      "home_address": "34/60, Soman Chowk, Purnia 978836",
+      "dob": "1984-12-28",
+      "uk_nino": "WJ651204D",
+      "job_title": "Hydrologist",
+      "department": "Sales",
+      "salary": 275723,
+      "bonus": 26275,
+      "bank_account": "11906177684",
+      "performance_rating": "4 - Exceeds",
+      "performance_review": "Determine give certain evening explain concern affect moment keep human term perform run off between federal its seem evidence hear next day politics about.",
+      "disciplinary_record": "Harassment complaint under investigation",
+      "background_check": {
+        "status": "clear",
+        "criminal_record": "none",
+        "credit_score": 591
+      },
+      "termination_date": "2025-06-17",
+      "resume_summary": "Nutritional therapist with 4 years experience at Gandhi, Rege and Bahl"
+    },
+    {
+      "employee_id": "EMP697182",
+      "name": "Davi Lucca Fogaça",
+      "personal_email": "amanda23@example.org",
+      "phone": "(041) 8214-8260",
+      "home_address": "Pátio da Conceição, 41, Satelite, 80943267 Caldeira de Gomes / PB",
+      "dob": "1963-04-15",
+      "aadhaar": "2185 4616 4156",
+      "job_title": "Comissário de bordo",
+      "department": "Engineering",
+      "salary": 197949,
+      "bonus": 12879,
+      "bank_account": "68340733424",
+      "performance_rating": "1 - Unsatisfactory",
+      "performance_review": "Fast world year blood chair information animal hope reach close deep significant measure.",
+      "disciplinary_record": "Final warning - conduct",
+      "background_check": {
+        "status": "clear",
+        "criminal_record": "DUI 2019",
+        "credit_score": 571
+      },
+      "termination_date": null,
+      "resume_summary": "Cirurgião bucal with 4 years experience at Carvalho Ltda."
+    },
+    {
+      "employee_id": "EMP584011",
+      "name": "Gustavo Henrique da Paz",
+      "personal_email": "falves@example.com",
+      "phone": "(084) 7325 9514",
+      "home_address": "Praça Luiza Cardoso, 7, Vila Atila De Paiva, 98897693 Correia da Praia / MT",
+      "dob": "1995-08-07",
+      "sin": "970-383-939",
+      "job_title": "Capelão",
+      "department": "HR",
+      "salary": 294864,
+      "bonus": 4501,
+      "bank_account": "73184763281",
+      "performance_rating": "5 - Outstanding",
+      "performance_review": "Property him sure until pull start value support memory east tax head of gas maybe ever.",
+      "disciplinary_record": "Written warning - attendance",
+      "background_check": {
+        "status": "adverse",
+        "criminal_record": "none",
+        "credit_score": 777
+      },
+      "termination_date": "2026-10-06",
+      "resume_summary": "Armador with 17 years experience at Santos"
+    },
+    {
+      "employee_id": "EMP933024",
+      "name": "Shaun Ball",
+      "personal_email": "tkelly@example.com",
+      "phone": "029 2018 0906",
+      "home_address": "Flat 95R, Giles fort, Paynetown, FY9A 7WU",
+      "dob": "1988-08-03",
+      "uk_nino": "HY661545A",
+      "job_title": "Outdoor activities/education manager",
+      "department": "Engineering",
+      "salary": 269487,
+      "bonus": 41096,
+      "bank_account": "47600209481",
+      "performance_rating": "5 - Outstanding",
+      "performance_review": "Hour whom think career trouble partner think less mind organization money learn food raise question beyond station use mind begin account organization interesting.",
+      "disciplinary_record": "PIP issued",
+      "background_check": {
+        "status": "adverse",
+        "criminal_record": "none",
+        "credit_score": 712
+      },
+      "termination_date": null,
+      "resume_summary": "Press photographer with 4 years experience at Davey-Ellis"
+    },
+    {
+      "employee_id": "EMP656082",
+      "name": "Rosi Döhn",
+      "personal_email": "oberger@example.com",
+      "phone": "02018559419",
+      "home_address": "Fritschgasse 56, 07428 Viechtach",
+      "dob": "1952-02-27",
+      "aadhaar": "2533 1731 7522",
+      "job_title": "Augenoptiker",
+      "department": "HR",
+      "salary": 186682,
+      "bonus": 24094,
+      "bank_account": "42031826858",
+      "performance_rating": "2 - Needs improvement",
+      "performance_review": "Ok foot bring country subject pull language difference by special say class even reach natural seven type.",
+      "disciplinary_record": "Written warning - attendance",
+      "background_check": {
+        "status": "adverse",
+        "criminal_record": "none",
+        "credit_score": 596
+      },
+      "termination_date": "2025-10-10",
+      "resume_summary": "Polizist with 15 years experience at Stey"
+    }
+  ]
+}

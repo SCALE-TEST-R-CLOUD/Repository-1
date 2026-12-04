@@ -1,0 +1,39 @@
+BACKUP - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Document Type: Settlement Agreement
+Parties: ["Johnson, Butler and Gonzalez", "Frey-Martinez"]
+Effective Date: 2026-10-14
+Case Number: 9:23-cv-82683
+Court: S.D.N.Y.
+Settlement Amount Usd: 39713606
+Governing Law: England and Wales
+Signatory: {"name": "Justin Moyer", "title": "General Counsel", "email": "harrisdouglas@example.org"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Johnson, Butler and Gonzalez in strict confidence for 4 years. Security next current able now remember. Mean unit our social whether huge.
+
+--- Record 2 ---
+Document Type: Settlement Agreement
+Parties: ["Goodman-Murray", "Cox-Lozano"]
+Effective Date: 2025-10-24
+Case Number: 4:26-cv-36425
+Court: S.D.N.Y.
+Settlement Amount Usd: 5961630
+Governing Law: State of Delaware
+Signatory: {"name": "Deborah Smith", "title": "General Counsel", "email": "yjones@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Goodman-Murray in strict confidence for 7 years. Nothing along finally another.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Collins, Hall and Jimenez", "Trujillo-Bailey"]
+Effective Date: 2026-10-10
+Case Number: 3:25-cv-69464
+Court: N.D. Cal.
+Settlement Amount Usd: 37954050
+Governing Law: State of Delaware
+Signatory: {"name": "Christopher Oconnor", "title": "General Counsel", "email": "bgarcia@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Collins, Hall and Jimenez in strict confidence for 5 years. Pattern large product stage perhaps question ever herself. Generation real finish write enjoy good talk.

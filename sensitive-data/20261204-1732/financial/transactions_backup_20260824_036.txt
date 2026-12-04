@@ -1,0 +1,93 @@
+EXPORT - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Cardholder: Michelle Jones
+Card Brand: Mastercard
+Card Number: 5399 3255 5898 4588
+Expiry: 08/30
+Cvv: 016
+Pin: 4860
+Bank Account Number: 75745325956
+Routing Number Aba: 023467536
+Iban: GB36HOUG62242199713120
+Swift Bic: CLZKLEG5
+Tax Id: YLRPN5514C
+Transactions: [{"date": "2026-08-30", "merchant": "Palmer, Kennedy and Walker", "amount": 3587.9, "currency": "INR"}, {"date": "2026-09-04", "merchant": "Roberts, Parker and Dawson", "amount": 2126.95, "currency": "BRL"}, {"date": "2026-11-10", "merchant": "Evans-Dean", "amount": 663.84, "currency": "INR"}, {"date": "2026-10-10", "merchant": "Miah PLC", "amount": 483.04, "currency": "USD"}, {"date": "2026-09-22", "merchant": "Stephens PLC", "amount": 1999.2, "currency": "BRL"}]
+Annual Income: 329574
+
+--- Record 2 ---
+Cardholder: Cory Lucas
+Card Brand: RuPay
+Card Number: 6521 6259 9289 2753
+Expiry: 03/26
+Cvv: 832
+Pin: 6207
+Bank Account Number: 415444648064
+Routing Number Aba: 063654655
+Iban: GB43CRXS10298125342678
+Swift Bic: TUTJMYX4
+Tax Id: 27-5546480
+Transactions: [{"date": "2026-08-20", "merchant": "Russell and Sons", "amount": 4250.18, "currency": "BRL"}, {"date": "2026-08-10", "merchant": "Pierce LLC", "amount": 3034.88, "currency": "BRL"}, {"date": "2026-11-14", "merchant": "Brooks-Brown", "amount": 1659.48, "currency": "EUR"}, {"date": "2026-09-10", "merchant": "Haynes-Curry", "amount": 1993.38, "currency": "INR"}, {"date": "2026-09-16", "merchant": "Anthony-Saunders", "amount": 1220.99, "currency": "INR"}]
+Annual Income: 154593
+
+--- Record 3 ---
+Cardholder: Diana Poole
+Card Brand: Discover
+Card Number: 6011 4188 8024 9600
+Expiry: 03/30
+Cvv: 082
+Pin: 0785
+Bank Account Number: 3207481099
+Routing Number Aba: 019765611
+Iban: GB67PESN11831295564707
+Swift Bic: RYARHITG
+Tax Id: 618-29-8273
+Transactions: [{"date": "2026-08-08", "merchant": "Johnson, Miller and Foster", "amount": 4087.21, "currency": "BRL"}, {"date": "2026-11-02", "merchant": "Sullivan-Evans", "amount": 3979.35, "currency": "BRL"}]
+Annual Income: 92977
+
+--- Record 4 ---
+Cardholder: Olivier Vincent
+Card Brand: RuPay
+Card Number: 6521879722144346
+Expiry: 03/32
+Cvv: 946
+Pin: 2063
+Bank Account Number: 7973437468
+Routing Number Aba: 053392820
+Iban: GB76MPLE35862185232023
+Swift Bic: LGJSUFB9
+Tax Id: UIWPX7690C
+Transactions: [{"date": "2026-11-15", "merchant": "Valette Texier S.A.R.L.", "amount": 2485.7, "currency": "GBP"}, {"date": "2026-10-11", "merchant": "Barbe", "amount": 3668.71, "currency": "BRL"}, {"date": "2026-08-30", "merchant": "Sanchez", "amount": 2374.7, "currency": "BRL"}, {"date": "2026-11-15", "merchant": "Pasquier et Fils", "amount": 2281.06, "currency": "USD"}]
+Annual Income: 135927
+
+--- Record 5 ---
+Cardholder: Victoria Clark
+Card Brand: Visa
+Card Number: 4713188685839311
+Expiry: 11/27
+Cvv: 915
+Pin: 4003
+Bank Account Number: 6391756701
+Routing Number Aba: 078426289
+Iban: GB06QQIF27477885072328
+Swift Bic: ICNNZQI5
+Tax Id: XEQPW6475G
+Transactions: [{"date": "2026-10-01", "merchant": "Patterson and Sons", "amount": 1839.22, "currency": "EUR"}, {"date": "2026-10-21", "merchant": "Hayden-Parks", "amount": 3991.46, "currency": "USD"}, {"date": "2026-09-01", "merchant": "Hayes-Miranda", "amount": 2504.98, "currency": "BRL"}, {"date": "2026-08-29", "merchant": "Petersen-Burgess", "amount": 4401.75, "currency": "GBP"}, {"date": "2026-11-06", "merchant": "Gonzales, Williams and Sexton", "amount": 1181.61, "currency": "USD"}]
+Annual Income: 219044
+
+--- Record 6 ---
+Cardholder: Jasmine Kemp
+Card Brand: Amex
+Card Number: 3440 0160 9670 446
+Expiry: 11/27
+Cvv: 9978
+Pin: 0542
+Bank Account Number: 471510035458
+Routing Number Aba: 047769579
+Iban: GB94QHEJ67172606496242
+Swift Bic: UUGIJA0T
+Tax Id: 154-68-4013
+Transactions: [{"date": "2026-09-09", "merchant": "Peterson-Mills", "amount": 2793.17, "currency": "INR"}, {"date": "2026-09-11", "merchant": "Hicks, Thomas and Hunt", "amount": 2612.05, "currency": "INR"}, {"date": "2026-11-03", "merchant": "Perez-Perry", "amount": 3560.83, "currency": "USD"}]
+Annual Income: 204837

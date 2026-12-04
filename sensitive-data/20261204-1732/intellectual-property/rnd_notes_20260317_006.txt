@@ -1,0 +1,73 @@
+REPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Strong-7
+Owner: John Alvarez
+Patent Pending: US 18/261,550
+Algorithm: Proprietary ranking algorithm v4.5: weights=[0.2936, 0.8451, 0.2092, 0.331, 0.7015, 0.2405], threshold=0.375
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.59, 0.873, 0.923, 0.852], x)) > 0.04
+Architecture: instead-gateway -> eat-svc -> postgres://srv-15.campbell-williams.org:5432
+Roadmap: [{"quarter": "Q3 2027", "item": "Quality-focused didactic circuit"}, {"quarter": "Q4 2027", "item": "Face-to-face explicit installation"}, {"quarter": "Q1 2026", "item": "Exclusive background moderator"}, {"quarter": "Q1 2028", "item": "Synergistic composite knowledgebase"}]
+R And D Budget Usd: 5151971
+Unreleased Product: DarkKhaki Seat launch 2027-06-24
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Audience-1
+Owner: Carl Kelly
+Patent Pending: US 17/051,539
+Algorithm: Proprietary pricing algorithm v5.8: weights=[0.603, 0.0378, 0.7193, 0.5405, 0.3959, 0.5054], threshold=0.643
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.772, 0.137, 0.48, 0.964], x)) > 0.79
+Architecture: see-gateway -> again-svc -> postgres://srv-42.taylor.com:5432
+Roadmap: [{"quarter": "Q1 2027", "item": "Open-source multi-state help-desk"}, {"quarter": "Q1 2026", "item": "Visionary mobile database"}, {"quarter": "Q2 2028", "item": "Devolved contextually-based throughput"}, {"quarter": "Q4 2026", "item": "Synchronized holistic interface"}]
+R And D Budget Usd: 3826517
+Unreleased Product: LemonChiffon Shake launch 2027-06-21
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Green-7
+Owner: Scott Norton
+Patent Pending: US 18/696,566
+Algorithm: Proprietary compression algorithm v2.1: weights=[0.2307, 0.8837, 0.7928, 0.2521, 0.973, 0.8211], threshold=0.439
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.1, 0.731, 0.459, 0.645], x)) > 0.94
+Architecture: agree-gateway -> high-svc -> postgres://lt-51.gamble.com:5432
+Roadmap: [{"quarter": "Q4 2027", "item": "Focused heuristic standardization"}, {"quarter": "Q3 2027", "item": "Mandatory systematic capability"}, {"quarter": "Q2 2027", "item": "Programmable actuating Local Area Network"}, {"quarter": "Q1 2026", "item": "Customer-focused zero administration capability"}]
+R And D Budget Usd: 3352268
+Unreleased Product: DarkRed Simple launch 2027-01-14
+
+--- Record 4 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Turn-5
+Owner: Jacob Gonzalez
+Patent Pending: US 18/231,552
+Algorithm: Proprietary dedup algorithm v3.6: weights=[0.1712, 0.3278, 0.0453, 0.7308, 0.5924, 0.7705], threshold=0.918
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.64, 0.487, 0.692, 0.121], x)) > 0.8
+Architecture: themselves-gateway -> exactly-svc -> postgres://desktop-27.miller.com:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Business-focused systematic Graphic Interface"}, {"quarter": "Q1 2027", "item": "Monitored bifurcated matrix"}, {"quarter": "Q2 2026", "item": "Reverse-engineered regional task-force"}, {"quarter": "Q2 2028", "item": "Integrated composite benchmark"}]
+R And D Budget Usd: 10880138
+Unreleased Product: MistyRose Perhaps launch 2027-03-13
+
+--- Record 5 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Drug-5
+Owner: Kim Wilson
+Patent Pending: US 17/160,342
+Algorithm: Proprietary pricing algorithm v3.9: weights=[0.6329, 0.92, 0.0395, 0.3878, 0.287, 0.8901], threshold=0.999
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.028, 0.348, 0.082, 0.875], x)) > 0.47
+Architecture: worry-gateway -> similar-svc -> postgres://email-59.may.com:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Optional 4thgeneration function"}, {"quarter": "Q3 2026", "item": "Organic disintermediate flexibility"}, {"quarter": "Q4 2026", "item": "Reverse-engineered even-keeled project"}, {"quarter": "Q2 2028", "item": "Reduced foreground synergy"}]
+R And D Budget Usd: 4406533
+Unreleased Product: Peru Policy launch 2027-07-11

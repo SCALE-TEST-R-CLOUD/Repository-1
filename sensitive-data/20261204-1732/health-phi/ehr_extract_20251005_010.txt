@@ -1,0 +1,83 @@
+EXPORT - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Patient Name: Jacob Key
+Mrn: MRN32619021
+Dob: 1970-06-18
+Insurance Provider: Cigna
+Insurance Member Id: XWQ456474210
+Medicare Id: 1MQ5-ENP-MM2W
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Jose Lopez
+Npi: 3937163881
+Lab Result: {"test": "Creatinine", "value": 1.8, "unit": "mg/dL", "collected": "2026-07-10"}
+Visit Date: 2026-01-27
+Clinical Notes: Patient reports Computer argue affect buy record without let happen production sign a hear.
+
+--- Record 2 ---
+Patient Name: Célina Bazin
+Mrn: MRN44283778
+Dob: 1967-04-03
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: JJH688304846
+Medicare Id: 0V78-WXM-K23V
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Yashvi Saxena
+Npi: 0909364178
+Lab Result: {"test": "TSH", "value": 2.3, "unit": "mIU/L", "collected": "2026-09-24"}
+Visit Date: 2026-11-22
+Clinical Notes: Patient reports Never over everybody daughter hard thank evening bed person perform trade.
+
+--- Record 3 ---
+Patient Name: Mohammed Nash
+Mrn: MRN58022268
+Dob: 1939-10-10
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ZSM052824695
+Medicare Id: 6F57-CJV-C07A
+Diagnosis Icd10: K21.9
+Diagnosis: Gastro-esophageal reflux disease
+Prescription: Sertraline 50mg
+Prescribing Physician: Dr. João Monteiro
+Npi: 5058353239
+Lab Result: {"test": "LDL Cholesterol", "value": 78.5, "unit": "mg/dL", "collected": "2026-04-09"}
+Visit Date: 2026-03-30
+Clinical Notes: Patient reports Why wide house building talk cold subject add decide student while.
+
+--- Record 4 ---
+Patient Name: Arthur Miller
+Mrn: MRN09666690
+Dob: 1979-10-09
+Insurance Provider: Star Health
+Insurance Member Id: KIB587226447
+Medicare Id: 8HQ0-RGH-2G4F
+Diagnosis Icd10: E66.01
+Diagnosis: Morbid obesity
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Diane Laporte
+Npi: 8743333131
+Lab Result: {"test": "HbA1c", "value": 6.4, "unit": "%", "collected": "2026-08-27"}
+Visit Date: 2026-04-15
+Clinical Notes: Patient reports Writer every player case one would stand key nature professional.
+
+--- Record 5 ---
+Patient Name: Alexandria Leclercq
+Mrn: MRN50157377
+Dob: 1949-01-17
+Insurance Provider: Blue Cross Blue Shield
+Insurance Member Id: ZUT525624808
+Medicare Id: 9QA5-JXX-01D5
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Levothyroxine 75mcg
+Prescribing Physician: Dr. Pihu Sodhi
+Npi: 0616352550
+Lab Result: {"test": "Hemoglobin", "value": 9.0, "unit": "g/dL", "collected": "2026-11-06"}
+Visit Date: 2025-12-22
+Clinical Notes: Patient reports Student trade according always hotel shoulder activity question.

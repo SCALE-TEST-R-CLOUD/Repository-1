@@ -1,0 +1,662 @@
+[
+  {
+    "cardholder": "Jules Lecoq",
+    "card_brand": "Visa",
+    "card_number": "4427 1691 5289 5157",
+    "expiry": "10/28",
+    "cvv": "355",
+    "pin": "3530",
+    "bank_account_number": "259155843115",
+    "routing_number_aba": "090642290",
+    "iban": "GB12PBJT78065923617920",
+    "swift_bic": "RHYYHIVR",
+    "tax_id": "454-57-7559",
+    "transactions": [
+      {
+        "date": "2026-10-28",
+        "merchant": "Langlois S.A.",
+        "amount": 4495.23,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-10-13",
+        "merchant": "Bonnet Hamon SARL",
+        "amount": 2777.43,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-09-29",
+        "merchant": "Verdier",
+        "amount": 4242.26,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 84168
+  },
+  {
+    "cardholder": "Jean Maurice du Delorme",
+    "card_brand": "Mastercard",
+    "card_number": "5515885950244229",
+    "expiry": "03/26",
+    "cvv": "962",
+    "pin": "5982",
+    "bank_account_number": "00407529046",
+    "routing_number_aba": "082082606",
+    "iban": "GB05DJIR31023048209863",
+    "swift_bic": "TBDLQS4Z",
+    "tax_id": "184-43-8690",
+    "transactions": [
+      {
+        "date": "2026-09-03",
+        "merchant": "Verdier S.A.R.L.",
+        "amount": 543.89,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-08-26",
+        "merchant": "Traore",
+        "amount": 3528.85,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-08-12",
+        "merchant": "Rousseau",
+        "amount": 4204.58,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-08-14",
+        "merchant": "Fouquet SARL",
+        "amount": 2768.56,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 343371
+  },
+  {
+    "cardholder": "Jason Graves",
+    "card_brand": "Amex",
+    "card_number": "3724 2779 3076 055",
+    "expiry": "10/28",
+    "cvv": "9231",
+    "pin": "9365",
+    "bank_account_number": "991375994571",
+    "routing_number_aba": "053783976",
+    "iban": "GB71NZPE62076677698504",
+    "swift_bic": "JXBZHGH5",
+    "tax_id": "88-9330698",
+    "transactions": [
+      {
+        "date": "2026-08-09",
+        "merchant": "Levine, Moore and Martinez",
+        "amount": 1755.48,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-12-01",
+        "merchant": "Bell Inc",
+        "amount": 3776.89,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-10-23",
+        "merchant": "Andersen-Holland",
+        "amount": 747.98,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-03",
+        "merchant": "Munoz, Barker and Prince",
+        "amount": 3174.09,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 366607
+  },
+  {
+    "cardholder": "Camila Novaes",
+    "card_brand": "Mastercard",
+    "card_number": "5106 4594 4992 6377",
+    "expiry": "02/32",
+    "cvv": "760",
+    "pin": "0580",
+    "bank_account_number": "780169243041",
+    "routing_number_aba": "100046537",
+    "iban": "GB55BWZV81865966387646",
+    "swift_bic": "DVOBAXMR",
+    "tax_id": "536-81-8316",
+    "transactions": [
+      {
+        "date": "2026-09-17",
+        "merchant": "Caldeira",
+        "amount": 2708.36,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 446389
+  },
+  {
+    "cardholder": "Chad Hanson",
+    "card_brand": "Visa",
+    "card_number": "4564921243739650",
+    "expiry": "02/32",
+    "cvv": "600",
+    "pin": "1905",
+    "bank_account_number": "23701309112",
+    "routing_number_aba": "127485841",
+    "iban": "GB58OMEP95881868162605",
+    "swift_bic": "NAVVEJSQ",
+    "tax_id": "HXYPX9606W",
+    "transactions": [
+      {
+        "date": "2026-11-12",
+        "merchant": "Jensen-Jones",
+        "amount": 3196.05,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-10-24",
+        "merchant": "Gomez, Diaz and Foster",
+        "amount": 4391.63,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-24",
+        "merchant": "Gonzalez, Robinson and Morrison",
+        "amount": 1357.89,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-11-21",
+        "merchant": "Valencia, Martin and Brock",
+        "amount": 1378.36,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 119072
+  },
+  {
+    "cardholder": "Oliver Barnes",
+    "card_brand": "Amex",
+    "card_number": "3436 4825 9264 093",
+    "expiry": "10/26",
+    "cvv": "3908",
+    "pin": "1631",
+    "bank_account_number": "374623285216",
+    "routing_number_aba": "090421916",
+    "iban": "GB66NQBS93716283658428",
+    "swift_bic": "QFXOGTK2",
+    "tax_id": "SKJPI7132Y",
+    "transactions": [
+      {
+        "date": "2026-09-01",
+        "merchant": "White Inc",
+        "amount": 3241.17,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-16",
+        "merchant": "Stanley-Smith",
+        "amount": 1471.83,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-17",
+        "merchant": "Bradley, Godfrey and James",
+        "amount": 684.06,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-08-20",
+        "merchant": "Bennett, Johnson and Jackson",
+        "amount": 4225.45,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-08-17",
+        "merchant": "Collins LLC",
+        "amount": 4317.87,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 142606
+  },
+  {
+    "cardholder": "Shannon McCarthy-Fox",
+    "card_brand": "Discover",
+    "card_number": "6011 3711 9885 2435",
+    "expiry": "09/31",
+    "cvv": "035",
+    "pin": "0806",
+    "bank_account_number": "437872272363",
+    "routing_number_aba": "107531728",
+    "iban": "GB76CAPQ25124043419867",
+    "swift_bic": "PTFUXW34",
+    "tax_id": "348-10-5078",
+    "transactions": [
+      {
+        "date": "2026-10-23",
+        "merchant": "Hughes Group",
+        "amount": 4445.96,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-03",
+        "merchant": "Hughes, Todd and Patel",
+        "amount": 1587.53,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-09-06",
+        "merchant": "Gray-Wood",
+        "amount": 1441.13,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-11-11",
+        "merchant": "Pearce Inc",
+        "amount": 2150.44,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 226066
+  },
+  {
+    "cardholder": "Angela Carter",
+    "card_brand": "Visa",
+    "card_number": "4830 0683 7961 3123",
+    "expiry": "07/28",
+    "cvv": "738",
+    "pin": "3831",
+    "bank_account_number": "26374120208",
+    "routing_number_aba": "053405461",
+    "iban": "GB65RWRS97104936164129",
+    "swift_bic": "FEOOABMX",
+    "tax_id": "76-2454381",
+    "transactions": [
+      {
+        "date": "2026-09-21",
+        "merchant": "Williams-Foster",
+        "amount": 2755.94,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-30",
+        "merchant": "Hall-Baker",
+        "amount": 2148.9,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 390604
+  },
+  {
+    "cardholder": "Scott Parker",
+    "card_brand": "Amex",
+    "card_number": "3776 9245 8639 688",
+    "expiry": "08/30",
+    "cvv": "4630",
+    "pin": "6446",
+    "bank_account_number": "4311584456",
+    "routing_number_aba": "127617729",
+    "iban": "GB03GFTB09340337899948",
+    "swift_bic": "JPZBUNU4",
+    "tax_id": "VUQPB1150H",
+    "transactions": [
+      {
+        "date": "2026-10-10",
+        "merchant": "Stevens, White and Underwood",
+        "amount": 4661.07,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 279626
+  },
+  {
+    "cardholder": "Grant Parker",
+    "card_brand": "Discover",
+    "card_number": "6011736087877570",
+    "expiry": "02/29",
+    "cvv": "101",
+    "pin": "3887",
+    "bank_account_number": "581523007918",
+    "routing_number_aba": "080821597",
+    "iban": "GB46YNDP65823406768061",
+    "swift_bic": "AIPVVTQN",
+    "tax_id": "502-95-8173",
+    "transactions": [
+      {
+        "date": "2026-09-05",
+        "merchant": "Cline, Stephens and Thomas",
+        "amount": 2184.03,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-11-28",
+        "merchant": "Taylor, Mcbride and Giles",
+        "amount": 3794.86,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-09-09",
+        "merchant": "Jimenez, Logan and Bond",
+        "amount": 4120.19,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-09-17",
+        "merchant": "Walker-Evans",
+        "amount": 2583.8,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 129256
+  },
+  {
+    "cardholder": "Shannon Smith",
+    "card_brand": "Visa",
+    "card_number": "4607 8426 9492 6555",
+    "expiry": "12/26",
+    "cvv": "123",
+    "pin": "1190",
+    "bank_account_number": "8647443476",
+    "routing_number_aba": "091255741",
+    "iban": "GB50CAID76082988575241",
+    "swift_bic": "OSJSDFT5",
+    "tax_id": "37-3444080",
+    "transactions": [
+      {
+        "date": "2026-11-10",
+        "merchant": "Edwards Group",
+        "amount": 3229.74,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-08-14",
+        "merchant": "Brown and Sons",
+        "amount": 1438.84,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-09-06",
+        "merchant": "Harper, Jones and Henry",
+        "amount": 821.37,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-09-12",
+        "merchant": "Baker, Morris and Adams",
+        "amount": 352.33,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 216368
+  },
+  {
+    "cardholder": "Daniel Mcdaniel",
+    "card_brand": "Amex",
+    "card_number": "3705 9321 2747 550",
+    "expiry": "02/31",
+    "cvv": "0232",
+    "pin": "5494",
+    "bank_account_number": "917289448749",
+    "routing_number_aba": "071432487",
+    "iban": "GB24YFNO46664684247726",
+    "swift_bic": "BXVSDF9T",
+    "tax_id": "00-2274195",
+    "transactions": [
+      {
+        "date": "2026-10-30",
+        "merchant": "Sharp Group",
+        "amount": 4351.61,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-11-12",
+        "merchant": "West, Dunn and Trujillo",
+        "amount": 1504.1,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-12-03",
+        "merchant": "Moody-Ray",
+        "amount": 2706.02,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-11-28",
+        "merchant": "Patton LLC",
+        "amount": 4767.27,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-11-12",
+        "merchant": "Schroeder, Brown and Cooke",
+        "amount": 981.28,
+        "currency": "GBP"
+      }
+    ],
+    "annual_income": 224756
+  },
+  {
+    "cardholder": "Vinicius Correia",
+    "card_brand": "Visa",
+    "card_number": "4292 3155 1798 7542",
+    "expiry": "08/32",
+    "cvv": "299",
+    "pin": "2734",
+    "bank_account_number": "03750111048",
+    "routing_number_aba": "043621459",
+    "iban": "GB73KBYR59091200948193",
+    "swift_bic": "GBPVFVUO",
+    "tax_id": "87-5154609",
+    "transactions": [
+      {
+        "date": "2026-10-26",
+        "merchant": "Rezende S/A",
+        "amount": 2452.93,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-11-22",
+        "merchant": "Monteiro",
+        "amount": 4171.53,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-12-02",
+        "merchant": "da Mata - EI",
+        "amount": 3090.13,
+        "currency": "GBP"
+      },
+      {
+        "date": "2026-09-12",
+        "merchant": "Nogueira",
+        "amount": 2960.28,
+        "currency": "EUR"
+      }
+    ],
+    "annual_income": 229902
+  },
+  {
+    "cardholder": "Seher Karan",
+    "card_brand": "RuPay",
+    "card_number": "6521 2449 8095 6727",
+    "expiry": "12/29",
+    "cvv": "799",
+    "pin": "4474",
+    "bank_account_number": "6976031983",
+    "routing_number_aba": "026433839",
+    "iban": "GB70ARQW68936039917616",
+    "swift_bic": "ZAFRGNGP",
+    "tax_id": "73-3538238",
+    "transactions": [
+      {
+        "date": "2026-09-28",
+        "merchant": "Basak-Vaidya",
+        "amount": 3217.33,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-11-20",
+        "merchant": "Swaminathan, Bala and Lalla",
+        "amount": 4172.09,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-12-01",
+        "merchant": "Sangha-Chanda",
+        "amount": 3825.32,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-10-14",
+        "merchant": "Wadhwa, Sawhney and Sankaran",
+        "amount": 930.57,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 160637
+  },
+  {
+    "cardholder": "Deanna Evans",
+    "card_brand": "RuPay",
+    "card_number": "6521 3525 9928 0833",
+    "expiry": "05/26",
+    "cvv": "008",
+    "pin": "3564",
+    "bank_account_number": "357081725462",
+    "routing_number_aba": "075449560",
+    "iban": "GB18NSIF59429169614541",
+    "swift_bic": "AKYWDLSS",
+    "tax_id": "ORBPP7957Y",
+    "transactions": [
+      {
+        "date": "2026-10-13",
+        "merchant": "Stephens Inc",
+        "amount": 2368.91,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 433691
+  },
+  {
+    "cardholder": "Milena Moraes",
+    "card_brand": "Discover",
+    "card_number": "6011376721783080",
+    "expiry": "08/26",
+    "cvv": "419",
+    "pin": "3779",
+    "bank_account_number": "412073964092",
+    "routing_number_aba": "012461019",
+    "iban": "GB93HSFL74318167647033",
+    "swift_bic": "WQPFMNHY",
+    "tax_id": "MEBPI3778J",
+    "transactions": [
+      {
+        "date": "2026-10-24",
+        "merchant": "Araújo",
+        "amount": 2237.52,
+        "currency": "EUR"
+      },
+      {
+        "date": "2026-08-29",
+        "merchant": "da Cruz",
+        "amount": 241.73,
+        "currency": "BRL"
+      },
+      {
+        "date": "2026-10-04",
+        "merchant": "Lopes",
+        "amount": 1581.34,
+        "currency": "USD"
+      }
+    ],
+    "annual_income": 291569
+  },
+  {
+    "cardholder": "Dominic Mitchell",
+    "card_brand": "Discover",
+    "card_number": "6011 5695 4077 7578",
+    "expiry": "10/27",
+    "cvv": "091",
+    "pin": "4877",
+    "bank_account_number": "611616397716",
+    "routing_number_aba": "020052229",
+    "iban": "GB75GUJL63590326026502",
+    "swift_bic": "XTFTGKG8",
+    "tax_id": "ZZYPI5448N",
+    "transactions": [
+      {
+        "date": "2026-09-18",
+        "merchant": "Stokes-Hutchinson",
+        "amount": 3398.66,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-08-10",
+        "merchant": "Rose, Jackson and Burton",
+        "amount": 1313.85,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-08-08",
+        "merchant": "Woods, Mills and Ward",
+        "amount": 2182.89,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-12-04",
+        "merchant": "Kaur-Williams",
+        "amount": 3466.22,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-19",
+        "merchant": "Jones, Richards and Brown",
+        "amount": 1350.43,
+        "currency": "USD"
+      }
+    ],
+    "annual_income": 193633
+  },
+  {
+    "cardholder": "Yakshit Vig",
+    "card_brand": "RuPay",
+    "card_number": "6521 3479 6938 0148",
+    "expiry": "03/30",
+    "cvv": "587",
+    "pin": "3582",
+    "bank_account_number": "24098905934",
+    "routing_number_aba": "033981743",
+    "iban": "GB86IUWS87460844975194",
+    "swift_bic": "HDQHDAC2",
+    "tax_id": "59-7771527",
+    "transactions": [
+      {
+        "date": "2026-10-08",
+        "merchant": "Babu, Dani and Dass",
+        "amount": 2332.03,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-10-02",
+        "merchant": "Kadakia-Sunder",
+        "amount": 1182.85,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-10-27",
+        "merchant": "Kibe-Shan",
+        "amount": 3765.99,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-10-07",
+        "merchant": "Wali and Sons",
+        "amount": 2358.79,
+        "currency": "INR"
+      }
+    ],
+    "annual_income": 244618
+  }
+]

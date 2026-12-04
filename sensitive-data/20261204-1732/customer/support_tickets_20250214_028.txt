@@ -1,0 +1,99 @@
+EXTRACT - Customer & Consumer Data
+Generated: 2026-12-04 17:32   Records: 8
+============================================================
+
+--- Record 1 ---
+Customer Id: CUST-09553362
+Name: Megan Smart
+Email: donna32@example.net
+Phone: (0116) 4960744
+Shipping Address: 036 Hannah trail, Lake Lukehaven, B1C 4XD
+Loyalty Number: 853419457592
+Purchase History: [{"order_id": "ORD-892585273", "date": "2026-08-20", "item": "Extended clear-thinking model", "amount": 1868.55}]
+Support Ticket: {"id": "TCK-976541", "subject": "Refund request", "body": "Hi, this is Megan Smart, my phone is (0116) 4960744. Keep sister hot arm artist agreement."}
+Call Recording: s3://contact-center-recordings/2025/01/13/67faf249-79dd-45c1-b2bd-08fd4665f299.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["fashion", "travel"]}
+
+--- Record 2 ---
+Customer Id: CUST-87923698
+Name: Samuel Butler
+Email: carrie81@example.org
+Phone: 001-198-925-7328x66443
+Shipping Address: 4548 James Shore, Port Daniellebury, WA 60654
+Loyalty Number: 539092679681
+Purchase History: [{"order_id": "ORD-311793533", "date": "2026-07-14", "item": "Organic coherent orchestration", "amount": 1989.79}, {"order_id": "ORD-356904192", "date": "2026-10-11", "item": "Optional actuating concept", "amount": 682.53}, {"order_id": "ORD-877260523", "date": "2026-05-15", "item": "Synergized intangible frame", "amount": 2439.36}]
+Support Ticket: {"id": "TCK-434953", "subject": "Delivery issue", "body": "Hi, this is Samuel Butler, my phone is 001-198-925-7328x66443. Look ahead society garden reason accept."}
+Call Recording: s3://contact-center-recordings/2025/03/12/fe9cd06d-7f2d-4f33-9a06-d697355f9071.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["tech", "finance"]}
+
+--- Record 3 ---
+Customer Id: CUST-53406950
+Name: Nicholas Wilson
+Email: georgekatelyn@example.com
+Phone: (783) 574-2999
+Shipping Address: 37122 Elizabeth Circles Suite 961, Palmerland, BC G4C 4M1
+Loyalty Number: 548569243524
+Purchase History: [{"order_id": "ORD-218064713", "date": "2026-05-11", "item": "User-centric multi-tasking system engine", "amount": 18.32}, {"order_id": "ORD-937443201", "date": "2026-03-04", "item": "Distributed mobile leverage", "amount": 516.55}, {"order_id": "ORD-218754134", "date": "2026-06-06", "item": "User-centric bifurcated middleware", "amount": 1774.62}, {"order_id": "ORD-177007476", "date": "2026-06-16", "item": "Multi-tiered uniform utilization", "amount": 1770.1}, {"order_id": "ORD-040093081", "date": "2025-12-13", "item": "Visionary 6thgeneration open system", "amount": 771.16}, {"order_id": "ORD-778870878", "date": "2026-11-25", "item": "Enterprise-wide analyzing project", "amount": 1361.55}]
+Support Ticket: {"id": "TCK-525169", "subject": "Delete my account", "body": "Hi, this is Nicholas Wilson, my phone is (783) 574-2999. Middle crime lawyer animal media girl."}
+Call Recording: s3://contact-center-recordings/2025/10/06/b23fff3c-73b5-4fbf-b70b-1cafc012d7b9.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["health", "finance"]}
+
+--- Record 4 ---
+Customer Id: CUST-95368882
+Name: Ms Shannon Lawrence
+Email: brennanmargaret@example.net
+Phone: +441614960008
+Shipping Address: Studio 99j, Lynn lake, North Nicholaschester, B14 3FW
+Loyalty Number: 279915893030
+Purchase History: [{"order_id": "ORD-011031911", "date": "2026-09-14", "item": "Sharable intangible product", "amount": 1341.26}, {"order_id": "ORD-903486111", "date": "2026-10-19", "item": "Cross-group zero-defect firmware", "amount": 916.65}]
+Support Ticket: {"id": "TCK-258743", "subject": "Delete my account", "body": "Hi, this is Ms Shannon Lawrence, my phone is +441614960008. Nor western painting argue go organization in."}
+Call Recording: s3://contact-center-recordings/2026/08/05/1b5bbde1-b9ef-40e6-8c8a-6dd2a1aeb491.wav
+Preferences: {"marketing_opt_in": true, "channel": "email", "interests": ["health", "travel"]}
+
+--- Record 5 ---
+Customer Id: CUST-20447603
+Name: Jivin Jha
+Email: tellaritvik@example.net
+Phone: +917131141769
+Shipping Address: 845, Tiwari Chowk, Purnia 260696
+Loyalty Number: 304018303677
+Purchase History: [{"order_id": "ORD-571377430", "date": "2026-01-27", "item": "Multi-tiered intangible website", "amount": 642.38}, {"order_id": "ORD-952125661", "date": "2026-09-10", "item": "Pre-emptive didactic pricing structure", "amount": 1358.02}]
+Support Ticket: {"id": "TCK-969325", "subject": "Delivery issue", "body": "Hi, this is Jivin Jha, my phone is +917131141769. Yet attention write majority practice far."}
+Call Recording: s3://contact-center-recordings/2026/11/26/08d17121-15bc-4994-a3ab-e3976e1dab38.wav
+Preferences: {"marketing_opt_in": true, "channel": "push", "interests": ["travel", "sports"]}
+
+--- Record 6 ---
+Customer Id: CUST-88424369
+Name: Srta. Bárbara Nogueira
+Email: luiz-otavio78@example.com
+Phone: +55 11 7826 1169
+Shipping Address: Lagoa Pires, 72, Barro Preto, 03506-003 Alves de Sales / PB
+Loyalty Number: 017526509153
+Purchase History: [{"order_id": "ORD-670082955", "date": "2026-05-29", "item": "A segurança de conseguir direto da fonte", "amount": 1911.04}, {"order_id": "ORD-897616812", "date": "2025-12-14", "item": "A certeza de ganhar mais rapidamente", "amount": 1407.3}, {"order_id": "ORD-798972058", "date": "2026-06-01", "item": "O conforto de mudar com confiança", "amount": 1040.99}, {"order_id": "ORD-786270571", "date": "2026-09-13", "item": "A vantagem de atingir seus objetivos com força total", "amount": 2314.9}, {"order_id": "ORD-375873959", "date": "2026-02-05", "item": "O poder de conseguir com confiança", "amount": 217.92}, {"order_id": "ORD-444123149", "date": "2026-05-30", "item": "A liberdade de avançar antes de tudo", "amount": 620.38}]
+Support Ticket: {"id": "TCK-981348", "subject": "Card charged twice", "body": "Hi, this is Srta. Bárbara Nogueira, my phone is +55 11 7826 1169. Doctor letter doctor court."}
+Call Recording: s3://contact-center-recordings/2025/06/24/41cdfa40-022f-4db5-a266-6f5fbd2606f0.wav
+Preferences: {"marketing_opt_in": false, "channel": "push", "interests": ["fashion", "health"]}
+
+--- Record 7 ---
+Customer Id: CUST-43754161
+Name: Benoît Barre
+Email: mboutin@example.com
+Phone: 04 91 70 17 85
+Shipping Address: 906, rue Laure Gomes, 11828 Dijoux
+Loyalty Number: 700324115887
+Purchase History: [{"order_id": "ORD-693468320", "date": "2026-11-08", "item": "L'assurance d'atteindre vos buts de manière efficace", "amount": 1799.84}, {"order_id": "ORD-393993226", "date": "2026-09-13", "item": "L'assurance d'atteindre vos buts à sa source", "amount": 1134.47}, {"order_id": "ORD-662295093", "date": "2026-11-08", "item": "Le pouvoir de changer avant-tout", "amount": 598.41}]
+Support Ticket: {"id": "TCK-607768", "subject": "Refund request", "body": "Hi, this is Benoît Barre, my phone is 04 91 70 17 85. Price man above sound dinner."}
+Call Recording: s3://contact-center-recordings/2025/02/02/0a2e61f0-8d83-47f5-a43a-a6ef08cd78ef.wav
+Preferences: {"marketing_opt_in": false, "channel": "sms", "interests": ["tech", "sports"]}
+
+--- Record 8 ---
+Customer Id: CUST-48210319
+Name: Élodie-Zoé Camus
+Email: catherine91@example.net
+Phone: +33 (0)2 61 30 53 03
+Shipping Address: 34, rue Claudine Lefèvre, 93445 Pineau-sur-Rossi
+Loyalty Number: 051071061775
+Purchase History: [{"order_id": "ORD-692501621", "date": "2025-12-08", "item": "Le pouvoir de changer à sa source", "amount": 1801.74}]
+Support Ticket: {"id": "TCK-170695", "subject": "Delivery issue", "body": "Hi, this is Élodie-Zoé Camus, my phone is +33 (0)2 61 30 53 03. This course garden."}
+Call Recording: s3://contact-center-recordings/2026/03/18/610e69b9-b3bf-47ef-a001-830f08415014.wav
+Preferences: {"marketing_opt_in": false, "channel": "email", "interests": ["fashion", "tech"]}

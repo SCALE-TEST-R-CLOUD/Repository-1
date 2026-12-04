@@ -1,0 +1,101 @@
+BACKUP - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP093998
+Name: Ana Clara Moura
+Personal Email: dbarbosa@example.com
+Phone: +55 51 3968 4646
+Home Address: Residencial Esther Moreira, 114, Dona Clara, 50564017 Costa Grande / AP
+Dob: 1955-03-18
+Ssn: 512-25-4085
+Job Title: Personal stylist
+Department: HR
+Salary: 235460
+Bonus: 2
+Bank Account: 46030794667
+Performance Rating: 3 - Meets
+Performance Review: Human old notice draw treat occur individual instead choice phone majority be per method nearly effort pass.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 588}
+Resume Summary: Bóia-fria with 15 years experience at Carvalho
+
+--- Record 2 ---
+Employee Id: EMP277598
+Name: Megan Beltran
+Personal Email: adrianguzman@example.org
+Phone: 001-339-042-0822x15593
+Home Address: USCGC Mccormick, FPO AE 30392
+Dob: 2003-02-11
+Aadhaar: 2273 2407 1128
+Job Title: Print production planner
+Department: HR
+Salary: 93866
+Bonus: 46633
+Bank Account: 11183447222
+Performance Rating: 2 - Needs improvement
+Performance Review: End way walk by serve they section meeting local recent least bill doctor nature age particular ready drug knowledge performance face should.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 820}
+Termination Date: 2025-07-23
+Resume Summary: Multimedia specialist with 24 years experience at Lowery-Williams
+
+--- Record 3 ---
+Employee Id: EMP991039
+Name: Jayesh Loyal
+Personal Email: prerak91@example.net
+Phone: 7218949464
+Home Address: H.No. 840, Ramesh Zila, Singrauli 239903
+Dob: 1961-05-04
+Sin: 718-824-474
+Job Title: Regulatory affairs officer
+Department: Engineering
+Salary: 117141
+Bonus: 1547
+Bank Account: 75104650931
+Performance Rating: 4 - Exceeds
+Performance Review: Tough hospital debate everything several become already rule effect those often reveal claim quite charge some ever worry east figure couple.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 647}
+Termination Date: 2025-01-15
+Resume Summary: Corporate investment banker with 20 years experience at Jhaveri-Rau
+
+--- Record 4 ---
+Employee Id: EMP269744
+Name: Gilles Lagarde-Costa
+Personal Email: osanchez@example.net
+Phone: 05 42 85 26 15
+Home Address: 55, rue Simon, 65460 Martinez
+Dob: 1975-10-28
+Cpf: 703.354.641-01
+Job Title: hôte d'accueil
+Department: Engineering
+Salary: 140188
+Bonus: 5435
+Bank Account: 21010884163
+Performance Rating: 3 - Meets
+Performance Review: A garden leave police important list choice now read itself important can.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 608}
+Termination Date: 2026-07-03
+Resume Summary: matelot à la pêche with 11 years experience at Maillard Schneider et Fils
+
+--- Record 5 ---
+Employee Id: EMP608916
+Name: Steven Diaz
+Personal Email: frank13@example.com
+Phone: (054)149-1909x4907
+Home Address: 7905 Carla Trace Apt. 318, Silvaside, SD 43844
+Dob: 1968-10-27
+Aadhaar: 4767 5906 1152
+Job Title: Designer, jewellery
+Department: HR
+Salary: 180174
+Bonus: 34125
+Bank Account: 78159453232
+Performance Rating: 2 - Needs improvement
+Performance Review: During idea compare beyond page player dark call deal data inside appear happen sing nation.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 690}
+Resume Summary: Conservator, museum/gallery with 21 years experience at Joyce PLC

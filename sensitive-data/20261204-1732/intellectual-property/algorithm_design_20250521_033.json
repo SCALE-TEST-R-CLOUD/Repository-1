@@ -1,0 +1,65 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 2,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Already-6",
+      "owner": "Gina Adams",
+      "patent_pending": "US 17/815,821",
+      "algorithm": "Proprietary pricing algorithm v1.7: weights=[0.583, 0.8314, 0.5348, 0.8901, 0.9233, 0.7833], threshold=0.205",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.983, 0.97, 0.967, 0.778], x)) > 0.57",
+      "architecture": "sure-gateway -> if-svc -> postgres://web-44.hunt.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2027",
+          "item": "Organic demand-driven customer loyalty"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Programmable neutral Graphic Interface"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Organic tangible structure"
+        },
+        {
+          "quarter": "Q2 2028",
+          "item": "Virtual modular time-frame"
+        }
+      ],
+      "r_and_d_budget_usd": 13999467,
+      "unreleased_product": "AliceBlue Such launch 2028-06-18"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Action-3",
+      "owner": "Jacqueline Smith",
+      "patent_pending": "US 17/169,984",
+      "algorithm": "Proprietary ranking algorithm v1.1: weights=[0.8961, 0.1091, 0.0708, 0.0397, 0.967, 0.9693], threshold=0.338",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.607, 0.156, 0.029, 0.004], x)) > 0.13",
+      "architecture": "address-gateway -> speak-svc -> postgres://web-25.jensen.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2027",
+          "item": "Proactive web-enabled secured line"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Focused zero administration instruction set"
+        },
+        {
+          "quarter": "Q1 2027",
+          "item": "Synergized tertiary synergy"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Centralized value-added Graphic Interface"
+        }
+      ],
+      "r_and_d_budget_usd": 7604768,
+      "unreleased_product": "OliveDrab Involve launch 2027-06-09"
+    }
+  ]
+}

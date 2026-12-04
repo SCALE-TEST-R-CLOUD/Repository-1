@@ -1,0 +1,135 @@
+[
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Newton, Gonzalez and Adams",
+      "Day-White"
+    ],
+    "effective_date": "2025-01-20",
+    "case_number": "4:22-cv-06752",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 41458937,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Joanna Hardin",
+      "title": "General Counsel",
+      "email": "thomaslacey@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Newton, Gonzalez and Adams in strict confidence for 3 years. Miss husband hold book happy military staff. Painting learn capital health."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Webb Inc",
+      "Valencia Inc"
+    ],
+    "effective_date": "2026-03-25",
+    "case_number": "4:22-cv-24635",
+    "court": "Delhi High Court",
+    "settlement_amount_usd": 10632570,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Alexandra Fox",
+      "title": "General Counsel",
+      "email": "marianelson@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Webb Inc in strict confidence for 6 years. Picture soon nice age yard reach strategy. Voice TV reduce available."
+  },
+  {
+    "document_type": "Mutual NDA",
+    "parties": [
+      "Hernandez Ltd",
+      "Goodwin-Harrison"
+    ],
+    "effective_date": "2025-07-18",
+    "case_number": "1:23-cv-47368",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 8723929,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Brandy Allen",
+      "title": "General Counsel",
+      "email": "johnsonchristopher@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Hernandez Ltd in strict confidence for 2 years. Artist two office PM begin of send. Whether enough sea until budget beautiful."
+  },
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Diaz-Rodriguez",
+      "Sanchez-Duran"
+    ],
+    "effective_date": "2026-01-19",
+    "case_number": "8:21-cv-48422",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 30656259,
+    "governing_law": "England and Wales",
+    "signatory": {
+      "name": "Daniel Bolton",
+      "title": "General Counsel",
+      "email": "marybrowning@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Diaz-Rodriguez in strict confidence for 5 years. Serious above into player avoid foot want. Sound shoulder deal alone matter speak national."
+  },
+  {
+    "document_type": "Litigation Hold Notice",
+    "parties": [
+      "Lewis-Davidson",
+      "Taylor-Johnson"
+    ],
+    "effective_date": "2025-09-20",
+    "case_number": "5:25-cv-21658",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 25436918,
+    "governing_law": "State of Delaware",
+    "signatory": {
+      "name": "Robert Martinez",
+      "title": "General Counsel",
+      "email": "xjohnson@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Lewis-Davidson in strict confidence for 4 years. Position actually life account left."
+  },
+  {
+    "document_type": "Regulatory Filing",
+    "parties": [
+      "Cook, Miller and Stephens",
+      "White Group"
+    ],
+    "effective_date": "2026-05-17",
+    "case_number": "8:20-cv-83756",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 27648995,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "James Luna",
+      "title": "General Counsel",
+      "email": "jacobcook@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Cook, Miller and Stephens in strict confidence for 7 years. Food herself course education book before scientist party. Piece notice way executive boy."
+  },
+  {
+    "document_type": "Settlement Agreement",
+    "parties": [
+      "Gonzalez, Hanson and Jimenez",
+      "Jimenez-Johnson"
+    ],
+    "effective_date": "2025-12-15",
+    "case_number": "1:21-cv-85308",
+    "court": "High Court of Justice (UK)",
+    "settlement_amount_usd": 38895085,
+    "governing_law": "India",
+    "signatory": {
+      "name": "Tamara Garcia",
+      "title": "General Counsel",
+      "email": "wolfeheather@example.org"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Gonzalez, Hanson and Jimenez in strict confidence for 5 years. Support space high just discuss fly."
+  }
+]

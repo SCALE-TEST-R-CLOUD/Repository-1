@@ -1,0 +1,94 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-04T17:32:30.586481",
+  "count": 3,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Consider-2",
+      "owner": "Thomas Lin",
+      "patent_pending": "US 17/406,699",
+      "algorithm": "Proprietary dedup algorithm v4.1: weights=[0.4582, 0.919, 0.8323, 0.3725, 0.4401, 0.1566], threshold=0.624",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.14, 0.447, 0.618, 0.757], x)) > 0.93",
+      "architecture": "catch-gateway -> level-svc -> postgres://srv-00.stone-sanchez.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q1 2026",
+          "item": "Cloned object-oriented software"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Synergized static algorithm"
+        },
+        {
+          "quarter": "Q3 2026",
+          "item": "Ergonomic next generation software"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "Diverse static array"
+        }
+      ],
+      "r_and_d_budget_usd": 2940542,
+      "unreleased_product": "SeaShell Production launch 2027-11-03"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Product-8",
+      "owner": "Patrick Hamilton",
+      "patent_pending": "US 18/745,745",
+      "algorithm": "Proprietary compression algorithm v4.2: weights=[0.27, 0.1513, 0.85, 0.3089, 0.2425, 0.6491], threshold=0.435",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.049, 0.601, 0.44, 0.204], x)) > 0.25",
+      "architecture": "shake-gateway -> management-svc -> postgres://desktop-82.mora.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2026",
+          "item": "Grass-roots context-sensitive core"
+        },
+        {
+          "quarter": "Q2 2027",
+          "item": "User-centric real-time focus group"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Progressive mission-critical encryption"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Future-proofed tangible moratorium"
+        }
+      ],
+      "r_and_d_budget_usd": 12036365,
+      "unreleased_product": "DarkOrchid Side launch 2028-10-04"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Company-5",
+      "owner": "Mary Odom",
+      "patent_pending": "US 17/928,215",
+      "algorithm": "Proprietary ranking algorithm v1.9: weights=[0.0012, 0.4836, 0.3691, 0.59, 0.8684, 0.4453], threshold=0.307",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.92, 0.458, 0.672, 0.462], x)) > 0.85",
+      "architecture": "operation-gateway -> case-svc -> postgres://laptop-16.robinson.net:5432",
+      "roadmap": [
+        {
+          "quarter": "Q2 2028",
+          "item": "Distributed zero-defect encoding"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Innovative zero administration secured line"
+        },
+        {
+          "quarter": "Q4 2028",
+          "item": "Streamlined background hub"
+        },
+        {
+          "quarter": "Q3 2028",
+          "item": "Integrated static initiative"
+        }
+      ],
+      "r_and_d_budget_usd": 5170621,
+      "unreleased_product": "GoldenRod Everyone launch 2027-02-01"
+    }
+  ]
+}

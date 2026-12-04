@@ -1,0 +1,243 @@
+EXTRACT - Children's Data
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Child Name: William Wright
+Date Of Birth: 2018-06-25
+Age: 12
+School: Garcia Elementary
+Grade: 2
+Student Id: STU5202277
+Online Username: rebecca2011
+Device Id: a7155b9d-ab1a-4723-b735-407779763413
+Guardian Name: Jennifer Wright
+Guardian Email: davismichael@example.org
+Guardian Phone: 354.080.9609
+Home Address: 921 Andrew Circle, Watsonburgh, YT M2Y5M6
+Allergies: none
+Parental Consent: True
+
+--- Record 2 ---
+Child Name: Dirk Wagenknecht-Flantz
+Date Of Birth: 2014-03-13
+Age: 12
+School: Finke Primary
+Grade: 4
+Student Id: STU2097826
+Online Username: heidemarie2011
+Device Id: c1f640ed-b5bc-4080-b4b6-857a6fc974dd
+Guardian Name: Rosita Wagenknecht-Flantz
+Guardian Email: clemensjaekel@example.org
+Guardian Phone: (09858) 16226
+Home Address: Ingeborg-Jessel-Weg 7/2, 11805 Borna
+Allergies: lactose
+Parental Consent: True
+
+--- Record 3 ---
+Child Name: Raul Luz
+Date Of Birth: 2019-04-24
+Age: 4
+School: Ribeiro Primary
+Grade: 4
+Student Id: STU2403924
+Online Username: emilly2013
+Device Id: 51eb4546-30fa-4842-805e-8f3096c71f8e
+Guardian Name: Natália da Luz
+Guardian Email: moreiralucas@example.net
+Guardian Phone: 61 8778-0387
+Home Address: Condomínio Campos, 928, Petropolis, 07859-965 Almeida Verde / BA
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 4 ---
+Child Name: Richard Buisson
+Date Of Birth: 2020-02-12
+Age: 7
+School: Vaillant Academy
+Grade: 6
+Student Id: STU0575031
+Online Username: david2012
+Device Id: 3d4163a7-08a8-47dd-a964-addd0f404433
+Guardian Name: Nathalie Buisson
+Guardian Email: bseguin@example.net
+Guardian Phone: 0584453344
+Home Address: 36, rue Auger, 78742 Mendèsboeuf
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 5 ---
+Child Name: Donald Taylor
+Date Of Birth: 2020-01-19
+Age: 5
+School: Taylor Public School
+Grade: 6
+Student Id: STU1237311
+Online Username: norman2010
+Device Id: 3e08b027-97dd-4a9c-bcf1-04fc13976e3a
+Guardian Name: Mrs Irene Taylor
+Guardian Email: epowell@example.com
+Guardian Phone: (0161) 496 0175
+Home Address: 981 Donald ramp, Roseborough, NP3W 5LH
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 6 ---
+Child Name: Daniela Tintzmann
+Date Of Birth: 2017-04-21
+Age: 6
+School: Mies Primary
+Grade: 4
+Student Id: STU8550168
+Online Username: ivonne2016
+Device Id: 6b551969-77ec-4304-9951-5fbf1083bfd4
+Guardian Name: Herr Karl-Ludwig Tintzmann
+Guardian Email: junckelmar@example.com
+Guardian Phone: +49 (0) 9471 756086
+Home Address: Beatrix-Mälzer-Platz 5, 22368 Rochlitz
+Allergies: none
+Parental Consent: False
+
+--- Record 7 ---
+Child Name: Suhana Biswas
+Date Of Birth: 2016-11-17
+Age: 7
+School: Bhatti Primary
+Grade: 6
+Student Id: STU1679700
+Online Username: aniruddh2010
+Device Id: a347c074-9830-4f37-9416-63f0909805a4
+Guardian Name: Prisha Biswas
+Guardian Email: krish98@example.org
+Guardian Phone: +911152571805
+Home Address: 95/272, Zachariah Circle, Panchkula 333855
+Allergies: peanuts
+Parental Consent: False
+
+--- Record 8 ---
+Child Name: Tammy Hale
+Date Of Birth: 2015-03-06
+Age: 10
+School: Martinez Public School
+Grade: 4
+Student Id: STU5457693
+Online Username: debra2018
+Device Id: 762790c0-6280-4e3a-887b-42b5db03c0d3
+Guardian Name: Jamie Hale
+Guardian Email: dgraham@example.net
+Guardian Phone: 165-822-1329
+Home Address: 5016 Emily Lodge Apt. 481, Kimberlyhaven, CA 13029
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 9 ---
+Child Name: Sarah Stokes
+Date Of Birth: 2015-03-18
+Age: 9
+School: Short Public School
+Grade: 7
+Student Id: STU1841173
+Online Username: mary2016
+Device Id: e43c2421-23f7-493e-97b4-29b97541ce88
+Guardian Name: Jeffrey Stokes
+Guardian Email: pwalker@example.com
+Guardian Phone: 001-003-232-7278x49921
+Home Address: 580 Hunter Valleys Suite 218, Johnsonborough, AK 50348
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 10 ---
+Child Name: Kathleen Atkinson
+Date Of Birth: 2015-05-02
+Age: 9
+School: Lynch Academy
+Grade: 4
+Student Id: STU3338621
+Online Username: glenn2020
+Device Id: 6c2e251c-8a0c-4343-b381-79c6a9648dba
+Guardian Name: Diana Atkinson
+Guardian Email: leannekhan@example.net
+Guardian Phone: (0306) 9990061
+Home Address: Flat 80, Patel radial, Edwardsburgh, L79 0TU
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 11 ---
+Child Name: Jean Leconte
+Date Of Birth: 2016-04-22
+Age: 10
+School: Camus Primary
+Grade: 1
+Student Id: STU0156806
+Online Username: christophe2013
+Device Id: ea107070-c6fb-4306-af8d-7b654fb1b0bf
+Guardian Name: Sébastien Leconte
+Guardian Email: tristandias@example.org
+Guardian Phone: +33 4 73 82 81 68
+Home Address: 954, rue Chantal Giraud, 62853 Saint Théodore-la-Forêt
+Allergies: lactose
+Parental Consent: False
+
+--- Record 12 ---
+Child Name: Sophie Ruppert
+Date Of Birth: 2021-06-29
+Age: 10
+School: Pölitz Elementary
+Grade: 4
+Student Id: STU8813905
+Online Username: melissa2019
+Device Id: 0646d007-d400-41ee-90cb-1ef42e9a6668
+Guardian Name: Senta Ruppert
+Guardian Email: christianereichmann@example.net
+Guardian Phone: (08810) 91241
+Home Address: Ria-Hofmann-Gasse 56, 17720 Osterburg
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 13 ---
+Child Name: Ludwina MBA.
+Date Of Birth: 2022-06-18
+Age: 8
+School: Rose Academy
+Grade: 3
+Student Id: STU5335185
+Online Username: joseph2012
+Device Id: 3380e01c-03ea-4efb-a388-1ee090351752
+Guardian Name: Romy Drewes MBA.
+Guardian Email: wiekgerolf@example.net
+Guardian Phone: (09838) 20370
+Home Address: Buttegasse 0/7, 36724 Weimar
+Allergies: lactose
+Parental Consent: False
+
+--- Record 14 ---
+Child Name: Lisa Lane
+Date Of Birth: 2016-04-28
+Age: 10
+School: Goodwin Primary
+Grade: 1
+Student Id: STU5200657
+Online Username: seth2017
+Device Id: 35d9a7cf-e088-4f08-bcd5-d8a48b3421db
+Guardian Name: Elizabeth Lane
+Guardian Email: meghan24@example.org
+Guardian Phone: 787-652-2067
+Home Address: 951 Decker Centers Suite 963, Christinaport, NL T9B 4Y3
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 15 ---
+Child Name: Lagan Amble
+Date Of Birth: 2016-09-06
+Age: 10
+School: Dutta Public School
+Grade: 5
+Student Id: STU6433245
+Online Username: diya2018
+Device Id: 4a0c98d3-ca34-4508-b4fd-44817c0c6a8a
+Guardian Name: Anaya Amble
+Guardian Email: arhaankrishnan@example.com
+Guardian Phone: 2246083258
+Home Address: 52/325, Mandal Road, Pimpri-Chinchwad 526211
+Allergies: peanuts
+Parental Consent: False

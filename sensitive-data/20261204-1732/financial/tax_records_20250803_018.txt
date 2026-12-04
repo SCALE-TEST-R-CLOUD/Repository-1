@@ -1,0 +1,228 @@
+REPORT - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 15
+============================================================
+
+--- Record 1 ---
+Cardholder: Dipl.-Ing. Gerard Kade MBA.
+Card Brand: Discover
+Card Number: 6011288764002874
+Expiry: 12/31
+Cvv: 696
+Pin: 8561
+Bank Account Number: 1924960351
+Routing Number Aba: 023240669
+Iban: GB62KZBO96586293668435
+Swift Bic: NNYYLVCV
+Tax Id: 50-7808260
+Transactions: [{"date": "2026-08-11", "merchant": "Reinhardt e.G.", "amount": 625.94, "currency": "USD"}, {"date": "2026-09-24", "merchant": "Weinhold", "amount": 3908.31, "currency": "USD"}, {"date": "2026-10-10", "merchant": "Rosemann Ritter KGaA", "amount": 3816.62, "currency": "INR"}]
+Annual Income: 423754
+
+--- Record 2 ---
+Cardholder: Ishita Chokshi
+Card Brand: Amex
+Card Number: 3716 0772 6067 203
+Expiry: 05/27
+Cvv: 3834
+Pin: 0667
+Bank Account Number: 11903528269
+Routing Number Aba: 022785798
+Iban: GB50QMBJ92720228978792
+Swift Bic: TNLAQNTE
+Tax Id: IYQPO7243W
+Transactions: [{"date": "2026-11-23", "merchant": "Kurian, Dewan and Ramesh", "amount": 1164.92, "currency": "INR"}, {"date": "2026-08-19", "merchant": "Desai, Sane and Mangat", "amount": 1520.86, "currency": "BRL"}]
+Annual Income: 265744
+
+--- Record 3 ---
+Cardholder: Ana Laura Carvalho
+Card Brand: Mastercard
+Card Number: 5368 8668 2497 2706
+Expiry: 09/29
+Cvv: 645
+Pin: 7891
+Bank Account Number: 8274362274
+Routing Number Aba: 102012200
+Iban: GB94HSTE81228533483758
+Swift Bic: PGNBDK3Q
+Tax Id: NUDPT6899M
+Transactions: [{"date": "2026-09-30", "merchant": "Rezende Oliveira - EI", "amount": 418.61, "currency": "INR"}, {"date": "2026-11-30", "merchant": "Rezende S/A", "amount": 967.99, "currency": "GBP"}, {"date": "2026-10-15", "merchant": "Azevedo", "amount": 1791.16, "currency": "USD"}, {"date": "2026-11-13", "merchant": "Oliveira S.A.", "amount": 4433.18, "currency": "USD"}, {"date": "2026-08-22", "merchant": "da Paz", "amount": 1881.16, "currency": "EUR"}]
+Annual Income: 253700
+
+--- Record 4 ---
+Cardholder: Ana Vitória Duarte
+Card Brand: Discover
+Card Number: 6011180090088851
+Expiry: 07/28
+Cvv: 965
+Pin: 4015
+Bank Account Number: 13310511142
+Routing Number Aba: 120135499
+Iban: GB21NXLZ18022766484331
+Swift Bic: ZALHQUA3
+Tax Id: FYXPO7482S
+Transactions: [{"date": "2026-11-10", "merchant": "Cunha", "amount": 3945.38, "currency": "BRL"}, {"date": "2026-11-06", "merchant": "Souza - EI", "amount": 2947.21, "currency": "USD"}]
+Annual Income: 159533
+
+--- Record 5 ---
+Cardholder: Michele Lee
+Card Brand: Amex
+Card Number: 3717 4828 3994 536
+Expiry: 08/26
+Cvv: 2848
+Pin: 7003
+Bank Account Number: 20852486603
+Routing Number Aba: 050452475
+Iban: GB86QMOC22429000786478
+Swift Bic: ZFVKLJ52
+Tax Id: WUEPI4961X
+Transactions: [{"date": "2026-10-17", "merchant": "Baker-Snow", "amount": 2426.62, "currency": "BRL"}, {"date": "2026-11-21", "merchant": "Wilkinson and Sons", "amount": 3189.6, "currency": "GBP"}, {"date": "2026-09-22", "merchant": "Roberts LLC", "amount": 410.11, "currency": "USD"}]
+Annual Income: 191088
+
+--- Record 6 ---
+Cardholder: Madhav Ram
+Card Brand: Discover
+Card Number: 6011 0015 5121 3004
+Expiry: 01/28
+Cvv: 688
+Pin: 5521
+Bank Account Number: 7143879581
+Routing Number Aba: 040449566
+Iban: GB30BPBL45445297299362
+Swift Bic: RGVVXQ8C
+Tax Id: KZGPM2866A
+Transactions: [{"date": "2026-11-03", "merchant": "Badami LLC", "amount": 4286.15, "currency": "EUR"}, {"date": "2026-11-25", "merchant": "Sachdev PLC", "amount": 2328.96, "currency": "GBP"}, {"date": "2026-09-05", "merchant": "Yogi-Sodhi", "amount": 1974.03, "currency": "BRL"}, {"date": "2026-10-06", "merchant": "Dua-Brahmbhatt", "amount": 1948.2, "currency": "EUR"}]
+Annual Income: 54511
+
+--- Record 7 ---
+Cardholder: Phillip Evans
+Card Brand: Amex
+Card Number: 3733 0466 4214 686
+Expiry: 02/31
+Cvv: 7978
+Pin: 9626
+Bank Account Number: 4166102149
+Routing Number Aba: 042845362
+Iban: GB14CHSY88703712382731
+Swift Bic: DHRKKQU9
+Tax Id: 55-8282673
+Transactions: [{"date": "2026-10-11", "merchant": "Vaughan-Gray", "amount": 1154.63, "currency": "GBP"}, {"date": "2026-11-19", "merchant": "Cain, Cox and Davis", "amount": 2392.53, "currency": "EUR"}]
+Annual Income: 283263
+
+--- Record 8 ---
+Cardholder: Danielle Johnson
+Card Brand: Visa
+Card Number: 4919654512161221
+Expiry: 03/30
+Cvv: 420
+Pin: 0158
+Bank Account Number: 23061217812
+Routing Number Aba: 031194105
+Iban: GB54YLZY86782545330419
+Swift Bic: MLNXFEWC
+Tax Id: 123-56-3938
+Transactions: [{"date": "2026-11-22", "merchant": "Wilkins, Sandoval and Williams", "amount": 1438.45, "currency": "GBP"}, {"date": "2026-11-08", "merchant": "Reed, Gardner and Kim", "amount": 2739.54, "currency": "USD"}, {"date": "2026-11-07", "merchant": "Morris-Herrera", "amount": 4674.3, "currency": "BRL"}, {"date": "2026-10-12", "merchant": "Campbell-Jones", "amount": 3924.26, "currency": "INR"}, {"date": "2026-10-18", "merchant": "Combs, Weber and Anderson", "amount": 2758.56, "currency": "USD"}]
+Annual Income: 318071
+
+--- Record 9 ---
+Cardholder: Juan Payne
+Card Brand: RuPay
+Card Number: 6521 1811 9650 6690
+Expiry: 12/31
+Cvv: 741
+Pin: 7572
+Bank Account Number: 5982841489
+Routing Number Aba: 068452865
+Iban: GB65PCXS61860388148039
+Swift Bic: YNSWUA3W
+Tax Id: 35-8350767
+Transactions: [{"date": "2026-11-08", "merchant": "Richard Group", "amount": 2442.95, "currency": "INR"}, {"date": "2026-11-21", "merchant": "Rodriguez, Nash and Dean", "amount": 3342.51, "currency": "USD"}, {"date": "2026-11-14", "merchant": "Johnson Ltd", "amount": 3014.44, "currency": "EUR"}, {"date": "2026-10-29", "merchant": "Pratt-Roberts", "amount": 3778.43, "currency": "GBP"}, {"date": "2026-09-21", "merchant": "Jacobs-Reyes", "amount": 4147.86, "currency": "BRL"}]
+Annual Income: 148860
+
+--- Record 10 ---
+Cardholder: Dr Amber Cox
+Card Brand: Visa
+Card Number: 4988360270771245
+Expiry: 09/26
+Cvv: 754
+Pin: 3865
+Bank Account Number: 4763787414
+Routing Number Aba: 049601282
+Iban: GB53MFNX75843195967287
+Swift Bic: OOLEMPAC
+Tax Id: OPBPQ5020M
+Transactions: [{"date": "2026-08-15", "merchant": "Dyer Group", "amount": 3921.76, "currency": "BRL"}, {"date": "2026-08-27", "merchant": "Middleton LLC", "amount": 3744.09, "currency": "GBP"}, {"date": "2026-09-21", "merchant": "Doyle, Andrews and Dawson", "amount": 3139.92, "currency": "EUR"}]
+Annual Income: 344096
+
+--- Record 11 ---
+Cardholder: Joshua Joyce
+Card Brand: Discover
+Card Number: 6011624875044324
+Expiry: 03/28
+Cvv: 311
+Pin: 0694
+Bank Account Number: 337638073745
+Routing Number Aba: 078449758
+Iban: GB67XLLO32752522184968
+Swift Bic: IFZCZY2L
+Tax Id: 239-33-4716
+Transactions: [{"date": "2026-09-05", "merchant": "Osborne, Johnson and Pineda", "amount": 4665.67, "currency": "EUR"}]
+Annual Income: 186575
+
+--- Record 12 ---
+Cardholder: Ing. Fatima Wohlgemut
+Card Brand: Discover
+Card Number: 6011662484601837
+Expiry: 05/30
+Cvv: 557
+Pin: 0293
+Bank Account Number: 21692254687
+Routing Number Aba: 060789662
+Iban: GB22KFHE02840047405497
+Swift Bic: ENESMUMQ
+Tax Id: 67-2745537
+Transactions: [{"date": "2026-09-10", "merchant": "Langern AG & Co. KGaA", "amount": 4086.86, "currency": "EUR"}]
+Annual Income: 365833
+
+--- Record 13 ---
+Cardholder: Juliana Cardoso
+Card Brand: RuPay
+Card Number: 6521786437759534
+Expiry: 10/29
+Cvv: 230
+Pin: 7739
+Bank Account Number: 32503547817
+Routing Number Aba: 048540687
+Iban: GB96OTDB18087318178698
+Swift Bic: ZVQHMHTO
+Tax Id: 56-4615659
+Transactions: [{"date": "2026-11-17", "merchant": "Lopes S/A", "amount": 1201.08, "currency": "GBP"}, {"date": "2026-09-11", "merchant": "Costa", "amount": 1203.95, "currency": "USD"}, {"date": "2026-08-11", "merchant": "Gomes - EI", "amount": 2247.33, "currency": "INR"}]
+Annual Income: 209796
+
+--- Record 14 ---
+Cardholder: Yasmin Sachar
+Card Brand: Mastercard
+Card Number: 5225634529295580
+Expiry: 08/31
+Cvv: 794
+Pin: 5961
+Bank Account Number: 630828808384
+Routing Number Aba: 107277202
+Iban: GB64XMZD87455541161801
+Swift Bic: MLUJSFND
+Tax Id: UDTPF1486U
+Transactions: [{"date": "2026-08-29", "merchant": "Ben-Gola", "amount": 4412.36, "currency": "USD"}, {"date": "2026-09-19", "merchant": "Ramanathan Inc", "amount": 3412.22, "currency": "EUR"}, {"date": "2026-08-09", "merchant": "Deep and Sons", "amount": 842.08, "currency": "USD"}, {"date": "2026-11-13", "merchant": "Konda-Sankaran", "amount": 27.46, "currency": "GBP"}, {"date": "2026-09-17", "merchant": "Dewan, Hans and Kata", "amount": 3941.96, "currency": "GBP"}]
+Annual Income: 30492
+
+--- Record 15 ---
+Cardholder: Morgan Bailey
+Card Brand: Discover
+Card Number: 6011 2776 5150 3276
+Expiry: 02/31
+Cvv: 398
+Pin: 1938
+Bank Account Number: 71271650255
+Routing Number Aba: 095241434
+Iban: GB45TUAS87199231657277
+Swift Bic: WAFRKVDK
+Tax Id: 57-3745391
+Transactions: [{"date": "2026-09-07", "merchant": "Ward, Kent and Bradford", "amount": 4489.57, "currency": "BRL"}, {"date": "2026-11-02", "merchant": "Young Group", "amount": 4012.75, "currency": "BRL"}, {"date": "2026-09-23", "merchant": "Merritt, Maldonado and Andrews", "amount": 3535.93, "currency": "BRL"}]
+Annual Income: 387169

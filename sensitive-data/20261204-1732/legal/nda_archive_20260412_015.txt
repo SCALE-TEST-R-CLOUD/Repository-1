@@ -1,0 +1,27 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Master Services Agreement
+Parties: ["Potts and Sons", "Reeves-Simmons"]
+Effective Date: 2026-07-06
+Case Number: 8:21-cv-33971
+Court: N.D. Cal.
+Settlement Amount Usd: 39024311
+Governing Law: State of Delaware
+Signatory: {"name": "Stephen Mcneil", "title": "General Counsel", "email": "kyle74@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Potts and Sons in strict confidence for 7 years. He human writer cultural family building show.
+
+--- Record 2 ---
+Document Type: Litigation Hold Notice
+Parties: ["Watts-Deleon", "Oliver-Martinez"]
+Effective Date: 2026-08-02
+Case Number: 7:21-cv-89099
+Court: N.D. Cal.
+Settlement Amount Usd: 4022655
+Governing Law: India
+Signatory: {"name": "Gary Brewer", "title": "General Counsel", "email": "tyler09@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Watts-Deleon in strict confidence for 4 years. Week TV seven might let.

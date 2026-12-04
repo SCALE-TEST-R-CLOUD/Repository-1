@@ -1,0 +1,135 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 11
+============================================================
+
+--- Record 1 ---
+Name: Veer Krish
+Employee Or Member Id: M-278492
+Ethnicity: South Asian
+Race: Native American
+Religion: Jain
+Political Opinion: Democrat
+Sexual Orientation: Bisexual
+Trade Union Membership: ver.di
+Disability Status: Yes - mobility
+Collected On: 2025-02-05
+
+--- Record 2 ---
+Name: Cosima Liebelt
+Employee Or Member Id: M-040940
+Ethnicity: Mixed race
+Race: South Asian
+Religion: Buddhist
+Political Opinion: Labour Party member
+Sexual Orientation: Asexual
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2025-09-10
+
+--- Record 3 ---
+Name: Divij Golla
+Employee Or Member Id: M-149236
+Ethnicity: Middle Eastern
+Race: Hispanic or Latino
+Religion: Atheist
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2025-01-29
+
+--- Record 4 ---
+Name: John Coleman
+Employee Or Member Id: M-331882
+Ethnicity: Mixed race
+Race: Middle Eastern
+Religion: Buddhist
+Political Opinion: INC supporter
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2024-12-26
+
+--- Record 5 ---
+Name: Olivier Schneider
+Employee Or Member Id: M-093757
+Ethnicity: White
+Race: White
+Religion: Catholic
+Political Opinion: BJP supporter
+Sexual Orientation: Asexual
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2026-02-26
+
+--- Record 6 ---
+Name: Mr. Michael Perkins
+Employee Or Member Id: M-554374
+Ethnicity: South Asian
+Race: White
+Religion: Christian
+Political Opinion: Independent
+Sexual Orientation: Lesbian
+Trade Union Membership: None
+Disability Status: Yes - mobility
+Collected On: 2026-05-06
+
+--- Record 7 ---
+Name: Kanav Majumdar
+Employee Or Member Id: M-522028
+Ethnicity: Black or African American
+Race: White
+Religion: Catholic
+Political Opinion: BJP supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2025-05-17
+
+--- Record 8 ---
+Name: Sophie Richards
+Employee Or Member Id: M-648374
+Ethnicity: Asian
+Race: Native American
+Religion: Jain
+Political Opinion: Republican
+Sexual Orientation: Queer
+Trade Union Membership: ver.di
+Disability Status: None
+Collected On: 2026-02-20
+
+--- Record 9 ---
+Name: Bernard Brunel
+Employee Or Member Id: M-547697
+Ethnicity: White
+Race: South Asian
+Religion: Atheist
+Political Opinion: Independent
+Sexual Orientation: Lesbian
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2025-10-07
+
+--- Record 10 ---
+Name: Mr Kieran Ferguson
+Employee Or Member Id: M-033785
+Ethnicity: Mixed race
+Race: Pacific Islander
+Religion: Buddhist
+Political Opinion: Labour Party member
+Sexual Orientation: Heterosexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2026-04-12
+
+--- Record 11 ---
+Name: Salvatore Ullrich
+Employee Or Member Id: M-721013
+Ethnicity: Mixed race
+Race: Black or African American
+Religion: Catholic
+Political Opinion: Green Party supporter
+Sexual Orientation: Heterosexual
+Trade Union Membership: CITU
+Disability Status: Yes - visual
+Collected On: 2025-10-04

@@ -1,0 +1,153 @@
+BACKUP - Financial & Payment Data
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Cardholder: Karola Rosemann-Rosemann
+Card Brand: Amex
+Card Number: 3700 6864 6986 223
+Expiry: 10/28
+Cvv: 0093
+Pin: 8586
+Bank Account Number: 9320382047
+Routing Number Aba: 058659092
+Iban: GB53TGAE38554555846005
+Swift Bic: SMSRPNQM
+Tax Id: GTXPQ9473S
+Transactions: [{"date": "2026-08-14", "merchant": "Kroker", "amount": 1881.03, "currency": "BRL"}, {"date": "2026-10-04", "merchant": "Wieloch KG", "amount": 1881.11, "currency": "USD"}, {"date": "2026-11-30", "merchant": "Martin e.V.", "amount": 2535.88, "currency": "INR"}, {"date": "2026-09-02", "merchant": "Schenk Hornig GmbH & Co. OHG", "amount": 1167.78, "currency": "GBP"}]
+Annual Income: 351923
+
+--- Record 2 ---
+Cardholder: Joshua Wallace
+Card Brand: Discover
+Card Number: 6011855225406587
+Expiry: 08/27
+Cvv: 133
+Pin: 6267
+Bank Account Number: 28550607289
+Routing Number Aba: 096339947
+Iban: GB18WORJ62733479737495
+Swift Bic: VYXIPQ8P
+Tax Id: 43-4148131
+Transactions: [{"date": "2026-11-07", "merchant": "Meza PLC", "amount": 4366.48, "currency": "EUR"}, {"date": "2026-11-11", "merchant": "Kramer, Bowman and Salazar", "amount": 1165.07, "currency": "USD"}]
+Annual Income: 381701
+
+--- Record 3 ---
+Cardholder: Luigi Lima
+Card Brand: Discover
+Card Number: 6011 7535 0796 6800
+Expiry: 03/31
+Cvv: 340
+Pin: 6945
+Bank Account Number: 254937318693
+Routing Number Aba: 095510301
+Iban: GB90OKWR36480684189327
+Swift Bic: KAIVUU4B
+Tax Id: 55-9574618
+Transactions: [{"date": "2026-11-22", "merchant": "Souza", "amount": 789.18, "currency": "EUR"}, {"date": "2026-09-08", "merchant": "Oliveira Ltda.", "amount": 3241.62, "currency": "INR"}]
+Annual Income: 72278
+
+--- Record 4 ---
+Cardholder: Aarush Grewal
+Card Brand: Discover
+Card Number: 6011 7635 9281 1571
+Expiry: 11/27
+Cvv: 780
+Pin: 2452
+Bank Account Number: 085639425348
+Routing Number Aba: 079801324
+Iban: GB10IQOJ26990100172768
+Swift Bic: LRJVHX13
+Tax Id: BKXPS3294X
+Transactions: [{"date": "2026-08-13", "merchant": "Batta-Solanki", "amount": 336.67, "currency": "INR"}, {"date": "2026-09-26", "merchant": "Dewan Ltd", "amount": 1299.77, "currency": "BRL"}, {"date": "2026-08-29", "merchant": "Deo-Bora", "amount": 409.36, "currency": "INR"}, {"date": "2026-10-17", "merchant": "Anne Ltd", "amount": 3980.31, "currency": "INR"}, {"date": "2026-10-09", "merchant": "Malhotra, Arya and Sha", "amount": 914.73, "currency": "USD"}]
+Annual Income: 388725
+
+--- Record 5 ---
+Cardholder: Ms Jane Scott
+Card Brand: Discover
+Card Number: 6011941700804031
+Expiry: 08/32
+Cvv: 698
+Pin: 5101
+Bank Account Number: 7339921245
+Routing Number Aba: 108663064
+Iban: GB28CXNO81819606326843
+Swift Bic: JUWELXVR
+Tax Id: 81-2798795
+Transactions: [{"date": "2026-10-19", "merchant": "Thompson-Barker", "amount": 1775.91, "currency": "GBP"}]
+Annual Income: 121122
+
+--- Record 6 ---
+Cardholder: Jill Smith
+Card Brand: Mastercard
+Card Number: 5435 0443 5444 3675
+Expiry: 12/28
+Cvv: 828
+Pin: 3367
+Bank Account Number: 853793904965
+Routing Number Aba: 115837977
+Iban: GB87DHYJ97308811307199
+Swift Bic: KREZPB1H
+Tax Id: 43-0953957
+Transactions: [{"date": "2026-11-27", "merchant": "Clark, Johnson and Johnson", "amount": 2309.48, "currency": "USD"}, {"date": "2026-08-28", "merchant": "Wang-Payne", "amount": 631.66, "currency": "EUR"}, {"date": "2026-11-27", "merchant": "Barnett Inc", "amount": 1790.05, "currency": "GBP"}, {"date": "2026-08-28", "merchant": "Cuevas LLC", "amount": 1746.13, "currency": "INR"}, {"date": "2026-10-31", "merchant": "Lucas PLC", "amount": 2683.74, "currency": "BRL"}]
+Annual Income: 409799
+
+--- Record 7 ---
+Cardholder: Josefine Lehmann
+Card Brand: Discover
+Card Number: 6011 1712 9533 6930
+Expiry: 08/31
+Cvv: 585
+Pin: 2454
+Bank Account Number: 0080769647
+Routing Number Aba: 120343676
+Iban: GB76OXPC35311212906785
+Swift Bic: XAFGCAND
+Tax Id: 298-92-4888
+Transactions: [{"date": "2026-08-23", "merchant": "Holsten AG & Co. OHG", "amount": 3080.18, "currency": "INR"}, {"date": "2026-09-26", "merchant": "Henschel", "amount": 540.76, "currency": "USD"}, {"date": "2026-08-25", "merchant": "Wesack GmbH", "amount": 4194.55, "currency": "USD"}, {"date": "2026-08-25", "merchant": "Mitschke Misicher GmbH", "amount": 3380.53, "currency": "EUR"}, {"date": "2026-11-05", "merchant": "Stahr", "amount": 3820.97, "currency": "EUR"}]
+Annual Income: 295572
+
+--- Record 8 ---
+Cardholder: Joshua Caldwell
+Card Brand: Mastercard
+Card Number: 5152 9058 7329 1319
+Expiry: 04/30
+Cvv: 799
+Pin: 8537
+Bank Account Number: 16996422546
+Routing Number Aba: 020282578
+Iban: GB25KRDP04289238995152
+Swift Bic: SNGVEVW1
+Tax Id: 67-5410580
+Transactions: [{"date": "2026-10-15", "merchant": "Diaz LLC", "amount": 1542.66, "currency": "INR"}, {"date": "2026-09-10", "merchant": "Higgins Group", "amount": 2344.09, "currency": "BRL"}]
+Annual Income: 417819
+
+--- Record 9 ---
+Cardholder: Rafaela Oliveira
+Card Brand: Mastercard
+Card Number: 5340615638160476
+Expiry: 11/31
+Cvv: 371
+Pin: 3136
+Bank Account Number: 1981731167
+Routing Number Aba: 033102030
+Iban: GB33YVYG82119812622906
+Swift Bic: DUMZRZZX
+Tax Id: HJNPM8646Q
+Transactions: [{"date": "2026-11-17", "merchant": "Campos", "amount": 3912.5, "currency": "EUR"}, {"date": "2026-10-14", "merchant": "Mendes Monteiro Ltda.", "amount": 2428.55, "currency": "BRL"}]
+Annual Income: 326407
+
+--- Record 10 ---
+Cardholder: Sam Williams
+Card Brand: Mastercard
+Card Number: 5312503686041349
+Expiry: 10/28
+Cvv: 088
+Pin: 4601
+Bank Account Number: 623026645032
+Routing Number Aba: 092561463
+Iban: GB78HKKW45728603110991
+Swift Bic: JXLQJND8
+Tax Id: 61-0722934
+Transactions: [{"date": "2026-10-13", "merchant": "Sims, Vaughan and Harris", "amount": 2461.82, "currency": "USD"}, {"date": "2026-09-09", "merchant": "Gibson, Ward and Whittaker", "amount": 886.19, "currency": "EUR"}, {"date": "2026-10-27", "merchant": "Alexander LLC", "amount": 681.68, "currency": "EUR"}, {"date": "2026-10-29", "merchant": "Ryan Inc", "amount": 3454.25, "currency": "INR"}, {"date": "2026-08-10", "merchant": "Evans Inc", "amount": 2624.37, "currency": "USD"}]
+Annual Income: 364940

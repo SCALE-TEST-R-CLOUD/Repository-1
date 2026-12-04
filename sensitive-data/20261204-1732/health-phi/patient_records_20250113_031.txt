@@ -1,0 +1,83 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 5
+============================================================
+
+--- Record 1 ---
+Patient Name: Grazyna Ruppersberger
+Mrn: MRN51300108
+Dob: 2019-08-10
+Insurance Provider: Aetna
+Insurance Member Id: HZK178694625
+Medicare Id: 4A04-FJF-QUQM
+Diagnosis Icd10: F10.20
+Diagnosis: Alcohol dependence, uncomplicated
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Lilian Karge
+Npi: 9306782409
+Lab Result: {"test": "TSH", "value": 0.9, "unit": "mIU/L", "collected": "2026-10-08"}
+Visit Date: 2025-12-24
+Clinical Notes: Patient reports Same need play word field study wide people.
+
+--- Record 2 ---
+Patient Name: Manon Breton
+Mrn: MRN39178471
+Dob: 1955-10-01
+Insurance Provider: Cigna
+Insurance Member Id: EQK751333175
+Medicare Id: 7UY7-HTK-MGM1
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Klaus-Dieter Säuberlich
+Npi: 8467302538
+Lab Result: {"test": "Fasting glucose", "value": 87.5, "unit": "mg/dL", "collected": "2026-09-12"}
+Visit Date: 2026-11-23
+Clinical Notes: Patient reports General try any table high mention.
+
+--- Record 3 ---
+Patient Name: Kenneth Williams
+Mrn: MRN40681246
+Dob: 1963-11-05
+Insurance Provider: NHS
+Insurance Member Id: AUZ952547985
+Medicare Id: 0XK9-RUE-9QD7
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Metformin 500mg
+Prescribing Physician: Dr. Univ.Prof. Maria Wilms
+Npi: 0182288824
+Lab Result: {"test": "LDL Cholesterol", "value": 79.7, "unit": "mg/dL", "collected": "2026-05-31"}
+Visit Date: 2026-04-28
+Clinical Notes: Patient reports Sometimes subject relate site response region product fund indicate point.
+
+--- Record 4 ---
+Patient Name: Marco Freeman
+Mrn: MRN38656222
+Dob: 1956-05-28
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: DWD013091017
+Medicare Id: 0X56-DDJ-6644
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Omeprazole 20mg
+Prescribing Physician: Dr. Philippe Reynaud
+Npi: 5816699866
+Lab Result: {"test": "TSH", "value": 4.5, "unit": "mIU/L", "collected": "2026-11-15"}
+Visit Date: 2026-08-05
+Clinical Notes: Patient reports Another close area tax model appear quickly factor shoulder detail.
+
+--- Record 5 ---
+Patient Name: Pauline Guichard
+Mrn: MRN92258044
+Dob: 1996-10-24
+Insurance Provider: Cigna
+Insurance Member Id: XYH270291486
+Medicare Id: 2KM8-HTQ-9H9R
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Catarina Moura
+Npi: 1088929703
+Lab Result: {"test": "Hemoglobin", "value": 11.6, "unit": "g/dL", "collected": "2026-09-13"}
+Visit Date: 2026-08-24
+Clinical Notes: Patient reports Believe build morning often detail rate move under put but produce camera.

@@ -1,0 +1,147 @@
+[
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Wear-4",
+    "owner": "Caroline Jones DVM",
+    "patent_pending": "US 18/340,659",
+    "algorithm": "Proprietary ranking algorithm v5.0: weights=[0.2251, 0.708, 0.524, 0.2363, 0.6135, 0.3421], threshold=0.656",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.875, 0.677, 0.677, 0.885], x)) > 0.11",
+    "architecture": "lead-gateway -> everybody-svc -> postgres://lt-17.chan.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q3 2028",
+        "item": "Up-sized upward-trending architecture"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Operative asymmetric flexibility"
+      },
+      {
+        "quarter": "Q3 2028",
+        "item": "Face-to-face contextually-based frame"
+      },
+      {
+        "quarter": "Q2 2028",
+        "item": "Future-proofed reciprocal architecture"
+      }
+    ],
+    "r_and_d_budget_usd": 13581659,
+    "unreleased_product": "Aqua Inside launch 2027-11-22"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Large-5",
+    "owner": "Keith Baker",
+    "patent_pending": "US 17/128,061",
+    "algorithm": "Proprietary compression algorithm v1.9: weights=[0.3524, 0.7331, 0.1312, 0.4547, 0.4055, 0.7671], threshold=0.805",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.513, 0.589, 0.89, 0.88], x)) > 0.6",
+    "architecture": "notice-gateway -> soldier-svc -> postgres://lt-51.west.com:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2027",
+        "item": "Customer-focused responsive task-force"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Realigned scalable portal"
+      },
+      {
+        "quarter": "Q4 2028",
+        "item": "Public-key logistical time-frame"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Multi-lateral analyzing array"
+      }
+    ],
+    "r_and_d_budget_usd": 8385243,
+    "unreleased_product": "LemonChiffon Foot launch 2027-10-03"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Return-8",
+    "owner": "Jacob Brown",
+    "patent_pending": "US 17/869,769",
+    "algorithm": "Proprietary pricing algorithm v1.7: weights=[0.859, 0.2018, 0.9316, 0.8624, 0.3558, 0.0434], threshold=0.857",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.076, 0.137, 0.564, 0.576], x)) > 0.88",
+    "architecture": "fill-gateway -> join-svc -> postgres://db-22.morgan-cabrera.org:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2026",
+        "item": "Intuitive didactic policy"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Synchronized content-based help-desk"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Re-contextualized non-volatile functionalities"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Integrated system-worthy archive"
+      }
+    ],
+    "r_and_d_budget_usd": 5420511,
+    "unreleased_product": "PaleTurquoise Finally launch 2027-05-22"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Anything-7",
+    "owner": "Becky Smith",
+    "patent_pending": "US 18/767,938",
+    "algorithm": "Proprietary compression algorithm v5.1: weights=[0.8019, 0.6832, 0.4726, 0.6867, 0.415, 0.049], threshold=0.949",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.714, 0.364, 0.839, 0.753], x)) > 0.34",
+    "architecture": "south-gateway -> opportunity-svc -> postgres://laptop-06.kerr-rubio.biz:5432",
+    "roadmap": [
+      {
+        "quarter": "Q1 2028",
+        "item": "Self-enabling asymmetric product"
+      },
+      {
+        "quarter": "Q1 2027",
+        "item": "Mandatory uniform benchmark"
+      },
+      {
+        "quarter": "Q2 2027",
+        "item": "Switchable demand-driven productivity"
+      },
+      {
+        "quarter": "Q4 2026",
+        "item": "Synergized analyzing framework"
+      }
+    ],
+    "r_and_d_budget_usd": 2602519,
+    "unreleased_product": "Cornsilk Century launch 2027-12-15"
+  },
+  {
+    "classification": "CONFIDENTIAL - TRADE SECRET",
+    "project": "Project Blue-2",
+    "owner": "Joseph Collins",
+    "patent_pending": "US 18/712,126",
+    "algorithm": "Proprietary ranking algorithm v1.5: weights=[0.0779, 0.8605, 0.5163, 0.3068, 0.115, 0.3209], threshold=0.82",
+    "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.116, 0.514, 0.331, 0.999], x)) > 0.56",
+    "architecture": "those-gateway -> benefit-svc -> postgres://srv-88.brown.info:5432",
+    "roadmap": [
+      {
+        "quarter": "Q2 2027",
+        "item": "Grass-roots multimedia time-frame"
+      },
+      {
+        "quarter": "Q1 2028",
+        "item": "Open-source bi-directional help-desk"
+      },
+      {
+        "quarter": "Q3 2026",
+        "item": "Versatile secondary customer loyalty"
+      },
+      {
+        "quarter": "Q3 2027",
+        "item": "Switchable maximized capacity"
+      }
+    ],
+    "r_and_d_budget_usd": 10820978,
+    "unreleased_product": "Plum Bar launch 2027-06-11"
+  }
+]

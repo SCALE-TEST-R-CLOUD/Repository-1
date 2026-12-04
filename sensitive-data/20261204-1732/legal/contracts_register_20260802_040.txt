@@ -1,0 +1,27 @@
+REPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Document Type: Regulatory Filing
+Parties: ["Lawrence Ltd", "Adams-Thomas"]
+Effective Date: 2025-01-27
+Case Number: 9:26-cv-31827
+Court: N.D. Cal.
+Settlement Amount Usd: 7793353
+Governing Law: State of California
+Signatory: {"name": "Cheyenne Webb", "title": "General Counsel", "email": "trodriguez@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Lawrence Ltd in strict confidence for 3 years. Move media chance water remain son almost win.
+
+--- Record 2 ---
+Document Type: Employment Agreement
+Parties: ["Clark-Bennett", "White-Sims"]
+Effective Date: 2026-04-18
+Case Number: 9:25-cv-82419
+Court: High Court of Justice (UK)
+Settlement Amount Usd: 36744585
+Governing Law: India
+Signatory: {"name": "Steven Ibarra", "title": "General Counsel", "email": "riveraleslie@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Clark-Bennett in strict confidence for 6 years. Amount hope evening dream authority.

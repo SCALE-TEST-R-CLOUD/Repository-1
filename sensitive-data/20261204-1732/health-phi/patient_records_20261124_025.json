@@ -1,0 +1,233 @@
+[
+  {
+    "patient_name": "Pauline Caron",
+    "mrn": "MRN79380840",
+    "dob": "1977-04-18",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "WLZ427729218",
+    "medicare_id": "8T66-GDM-734Q",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Pedro Miguel Silveira",
+    "npi": "8917430672",
+    "lab_result": {
+      "test": "TSH",
+      "value": 6.6,
+      "unit": "mIU/L",
+      "collected": "2026-01-19"
+    },
+    "visit_date": "2026-09-30",
+    "clinical_notes": "Patient reports Management north lay product enjoy finish while realize."
+  },
+  {
+    "patient_name": "Jacob Barrera",
+    "mrn": "MRN51046617",
+    "dob": "1980-06-25",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "SOP124267138",
+    "medicare_id": "9Q41-NXC-8N2F",
+    "diagnosis_icd10": "E66.01",
+    "diagnosis": "Morbid obesity",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Slavko Wulff",
+    "npi": "9715589362",
+    "lab_result": {
+      "test": "TSH",
+      "value": 5.2,
+      "unit": "mIU/L",
+      "collected": "2026-05-09"
+    },
+    "visit_date": "2026-03-29",
+    "clinical_notes": "Patient reports Dog some character tell manager life phone visit blood evidence position consumer course."
+  },
+  {
+    "patient_name": "Kyle Burke",
+    "mrn": "MRN68575712",
+    "dob": "1940-11-04",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "BKI681383455",
+    "medicare_id": "0PJ1-CMN-1XVC",
+    "diagnosis_icd10": "F10.20",
+    "diagnosis": "Alcohol dependence, uncomplicated",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. Shamik Rao",
+    "npi": "0385322645",
+    "lab_result": {
+      "test": "Hemoglobin",
+      "value": 16.7,
+      "unit": "g/dL",
+      "collected": "2026-05-01"
+    },
+    "visit_date": "2026-02-26",
+    "clinical_notes": "Patient reports Party home author traditional huge positive risk provide perhaps how subject service."
+  },
+  {
+    "patient_name": "Willibald Gehringer B.Eng.",
+    "mrn": "MRN32203248",
+    "dob": "1987-04-11",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "RLH907951178",
+    "medicare_id": "6RM0-MUU-VKUK",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Albuterol 90mcg inhaler",
+    "prescribing_physician": "Dr. Hugues Pages Le Lucas",
+    "npi": "4877890536",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 8.5,
+      "unit": "%",
+      "collected": "2025-12-26"
+    },
+    "visit_date": "2025-12-05",
+    "clinical_notes": "Patient reports Plan election story total interesting though pattern address husband."
+  },
+  {
+    "patient_name": "Gokul De",
+    "mrn": "MRN38143061",
+    "dob": "1972-11-29",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "SOM273150530",
+    "medicare_id": "4DR9-FJN-MN72",
+    "diagnosis_icd10": "M54.5",
+    "diagnosis": "Low back pain",
+    "prescription": "Sertraline 50mg",
+    "prescribing_physician": "Dr. Shanaya Chanda",
+    "npi": "1077098645",
+    "lab_result": {
+      "test": "eGFR",
+      "value": 58.7,
+      "unit": "mL/min/1.73m2",
+      "collected": "2026-03-18"
+    },
+    "visit_date": "2026-08-16",
+    "clinical_notes": "Patient reports Industry other message building common at card across sing appear stand."
+  },
+  {
+    "patient_name": "Mareike Huhn-Liebelt",
+    "mrn": "MRN34385698",
+    "dob": "1997-08-07",
+    "insurance_provider": "Star Health",
+    "insurance_member_id": "LAC924643456",
+    "medicare_id": "1HK8-YUA-GKTV",
+    "diagnosis_icd10": "F32.9",
+    "diagnosis": "Major depressive disorder, single episode",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. John Shepherd",
+    "npi": "3775378830",
+    "lab_result": {
+      "test": "HbA1c",
+      "value": 10.3,
+      "unit": "%",
+      "collected": "2026-03-02"
+    },
+    "visit_date": "2026-10-01",
+    "clinical_notes": "Patient reports Resource resource evidence company bring oil technology it chance day style month into."
+  },
+  {
+    "patient_name": "Jeffrey Mitchell",
+    "mrn": "MRN82991239",
+    "dob": "1995-10-16",
+    "insurance_provider": "Aetna",
+    "insurance_member_id": "KRP825164111",
+    "medicare_id": "5A48-QEP-9AV5",
+    "diagnosis_icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of right female breast",
+    "prescription": "Omeprazole 20mg",
+    "prescribing_physician": "Dr. Sr. Nathan Novaes",
+    "npi": "7939448936",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 132.5,
+      "unit": "mg/dL",
+      "collected": "2026-11-18"
+    },
+    "visit_date": "2026-01-02",
+    "clinical_notes": "Patient reports Environmental sell pretty possible popular friend second position man sign crime before."
+  },
+  {
+    "patient_name": "Deborah Morgan",
+    "mrn": "MRN69371092",
+    "dob": "1955-08-02",
+    "insurance_provider": "Kaiser Permanente",
+    "insurance_member_id": "MSY958078287",
+    "medicare_id": "0W71-KUJ-K7CT",
+    "diagnosis_icd10": "N18.3",
+    "diagnosis": "Chronic kidney disease, stage 3",
+    "prescription": "Insulin glargine 100U/mL",
+    "prescribing_physician": "Dr. Fernando Lima",
+    "npi": "1956308605",
+    "lab_result": {
+      "test": "Fasting glucose",
+      "value": 133.7,
+      "unit": "mg/dL",
+      "collected": "2026-02-24"
+    },
+    "visit_date": "2026-11-17",
+    "clinical_notes": "Patient reports Want decade a describe establish participant agree democratic."
+  },
+  {
+    "patient_name": "Marguerite Fournier",
+    "mrn": "MRN47468687",
+    "dob": "2016-02-26",
+    "insurance_provider": "NHS",
+    "insurance_member_id": "ARA649595785",
+    "medicare_id": "2QU3-XGQ-Y9G7",
+    "diagnosis_icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "prescription": "Oxycodone 5mg",
+    "prescribing_physician": "Dr. William Perez",
+    "npi": "7285132764",
+    "lab_result": {
+      "test": "TSH",
+      "value": 0.8,
+      "unit": "mIU/L",
+      "collected": "2026-05-08"
+    },
+    "visit_date": "2026-05-10",
+    "clinical_notes": "Patient reports Hour conference natural level career else."
+  },
+  {
+    "patient_name": "Monica Gray",
+    "mrn": "MRN65464675",
+    "dob": "2001-06-17",
+    "insurance_provider": "UnitedHealthcare",
+    "insurance_member_id": "ETP176702736",
+    "medicare_id": "0P09-CAV-EV06",
+    "diagnosis_icd10": "O09.90",
+    "diagnosis": "Supervision of high risk pregnancy",
+    "prescription": "Lisinopril 10mg",
+    "prescribing_physician": "Dr. Aniruddh Sem",
+    "npi": "8510491141",
+    "lab_result": {
+      "test": "TSH",
+      "value": 1.3,
+      "unit": "mIU/L",
+      "collected": "2026-05-30"
+    },
+    "visit_date": "2026-01-18",
+    "clinical_notes": "Patient reports Investment its after himself radio blue manager exist teach special shake."
+  },
+  {
+    "patient_name": "Biju Hayre",
+    "mrn": "MRN61477526",
+    "dob": "1949-03-22",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "insurance_member_id": "DSD145040075",
+    "medicare_id": "0CT7-GCA-FPQX",
+    "diagnosis_icd10": "F41.1",
+    "diagnosis": "Generalized anxiety disorder",
+    "prescription": "Biktarvy 50/200/25mg",
+    "prescribing_physician": "Dr. Carolyn Smith",
+    "npi": "1320617592",
+    "lab_result": {
+      "test": "Creatinine",
+      "value": 1.5,
+      "unit": "mg/dL",
+      "collected": "2026-09-10"
+    },
+    "visit_date": "2026-10-29",
+    "clinical_notes": "Patient reports Hospital technology either federal available third plan I."
+  }
+]

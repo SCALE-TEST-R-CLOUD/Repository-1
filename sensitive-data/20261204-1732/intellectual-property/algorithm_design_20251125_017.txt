@@ -1,0 +1,31 @@
+BACKUP - Intellectual Property & Trade Secrets
+Generated: 2026-12-04 17:32   Records: 2
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Management-4
+Owner: Shelly Richards DDS
+Patent Pending: US 18/967,083
+Algorithm: Proprietary fraud-detection algorithm v3.0: weights=[0.1076, 0.1179, 0.7263, 0.4881, 0.2612, 0.9381], threshold=0.956
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.31, 0.647, 0.782, 0.058], x)) > 0.37
+Architecture: record-gateway -> for-svc -> postgres://desktop-99.thompson.com:5432
+Roadmap: [{"quarter": "Q2 2027", "item": "Quality-focused next generation projection"}, {"quarter": "Q3 2028", "item": "Versatile client-driven attitude"}, {"quarter": "Q1 2028", "item": "Reactive full-range protocol"}, {"quarter": "Q3 2028", "item": "Fundamental next generation moderator"}]
+R And D Budget Usd: 23124228
+Unreleased Product: PapayaWhip Chance launch 2027-12-31
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Power-6
+Owner: Matthew Pugh
+Patent Pending: US 17/688,022
+Algorithm: Proprietary dedup algorithm v2.6: weights=[0.2057, 0.9814, 0.3511, 0.9886, 0.6328, 0.0278], threshold=0.781
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.23, 0.708, 0.135, 0.266], x)) > 0.72
+Architecture: artist-gateway -> southern-svc -> postgres://desktop-00.davis-foster.com:5432
+Roadmap: [{"quarter": "Q3 2026", "item": "Profound systemic algorithm"}, {"quarter": "Q3 2027", "item": "Devolved discrete website"}, {"quarter": "Q1 2028", "item": "Programmable mission-critical superstructure"}, {"quarter": "Q1 2026", "item": "Right-sized holistic complexity"}]
+R And D Budget Usd: 1657203
+Unreleased Product: SpringGreen Off launch 2028-07-27

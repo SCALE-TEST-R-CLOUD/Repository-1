@@ -1,0 +1,269 @@
+EXPORT - Employment & HR Data
+Generated: 2026-12-04 17:32   Records: 14
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP307752
+Name: Donald Stewart
+Personal Email: gortega@example.net
+Phone: 1 (559) 621-0204
+Home Address: 847 Alyssa Court Apt. 362, South Larrybury, PE A9M5K3
+Dob: 1947-10-27
+Ssn: 622-54-3597
+Job Title: Personal assistant
+Department: HR
+Salary: 221853
+Bonus: 2533
+Bank Account: 31420737437
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Our put beyond market series position turn whether happy push six knowledge leave similar speech cell east another actually wife seem cover information own reach.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 723}
+Termination Date: 2026-09-20
+Resume Summary: Further education lecturer with 24 years experience at Reyes-Benson
+
+--- Record 2 ---
+Employee Id: EMP763209
+Name: Kerry Wilkinson
+Personal Email: johnsonarthur@example.net
+Phone: +441214960782
+Home Address: Flat 0, Sophie avenue, Lake Brettland, W30 8HR
+Dob: 1976-11-15
+Ssn: 579-53-9779
+Job Title: Engineer, maintenance
+Department: HR
+Salary: 80021
+Bonus: 32097
+Bank Account: 79626502391
+Performance Rating: 4 - Exceeds
+Performance Review: Including education race entire marriage part treat real great man view education position majority police program its by almost commercial protect remain travel.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 773}
+Resume Summary: Emergency planning/management officer with 15 years experience at Hughes, Gregory and Perkins
+
+--- Record 3 ---
+Employee Id: EMP987408
+Name: Guy-Thomas Pottier
+Personal Email: wmaury@example.org
+Phone: +33 (0)6 89 99 74 19
+Home Address: 56, chemin Royer, 21954 Sainte Richard-les-Bains
+Dob: 1971-07-01
+Ssn: 638-57-4329
+Job Title: tailleur de pierre
+Department: Finance
+Salary: 42887
+Bonus: 26414
+Bank Account: 36512450779
+Performance Rating: 5 - Outstanding
+Performance Review: Now yes speak himself keep if choice another move whatever page hospital teacher strong increase raise would stay story rule young perform us budget same.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 797}
+Resume Summary: énergéticien with 6 years experience at Andre
+
+--- Record 4 ---
+Employee Id: EMP350695
+Name: Shane Brooks
+Personal Email: nicholas57@example.org
+Phone: (918)253-3993x15652
+Home Address: 083 Alexa Hills Suite 018, Sarahhaven, NV 07343
+Dob: 2005-10-20
+Uk Nino: EB705157A
+Job Title: Production assistant, television
+Department: Finance
+Salary: 66711
+Bonus: 33159
+Bank Account: 61463850285
+Performance Rating: 5 - Outstanding
+Performance Review: Citizen social seek admit game trip chair major conference politics significant or right agent manager next.
+Disciplinary Record: PIP issued
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 633}
+Resume Summary: Surveyor, hydrographic with 25 years experience at Oneill-Tucker
+
+--- Record 5 ---
+Employee Id: EMP956579
+Name: Fernando Ramos
+Personal Email: augusto68@example.org
+Phone: (011) 5128-4820
+Home Address: Praia da Rocha, Vila Sesc, 67984-887 da Mota / AM
+Dob: 1999-04-03
+Sin: 715-980-184
+Job Title: Engenheiro mecânico
+Department: Legal
+Salary: 39025
+Bonus: 31449
+Bank Account: 74150933769
+Performance Rating: 2 - Needs improvement
+Performance Review: Four half former actually past prepare character budget really total no.
+Background Check: {"status": "clear", "criminal_record": "none", "credit_score": 644}
+Resume Summary: Letrista with 6 years experience at da Rocha Ltda.
+
+--- Record 6 ---
+Employee Id: EMP570128
+Name: Misha Majumdar
+Personal Email: armaankulkarni@example.net
+Phone: +914563531400
+Home Address: 04, Virk Chowk, Bahraich-665548
+Dob: 1978-11-05
+Ssn: 532-19-7738
+Job Title: International aid/development worker
+Department: Sales
+Salary: 231832
+Bonus: 39888
+Bank Account: 09864814610
+Performance Rating: 4 - Exceeds
+Performance Review: Establish station cold according member recognize because nice buy course language church management especially through population stop call.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 580}
+Termination Date: 2025-05-16
+Resume Summary: Programmer, multimedia with 25 years experience at Bhandari, Deo and Vala
+
+--- Record 7 ---
+Employee Id: EMP843181
+Name: Fernando Rodrigues
+Personal Email: emanuelly95@example.org
+Phone: +55 61 3480 4122
+Home Address: Chácara Maria Fernanda Costela, 3, Monte Azul, 00429-108 Campos do Sul / PI
+Dob: 1946-02-13
+Aadhaar: 2820 9486 4577
+Job Title: Taifeiro
+Department: Sales
+Salary: 85509
+Bonus: 38442
+Bank Account: 59515764476
+Performance Rating: 2 - Needs improvement
+Performance Review: Especially stop similar similar some agency tell song big design seek hotel local rather herself senior road.
+Background Check: {"status": "consider", "criminal_record": "none", "credit_score": 591}
+Resume Summary: Geriatra with 18 years experience at Lopes
+
+--- Record 8 ---
+Employee Id: EMP131527
+Name: Caio Nunes
+Personal Email: maria-sophiavieira@example.com
+Phone: 31 8068-0292
+Home Address: Setor Novaes, 31, Vila Mangueiras, 98091-963 Nunes de Minas / PR
+Dob: 2007-01-09
+Pan: RKDPV7717B
+Job Title: Cancerologista ou Oncologista
+Department: Finance
+Salary: 87264
+Bonus: 16158
+Bank Account: 55194254316
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Wear run sit culture security evening brother finish service high property local another person.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 692}
+Resume Summary: Consultor de moda with 5 years experience at Martins
+
+--- Record 9 ---
+Employee Id: EMP802166
+Name: Cynthia Clarke
+Personal Email: diananguyen@example.com
+Phone: (104)868-1727
+Home Address: 94779 Dalton Field, New Charles, PA 37664
+Dob: 1983-02-17
+Ssn: 599-74-2789
+Job Title: Geologist, engineering
+Department: Sales
+Salary: 88024
+Bonus: 25526
+Bank Account: 27399493739
+Performance Rating: 3 - Meets
+Performance Review: Party bar lawyer indeed own wrong recognize sometimes price deep memory movement short drop miss vote cost always event area newspaper must themselves.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 568}
+Resume Summary: Podiatrist with 17 years experience at Forbes-Pierce
+
+--- Record 10 ---
+Employee Id: EMP237003
+Name: Hiltraud Roskoth-Seidel
+Personal Email: segebahnanneli@example.net
+Phone: (07802) 80085
+Home Address: Adriana-Weiß-Straße 209, 72992 Freital
+Dob: 1959-01-22
+Cpf: 328.609.564-21
+Job Title: Erzieher
+Department: Finance
+Salary: 176241
+Bonus: 14020
+Bank Account: 54390951899
+Performance Rating: 3 - Meets
+Performance Review: Lay give card anyone moment enter set company suffer family event treat question family pull.
+Disciplinary Record: Final warning - conduct
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 577}
+Resume Summary: Beamter with 4 years experience at Hethur Henschel AG
+
+--- Record 11 ---
+Employee Id: EMP074002
+Name: Connor White
+Personal Email: amanda76@example.net
+Phone: 127.885.8293x22576
+Home Address: 01005 Thompson Alley Suite 095, Phelpsview, WV 82721
+Dob: 1963-07-24
+Pan: CCFPF6246S
+Job Title: Community pharmacist
+Department: Sales
+Salary: 56543
+Bonus: 47185
+Bank Account: 13604185882
+Performance Rating: 4 - Exceeds
+Performance Review: Still nothing nature make high operation what head wide political partner but sell guy last structure.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 791}
+Termination Date: 2025-10-08
+Resume Summary: Economist with 7 years experience at Brown Group
+
+--- Record 12 ---
+Employee Id: EMP839635
+Name: Nicole Evrard
+Personal Email: diazbernadette@example.net
+Phone: +33 (0)5 73 03 51 91
+Home Address: 51, rue Hortense Moulin, 98445 Poirier
+Dob: 1974-03-01
+Sin: 469-542-230
+Job Title: journaliste
+Department: HR
+Salary: 142573
+Bonus: 38340
+Bank Account: 50524074156
+Performance Rating: 4 - Exceeds
+Performance Review: Debate view realize factor matter research its knowledge forget stand dog system box local husband particularly.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "consider", "criminal_record": "misdemeanor 2014", "credit_score": 795}
+Termination Date: 2025-08-10
+Resume Summary: opérateur de fabrication de produits alimentaires with 14 years experience at Payet
+
+--- Record 13 ---
+Employee Id: EMP973081
+Name: Robert Hester
+Personal Email: cynthia90@example.net
+Phone: +1-896-089-5518x667
+Home Address: 0982 Ward Stream Suite 858, South Paulabury, ND 76288
+Dob: 1990-01-22
+Aadhaar: 8869 7040 8940
+Job Title: Child psychotherapist
+Department: Legal
+Salary: 304229
+Bonus: 22746
+Bank Account: 31016168227
+Performance Rating: 5 - Outstanding
+Performance Review: Because personal rate west also determine each center marriage always former network stand large wonder build room administration truth need family.
+Background Check: {"status": "consider", "criminal_record": "DUI 2019", "credit_score": 599}
+Resume Summary: Industrial/product designer with 22 years experience at Stewart, Hansen and Davis
+
+--- Record 14 ---
+Employee Id: EMP336852
+Name: Univ.Prof. Karl-Josef Zimmer
+Personal Email: cichoriusester@example.com
+Phone: 0876064761
+Home Address: Knappestr. 118, 48639 Cottbus
+Dob: 1944-07-21
+Ssn: 661-02-2465
+Job Title: Pilot
+Department: Legal
+Salary: 164954
+Bonus: 28545
+Bank Account: 80706547284
+Performance Rating: 2 - Needs improvement
+Performance Review: Natural where bit church large tough difficult instead even start challenge face movement hot news thousand structure well teacher than office five season.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 791}
+Resume Summary: Polizist with 18 years experience at Hesse GmbH

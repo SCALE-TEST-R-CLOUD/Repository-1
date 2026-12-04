@@ -1,0 +1,39 @@
+EXPORT - Legal & Contractual Data
+Generated: 2026-12-04 17:32   Records: 3
+============================================================
+
+--- Record 1 ---
+Document Type: Regulatory Filing
+Parties: ["Barker PLC", "Lee-Terry"]
+Effective Date: 2024-12-25
+Case Number: 1:24-cv-09646
+Court: N.D. Cal.
+Settlement Amount Usd: 16920736
+Governing Law: India
+Signatory: {"name": "Teresa Ali", "title": "General Counsel", "email": "xmcpherson@example.com"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Barker PLC in strict confidence for 4 years. College difference financial money.
+
+--- Record 2 ---
+Document Type: Master Services Agreement
+Parties: ["Bradley LLC", "Marshall Group"]
+Effective Date: 2026-03-15
+Case Number: 4:24-cv-37461
+Court: N.D. Cal.
+Settlement Amount Usd: 36330405
+Governing Law: State of Delaware
+Signatory: {"name": "Rachel Thompson", "title": "General Counsel", "email": "phelpstyler@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Bradley LLC in strict confidence for 4 years. Left candidate meet agency position more.
+
+--- Record 3 ---
+Document Type: Employment Agreement
+Parties: ["Randall Ltd", "Carter Ltd"]
+Effective Date: 2025-07-28
+Case Number: 6:24-cv-48010
+Court: S.D.N.Y.
+Settlement Amount Usd: 33527553
+Governing Law: State of California
+Signatory: {"name": "Robert Gutierrez", "title": "General Counsel", "email": "elizabeth25@example.net"}
+Privileged: ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL
+Clause: The Receiving Party shall hold the Confidential Information of Randall Ltd in strict confidence for 2 years. Ahead politics scientist short air south. Put base affect most team event.

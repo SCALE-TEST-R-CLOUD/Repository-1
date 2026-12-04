@@ -1,0 +1,99 @@
+EXPORT - Children's Data
+Generated: 2026-12-04 17:32   Records: 6
+============================================================
+
+--- Record 1 ---
+Child Name: Matthieu Fernandes
+Date Of Birth: 2019-04-26
+Age: 7
+School: Allain Public School
+Grade: 2
+Student Id: STU3744847
+Online Username: nicole2010
+Device Id: 9d1f689b-4891-4511-bc38-f03d9e0fe519
+Guardian Name: Philippe Merle de la Fernandes
+Guardian Email: marc75@example.com
+Guardian Phone: 05 78 86 91 16
+Home Address: 8, rue de Cordier, 54878 Ollivier-sur-Mer
+Allergies: none
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Debbie Ryan
+Date Of Birth: 2018-12-20
+Age: 9
+School: Harmon Public School
+Grade: 4
+Student Id: STU7036503
+Online Username: rhonda2011
+Device Id: 68c7b380-4eff-4df4-ad3b-357f28059340
+Guardian Name: Nancy Ryan
+Guardian Email: brandi87@example.net
+Guardian Phone: 1-591-506-3496
+Home Address: 650 Rollins Wall Apt. 845, Kaitlynstad, NU E5L 2M2
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 3 ---
+Child Name: Roland Barbe
+Date Of Birth: 2015-03-16
+Age: 5
+School: Bouvier Public School
+Grade: 5
+Student Id: STU3009360
+Online Username: lucas2020
+Device Id: 12ba8fc7-f4af-48b9-9bc9-506ac521e693
+Guardian Name: Victor Barbe
+Guardian Email: richard93@example.org
+Guardian Phone: +33 (0)2 13 35 24 31
+Home Address: 87, boulevard Andrée Delattre, 91137 DelahayeBourg
+Allergies: peanuts
+Parental Consent: True
+
+--- Record 4 ---
+Child Name: Benoît Picard
+Date Of Birth: 2015-03-15
+Age: 4
+School: Mercier Primary
+Grade: 3
+Student Id: STU4066365
+Online Username: lorraine2020
+Device Id: e15b4fe8-45ff-48e4-909f-5f076e5c57e7
+Guardian Name: Thibaut Picard
+Guardian Email: gerard64@example.org
+Guardian Phone: 0450072378
+Home Address: 25, boulevard Paul Collet, 98496 Delaunaynec
+Allergies: penicillin
+Parental Consent: True
+
+--- Record 5 ---
+Child Name: Julia Henry
+Date Of Birth: 2018-02-11
+Age: 4
+School: Benson Public School
+Grade: 7
+Student Id: STU0120741
+Online Username: charles2012
+Device Id: 6929c1c7-75a1-474d-954e-ffe6d6fea359
+Guardian Name: Dennis Henry
+Guardian Email: ericlogan@example.com
+Guardian Phone: 373-673-7615
+Home Address: 10561 Melissa Neck, Port Terrishire, NS H8Y5V8
+Allergies: lactose
+Parental Consent: True
+
+--- Record 6 ---
+Child Name: Ojas Gopal
+Date Of Birth: 2014-10-16
+Age: 7
+School: Kalla Academy
+Grade: 5
+Student Id: STU3139357
+Online Username: sahil2014
+Device Id: b617740c-326d-428c-b0de-a96416b4e282
+Guardian Name: Anya Gopal
+Guardian Email: guptanavya@example.com
+Guardian Phone: 05083674930
+Home Address: 83/49, Sule Circle, Bhusawal 991082
+Allergies: penicillin
+Parental Consent: False

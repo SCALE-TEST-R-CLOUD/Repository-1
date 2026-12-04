@@ -1,0 +1,123 @@
+BACKUP - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 17:32   Records: 10
+============================================================
+
+--- Record 1 ---
+Name: Patty Mills
+Employee Or Member Id: M-686024
+Ethnicity: South Asian
+Race: Native American
+Religion: Hindu
+Political Opinion: Socialist
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2025-02-13
+
+--- Record 2 ---
+Name: Lorenzo Farias
+Employee Or Member Id: M-527157
+Ethnicity: Pacific Islander
+Race: Asian
+Religion: Christian
+Political Opinion: Republican
+Sexual Orientation: Lesbian
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - mobility
+Collected On: 2025-07-02
+
+--- Record 3 ---
+Name: Cameron Brown
+Employee Or Member Id: M-268901
+Ethnicity: Pacific Islander
+Race: White
+Religion: Jain
+Political Opinion: Green Party supporter
+Sexual Orientation: Queer
+Trade Union Membership: UNISON
+Disability Status: Yes - mobility
+Collected On: 2026-10-17
+
+--- Record 4 ---
+Name: Frau Gusti Trub B.A.
+Employee Or Member Id: M-888103
+Ethnicity: South Asian
+Race: South Asian
+Religion: Christian
+Political Opinion: Labour Party member
+Sexual Orientation: Queer
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-12-26
+
+--- Record 5 ---
+Name: Christa Birnbaum
+Employee Or Member Id: M-637513
+Ethnicity: White
+Race: Black or African American
+Religion: Jewish
+Political Opinion: BJP supporter
+Sexual Orientation: Gay
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-01-06
+
+--- Record 6 ---
+Name: Marilyn Andrews
+Employee Or Member Id: M-945357
+Ethnicity: Asian
+Race: Pacific Islander
+Religion: Muslim
+Political Opinion: Independent
+Sexual Orientation: Heterosexual
+Trade Union Membership: UNISON
+Disability Status: None
+Collected On: 2026-10-02
+
+--- Record 7 ---
+Name: Azad Basu
+Employee Or Member Id: M-076987
+Ethnicity: Middle Eastern
+Race: White
+Religion: Jain
+Political Opinion: Socialist
+Sexual Orientation: Bisexual
+Trade Union Membership: CITU
+Disability Status: None
+Collected On: 2025-08-22
+
+--- Record 8 ---
+Name: Lilli Tlustek B.Eng.
+Employee Or Member Id: M-668973
+Ethnicity: Asian
+Race: Black or African American
+Religion: Christian
+Political Opinion: Socialist
+Sexual Orientation: Queer
+Trade Union Membership: AFL-CIO
+Disability Status: None
+Collected On: 2026-07-27
+
+--- Record 9 ---
+Name: Arnav Aggarwal
+Employee Or Member Id: M-513201
+Ethnicity: Pacific Islander
+Race: White
+Religion: Christian
+Political Opinion: Libertarian
+Sexual Orientation: Lesbian
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2026-08-11
+
+--- Record 10 ---
+Name: Joseph Ramirez
+Employee Or Member Id: M-714735
+Ethnicity: Middle Eastern
+Race: Asian
+Religion: Jewish
+Political Opinion: Democrat
+Sexual Orientation: Bisexual
+Trade Union Membership: None
+Disability Status: Yes - visual
+Collected On: 2026-08-10
