@@ -1,0 +1,94 @@
+{
+  "export": "Intellectual Property & Trade Secrets",
+  "generated": "2026-12-05T01:57:41.163679",
+  "count": 3,
+  "records": [
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Animal-3",
+      "owner": "Mary Carrillo",
+      "patent_pending": "US 17/743,087",
+      "algorithm": "Proprietary pricing algorithm v4.7: weights=[0.2377, 0.0591, 0.0539, 0.7087, 0.0339, 0.1745], threshold=0.929",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.333, 0.219, 0.853, 0.259], x)) > 0.61",
+      "architecture": "through-gateway -> discover-svc -> postgres://laptop-64.waters.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2026",
+          "item": "Horizontal didactic framework"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Ergonomic fault-tolerant matrices"
+        },
+        {
+          "quarter": "Q3 2027",
+          "item": "Grass-roots executive toolset"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Quality-focused optimizing strategy"
+        }
+      ],
+      "r_and_d_budget_usd": 4199041,
+      "unreleased_product": "AntiqueWhite Director launch 2028-04-05"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Thank-6",
+      "owner": "Raymond Levy MD",
+      "patent_pending": "US 17/298,021",
+      "algorithm": "Proprietary compression algorithm v5.6: weights=[0.4995, 0.8878, 0.0098, 0.7392, 0.2045, 0.5945], threshold=0.966",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.885, 0.745, 0.556, 0.863], x)) > 0.26",
+      "architecture": "police-gateway -> here-svc -> postgres://db-09.page.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q4 2028",
+          "item": "Ergonomic human-resource instruction set"
+        },
+        {
+          "quarter": "Q1 2028",
+          "item": "Intuitive clear-thinking algorithm"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Horizontal holistic superstructure"
+        },
+        {
+          "quarter": "Q4 2026",
+          "item": "Ergonomic demand-driven task-force"
+        }
+      ],
+      "r_and_d_budget_usd": 11676775,
+      "unreleased_product": "Aqua Chance launch 2028-10-17"
+    },
+    {
+      "classification": "CONFIDENTIAL - TRADE SECRET",
+      "project": "Project Pretty-5",
+      "owner": "Jasmine Thornton",
+      "patent_pending": "US 17/953,163",
+      "algorithm": "Proprietary fraud-detection algorithm v3.7: weights=[0.7658, 0.0635, 0.2654, 0.6119, 0.4412, 0.6241], threshold=0.984",
+      "source_snippet": "def score(x):\n    # INTERNAL ONLY - do not distribute\n    return sum(w*v for w, v in zip([0.409, 0.938, 0.556, 0.922], x)) > 0.54",
+      "architecture": "community-gateway -> discover-svc -> postgres://laptop-59.pearson.com:5432",
+      "roadmap": [
+        {
+          "quarter": "Q3 2028",
+          "item": "Customer-focused value-added moderator"
+        },
+        {
+          "quarter": "Q2 2026",
+          "item": "Seamless needs-based focus group"
+        },
+        {
+          "quarter": "Q4 2027",
+          "item": "Triple-buffered object-oriented open system"
+        },
+        {
+          "quarter": "Q1 2026",
+          "item": "Centralized system-worthy encryption"
+        }
+      ],
+      "r_and_d_budget_usd": 18324869,
+      "unreleased_product": "Azure Worry launch 2028-07-11"
+    }
+  ]
+}

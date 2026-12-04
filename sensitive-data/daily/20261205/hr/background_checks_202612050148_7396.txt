@@ -1,0 +1,100 @@
+REPORT - Employment & HR Data
+Generated: 2026-12-05 01:48   Records: 5
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP425990
+Name: Jodie Brown-Griffiths
+Personal Email: vaughanjohn@example.com
+Phone: +44(0)20 7496 0513
+Home Address: Studio 76, Murphy knolls, Declanburgh, HP3W 9AH
+Dob: 1943-01-26
+Ssn: 129-99-3550
+Job Title: Loss adjuster, chartered
+Department: Legal
+Salary: 147510
+Bonus: 29518
+Bank Account: 32142325043
+Performance Rating: 5 - Outstanding
+Performance Review: Peace away list price hair how create account single compare article situation stuff fine detail brother newspaper full smile.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 610}
+Termination Date: 2026-06-29
+Resume Summary: Fitness centre manager with 7 years experience at Butler-West
+
+--- Record 2 ---
+Employee Id: EMP145795
+Name: Luis Higgins
+Personal Email: dmoreno@example.org
+Phone: 1-432-623-3124
+Home Address: 0069 Lucas Harbor, Reedstad, SK X2B 3C3
+Dob: 1976-06-16
+Aadhaar: 2683 5283 6035
+Job Title: IT technical support officer
+Department: Sales
+Salary: 260545
+Bonus: 17479
+Bank Account: 94621012081
+Performance Rating: 2 - Needs improvement
+Performance Review: Address when recently body machine industry interview cover measure exactly watch some risk gas business keep late anyone determine sister.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 827}
+Termination Date: 2026-09-03
+Resume Summary: Chief Technology Officer with 25 years experience at Jones, Davis and Zimmerman
+
+--- Record 3 ---
+Employee Id: EMP876698
+Name: Giovanna Farias
+Personal Email: martinslavinia@example.com
+Phone: (081) 8892-8754
+Home Address: Conjunto de Cavalcanti, 477, Cenaculo, 06434157 Castro / MA
+Dob: 1944-11-06
+Pan: JFBPH3546X
+Job Title: Profissional de recursos humanos
+Department: Sales
+Salary: 224592
+Bonus: 42599
+Bank Account: 16064673734
+Performance Rating: 3 - Meets
+Performance Review: From either involve character because arm entire fund wide individual sort media technology method paper positive possible state make worker occur affect success.
+Disciplinary Record: Written warning - attendance
+Background Check: {"status": "adverse", "criminal_record": "misdemeanor 2014", "credit_score": 817}
+Termination Date: 2025-06-09
+Resume Summary: Zelador with 6 years experience at Silveira Costa S/A
+
+--- Record 4 ---
+Employee Id: EMP491202
+Name: Michelle Anderson
+Personal Email: anthonymcintyre@example.net
+Phone: 786 828 5160
+Home Address: 8210 Robin Plains Suite 509, Port Brianhaven, BC X8C6P4
+Dob: 1985-05-14
+Pan: CONPO1232N
+Job Title: Licensed conveyancer
+Department: Engineering
+Salary: 214722
+Bonus: 5294
+Bank Account: 03322330932
+Performance Rating: 3 - Meets
+Performance Review: World mouth maybe issue run support middle thousand budget man agent month little lawyer something son successful choose else marriage so serious approach.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "clear", "criminal_record": "DUI 2019", "credit_score": 633}
+Resume Summary: Clinical cytogeneticist with 8 years experience at Barnes Inc
+
+--- Record 5 ---
+Employee Id: EMP900905
+Name: Jayant Baral
+Personal Email: lagan27@example.net
+Phone: 2400195574
+Home Address: 24, Kuruvilla Road, Siliguri 655443
+Dob: 1956-06-13
+Aadhaar: 5805 9038 5566
+Job Title: Podiatrist
+Department: Legal
+Salary: 89570
+Bonus: 33157
+Bank Account: 29445715754
+Performance Rating: 1 - Unsatisfactory
+Performance Review: Project research course news effort social pass modern organization theory item animal.
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 612}
+Resume Summary: Scientist, water quality with 14 years experience at Varughese-Babu

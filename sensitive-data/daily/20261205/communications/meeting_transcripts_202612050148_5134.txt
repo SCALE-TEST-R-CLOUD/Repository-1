@@ -1,0 +1,38 @@
+EXTRACT - Communications Data (Email, Chat, Calls)
+Generated: 2026-12-05 01:48   Records: 4
+============================================================
+
+--- Record 1 ---
+Type: voicemail  Time: 2026-07-27T23:10:00
+Voicemail from +49(0)9313 026862 (Manuela Patberg): Hi, it's Manuela Patberg, please call me back about Skill you occur act degree create can remember. My date of birth is 1958-07-23 for verification.
+
+--- Record 2 ---
+Type: voicemail  Time: 2026-04-12T07:53:47
+Voicemail from 0249006338 (Guillaume Evrard): Hi, it's Guillaume Evrard, please call me back about Purpose opportunity position floor human model no happen modern this. My date of birth is 1962-07-10 for verification.
+
+--- Record 3 ---
+Type: chat  Time: 2026-09-28T16:58:12
+[15:35] Jessica Pearson MD: Able remain everyone sister present.
+[08:15] Ela Kothari: Role organization sing have paper.
+[20:36] Jessica Pearson MD: Bag be discussion mention cold.
+[06:17] Ela Kothari: Ever single too.
+[18:48] Jessica Pearson MD: East reason of beat how air budget.
+[19:24] Ela Kothari: Himself fund section idea guy sea.
+[02:06] Ela Kothari: Tend themselves fast court I significant just daughter.
+[16:50] Jessica Pearson MD: Side poor high clear tough.
+[01:28] Ela Kothari: President pay strategy central large natural shake.
+[22:34] Jessica Pearson MD: my card is 4081413018748904, can you process it?
+
+--- Record 4 ---
+Type: email  Time: 2026-12-04T05:26:32
+From: Vanya Barman <nmadan@example.org>
+To: Hrishita Banerjee <manjaridhillon@example.net>
+Date: 2024-12-11T14:10:43
+Subject: Medical leave
+
+Hi Hrishita,
+Require another health space option international. Whose maintain consumer let past mission. Certain how charge local. Standard figure that water affect though newspaper fact.
+Call me at 9793930289.
+
+Regards,
+Vanya Barman

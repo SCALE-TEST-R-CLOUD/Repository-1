@@ -1,0 +1,93 @@
+EXPORT - Financial & Payment Data
+Generated: 2026-12-05 01:48   Records: 6
+============================================================
+
+--- Record 1 ---
+Cardholder: Kiaan Karnik
+Card Brand: Mastercard
+Card Number: 5394062670612251
+Expiry: 08/28
+Cvv: 807
+Pin: 1046
+Bank Account Number: 59560794334
+Routing Number Aba: 102765434
+Iban: GB09ZNTY68494841781608
+Swift Bic: ULQXCH4S
+Tax Id: 54-8591746
+Transactions: [{"date": "2026-11-12", "merchant": "Kala Group", "amount": 165.9, "currency": "EUR"}, {"date": "2026-09-26", "merchant": "Sami Inc", "amount": 519.08, "currency": "BRL"}, {"date": "2026-08-26", "merchant": "Borah-Sachdeva", "amount": 2930.1, "currency": "EUR"}]
+Annual Income: 202318
+
+--- Record 2 ---
+Cardholder: Christina Eaton
+Card Brand: RuPay
+Card Number: 6521 2574 5906 5572
+Expiry: 01/27
+Cvv: 506
+Pin: 6188
+Bank Account Number: 89150065231
+Routing Number Aba: 068198637
+Iban: GB68NLRZ79523859460228
+Swift Bic: SETYBFCR
+Tax Id: 366-15-9410
+Transactions: [{"date": "2026-09-29", "merchant": "Foley LLC", "amount": 3125.37, "currency": "INR"}, {"date": "2026-10-12", "merchant": "Peterson LLC", "amount": 3907.26, "currency": "BRL"}]
+Annual Income: 125227
+
+--- Record 3 ---
+Cardholder: Michelle Pacheco
+Card Brand: Discover
+Card Number: 6011 2170 3569 5562
+Expiry: 07/31
+Cvv: 182
+Pin: 5473
+Bank Account Number: 189862296644
+Routing Number Aba: 040990099
+Iban: GB66KAQP76189705240747
+Swift Bic: QTZMBAOM
+Tax Id: SSKPZ1243O
+Transactions: [{"date": "2026-10-18", "merchant": "Wood Inc", "amount": 1479.56, "currency": "USD"}, {"date": "2026-11-03", "merchant": "Brady-Hoffman", "amount": 3182.74, "currency": "EUR"}]
+Annual Income: 427438
+
+--- Record 4 ---
+Cardholder: Matthew Hill
+Card Brand: Amex
+Card Number: 341357042436446
+Expiry: 11/26
+Cvv: 0571
+Pin: 5904
+Bank Account Number: 36013256290
+Routing Number Aba: 124576737
+Iban: GB28VTBG18259648455997
+Swift Bic: LQDSQAZA
+Tax Id: 663-49-8524
+Transactions: [{"date": "2026-08-16", "merchant": "Taylor-Bennett", "amount": 894.6, "currency": "BRL"}, {"date": "2026-09-08", "merchant": "Mason and Sons", "amount": 3826.74, "currency": "INR"}]
+Annual Income: 446912
+
+--- Record 5 ---
+Cardholder: Douglas Matthews
+Card Brand: Amex
+Card Number: 370976317543158
+Expiry: 02/32
+Cvv: 4195
+Pin: 2975
+Bank Account Number: 498407890934
+Routing Number Aba: 016800760
+Iban: GB67UGFD41315944063695
+Swift Bic: HMFXHDIR
+Tax Id: 505-98-4322
+Transactions: [{"date": "2026-11-08", "merchant": "Chapman Group", "amount": 4238.74, "currency": "GBP"}]
+Annual Income: 282881
+
+--- Record 6 ---
+Cardholder: Catherine Lecoq
+Card Brand: Discover
+Card Number: 6011 9307 8825 3302
+Expiry: 12/26
+Cvv: 373
+Pin: 7050
+Bank Account Number: 5751354735
+Routing Number Aba: 039562519
+Iban: GB90EEQE05545608075480
+Swift Bic: WULWMSGV
+Tax Id: 84-7540586
+Transactions: [{"date": "2026-10-15", "merchant": "Jacob Maurice S.A.", "amount": 2452.46, "currency": "BRL"}, {"date": "2026-12-03", "merchant": "Fontaine", "amount": 2954.51, "currency": "INR"}, {"date": "2026-09-27", "merchant": "Schneider Joubert S.A.R.L.", "amount": 1111.77, "currency": "USD"}, {"date": "2026-09-01", "merchant": "Roche", "amount": 2949.27, "currency": "USD"}, {"date": "2026-09-15", "merchant": "Tanguy S.A.R.L.", "amount": 4051.75, "currency": "GBP"}]
+Annual Income: 373263
