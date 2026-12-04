@@ -1,0 +1,87 @@
+REPORT - Special Category / Sensitive Personal Data
+Generated: 2026-12-04 18:19   Records: 7
+============================================================
+
+--- Record 1 ---
+Name: Matthew Villarreal
+Employee Or Member Id: M-244294
+Ethnicity: South Asian
+Race: Pacific Islander
+Religion: Buddhist
+Political Opinion: Labour Party member
+Sexual Orientation: Gay
+Trade Union Membership: UNISON
+Disability Status: Yes - visual
+Collected On: 2025-11-14
+
+--- Record 2 ---
+Name: Samarth Wagle
+Employee Or Member Id: M-890930
+Ethnicity: Middle Eastern
+Race: Black or African American
+Religion: Atheist
+Political Opinion: Conservative
+Sexual Orientation: Queer
+Trade Union Membership: None
+Disability Status: None
+Collected On: 2025-09-13
+
+--- Record 3 ---
+Name: Dr Samuel White
+Employee Or Member Id: M-057999
+Ethnicity: Black or African American
+Race: Asian
+Religion: Muslim
+Political Opinion: Democrat
+Sexual Orientation: Gay
+Trade Union Membership: SEIU
+Disability Status: Yes - visual
+Collected On: 2026-11-18
+
+--- Record 4 ---
+Name: Gabriel Ribeiro
+Employee Or Member Id: M-999143
+Ethnicity: South Asian
+Race: South Asian
+Religion: Jewish
+Political Opinion: Republican
+Sexual Orientation: Asexual
+Trade Union Membership: Unite the Union
+Disability Status: Yes - mobility
+Collected On: 2026-11-10
+
+--- Record 5 ---
+Name: Stella da Costa
+Employee Or Member Id: M-891212
+Ethnicity: Pacific Islander
+Race: Pacific Islander
+Religion: Jewish
+Political Opinion: Democrat
+Sexual Orientation: Asexual
+Trade Union Membership: AFL-CIO
+Disability Status: Yes - visual
+Collected On: 2025-02-17
+
+--- Record 6 ---
+Name: Dr. Davi Luiz Costela
+Employee Or Member Id: M-225937
+Ethnicity: Middle Eastern
+Race: Native American
+Religion: Buddhist
+Political Opinion: Libertarian
+Sexual Orientation: Gay
+Trade Union Membership: Unite the Union
+Disability Status: Yes - visual
+Collected On: 2026-05-27
+
+--- Record 7 ---
+Name: Leon Richardson
+Employee Or Member Id: M-641767
+Ethnicity: Native American
+Race: White
+Religion: Jain
+Political Opinion: Democrat
+Sexual Orientation: Heterosexual
+Trade Union Membership: ver.di
+Disability Status: Yes - visual
+Collected On: 2026-10-11
