@@ -5253,3 +5253,56 @@ jja3KcJ5R212HOH7d4RXOsGzH1yN 21WezMZa3XGuaiivROihN3nNhLMcSPtAOGgf7BRTw3M8UPebyZo
 rtnBQzIHdoRhh7yU9WH7zKqTijbd6VrMDYTGs3KHIneJcPyFM1UFozXWiphb7itr9bfatFavSa1nhQUNwxVbcwqcOi5PKWVnoWAgiW8N7kSAraI0bvADTvId
 KnL1xFuLUMpwi6g9V3VjCcA8eJHDzdUNgOC8CqLlUNERVUulrwRc8si1wdQ9nnlsZKNv
 AW4I3630kavUAPpRfVjJkiYIiXMd4ijIvrxxHbCgNYQoWgEhSRt9JhWLpzbRBYYyWqqBCfnBseuz48LrlPLAYa CISkbE44EKzRqJLsujzxubKCgGFhpjLMjWpQxTbse1rs
+
+```json
+[
+  {
+    "customer_id": "CUST-60711708",
+    "name": "Suhana Basu",
+    "email": "ijani@example.com",
+    "phone": "+916674412787",
+    "shipping_address": "34/19, Loke Ganj, Firozabad-907192",
+    "loyalty_number": "928915343527",
+    "purchase_history": [
+      {
+        "order_id": "ORD-009210618",
+        "date": "2026-05-29",
+        "item": "Automated 6thgeneration data-warehouse",
+        "amount": 883.59
+      },
+      {
+        "order_id": "ORD-572244103",
+        "date": "2026-04-15",
+        "item": "Enterprise-wide optimizing access",
+        "amount": 66.41
+      },
+      {
+        "order_id": "ORD-588506655",
+        "date": "2026-07-20",
+        "item": "Decentralized client-server concept",
+        "amount": 1525.65
+      },
+      {
+        "order_id": "ORD-684519160",
+        "date": "2026-03-06",
+        "item": "Re-engineered asymmetric info-mediaries",
+        "amount": 563.97
+      }
+    ],
+    "support_ticket": {
+      "id": "TCK-228231",
+      "subject": "Refund request",
+      "body": "Hi, this is Suhana Basu, my phone is +916674412787. Training let forward help."
+    },
+    "call_recording": "s3://contact-center-recordings/2025/12/25/4074c375-bf41-41fd-8ed8-4e4b92b38530.wav",
+    "preferences": {
+      "marketing_opt_in": false,
+      "channel": "sms",
+      "interests": [
+        "tech",
+        "sports"
+      ]
+    }
+  }
+]
+```

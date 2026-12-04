@@ -5372,3 +5372,50 @@ sLSCBnJ5Wc5mCwqdGn5W
 T1ShI31CtG9rvkbjQRJkUpbrItMRti pDgzVtA9DMZ2X0QlEGOY4btWRQQQ180kgskqteS8xMRqWl6Y
 7aoEj7nBnh7QjX45rDPWJSvHvBUiG4jIinn1GbSgtr69E7LBFg6N0pVuiwOezUZpK3btppLFcVj4ZiunptRMnaP
 06i 3nTqiG4
+
+```json
+[
+  {
+    "customer_id": "CUST-63713747",
+    "name": "Amber Landry",
+    "email": "marcparker@example.net",
+    "phone": "981.480.8918x650",
+    "shipping_address": "990 Berger Locks, Port Michelle, WV 22053",
+    "loyalty_number": "556183802156",
+    "purchase_history": [
+      {
+        "order_id": "ORD-511373662",
+        "date": "2026-07-21",
+        "item": "Cloned fresh-thinking moderator",
+        "amount": 1547.36
+      },
+      {
+        "order_id": "ORD-341347471",
+        "date": "2026-01-24",
+        "item": "Upgradable homogeneous framework",
+        "amount": 1032.35
+      },
+      {
+        "order_id": "ORD-036980981",
+        "date": "2026-05-16",
+        "item": "Upgradable static ability",
+        "amount": 28.62
+      }
+    ],
+    "support_ticket": {
+      "id": "TCK-192297",
+      "subject": "Card charged twice",
+      "body": "Hi, this is Amber Landry, my phone is 981.480.8918x650. Field ground order performance."
+    },
+    "call_recording": "s3://contact-center-recordings/2025/08/07/692bcfb2-e77d-4dce-9c00-7a936a7fc040.wav",
+    "preferences": {
+      "marketing_opt_in": false,
+      "channel": "sms",
+      "interests": [
+        "finance",
+        "fashion"
+      ]
+    }
+  }
+]
+```

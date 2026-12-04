@@ -5317,3 +5317,42 @@ ItnEcZOR J5POxyGfFrSKI8rv4MbkcHt
 sGUW2oduoqo
 V8d7tFsO cT6diQjpM qT4VMSbRW 9mgIpJ9fxFsCOXRSc1np7Gp0X9rYH j01ixQ exveBM0qc
 x3QWZokoQeNagEngvTV yC05sQz0MWH7w6MzoPAcr51ZpqtYFmmVqHmBJXakaL3SFvoy4twXAvvWnoxjGQfBPGll5yJ2e nwZTcbQiXfASJnBAJ3oCHg9 TZSv7x
+
+```
+EXTRACT - Children's Data
+Generated: 2026-12-05 01:48   Records: 2
+============================================================
+
+--- Record 1 ---
+Child Name: Vanya Tella
+Date Of Birth: 2022-10-19
+Age: 10
+School: Ramaswamy Public School
+Grade: 6
+Student Id: STU5997733
+Online Username: pari2011
+Device Id: ee729d80-253b-44dd-be98-8298a53c461a
+Guardian Name: Nayantara Tella
+Guardian Email: arhaanbarad@example.org
+Guardian Phone: 0238177278
+Home Address: 77, Lad Chowk, Bhind 969407
+Allergies: penicillin
+Parental Consent: False
+
+--- Record 2 ---
+Child Name: Shannon Ellis-Newton
+Date Of Birth: 2021-02-26
+Age: 10
+School: Lloyd Public School
+Grade: 5
+Student Id: STU0353799
+Online Username: alexander2014
+Device Id: 1fec5d37-2802-46a6-9f8e-7426942b1ec7
+Guardian Name: Hollie Ellis-Newton
+Guardian Email: gavin80@example.com
+Guardian Phone: 01214960438
+Home Address: Studio 9, Paula dale, Pageberg, KW9A 1PQ
+Allergies: lactose
+Parental Consent: True
+
+```

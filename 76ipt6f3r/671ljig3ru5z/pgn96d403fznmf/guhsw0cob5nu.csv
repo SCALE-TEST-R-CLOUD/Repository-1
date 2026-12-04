@@ -5359,3 +5359,20 @@ uT41WF7ok8fPqUuBizKueVAYtqQ8l7fOqgGv0pZS6pr8 3xblB
 qxmex79K
 l2KysKwJhP8PM1M quTdQTxv4YEfKYKgnKyq1V5Zne3daJTIbkI6JYWY
 y2tg79tIqsHpiMPQy6NYh8v7v3Kwwo2mSB9zqjyC6LxA48iRP6OgDywP0bgkD4FFPlPPePV0dZBedOGt
+
+```json
+[
+  {
+    "name": "Sébastien Weber",
+    "employee_or_member_id": "M-927979",
+    "ethnicity": "Black or African American",
+    "race": "Middle Eastern",
+    "religion": "Jain",
+    "political_opinion": "Conservative",
+    "sexual_orientation": "Bisexual",
+    "trade_union_membership": "AFL-CIO",
+    "disability_status": "Yes - visual",
+    "collected_on": "2025-06-18"
+  }
+]
+```

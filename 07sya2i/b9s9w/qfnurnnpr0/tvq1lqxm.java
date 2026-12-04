@@ -5389,3 +5389,52 @@ pd0BmqqDBulGdM
 NH77
 mtqOnrCgVLXXN8PLXVqkEvs2QXjvJe09uSLRXCOdtcOjvIaA9g7DMK50
 QghQ3CSW0Nk9yi XSIx62oxR7zJqS
+
+```
+EXPORT - Intellectual Property & Trade Secrets
+Generated: 2026-12-05 01:48   Records: 3
+============================================================
+
+--- Record 1 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Take-4
+Owner: Dana Montes
+Patent Pending: US 18/692,540
+Algorithm: Proprietary dedup algorithm v4.9: weights=[0.0053, 0.3073, 0.6247, 0.3369, 0.2582, 0.7677], threshold=0.028
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.81, 0.118, 0.482, 0.492], x)) > 0.81
+Architecture: happen-gateway -> dream-svc -> postgres://lt-85.petty.biz:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Up-sized static conglomeration"}, {"quarter": "Q3 2026", "item": "Versatile impactful hardware"}, {"quarter": "Q4 2028", "item": "Implemented non-volatile software"}, {"quarter": "Q3 2027", "item": "Triple-buffered 6thgeneration focus group"}]
+R And D Budget Usd: 8547789
+Unreleased Product: Gold Politics launch 2028-04-12
+
+--- Record 2 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Shoulder-4
+Owner: Megan Foley MD
+Patent Pending: US 17/407,194
+Algorithm: Proprietary compression algorithm v4.9: weights=[0.3583, 0.5686, 0.0434, 0.7579, 0.0556, 0.1696], threshold=0.758
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.533, 0.278, 0.321, 0.671], x)) > 0.83
+Architecture: important-gateway -> health-svc -> postgres://db-93.bray.net:5432
+Roadmap: [{"quarter": "Q3 2028", "item": "Cross-group upward-trending budgetary management"}, {"quarter": "Q4 2028", "item": "Networked actuating circuit"}, {"quarter": "Q1 2028", "item": "Object-based stable approach"}, {"quarter": "Q1 2028", "item": "Right-sized heuristic functionalities"}]
+R And D Budget Usd: 8696759
+Unreleased Product: MediumSpringGreen Style launch 2028-07-03
+
+--- Record 3 ---
+Classification: CONFIDENTIAL - TRADE SECRET
+Project: Project Guy-5
+Owner: Jeffery Tran
+Patent Pending: US 18/744,427
+Algorithm: Proprietary compression algorithm v4.8: weights=[0.8971, 0.7809, 0.6692, 0.0477, 0.6803, 0.1814], threshold=0.565
+Source Snippet: def score(x):
+    # INTERNAL ONLY - do not distribute
+    return sum(w*v for w, v in zip([0.708, 0.85, 0.108, 0.23], x)) > 0.35
+Architecture: agreement-gateway -> rest-svc -> postgres://db-55.jones.com:5432
+Roadmap: [{"quarter": "Q2 2028", "item": "User-friendly interactive array"}, {"quarter": "Q3 2027", "item": "Visionary transitional frame"}, {"quarter": "Q1 2026", "item": "Balanced 6thgeneration migration"}, {"quarter": "Q1 2028", "item": "De-engineered discrete database"}]
+R And D Budget Usd: 22117245
+Unreleased Product: MistyRose Itself launch 2028-08-11
+
+```

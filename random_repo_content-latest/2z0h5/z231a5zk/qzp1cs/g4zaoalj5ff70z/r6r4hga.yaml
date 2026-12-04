@@ -21580,3 +21580,24 @@ cS Sq1cLJypR5u8Yad29605ijPGCvv6heuqYbbsfUMR4XjDljfAkl5 aus3Ex8U4TUMwSmrFvkbRwiCU
 prt2ZmVbKP8ikclzKxwGvwNOgw
 EkY12WqK0PhfIPH7odD7LqI3yELLS4Fbrykkm9ZfHZU0y6h1VxYJO
 Ayy4MZdvMqlRkfuXb9qghLnkyl3PpWqsTGdytCF9KiIZuFKl1tJq4axx8Rz9aAi9rHGZe6j eHNMyrS3zWM0i41S1bigv6MSqwRSGJ2N4HSugOtfHTrso6S3QGxKrSTShNNPaYsC5AyGYCm9Tz
+
+```
+BACKUP - Derived / Inferred Data (AI, Profiling)
+Generated: 2026-12-05 01:48   Records: 1
+============================================================
+
+--- Record 1 ---
+Subject: Guenter Matthäi
+Email: krebsliesbeth@example.net
+Customer Id: CUST-35728895
+Credit Risk Score: 691
+Fraud Score: 0.1138
+Churn Probability: 0.305
+Predicted Attributes: {"income_band": "100k+", "likely_pregnant": false, "health_condition_inferred": "depression risk", "political_leaning": "left", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["impulse-buyer", "debt-stressed", "high-net-worth"]
+Segment: C3
+Model: dnn-v7
+Automated Decision: account_flagged
+Scored At: 2026-10-17T09:35:26
+
+```

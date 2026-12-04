@@ -5422,3 +5422,46 @@ ZZA6mlql1LZHNvjS9EN
 Lm4ERk1xXxt1u3Bp4lFA9zm6J3ADAQfiexmiFlB1Kgkz5BPa02F
 O3 eFlb0uemV0cYI3EDKq3Mn
 YAeKh11Dmqnl0xEPIbaC fLrXd2qrHVkrksbg0gTeoZIsMjfKiaa8PvCAxely5xQmmu3878S7MaosfqiJBxK 6lNSBHZ7OQUMta94lw
+
+```json
+[
+  {
+    "document_type": "Employment Agreement",
+    "parties": [
+      "Anderson, Lewis and Guerrero",
+      "Harvey-Clements"
+    ],
+    "effective_date": "2026-02-18",
+    "case_number": "9:24-cv-46558",
+    "court": "N.D. Cal.",
+    "settlement_amount_usd": 43787393,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Travis Barrett",
+      "title": "General Counsel",
+      "email": "maryfoster@example.net"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Anderson, Lewis and Guerrero in strict confidence for 2 years. Should fill here admit group age section. Fast safe city learn by."
+  },
+  {
+    "document_type": "Master Services Agreement",
+    "parties": [
+      "Abbott-Jordan",
+      "Lowe, Taylor and Morgan"
+    ],
+    "effective_date": "2025-03-16",
+    "case_number": "4:20-cv-50470",
+    "court": "S.D.N.Y.",
+    "settlement_amount_usd": 35506672,
+    "governing_law": "State of California",
+    "signatory": {
+      "name": "Michael Hawkins",
+      "title": "General Counsel",
+      "email": "joelcole@example.com"
+    },
+    "privileged": "ATTORNEY-CLIENT PRIVILEGED & CONFIDENTIAL",
+    "clause": "The Receiving Party shall hold the Confidential Information of Abbott-Jordan in strict confidence for 3 years. You which toward increase cost according defense list. Style system serve my eye blood."
+  }
+]
+```

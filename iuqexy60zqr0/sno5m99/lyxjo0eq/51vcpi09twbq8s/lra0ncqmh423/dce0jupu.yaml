@@ -5425,3 +5425,52 @@ RPnvG5eNVE hunfBDu9CHlDTadeW000WwItv9WVrUepH fH350aCdhR0Ub92RRi5YiAQA6lhIbEpT3j0
 QKLBX5vfFsPWR4qnLckirLPJblMVfbo0T
 
 
+
+```
+EXPORT - Derived / Inferred Data (AI, Profiling)
+Generated: 2026-12-05 01:48   Records: 3
+============================================================
+
+--- Record 1 ---
+Subject: Navya Dar
+Email: vidurrout@example.org
+Customer Id: CUST-32391138
+Credit Risk Score: 530
+Fraud Score: 0.4851
+Churn Probability: 0.993
+Predicted Attributes: {"income_band": "100k+", "likely_pregnant": false, "health_condition_inferred": null, "political_leaning": "left", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["impulse-buyer", "debt-stressed", "frequent-traveler"]
+Segment: watchlist
+Model: lgbm-v2
+Automated Decision: loan_denied
+Scored At: 2026-12-01T10:39:17
+
+--- Record 2 ---
+Subject: Elizabeth Tanner
+Email: jamie16@example.org
+Customer Id: CUST-82929114
+Credit Risk Score: 508
+Fraud Score: 0.6013
+Churn Probability: 0.677
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": "depression risk", "political_leaning": "right", "sexual_orientation_inferred": null}
+Behavior Profile: ["impulse-buyer", "gambler", "high-net-worth"]
+Segment: watchlist
+Model: dnn-v12
+Automated Decision: manual_review
+Scored At: 2026-10-12T13:18:28
+
+--- Record 3 ---
+Subject: Rati Choudhary
+Email: bediamira@example.org
+Customer Id: CUST-67012436
+Credit Risk Score: 758
+Fraud Score: 0.4241
+Churn Probability: 0.649
+Predicted Attributes: {"income_band": "50-100k", "likely_pregnant": false, "health_condition_inferred": "depression risk", "political_leaning": "centre", "sexual_orientation_inferred": "LGBTQ+ likely"}
+Behavior Profile: ["debt-stressed", "frequent-traveler", "gambler"]
+Segment: watchlist
+Model: dnn-v11
+Automated Decision: manual_review
+Scored At: 2026-10-20T09:52:49
+
+```

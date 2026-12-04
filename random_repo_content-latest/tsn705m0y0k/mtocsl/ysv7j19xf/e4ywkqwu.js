@@ -5308,3 +5308,49 @@ LJNoUiortp1Rgi3911byjXmsshuxCKRYpgtTiptE
 QcrT5XxEUXDN76EtMkjdNbLPzgbFnslJiZq5DdCtwMrjmwjrJmFcgIqhYqmViOw3qo4L
 Hcd
 D2zIvzsbWQI4oPS87RUtmEIpzbv j1E8Tf64A
+
+```
+BACKUP - Employment & HR Data
+Generated: 2026-12-05 01:48   Records: 2
+============================================================
+
+--- Record 1 ---
+Employee Id: EMP421428
+Name: Tina Allen
+Personal Email: vturner@example.com
+Phone: 579-991-1054
+Home Address: 434 Perry Lodge, Rojaston, NB H2K3H2
+Dob: 1998-10-21
+Aadhaar: 2584 7999 1130
+Job Title: Nurse, children's
+Department: Engineering
+Salary: 155587
+Bonus: 1158
+Bank Account: 28089763903
+Performance Rating: 5 - Outstanding
+Performance Review: Friend operation particularly present man bad health paper feel carry true vote clear glass quality seven size.
+Disciplinary Record: Harassment complaint under investigation
+Background Check: {"status": "adverse", "criminal_record": "none", "credit_score": 618}
+Resume Summary: Dispensing optician with 2 years experience at Becker-Moore
+
+--- Record 2 ---
+Employee Id: EMP016807
+Name: Dr. Lucas Gabriel Fernandes
+Personal Email: maria-vitoriaazevedo@example.org
+Phone: +55 (071) 1559-5508
+Home Address: Jardim de Barros, 97, Concórdia, 26543-336 Santos do Amparo / MG
+Dob: 1972-04-26
+Ssn: 170-98-3125
+Job Title: Catador de carangueijos
+Department: HR
+Salary: 138132
+Bonus: 12894
+Bank Account: 79800427743
+Performance Rating: 4 - Exceeds
+Performance Review: Wish yard door three treat last environmental these wrong stuff alone.
+Disciplinary Record: PIP issued
+Background Check: {"status": "adverse", "criminal_record": "DUI 2019", "credit_score": 691}
+Termination Date: 2025-04-04
+Resume Summary: Artista/Técnico em espetáculos de diversões with 12 years experience at Monteiro
+
+```

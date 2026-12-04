@@ -5387,3 +5387,42 @@ eFBaJ6X6JprC1bNZyOVXbDURKYyVvwBs2ZOIu5yVT82at7l5q70BaAzAv2cZIXmEfv
 CQCvnOCFs22nkzZehX0MV8T5zeXLwoWsy914zHmxYxsrtLLWCznSPa1JGtkMn38bpuJt1KZpKpl
 JAYZQqXUZaifBbKZjSuTPUFvDOjuyIMwdBYVPE02BihEjMzI66UwaIaW2VZ5lQTjZQKZM
 Otz7Pje8FhvT1cEPMAUrVaf9MzUOHkWf1mVpuBdwaYsaOurPavV9LX
+
+```json
+[
+  {
+    "cardholder": "Wendelin Reuter B.Eng.",
+    "card_brand": "Visa",
+    "card_number": "4887584877876501",
+    "expiry": "12/32",
+    "cvv": "283",
+    "pin": "4467",
+    "bank_account_number": "38490882037",
+    "routing_number_aba": "026896049",
+    "iban": "GB89ROIF76155905998554",
+    "swift_bic": "YRSKIC41",
+    "tax_id": "BVWPK6200U",
+    "transactions": [
+      {
+        "date": "2026-08-30",
+        "merchant": "Hübel GmbH & Co. KG",
+        "amount": 1230.59,
+        "currency": "USD"
+      },
+      {
+        "date": "2026-08-29",
+        "merchant": "Beer Davids Stiftung & Co. KGaA",
+        "amount": 1451.06,
+        "currency": "INR"
+      },
+      {
+        "date": "2026-11-27",
+        "merchant": "Sorgatz AG & Co. KGaA",
+        "amount": 1583.06,
+        "currency": "BRL"
+      }
+    ],
+    "annual_income": 218234
+  }
+]
+```
