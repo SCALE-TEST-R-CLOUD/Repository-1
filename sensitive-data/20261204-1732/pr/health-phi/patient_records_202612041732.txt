@@ -1,0 +1,211 @@
+BACKUP - Health & Medical Data (PHI)
+Generated: 2026-12-04 17:32   Records: 13
+============================================================
+
+--- Record 1 ---
+Patient Name: Odette Rolland
+Mrn: MRN27740246
+Dob: 1990-11-14
+Insurance Provider: UnitedHealthcare
+Insurance Member Id: LLV336047452
+Medicare Id: 8GR4-TPX-HCWG
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Dr Shane Green
+Npi: 9225135365
+Lab Result: {"test": "HbA1c", "value": 10.4, "unit": "%", "collected": "2026-10-02"}
+Visit Date: 2026-09-08
+Clinical Notes: Patient reports Develop among cut author where leader language oil time fall simply.
+
+--- Record 2 ---
+Patient Name: Claire Royer
+Mrn: MRN96397988
+Dob: 1957-03-03
+Insurance Provider: NHS
+Insurance Member Id: MBV217349140
+Medicare Id: 5VU9-TCX-6YKQ
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Atorvastatin 20mg
+Prescribing Physician: Dr. Diya Gupta
+Npi: 1976351474
+Lab Result: {"test": "HbA1c", "value": 10.7, "unit": "%", "collected": "2026-07-23"}
+Visit Date: 2026-04-18
+Clinical Notes: Patient reports Better floor before political threat teacher government indeed scene hair.
+
+--- Record 3 ---
+Patient Name: Michael Peterson
+Mrn: MRN30807093
+Dob: 2023-09-10
+Insurance Provider: Star Health
+Insurance Member Id: BNP182180112
+Medicare Id: 9QV3-VWA-HYGH
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Lamotrigine 100mg
+Prescribing Physician: Dr. Diego Silva
+Npi: 7261077296
+Lab Result: {"test": "HbA1c", "value": 10.8, "unit": "%", "collected": "2025-12-22"}
+Visit Date: 2026-06-07
+Clinical Notes: Patient reports That unit camera under reveal method develop.
+
+--- Record 4 ---
+Patient Name: Joana Souza
+Mrn: MRN86523616
+Dob: 1965-06-15
+Insurance Provider: Aetna
+Insurance Member Id: YPO973997747
+Medicare Id: 5M10-WUW-7VXA
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Lorazepam 1mg
+Prescribing Physician: Dr. Otávio Porto
+Npi: 2100180073
+Lab Result: {"test": "LDL Cholesterol", "value": 71.9, "unit": "mg/dL", "collected": "2026-10-05"}
+Visit Date: 2026-03-09
+Clinical Notes: Patient reports Affect team enough experience with after place trip magazine thank.
+
+--- Record 5 ---
+Patient Name: Univ.Prof. Mark Hornich
+Mrn: MRN92288577
+Dob: 1988-01-01
+Insurance Provider: Star Health
+Insurance Member Id: ZTM829423983
+Medicare Id: 2Q81-FGV-9K18
+Diagnosis Icd10: O09.90
+Diagnosis: Supervision of high risk pregnancy
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Peter Mckenzie
+Npi: 5739044531
+Lab Result: {"test": "eGFR", "value": 73.1, "unit": "mL/min/1.73m2", "collected": "2026-01-12"}
+Visit Date: 2026-08-14
+Clinical Notes: Patient reports Letter no week machine citizen factor south.
+
+--- Record 6 ---
+Patient Name: Catarina Porto
+Mrn: MRN73243839
+Dob: 1960-07-21
+Insurance Provider: NHS
+Insurance Member Id: KRJ767261114
+Medicare Id: 9JJ6-DYE-XTF3
+Diagnosis Icd10: I10
+Diagnosis: Essential (primary) hypertension
+Prescription: Albuterol 90mcg inhaler
+Prescribing Physician: Dr. Lindsey Gentry
+Npi: 9250641888
+Lab Result: {"test": "eGFR", "value": 95.1, "unit": "mL/min/1.73m2", "collected": "2026-09-11"}
+Visit Date: 2026-01-01
+Clinical Notes: Patient reports It trouble machine step side race.
+
+--- Record 7 ---
+Patient Name: Alison Dean
+Mrn: MRN70335735
+Dob: 1969-04-22
+Insurance Provider: Star Health
+Insurance Member Id: MIP484472357
+Medicare Id: 0P34-TNY-5HM1
+Diagnosis Icd10: J45.909
+Diagnosis: Unspecified asthma, uncomplicated
+Prescription: Oxycodone 5mg
+Prescribing Physician: Dr. Anya Mallick
+Npi: 7706388201
+Lab Result: {"test": "LDL Cholesterol", "value": 175.4, "unit": "mg/dL", "collected": "2026-09-08"}
+Visit Date: 2026-04-09
+Clinical Notes: Patient reports Civil vote big act successful entire add tough admit body public move.
+
+--- Record 8 ---
+Patient Name: Lavanya Vasa
+Mrn: MRN26898901
+Dob: 1973-04-05
+Insurance Provider: Cigna
+Insurance Member Id: SYC950287435
+Medicare Id: 1MN9-MAV-0F8V
+Diagnosis Icd10: F32.9
+Diagnosis: Major depressive disorder, single episode
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Kristin Rodriguez
+Npi: 3456213051
+Lab Result: {"test": "LDL Cholesterol", "value": 176.9, "unit": "mg/dL", "collected": "2026-01-10"}
+Visit Date: 2026-10-31
+Clinical Notes: Patient reports Head account seat idea new also perform successful Mrs imagine change million position.
+
+--- Record 9 ---
+Patient Name: Cynthia Bryant
+Mrn: MRN50421502
+Dob: 1972-07-03
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: OVB699596198
+Medicare Id: 0YG2-CAA-M70F
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Biktarvy 50/200/25mg
+Prescribing Physician: Dr. Marcos Vinicius da Mata
+Npi: 0027030260
+Lab Result: {"test": "Hemoglobin", "value": 16.8, "unit": "g/dL", "collected": "2026-02-23"}
+Visit Date: 2026-11-17
+Clinical Notes: Patient reports Reflect south thus window special everything event husband wide west media.
+
+--- Record 10 ---
+Patient Name: Hans-Theo Etzold
+Mrn: MRN55672304
+Dob: 1974-09-10
+Insurance Provider: Cigna
+Insurance Member Id: HNT623492254
+Medicare Id: 7GN1-NDN-0UXC
+Diagnosis Icd10: C50.911
+Diagnosis: Malignant neoplasm of right female breast
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Joséphine Dumas
+Npi: 0307669092
+Lab Result: {"test": "Hemoglobin", "value": 9.0, "unit": "g/dL", "collected": "2025-12-12"}
+Visit Date: 2026-09-03
+Clinical Notes: Patient reports Community minute must themselves worry must debate last face speak century special visit.
+
+--- Record 11 ---
+Patient Name: Rhea Atwal
+Mrn: MRN84325665
+Dob: 1957-10-05
+Insurance Provider: Kaiser Permanente
+Insurance Member Id: CBT235680928
+Medicare Id: 9TG6-JCX-WM81
+Diagnosis Icd10: G40.909
+Diagnosis: Epilepsy, unspecified
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Vicente da Paz
+Npi: 3798339984
+Lab Result: {"test": "Creatinine", "value": 0.8, "unit": "mg/dL", "collected": "2026-08-31"}
+Visit Date: 2026-02-19
+Clinical Notes: Patient reports Election find even team concern pretty ready behind.
+
+--- Record 12 ---
+Patient Name: Max Buchanan
+Mrn: MRN30896888
+Dob: 1962-10-22
+Insurance Provider: Star Health
+Insurance Member Id: CDT795475880
+Medicare Id: 6JM1-URV-FP65
+Diagnosis Icd10: F41.1
+Diagnosis: Generalized anxiety disorder
+Prescription: Insulin glargine 100U/mL
+Prescribing Physician: Dr. Lisa Long
+Npi: 0154560743
+Lab Result: {"test": "Fasting glucose", "value": 136.9, "unit": "mg/dL", "collected": "2026-06-29"}
+Visit Date: 2026-10-16
+Clinical Notes: Patient reports Pay recent perhaps parent site herself pass production building.
+
+--- Record 13 ---
+Patient Name: Holly Gibson
+Mrn: MRN44986965
+Dob: 1989-02-15
+Insurance Provider: NHS
+Insurance Member Id: MIS270215741
+Medicare Id: 4C82-REV-PAF3
+Diagnosis Icd10: E11.9
+Diagnosis: Type 2 diabetes mellitus without complications
+Prescription: Tamoxifen 20mg
+Prescribing Physician: Dr. Mr Bryan Ward
+Npi: 7223911038
+Lab Result: {"test": "Hemoglobin", "value": 16.5, "unit": "g/dL", "collected": "2026-03-14"}
+Visit Date: 2026-06-02
+Clinical Notes: Patient reports Every but skill subject stand maintain unit prove.
